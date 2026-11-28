@@ -12,15 +12,10 @@
 10. *Bitti (28 Kas), Biten'de.*
 11. *Bitti (28 Kas), Biten'de.*
 
-12. **Başlangıç metinleri, 2. adım: Santorini ve B1 (yalnız okuma)** · eklendi 27 Kas 23:30 · gerekçe: `raporlar/2026-11-28_a2_baslangic_adaylari.md` · çıktı: `raporlar/veri_2026-11-27_metin_zorlugu/08_baslangic_ikinci_adim.md`
-   1–2. *Bitti (28 Kas), Biten'de.*
-   3. B1 seçen müşterilerde: ilk metni Rabbit Island olanlar ile Why Penguins olanlar; bitirme, ikinci metne başlama, ertesi gün dönüş (aynı yöntemle, `02_ilk_metinden_sonra.md`).
-   4. B1 metinlerinin dökümü (`veri_2026-11-21/A2_metinleri.md` biçiminde), en azından 120, 1024, 1089, 161, 1019 ve ücretsiz B1'ler.
-   5. 1089 The Train with No Driver: 21 Kasım'da A2, 27 Kasım'da B1 görünüyor; etiket ne zaman, kimce değişti.
-   6. 127 Ali's First Snow ve 140 A Bus Ride with a Stranger: konuşmalarda tırnak işaretleri yok; aynı sorunlu başka metin var mı (liste).
+12. *Bitti (28 Kas), Biten'de.*
 
 13. **Santorini (1036): metin değişikliği ve aynı sesle güncelleme** · eklendi 28 Kas 12:55 · Mehmet (12:50): "değişiklikleri yaptıktan sonra ses dosyaları da güncellenmeli. Aynı ses dosyaları ile güncellenebilir. Şu an Santorini sesi fena değil." · metin: `raporlar/2026-11-28_a2_baslangic_adaylari.md`, "Son hâl" · çıktı: `raporlar/2026-11-28_santorini_degisiklik.md`
-   **Durum (28 Kas 13:45):** 1–5 bitti, canlıda (Biten'de). 6: Mehmet uygulamada dinledi, "metin olmuş, sesler tamam" (28 Kas). Kalan yalnız 7 (başlangıç metni, ayrı adım, Mehmet'in kararı).
+   **Durum (28 Kas 13:45):** 1–5 bitti, canlıda (Biten'de). 6: Mehmet uygulamada dinledi, "metin olmuş, sesler tamam" (28 Kas). Kalan yalnız 7 (başlangıç metni, ayrı adım, Mehmet'in kararı). Mehmet (28 Kas): Santorini B1 ve üstünün ilk metni olmasın; B1 için daha uygun bir parça seçilsin. Editör önerisi 1032 (`08_baslangic_ikinci_adim.md`); 1032 başlangıca alınırsa Santorini kararı yalnız A2'yi etkiler.
    1. Hazırlık (12.1 ve 12.2 ile birlikte, yalnız okuma): metnin bugünkü sesi hangi sağlayıcı ve hangi ses (ses kimliği, hız); kaç cümle değişiyor, kaç klip yeniden üretilecek, kaç klip olduğu gibi kalacak; karakter sayısı ve tahmini maliyet. Dosya adı (özet) şemasının aynı kaldığını bir cümlede doğrula, yoksa değişmeyen cümleler de boşuna yeniden üretilir.
    2. **Ses kuralı:** yeni cümleler bugünkü sesle (aynı sağlayıcı, aynı ses, aynı hız) üretilir. Başka ses ya da ElevenLabs yok. Değişmeyen cümlelerin klipleri korunur.
    3. Ses kullanıcı metni açınca anlık değil, **önceden** üretilir; ardından hizalama betiğiyle kelime zamanlaması çıkarılır. Metin, bütün cümlelerin sesi ve zamanlaması hazır olmadan okura bu hâliyle açılmaz.
@@ -69,3 +64,5 @@
 | 13.1–13.5 Santorini: hazırlık, yedek, aynı sesle 9 klip, hizalama, quiz ve balonlar | 28 Kas | **Canlıda** (Mehmet'in "yap"ı; 13:38 yazıldı, 13:40 açıldı). 19/19 sesli ve zamanlamalı, 10 eski klip korundu; quizde 3 soru, 6 balon. Dosya denetimi temiz; Mehmet uygulamada dinleyip onayladı. `raporlar/2026-11-28_santorini_degisiklik.md` |
 | 10. Üç cephe, aşama 0: envanter ve mevcut durum (8.1–8.4 ve ek sorular) | 28 Kas | `raporlar/2026-11-27_uc_cephe_envanter.md`, tablo `veri_2026-11-27/paket_envanteri_editor.csv`. Kayıt aracı Eylül paketini sessizce bozar (44 metin okunmaz, seviye A1, 185 D/Y cevabı ters); canlıda ses 287/287 tam; ElevenLabs yolu geçişe hazır değil (önbellek araması); ses maliyeti kaydedilmiyor; paketin kapak dosyası yok |
 | 11. Başlangıç metinlerinde balon ne gösteriyor; anlam nereden; ilk metin kuralı | 28 Kas | `raporlar/veri_2026-11-27_metin_zorlugu/07_balon_anlamlari.md`. Anlam cümleye göre (222/222 geçiş). 80 kelimede 1 yanlış ("one whole second" → ikinci), 1 yarı yanlış, 7 zayıf (flat, above, gone…). B1 ve üstünün ilk metni bugün Rabbit Island; Santorini başlangıca alınırsa onların da ilk metni olur |
+| 11.1 bağlam karşılıklarının canlıya yazılması (Mehmet: "1 kabul") | 28 Kas | **Canlıda**, 12 kayıt (`starter-1128`): 8 yeni, "trade"in 4 eski kaydı güncellendi (yedekli). 13/13 geçiş doğrulandı. Betik `MigrationScripts/StarterGlosses_2026_11_28.sql` (+ geri alma). `07_balon_anlamlari.md` |
+| 12.3–12.6 B1 ilk metin verisi, B1 dökümü, 1089 etiketi, tırnaksız konuşmalar; B1 ilk metin önerisi | 28 Kas | `raporlar/veri_2026-11-27_metin_zorlugu/08_baslangic_ikinci_adim.md`, `B1_metinleri.md`. B1 okur Rabbit Island'la daha iyi devam ediyor (ikinciye geçen %56 / %24; hipotez). **B1 ilk metin önerisi: 1032 Egypt: Say No to the Tea** (Mehmet'in kararı bekliyor). 1089: 21 Kas 23:57 etiket betiği, Mehmet'in o geceki kararı. Tırnak sorunu yalnız 127 ve 140 (5 klip) |

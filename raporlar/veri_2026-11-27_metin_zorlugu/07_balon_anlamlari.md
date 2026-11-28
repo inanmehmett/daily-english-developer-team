@@ -118,6 +118,11 @@ Uygulama kelimeyi, cümlenin tamamını ve kelimenin cümledeki sırasını gön
 
 **Düzeltme yolu, kod gerektirmeden:** başlangıç metinleri vitrin olduğu için bağlam karşılığı yazmak (Santorini'de bugün yapılan yöntem). Bu dört metin için önerilen karşılıklar (9 kelime; "trade" üç geçişte, toplam 11 kayıt): flat → durgun, dalgasız · above → yukarıdaki · gone → gitmiş · whole → tam, koca · second (ikinci geçiş) → saniye · multiplied → çoğalmak · former → eski · trade (3 geçiş) → değiş tokuş, bedel · solid → içi dolu, sağlam. Yazmak canlıya yazma olduğu için Mehmet'in sözüyle.
 
+**Yazıldı (28 Kas, Mehmet'in "kabul"üyle):** 12 kayıt, kaynak etiketi `starter-1128`, betik `MigrationScripts/StarterGlosses_2026_11_28.sql`, geri alma `…_REVERT.sql`.
+- **Düzeltme:** "trade" metinde 3 değil 4 yerde geçiyor (iki ara başlık dahil). Dördünde de 13 Kasım'da yazılmış bir bağlam karşılığı vardı ("takas"), yani balon çözümleyiciden değil o kayıttan geliyordu. 4 kayıt güncellendi (eskileri `_Backup_StarterGlosses_2026_11_28` tablosunda), 8 kayıt yeni eklendi.
+- "trade" karşılığı "takas, değiş tokuş" oldu, "değiş tokuş, bedel" değil. Aynı cümledeki "traded" kaydı "takas edilmek" diyor; iki balon tutarlı kalsın diye "takas" korundu. "bedel" çıkarıldı, cümlelerin hiçbirinde o anlam yok.
+- **Doğrulama:** 13 geçişin 13'ü canlı çözümleyicide yeni karşılığı veriyor. Uygulama balonu yalnız oturum içinde önbelleğe alıyor; uygulama yeniden açılınca yeni anlam görünür.
+
 ## İlk metin kuralı (11.3)
 **Kural (uygulama, `first_read_card.dart:57`):** okurun seviyesindeki açık metinlerin en kısası. Seviyede açık metin yoksa en yakın seviye; alt seviye tercih ediliyor (üst seviyeye kaçmak iki kat sayılıyor). Açık = başlangıç paketi ya da o gün günlük hakla açılmış metin. Ayrıntı: `08_baslangic_ikinci_adim.md`.
 
