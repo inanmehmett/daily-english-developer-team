@@ -134,7 +134,7 @@ Ayrı dosya: `B1_metinleri.md` (21 Kasım A2 dökümü biçiminde).
   - 140: "Oh, I love that author," she said. "I've read all his novels." · "Life rarely goes according to plan," she said, "but that's what makes it an adventure."
 - **Önce yedek:** `_Backup_QuoteFix_ReadingTexts/Clips/Glosses_2026_11_29` (2 metin, 24 klip, 1 balon).
 - **Ses:** değişen 5 cümle aynı sesle, aynı hızda (0,94) yeniden üretildi: 127 Neural2-C, 140 Erinome. Kalan 19 klibe dokunulmadı. 5'inin de zamanlaması hizalandı; dosyalar yayında (http 200). Sonuç: 12/12 ve 12/12 sesli ve zamanlamalı.
-- **Ses farkı:** 127'nin iki klibi eskisiyle aynı süre; Neural2 tırnakları okumuyor. 140'ta Chirp sesi tırnakları duyuyor: "she said" çevresinde iki doğal durak var, 10. cümle 4,8 saniyeden 7,1 saniyeye çıktı. Konuşma süresi neredeyse aynı (4,45 → 4,75 sn); cümle başındaki sessizlik 0,3'ten 0,8 saniyeye çıktı. Dinleme Mehmet'te; masaüstünde `tirnak_127_2026_11_29.mp3` ve `tirnak_140_2026_11_29.mp3`.
+- **Ses farkı:** 127'nin iki klibi eskisiyle aynı süre; Neural2 tırnakları okumuyor. 140'ta Chirp sesi tırnakları duyuyor: "she said" çevresinde iki doğal durak var, 10. cümle 4,8 saniyeden 7,1 saniyeye çıktı. Konuşma süresi neredeyse aynı (4,45 → 4,75 sn); cümle başındaki sessizlik 0,3'ten 0,8 saniyeye çıktı. **Mehmet dinledi (29 Kas): "140'ın yeni sesi kalsın."** Dinlenen dosyalar: `tirnak_127_2026_11_29.mp3`, `tirnak_140_2026_11_29.mp3`.
 - 140'taki "that's → bu" balonu yeni cümleye taşındı (anahtar tırnaklı metin). Quiz etkilenmedi.
 - Betik `MigrationScripts/QuoteFix_2026_11_29.sql`; geri alma `…_REVERT.sql` (metin, 24 klip ve balon yedekten).
 - Yazımla ses üretimi arasında yaklaşık bir dakika bu iki metnin oynatıcısı kapalı göründü; metin okura açık kaldı.
