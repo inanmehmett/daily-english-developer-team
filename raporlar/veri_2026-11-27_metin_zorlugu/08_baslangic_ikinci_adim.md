@@ -116,3 +116,25 @@ Ayrı dosya: `B1_metinleri.md` (21 Kasım A2 dökümü biçiminde).
 - 1027 The Tell-Tale Heart (C1): Poe'nun aslı böyle.
 
 **Dolaylı anlatım, sorun değil:** 153, 912, 954, 978, 979, 982, 1037, 1048, 1052, 1054, 1062 ("he said he hoped…", "at the time, he says, he felt…").
+
+## Uygulandı (29 Kas, Mehmet: "1 evet, 2 evet, tırnakları ekle")
+
+### B1 ilk metni: 1032 başlangıç paketinde
+- **Önce balon kontrolü:** 174 kelimenin hepsi uygulamanın göndereceği istekle çözüldü. 22 balon düzeltildi (bağlam karşılığı, kaynak `egypt-1129`):
+  - **Yanlış:** smells → "koku" (doğrusu kokmak), as children → "bir" (…ken, çocukken), would → "yapar mısınız (rica)" (…ırdı, olurdu), everyone → "herbiri" (herkes), no tea for you → "hayır" (yok, hiç).
+  - **Zayıf:** host 6 yerde "(parti düzenleyen) ev sahibi" (ev sahibi), went wrong iki ayrı kelime gibi "gitmek / yanlış" (ters gitmek), end → bitmek (bitirmek), sides → yan (taraf), gift → "hediye, yetenek" (hediye), too → "de/da, fazla" (fazla, çok), hurt → acıtmak (kırılmış, incinmiş), once, so, in (iki yerde).
+  - 22/22 doğrulandı.
+- **Başlangıç bayrağı:** `IsStarterPack` = evet. Başlangıç paketi artık 916, 1083 (A1), 1023 (A2), 1032 (B1). B1 ve üstündeki okurun ilk metni 1032; A1 ve A2 aynı kaldı. 1032 herkese ücretsiz.
+- Betik `MigrationScripts/StarterB1_2026_11_29.sql`; geri alma `…_REVERT.sql` (bayraklar `_Backup_StarterB1_2026_11_29` tablosundan, balonlar kaynak etiketiyle silinir).
+- **Ölçülecek:** B1 okurun 1032'yi bitirmesi ve ikinci metne geçmesi. 12.3'teki tabloyla aynı yöntem; anlamlı sayı için 2–3 hafta.
+
+### 127 ve 140: tırnaklar eklendi
+- Metinde değişen yalnız tırnaklar. İki metin de 12 cümlede kaldı (sunucunun bölme kuralıyla denendi), sıra kaymadı.
+  - 127: shouting, "It's snowing! It's snowing!"
+  - 140: "Oh, I love that author," she said. "I've read all his novels." · "Life rarely goes according to plan," she said, "but that's what makes it an adventure."
+- **Önce yedek:** `_Backup_QuoteFix_ReadingTexts/Clips/Glosses_2026_11_29` (2 metin, 24 klip, 1 balon).
+- **Ses:** değişen 5 cümle aynı sesle, aynı hızda (0,94) yeniden üretildi: 127 Neural2-C, 140 Erinome. Kalan 19 klibe dokunulmadı. 5'inin de zamanlaması hizalandı; dosyalar yayında (http 200). Sonuç: 12/12 ve 12/12 sesli ve zamanlamalı.
+- **Ses farkı:** 127'nin iki klibi eskisiyle aynı süre; Neural2 tırnakları okumuyor. 140'ta Chirp sesi tırnakları duyuyor: "she said" çevresinde iki doğal durak var, 10. cümle 4,8 saniyeden 7,1 saniyeye çıktı. Konuşma süresi neredeyse aynı (4,45 → 4,75 sn); cümle başındaki sessizlik 0,3'ten 0,8 saniyeye çıktı. Dinleme Mehmet'te; masaüstünde `tirnak_127_2026_11_29.mp3` ve `tirnak_140_2026_11_29.mp3`.
+- 140'taki "that's → bu" balonu yeni cümleye taşındı (anahtar tırnaklı metin). Quiz etkilenmedi.
+- Betik `MigrationScripts/QuoteFix_2026_11_29.sql`; geri alma `…_REVERT.sql` (metin, 24 klip ve balon yedekten).
+- Yazımla ses üretimi arasında yaklaşık bir dakika bu iki metnin oynatıcısı kapalı göründü; metin okura açık kaldı.
