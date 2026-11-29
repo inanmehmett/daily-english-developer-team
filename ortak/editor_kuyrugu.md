@@ -20,6 +20,7 @@
    2. Testler: her düzeltme için en az bir; özellikle D/Y cevap anahtarı (185 soru ters girmesin).
    3. Alan raporu: 159 metin × alan, "okundu / boş"; seviye dağılımı 42+8/47/33/11/18 tutmalı.
    4. Yerel deneme: üç dosya (biri çok kayıtlı, biri bölümlü, biri D/Y ağırlıklı); uygulamada bir metin açılıp quiz çözülür.
+   **Ekip düzeltmeleri (30 Kas):** parti 1'in 20 A1 metni `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md`'deki gövdeyle yüklenir, paket dosyasındakiyle değil (Mehmet onayından sonra; onaya kadar paket gövdesiyle yerel deneme serbest). Sonraki partiler aynı düzende `veri_<tarih>_partiN/` altında gelecek. Çift kayıt: "It Wasn't Always Like This" için `Teslim 16 Eyl 2026/Merak Serisi…` dosyaları esas; `TESLIM - It Wasnt Always Like This (16 Eyl 2026)/` klasörü yüklenmez.
    5. Tam yerel yükleme (159, `IsActive` = hayır). İki ad çakışması ("The Wrong Key" 830, "The Second Page" 958): yeni metinlere geçici ad, ekip kesin adı verir.
    6. **Canlıya kapalı yükleme (Cum 4 Ara hedef):** yalnız Mehmet'in "yap"ıyla. Yayın (etkinleştirme) bu işte yok; metin metin, kalite kapısından geçenler ekibin listesiyle.
 

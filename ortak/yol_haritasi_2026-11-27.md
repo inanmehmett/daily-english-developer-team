@@ -17,7 +17,7 @@ Kalite kapısı kalkmıyor; sıkışan şey sıra. **Yükleme tam (159, kapalı)
 
 | Gün | Editör (kuyruk) | Ekip | Mehmet |
 |---|---|---|---|
-| Pzt 30 Kas | 14 sayım · 15 Santorini ilk metin · 19 yeni yıl kod cevapları · 16 kayıt aracı başlar | Toplantı (yeni yıl, bağlantılar, yorum) · **metin okuma parti 1 (A1, 20 metin)** | "kuyruğu çalıştır" · Santorini "yap" |
+| Pzt 30 Kas | 14 sayım · 15 Santorini ilk metin · 19 yeni yıl kod cevapları · 16 kayıt aracı başlar | Toplantı (yeni yıl, bağlantılar, yorum) · **metin okuma parti 1 (A1, 20 metin): bitti 30 Kas 01:30**, `raporlar/2026-11-30_metin_partisi_1.md` | "kuyruğu çalıştır" · Santorini "yap" |
 | Sal 1 Ara | 16 sürer · 17 ElevenLabs kodu | Parti 2 (A1–A2) · parti 1 düzeltme notları üreticiye | Pilot metinlerden beşini okumak |
 | Çar 2 Ara | 16 üç dosyalık deneme · 17 sürer · 18.1–18.2 kapak yolu | Parti 3 · parti 1–2 Türkçe adlar (turlu) | ElevenLabs deneme bütçesi "yap" |
 | Per 3 Ara | 16 tam yerel yükleme · 17 deneme sesleri · 18.3 on kapak | Parti 4 (A2 sonu) · B1–C1 hafif kontrol başlar | Ses adaylarını dinlemek · kapak denemesi "yap" |
