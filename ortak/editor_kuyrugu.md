@@ -12,8 +12,7 @@
 14. **Sabah sayımı (salt okuma; her gün ilk iş, 10 dakika)** · çıktı: `raporlar/2026-11-30_sabah_sayimi.md` (sonraki günler aynı adla, tarihli)
    Ödeyen müşteri ve süren denemeler (yalnız yayın sonrası gerçek satış; promosyon, testçi hariç) · kayıt 31'in denemesi (28 Kas 01:13) ücrete döndü mü, kayıt 34 (1 Ara) · dünkü yeni müşteri iOS/Android · Android'de derleme 50'deki müşteri sayısı (yayına ulaştı mı) · dünkü #abonelikler olayları. Rakamlar tablo.
 
-15. **Santorini A2 ilk metni (canlıya yazma; Mehmet'in sözü yukarıda, editör yine bir kez sorar)** · gerekçe `raporlar/2026-11-28_a2_baslangic_adaylari.md`, yol `veri_2026-11-27_metin_zorlugu/08_baslangic_ikinci_adim.md` 12.2
-   1036'da `IsStarterPack` = evet; Rabbit Island'ın bayrağına ve seviyesine dokunma (B1'e taşıma ayrı karar, şimdi değil). Önce yedek ve geri alma betiği. Doğrula: A2 yeni hesapta ilk metin kartı Santorini; B1 ve üstünde 1032 kalıyor; A1 aynı. Görüntü. Ölçüm başlangıç anını rapora yaz (ilk 100 A2 müşteri: bitirme, ikinci metne başlama, ertesi gün; taban Rabbit Island %74).
+15. ~~Santorini A2 ilk metni~~ · *Değişti ve bitti (30 Kas, Biten'de).* Mehmet (29–30 Kas): "Santorini değil … güzel metin olsun, ilgi çekici." A2 ilk metni **1037 Eiffel** (A2 için sadeleştirildi, Mehmet dinleyip onayladı). Santorini'nin bayrağına dokunulmadı.
 
 16. **Kayıt aracı Eylül paketine (kod; hedef Çar 2 Ara deneme, Per 3 Ara tam yerel)** · envanter 8.3 · çıktı: `raporlar/2026-12-02_kayit_araci.md`
    1. Altı ayrıştırma düzeltmesi: `Level` alanı · `# HİKÂYE n ·` ile çok kayıtlı dosya · D/Y cevabı `✓` · boşluk doldurma şıkları `✓` · soru sonundaki `*(...)*` etiketi · üç sütunlu kelime tablosu (seviye boş kalır, A1 yazılmaz; boş bırakılır ve raporda sayılır). "Cities" kategorisi: yeni kategori açma, en yakın mevcut kategoriye eşleme listesini rapora yaz (ekip seçer).
@@ -80,6 +79,7 @@
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 15 A2 ilk metni: 1037 "The Eiffel Tower They Wanted to Destroy" | 30 Kas | **Canlıda** (Mehmet'in sözü, dinleyip onayladı). Metin A2'ye sadeleştirildi (174 → 162 kelime; edilgenler, "tear down", "permanent", "grows/leans", soyut kapanış çıktı; ziyaretçi 7 → ~6 milyon). Aynı ses (chirp3-hd-algieba): 6 klip korundu, 11 yeni, 17/17 zamanlı. Quizde 3 açıklama ve 1 cevap güncellendi; 26 bağlam karşılığı (take down = sökmek, were over = bitti…). `IsStarterPack` = evet; 1023 Rabbit Island başlangıç paketinde kaldı (yarıda kalan okurlar için ücretsiz), ama artık A2 ilk metni değil (162 < 287). Not: 127 Ali's First Snow (121 kelime) günlük hakla açıldığı gün A2 yeni okurun ilk metni o olur (kural en kısa *açık* metin). Ölçüm başlangıcı 30 Kas 01:00 TR: ilk 100 A2 müşteri, bitirme / ikinci metin / ertesi gün; taban Rabbit Island %74. Betikler `EiffelRewrite_2026_11_30*.sql`, `StarterA2_2026_11_30*.sql` |
 | 25 Kasım görevi, koddan cevaplananlar (A6, A8, A9, A10'un bir kısmı) | 26 Kas | `raporlar/2026-11-26_editor_cevap.md` |
 | B1 şıkların karıştırılması; B2 dört yeni B2 sorusu ve iki şık düzeltmesi | 26 Kas | Sunucu PR #21, **canlıda** (26 Kas 17:22) |
 | B4 | 26 Kas | 3 gün arası PR #15 ile düzelmiş; "adlı başlık" maddesi Mehmet'in 26 Kasım yönüyle geçersiz |
