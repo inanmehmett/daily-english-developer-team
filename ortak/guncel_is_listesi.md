@@ -38,6 +38,9 @@ Yeni gelen kullanıcı ilk gün iki hikâye bitirsin; ertesi gün dönsün ya da
 | 30 Kas | "Daily English Founder" 50 kod bitiyor (19 Kas'ta 0 kullanılmış) | Mehmet | Android'de 50 yayındaysa dağıt; değilse yeni promosyon |
 | 30 Kas | Köprü denemesi tasarımı; metinlerin ücretsiz olduğunun koddan doğrulanması | Mr. Feast; editör | açık |
 | 30 Kas | Pazartesi raporunda iki ekip yan yana | Nate, Steve | açık |
+| **30 Kas sabah toplantısı, gündem 1** | **Yeni yıl kampanyası** (Mehmet 30 Kas 00:28: "uygulama ekibi bunları değerlendirsin, sabah toplantıyı unutmasınlar"): yeni yıl teklifi yapılacak mı (gerçek başlangıç–bitiş), 31 metinlik "Ocak" yolculuğu mevcut altyapıyla mümkün mü (koddan), "Gün 7/31" bildirim dili. Karar 10 Ara'ya kadar, Instagram'a raporla. `raporlar/2026-11-30_instagram_ekibinden_yeni_yil_kampanyasi.md` | Steve, Sean, Tony | açık |
+| **30 Kas sabah toplantısı, gündem 2** | Kampanya bağlantıları (`ct=bio`, `ct=hikaye`, `ct=devam`, `ct=ocak`) ve Play UTM; bio yönlendirmesi parametreleri taşıyor mu. 1 Ara'ya kadar. `raporlar/2026-11-29_instagram_ekibinden_talep_kampanya_baglantilari.md` | Sean | açık |
+| **30 Kas sabah toplantısı, gündem 3** | Uygulama içi mağaza yorumu isteği (iOS sistem penceresi / Play In-App Review), olumlu anda; koddan kontrol. `raporlar/2026-11-25_cevap_magaza_yorumu_onerisi.md` (son karar bölümü) | Steve | açık |
 | 1 Ara | Abonelik kaydı 34'ün denemesi bitiyor | Nate | izleniyor |
 | 4 Ara | Checkpoint: ödeyen abone en az 5. **Bugün 4 ödeyen müşteri**, 6 deneme sürüyor (5'inin yenilemesi açık; bitişler 28 Kas–2 Ara); PMF anketi tutmayacak | Nate | izleniyor |
 
