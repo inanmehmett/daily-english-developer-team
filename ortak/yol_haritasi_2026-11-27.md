@@ -12,6 +12,20 @@
 
 **Mehmet'in hedefiyle fark:** "önümüzdeki hafta paket yüklensin, kapak ve ses bitsin" hedefi bu hâliyle tutmaz. Gelecek hafta sonunda yüklenebilecek olan, kalite kapısından geçen ilk partidir. Paketin tamamı için gerçekçi tarih aralık ortası.
 
+## GÜNCELLEME 30 Kas 00:35: bu hafta sıkıştırılmış plan (Mehmet: "bu işlerin hepsi bir haftaya hallolmalı")
+Kalite kapısı kalkmıyor; sıkışan şey sıra. **Yükleme tam (159, kapalı), yayın yalnız kapıdan geçenler.** Yayın = metin donmuş + ses + kapak + Türkçe ad.
+
+| Gün | Editör (kuyruk) | Ekip | Mehmet |
+|---|---|---|---|
+| Pzt 30 Kas | 14 sayım · 15 Santorini ilk metin · 19 yeni yıl kod cevapları · 16 kayıt aracı başlar | Toplantı (yeni yıl, bağlantılar, yorum) · **metin okuma parti 1 (A1, 20 metin)** | "kuyruğu çalıştır" · Santorini "yap" |
+| Sal 1 Ara | 16 sürer · 17 ElevenLabs kodu | Parti 2 (A1–A2) · parti 1 düzeltme notları üreticiye | Pilot metinlerden beşini okumak |
+| Çar 2 Ara | 16 üç dosyalık deneme · 17 sürer · 18.1–18.2 kapak yolu | Parti 3 · parti 1–2 Türkçe adlar (turlu) | ElevenLabs deneme bütçesi "yap" |
+| Per 3 Ara | 16 tam yerel yükleme · 17 deneme sesleri · 18.3 on kapak | Parti 4 (A2 sonu) · B1–C1 hafif kontrol başlar | Ses adaylarını dinlemek · kapak denemesi "yap" |
+| Cum 4 Ara | 16.6 canlıya kapalı yükleme · 18.4 ilk 20 kapak | **İlk yayın listesi** ("geçer" + onaylı ad) | Kapak seçimi · kapalı yükleme "yap" · Türkçe ad onayı |
+| Cmt–Paz 5–6 Ara | İlk partinin sesi (seçilen sesle) ve yayın | B1–C1 bitirme; düzeltilmiş metinler yeniden okunur | Yayın "yap" |
+
+**Dürüst sınır:** Haftanın sonunda 159'un tamamı sistemde olur (kapalı). Yayına çıkan, kapıdan geçen metinlerdir; pilot oranıyla bu A1–A2'de kabaca üçte bir, kalanı üreticiden dönen düzeltmeyi bekler. Bunu hızlandıran tek şey düzeltmeyi ekibin kendisinin yazması: ekip "küçük düzeltme" metinlerinde düzeltilmiş cümleyi kendisi önerir, üreticiyi beklemez (Mehmet onaylarsa). Önerilen budur.
+
 ## Haftalar
 
 ### 1. hafta (28 Kas – 4 Ara): ilk metin ve ölçüm

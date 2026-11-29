@@ -35,7 +35,7 @@ Yeni gelen kullanıcı ilk gün iki hikâye bitirsin; ertesi gün dönsün ya da
 | 28 Kas 01:13 | Abonelik kaydı 31'in denemesi bitiyor: **yenileme açık**, kullanıcı denemede hiç hikâye bitirmedi ve 24 Kas'tan beri gelmedi. Ücret alınırsa ödeyen müşteri 5 olur; iade ya da şikâyet riski var | Nate, Sean | izleniyor; yapılacak bir şey var mı, ekip kararı |
 | 28 Kas | Kampanya bağlantıları (bio, hikâye, devam); bio linki | Sean → Mehmet | açık |
 | 29 Kas | Okumaya başlama sınavı (hedef %90) | Nate | **Sayı geldi: %74** (11–25 Kas, 179/241); 1.0.4 ile gelen yalnız 28 müşteri var. Karar 5 gereği 1.0.4 için sınav kayar: iOS 1 Aralık, Android 50 yayın teyidinden 7 gün sonra |
-| 30 Kas | "Daily English Founder" 50 kod bitiyor (19 Kas'ta 0 kullanılmış) | Mehmet | Android'de 50 yayındaysa dağıt; değilse yeni promosyon |
+| 30 Kas | "Daily English Founder" 50 kod bitiyor (19 Kas'ta 0 kullanılmış). **Ekip kararı (30 Kas): bitmeye bırakılır;** gerekirse yeni yıl teklifiyle gerçek tarihli yeni kod | Mehmet | Android'de 50 yayındaysa dağıt; değilse yeni promosyon |
 | 30 Kas | Köprü denemesi tasarımı; metinlerin ücretsiz olduğunun koddan doğrulanması | Mr. Feast; editör | açık |
 | 30 Kas | Pazartesi raporunda iki ekip yan yana | Nate, Steve | açık |
 | **30 Kas sabah toplantısı, gündem 1** | **Yeni yıl kampanyası** (Mehmet 30 Kas 00:28: "uygulama ekibi bunları değerlendirsin, sabah toplantıyı unutmasınlar"): yeni yıl teklifi yapılacak mı (gerçek başlangıç–bitiş), 31 metinlik "Ocak" yolculuğu mevcut altyapıyla mümkün mü (koddan), "Gün 7/31" bildirim dili. Karar 10 Ara'ya kadar, Instagram'a raporla. `raporlar/2026-11-30_instagram_ekibinden_yeni_yil_kampanyasi.md` | Steve, Sean, Tony | açık |
@@ -103,6 +103,8 @@ Profil resmi ve hesap teşviki · yolculuk rozetleri · "kullanıcının sesi" k
 Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve yolculuk adı üzerine yeni tartışma · anlam motorunun kalanları · kampanyalar · kullanıcıya e-posta (Mehmet, 25 Kas).
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
+
+- **30 Kas 00:32:** "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla." (Ekibin beş önerisinin hepsi için: Santorini A2 ilk metni; paket önce kayıt aracı düzeltilerek; ElevenLabs önce kod düzeltmesiyle; Founder kodları bitmeye bırakılır; yeni yıl.) → Editör kuyruğu 14–19, yol haritasına "1. hafta, sıkıştırılmış" eklendi. Kod işleri onaylı; canlıya yazma, yayın, para harcatan çağrı yine tek tek sorulur.
 
 - **28 Kas 12:50:** "Tamam, değişiklikleri yaptıktan sonra ses dosyaları da güncellenmeli. Aynı ses dosyaları ile güncellenebilir. Şu an Santorini sesi fena değil. Editöre ilet." → Editör kuyruğu 13 (önce 10–12). Santorini ElevenLabs'e geçecek "düşük kalite" listesine girmez.
 

@@ -5,6 +5,40 @@
 **26 Kas notu:** canlı veriye erişim Mehmet'in sözüyle eklenen izin kuralıyla açıldı (salt okunur sorgu; yazma yalnız adı kurala yazılmış betik için). Yeni bir canlı betik için yeni kural ve Mehmet'in sözü gerekir.
 
 ## Bekleyen
+
+### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
+> Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
+
+14. **Sabah sayımı (salt okuma; her gün ilk iş, 10 dakika)** · çıktı: `raporlar/2026-11-30_sabah_sayimi.md` (sonraki günler aynı adla, tarihli)
+   Ödeyen müşteri ve süren denemeler (yalnız yayın sonrası gerçek satış; promosyon, testçi hariç) · kayıt 31'in denemesi (28 Kas 01:13) ücrete döndü mü, kayıt 34 (1 Ara) · dünkü yeni müşteri iOS/Android · Android'de derleme 50'deki müşteri sayısı (yayına ulaştı mı) · dünkü #abonelikler olayları. Rakamlar tablo.
+
+15. **Santorini A2 ilk metni (canlıya yazma; Mehmet'in sözü yukarıda, editör yine bir kez sorar)** · gerekçe `raporlar/2026-11-28_a2_baslangic_adaylari.md`, yol `veri_2026-11-27_metin_zorlugu/08_baslangic_ikinci_adim.md` 12.2
+   1036'da `IsStarterPack` = evet; Rabbit Island'ın bayrağına ve seviyesine dokunma (B1'e taşıma ayrı karar, şimdi değil). Önce yedek ve geri alma betiği. Doğrula: A2 yeni hesapta ilk metin kartı Santorini; B1 ve üstünde 1032 kalıyor; A1 aynı. Görüntü. Ölçüm başlangıç anını rapora yaz (ilk 100 A2 müşteri: bitirme, ikinci metne başlama, ertesi gün; taban Rabbit Island %74).
+
+16. **Kayıt aracı Eylül paketine (kod; hedef Çar 2 Ara deneme, Per 3 Ara tam yerel)** · envanter 8.3 · çıktı: `raporlar/2026-12-02_kayit_araci.md`
+   1. Altı ayrıştırma düzeltmesi: `Level` alanı · `# HİKÂYE n ·` ile çok kayıtlı dosya · D/Y cevabı `✓` · boşluk doldurma şıkları `✓` · soru sonundaki `*(...)*` etiketi · üç sütunlu kelime tablosu (seviye boş kalır, A1 yazılmaz; boş bırakılır ve raporda sayılır). "Cities" kategorisi: yeni kategori açma, en yakın mevcut kategoriye eşleme listesini rapora yaz (ekip seçer).
+   2. Testler: her düzeltme için en az bir; özellikle D/Y cevap anahtarı (185 soru ters girmesin).
+   3. Alan raporu: 159 metin × alan, "okundu / boş"; seviye dağılımı 42+8/47/33/11/18 tutmalı.
+   4. Yerel deneme: üç dosya (biri çok kayıtlı, biri bölümlü, biri D/Y ağırlıklı); uygulamada bir metin açılıp quiz çözülür.
+   5. Tam yerel yükleme (159, `IsActive` = hayır). İki ad çakışması ("The Wrong Key" 830, "The Second Page" 958): yeni metinlere geçici ad, ekip kesin adı verir.
+   6. **Canlıya kapalı yükleme (Cum 4 Ara hedef):** yalnız Mehmet'in "yap"ıyla. Yayın (etkinleştirme) bu işte yok; metin metin, kalite kapısından geçenler ekibin listesiyle.
+
+17. **ElevenLabs yolunu düzelt (kod, ayrı dal; canlıya yalnız "yap"la; hedef Per 3 Ara)** · envanter 8.3 "ElevenLabs yolu"
+   Önbellek araması metinle ve sesle doğrulansın (Google yolundaki gibi; başka sesin klibi dönmesin) · ses bazında yalnız toplu üretim · komşu cümle bağlamı (`previous_text`/`next_text`) · güncel model seçimi (ayar) · **maliyet kaydı Google TTS ve ElevenLabs için** (`ExternalApiCost`; Google ayda 1 milyon karakter ücretsiz, sonrası milyon başına 30 $). Testler.
+   Ardından deneme: **para harcatır, önce Mehmet'e sor** (plan, tahmini tutar). 20 cümle, 3–4 ses adayı, canlıdaki donmuş üç metinden aynı paragraf (Santorini, 1032, 916). Tek cümle yenileme testi. Dinleme dosyaları Mehmet'e; seçim onun.
+
+18. **Kapaklar: yol ve deneme (hedef Cum 4 Ara ilk 20)** · çıktı: `raporlar/2026-12-03_kapaklar.md`
+   1. Salt okuma: `tools/cover-generator/` bugün ne üretiyor, hangi servis, birim maliyet, ticari lisans (resmî sayfa linkiyle); paketteki 151 kapak tarifi kullanılabilir mi.
+   2. Kapakları R2'ye taşıma betiği (envanter: uygulama güncellemesi gerektirmiyor), yedekli `ImageUrl` güncellemesi; önce yerelde.
+   3. **10 kapaklık deneme: para harcatır, önce Mehmet'e sor.** Rafta mevcut kapaklarla yan yana görüntü (Dieter ve Don bakar).
+   4. Onaylanırsa ekibin ilk parti listesindeki 20 metin.
+
+19. **Yeni yıl ve kampanya soruları (salt okuma; sabah toplantısı için, bugün)** · çıktı: `raporlar/2026-11-30_yeni_yil_kod_cevaplari.md`
+   1. 31 metinlik "Ocak" yolculuğu mevcut `Journeys`/`JourneyStops` ile kurulabilir mi; günlük kilit, seri, "Gün 7/31" bildirimi için ne eksik (kod mu veri mi).
+   2. App Store tanıtım teklifi / teklif kodu ve Play promosyonu: uygulama bugün hangisini gösterebiliyor; yıllık planda süreli teklif ekranda nasıl görünür.
+   3. Kampanya bağlantıları: `ct=bio|hikaye|devam|ocak` ve Play UTM; bio yönlendirmesi parametreyi mağazaya taşıyor mu; kaydı nerede görürüz.
+   4. Uygulama içi yorum penceresi: kod koşulları, bugüne kadar kaç kez istendi; olumlu an (metin bitişi, quiz tam puan) için ne gerekir.
+
 > **Sıra kuralı (28 Kas, ekip):** "kuyruğu çalıştır" denince editör numara sırasına değil bu gruplara bakar. "Önce" bitmeden "Sonra"ya geçmez; "Bekliyor" altındakileri koşulu yazılmadan yapmaz. Her işin numarası değişmez (raporlar numarayla gönderme yapıyor). Oturum sınırına yaklaşınca yarım işi bırakmaz; bitirdiğini Biten'e yazar, kalanı not eder.
 > Bekleme nedenleri: 5 köprü reelinin metinleri belli değil · 6 ekip hikâyesiz metinleri vermedi · 7 panel oturumu Mehmet'te.
 
