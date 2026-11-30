@@ -2,7 +2,7 @@
 
 **İsteyen:** Mehmet (20:13, "mobil ekip sistem analitiklerini incelesin") · **Hazırlayan:** Nate Gümüş (veri), Sean Büyüt (satış hunisi), Steve Sağlam (ölçüm); itiraz Nassim Talip · **Yöntem:** veri okuma, tek geçiş (README kuralı); koddan doğrulama.
 **Kaynaklar:** Google Analytics (mülk 515391109, "Son 28 gün" = 2–29 Kas; veri 11 Kas'tan beri akıyor, yani fiilen 19 gün) · Play Console kontrol paneli (son 28 gün) · editörün sabah sayımı (canlı veritabanı, 30 Kas 02:40) · uygulama kodu (`Projects/github/Flutter`, son işleme 22 Kas).
-**Bakılamayan:** App Store Connect (oturum kapalı, giriş sayfası açıldı; şifre girilmedi). iOS indirme, sayfa görüntüleme, iOS elde tutma bu raporda yok.
+**Ek (21:00):** Mehmet oturum açtı, App Store Connect okundu (bölüm 3b).
 
 **Önemli sınır:** GA **testçi ve geliştirici hesaplarını ayıramıyor.** GA'daki 546 kullanıcı içinde onlar da var. Karar için müşteri sayıları editörün veritabanı sayımından alınır; GA burada yalnız **oran ve yön** için kullanıldı.
 
@@ -55,6 +55,20 @@
 - **Edinme ile ilk açılış farkı (173 / 99):** yüklemelerin %43'ü açılmamış görünüyor. Play bu iki sayıyı farklı tanımlarla sayıyor: edinme, mağazadan yükleme; ilk açılış, uygulamanın açılıp Play'e bildirmesi. Yine de fark büyük. Kaynak bazında bakılmalı: Instagram'dan gelenler (bio 66, hikâye 43) bu farkın içinde mi? Doğrulanırsa Instagram ekibini de ilgilendirir.
 - **`app_remove` (yalnız Android'de var): 59 kullanıcı, 28 günde.** Testçilerin yeniden kurmaları da bunun içinde. Müşteri sayısı editörden.
 - Puan 4,80: düşüş 0,20 ama yorum sayısı az, tek bir yorum bunu yapar. Hipotez değil, gürültü.
+
+## 3b. iOS (App Store Connect, son 30 gün; veri 28 Kas'a kadar)
+| Gösterge | Değer |
+|---|---|
+| İlk indirme | 367 (yeniden indirme 7) |
+| Gösterim / ürün sayfası görüntüleme | 7.280 / 1.040 |
+| Dönüşüm oranı (Apple tanımı) | %7,06 |
+| İndirmeden ödemeye, 1. gün / 7. gün | %0,3 / %1,24 (35. gün: veri yetersiz) |
+| Etkin plan / ücretli plan | 11 / 5 (veritabanında 29 Kas itibarıyla 6 ödeyen; Apple bir gün geriden geliyor) |
+| Gelir | 37 $ |
+| Elde tutma | "yeterli veri yok" (yalnız izin veren kullanıcılar) |
+
+- **iOS indirmesi Android'in iki katından fazla** (367 / 173). Bütün ödeyenler de iOS'ta. Satış ve ödeme ekranı kararları önce iOS verisine bakmalı.
+- Ürün sayfasını görenlerin yaklaşık üçte biri indiriyor (367 / 1.040). Sayfa iyi çalışıyor; dar boğaz gösterim (7.280'in yalnız %14'ü sayfaya giriyor), yani arama ve öne çıkma.
 
 ## 4. Ölçümün kendisi
 | Konu | Durum | Etki |
