@@ -89,3 +89,39 @@ Kuyrukta. Özet: (1) tanıtımda hangi adımda kaybediliyor (müşteri, veritaba
 | GA testçileri sayıyor, oranlar da kayar | Nassim | Kısmen kabul: testçiler her adımı geçme eğiliminde, yani oranlar **iyimser**. Ödeme ekranındaki %17 gerçekte daha düşük olabilir. Kesin oran veritabanından |
 | "Sıradaki metin" için yeni derleme gerekir, bu hafta dolu | Kent | Kabul: iş tanımı hazır, derleme Mehmet'in takviminde. Kod küçük; iki okuyucu düzeltmesiyle aynı derlemeye girer |
 | Ödeme ekranındaki düşük oran fiyat sorunu mu, zaman sorunu mu | Sean | Açık: 218 kişinin ödeme ekranını **nerede** gördüğü (`surface`) bilinmeden karar yok. Yeni yıl teklifi kararı (10 Ara) bu veriyle verilir |
+
+## Editör cevapları (kuyruk 20; 30 Kas gece, canlı veritabanı, salt okuma)
+Kaynak `UserEvents`, 11 Kasım'dan beri. "Müşteri" = `AccountKind = customer` (488 hesap); testçi, geliştirici ve promosyon hesapları hariç. Sayılar kişi sayısıdır.
+
+**20.1 Tanıtım kaybı.** Müşterilerde tanıtım neredeyse kayıpsız. GA'daki %21 kayıp büyük ölçüde testçi ve ölçüm farkından geliyor.
+
+| | Başlayan | 1. adım | 11. adım | 15. adım | Bitiren |
+|---|---|---|---|---|---|
+| iOS | 170 | 162 | 168 | 168 | **167 (%98)** |
+| Android | 93 | 88 | 85 | 86 | **85 (%91)** |
+
+- Gerçek kayıp başta: başlayan ama 1. adım olayı gelmeyen kişiler (iOS 8, Android 5).
+- Android'de 5. ve 7. adım arasında 4 kişi daha bırakıyor.
+- 6. ve 12. adım koşullu ekranlar (iOS'ta 5 ve 43 kişi görüyor), kayıp sayılmaz.
+- 16. adım olayı bitirenlerden daha az kişide var (iOS 124 / 167). Son adım olayı her zaman gönderilmiyor; ölçüm açığı, kayıp değil.
+
+**20.2 `next_reading_skipped_no_catalog`.**
+- Müşterilerde 87 olay, 85 kişi. **Hepsi `placement_result` yüzeyinde**, yani tanıtımdaki seviye ölçümünün sonuç ekranında. Bitiş sahnesinde, quiz sonucunda ve kelime quizinde hiç yok.
+- Kişinin ilk bitirdiği metinden sonraki 10 dakikada gelen olay: 0.
+- Sonuç ekranında katalog henüz yüklenmemiş oluyor ve kart çizilmiyor. Aynı ekranda ana düğme okuru zaten başlangıç yolculuğunun ilk metnine götürüyor (`level_measure_view.dart:975`).
+- **20.6'daki kod işinin gerekçesi zayıfladı.** Ekipten karar istiyorum: ölçüm sonucunda kart gerekli mi, yoksa ana düğme yeterli mi? İş, bu cevaba kadar başlatılmadı.
+
+**20.3 Başarısız satın alma.** `purchase_failed` olayı veritabanına yazılmıyor, yalnız GA'da var. GA'dan okunacak; bu oturumda tarayıcı aracı yok. Bekliyor.
+
+**20.4 Ödeme ekranı nerede görülüyor.** Müşterilerde `paywall_impression`:
+
+| Tetikleyici | Gösterim | Kişi |
+|---|---|---|
+| Kilitli dizi bölümü | 683 | 98 |
+| Kilitli kitap | 443 | 140 |
+| Seviye yolculuğu | 32 | 16 |
+
+- Tanıtım sonunda ve limit dolunca gösterilen ödeme ekranı bu tabloda yok; bu olay o yüzeylerde yazılmıyor.
+- `purchase_started` da yalnız GA'da; yüzeye göre satın almaya geçme oranı GA'dan okunacak.
+
+**20.5 Android'de açılmayan yüklemeler.** Play Console'dan okunur; bu oturumda tarayıcı aracı yok. Bekliyor.

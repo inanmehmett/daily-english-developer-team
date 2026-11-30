@@ -1459,11 +1459,11 @@ An object of that size arrives roughly once every few centuries, and Tunguska la
 
 ## The Note That Opened the Berlin Wall
 
-Kimlik 1019 · B1 · 478 kelime · 3 dk · History · son değişiklik 2026-11-19 · günlük havuz
+Kimlik 1019 · B1 · 478 kelime · 3 dk · History · son değişiklik 2026-11-30 · günlük havuz
 
 **Türkçe ad:** Duvarı Açan Not  
-**Açıklama (TR):** 9 Kasım 1989’da bir yetkili basın toplantısında bir notu yanlış okudu. İki saat sonra binlerce kişi Duvar’ın önündeydi. Kimse açılma emri vermemişti — mesele de tam buydu.  
-**Açıklama (EN):** On 9 November 1989, an official misread a note at a press conference. Two hours later, thousands stood at the Wall. Nobody had ordered it to open — and that was the point.  
+**Açıklama (TR):** 9 Kasım 1989’da bir yetkili basın toplantısında bir notu yanlış okudu. İki saat sonra binlerce kişi Duvar’ın önündeydi. Yukarıdan kimse açılma emri vermemişti — mesele de tam buydu.  
+**Açıklama (EN):** On 9 November 1989, an official misread a note at a press conference. Two hours later, thousands stood at the Wall. No one higher up had ordered it to open — and that was the point.  
 **Merak cümlesi:** Uçak Amazon üzerinde parçalanıyor. On yedi yaşında bir kız koltuğuyla birlikte ormana düşüyor. Ve uyanıyor.
 
 On the evening of 9 November 1989, an East German official named Günter Schabowski held a routine press conference in East Berlin. He had been handed a note about new travel rules shortly before and had not been briefed on it. Near the end, a journalist asked when the rules would take effect. Schabowski looked at the paper, hesitated, and said: as far as he knew, immediately, without delay. The rules were actually meant to start the next day, with an orderly application process. Within two hours, thousands of people were standing at the border crossings.
@@ -5128,10 +5128,10 @@ When the light fades, the market runs backwards. Tables fold, poles come down, u
 
 ## The See-Through Umbrella
 
-Kimlik 1067 · B1 · 313 kelime · 2 dk · Culture · son değişiklik 2026-11-21
+Kimlik 1067 · B1 · 313 kelime · 2 dk · Culture · son değişiklik 2026-11-30
 
 **Türkçe ad:** Şeffaf Şemsiye  
-**Açıklama (TR):** Tokyo’da yağmur başladığında sokak şeffaf şemsiyelerle doluyor. Neden herkes aynısını taşıyor? Cevap 1958’de bir dükkânın küçük buluşunda — ve neredeyse bedava bir fiyatta.  
+**Açıklama (TR):** Tokyo’da yağmur başladığında sokak şeffaf şemsiyelerle doluyor. Neden herkes aynısını taşıyor? Cevap 1958’de küçük bir şemsiye firmasının buluşunda — ve bir fincan kahve fiyatında.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -7859,11 +7859,11 @@ And there was a fourth chair in that room, which is the low chair by the fire, a
 
 ## Anne of Green Gables
 
-Kimlik 1094 · B1 · 7753 kelime · 43 dk · Literature · son değişiklik 2026-11-21
+Kimlik 1094 · B1 · 7753 kelime · 43 dk · Literature · son değişiklik 2026-11-30
 
 **Türkçe ad:** Yeşilin Kızı Anne  
-**Açıklama (TR):** Çiftliğe yardım için bir oğlan istemişlerdi; trenden kızıl saçlı bir kız iner — eve varana kadar yol üstündeki her ağaca isim koymuştur. Plan onu geri göndermektir. Plan bir gün dayanır.  
-**Açıklama (EN):** Matthew and Marilla asked the orphanage for a boy to help on the farm. The train brings a red-haired girl who talks all the way home and has already named every tree on the road. Sending her back is the plan. The plan lasts one day.  
+**Açıklama (TR):** Çiftliğe yardım için bir oğlan istemişlerdi; istasyonda kızıl saçlı bir kız bekliyordur ve eve varana kadar yola da göle de isim koymuştur. Plan onu geri göndermektir. Plan bir gün dayanır.  
+**Açıklama (EN):** Matthew and Marilla asked the orphanage for a boy to help on the farm. At the station a red-haired girl is waiting; she talks all the way home and has already named the road and the pond. Sending her back is the plan. The plan lasts one day.  
 **Merak cümlesi:** (boş)
 
 ### Bölüm 1 — The Wrong Child
@@ -9365,11 +9365,11 @@ And Jane flies away with him every spring for the cleaning, and when Jane is gro
 
 ## The Wonderful Wizard of Oz
 
-Kimlik 1096 · B1 · 7558 kelime · 42 dk · Literature · son değişiklik 2026-11-21
+Kimlik 1096 · B1 · 7558 kelime · 42 dk · Literature · son değişiklik 2026-11-30
 
 **Türkçe ad:** Oz Büyücüsü  
-**Açıklama (TR):** Kasırga, Dorothy’nin evini yolları sarı tuğladan bir ülkeye taşır. Eve dönmek için kimsenin görmediği bir büyücüye gitmek gerekir. Üç yol arkadaşı ondan akıl, yürek ve cesaret isteyecek; oysa okur, yol boyunca bunları zaten kullandıklarını görür.  
-**Açıklama (EN):** A cyclone carries Dorothy's whole house to a country where the roads are yellow brick and the witches are real. To get home she must visit a wizard nobody has ever seen. Her three companions ask him for brains, a heart and courage — things the reader watches them use all along the road.  
+**Açıklama (TR):** Kasırga, Dorothy’nin evini yolları sarı tuğladan bir ülkeye taşır. Eve dönmek için kimsenin görmediği bir büyücüye gitmek gerekir. Üç yol arkadaşı ondan akıl, yürek ve cesaret isteyecek.  
+**Açıklama (EN):** A cyclone carries Dorothy's whole house to a country where the roads are yellow brick and the witches are real. To get home she must visit a wizard nobody has ever seen. Her three companions will ask him for brains, a heart and courage.  
 **Merak cümlesi:** (boş)
 
 ### Bölüm 1 — The Grey House
@@ -10713,11 +10713,11 @@ Across the lawn, in the evening light, came Mr. Craven with his shoulders back, 
 
 ## The Wind in the Willows
 
-Kimlik 1098 · B1 · 8768 kelime · 49 dk · Literature · son değişiklik 2026-11-21
+Kimlik 1098 · B1 · 8768 kelime · 49 dk · Literature · son değişiklik 2026-11-30
 
 **Türkçe ad:** Söğütlükteki Rüzgâr  
-**Açıklama (TR):** Mole bahar temizliğini bırakır; nehri ve kıyısında yaşayan Rat’i keşfeder. Dostları Toad ise otomobillere tutulur ve bu heves ona evini kaybettirir. Evi geri almak dört arkadaşa ve gizli bir tünele kalır.  
-**Açıklama (EN):** Mole leaves his spring cleaning and discovers the river — and Rat, who lives by it and cannot imagine living anywhere else. Their friend Toad falls in love with motor-cars, which costs him his house. Getting it back takes all four of them and one secret tunnel.  
+**Açıklama (TR):** Mole bahar temizliğini bırakır; nehri ve kıyısında yaşayan Rat’i keşfeder. Dostları Toad ise otomobillere tutulur ve bu heves ona evini kaybettirir. Evi geri almak kolay olmayacak.  
+**Açıklama (EN):** Mole leaves his spring cleaning and discovers the river — and Rat, who lives by it and cannot imagine living anywhere else. Their friend Toad falls in love with motor-cars, which costs him his house. Getting it back will not be easy.  
 **Merak cümlesi:** (boş)
 
 ### Bölüm 1 — Spring Cleaning

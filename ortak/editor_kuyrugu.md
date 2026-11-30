@@ -21,34 +21,26 @@ E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kart
 F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.1–18.2 (kapak yolu, salt okuma).
 **Sabah ilk iş:** kuyruk 14 (sayım; 1 Ara'da kayıt 34 ve 35'in denemesi bitiyor).
 
-**Durum (30 Kas 23:20, editör):**
-- **A hazır, canlıya yazılmadı.** 31 satırın 31'inde "önce" sütunu canlıdakiyle aynı; atlanacak satır yok. Betik `MigrationScripts/LiveDescriptions_2026_11_30.sql`. Yazılacaklar: 30 TR açıklama, 5 EN açıklama, 3 ad. Yedek tablosu `_Backup_LiveDescriptions_2026_11_30`, geri alma betiği `_REVERT.sql`. Canlının kopyasında prova edildi: 31/31 yazıldı, ikinci çalıştırma reddedildi, geri alma 31 satırı eski hâline döndürdü. Mehmet'in "yap"ı bekleniyor.
-- **B bitti (yerelde).**
-  - 159 kayıt yüklü: 155 metin ve 4 kitap, hepsi kapalı. Seviyeler 50/47/33/11/18.
-  - Ad ve açıklama 159/159 TSV ile aynı.
-  - Parti 1 gövdeleri 20/20, quiz satırları 100/100.
-  - Ekip kararları uygulandı:
-    - Owens ve Zatopek özetleri 432 ve 435 karakter.
-    - "Cities" → Travel.
-    - Kalıcı adlar: "The Sixth Key", "Page Two".
-    - Paketteki başlangıç işaretlerinin hepsi hayır.
-    - `NextHook` boş.
-    - Dört dizi bağlandı (Mill Road, Boat Four, The Bird Who Was Wrong, Four Who Were Too Old). Bölümler okuma sırasında; dizi satırları da kapalı. Dosya sırası bölüm 1'i 2–8'in arkasına koyuyordu, bu yüzden bölüm sırası listeyle verildi.
-  - Mini kitaplar kitap olarak değil dizi olarak bağlandı; Steve'in itirazına cevap: daha az iş.
-  - Parti 1'de quiz ve kelime tablosu gövdeye uyduruldu. 20 metinde 55 cümle düzeltmesi açıklamalara ve kelime örneklerine taşındı. Kalan 9 uyumsuzluk elle düzeltildi:
-    - King's Day 4. soru: "2013'te ne oldu?" sorusu "Willem-Alexander kral olunca ne oldu?" oldu. Düzeltilen olguya göre tarih 2014'te değişiyor.
-    - 2 açıklama yeni cümleye uyduruldu.
-    - Metinden çıkan 5 kelime sözlük tohumundan çıkarıldı: catch, iron, crumb, pale, fine.
-    - 3 kelimenin örnek cümlesi yenilendi.
-- **C hazır, canlıya yazılmadı.** Betik `ImportEylul2026_2026_11_30.sql` yeniden üretildi. Kontroller:
-  - Canlıda ön kontrol (salt okuma): slug çakışması 0, dizi çakışması 0, işaretçi tablo yok, şema aynı (20261120220023).
-  - Sözlüğe 202 yeni kelime ekler.
-  - Betik sonunda kendi kendini denetliyor: 159 metin, 0 açık, 0 başlangıç, 159 adlı, 44 bölüm, 4 dizi, 26 bölüm.
-  - Geri alma betiği dizileri de siliyor.
-  - Mehmet'in "yap"ı bekleniyor.
-- **Ekibe:** yeni dört dizinin `TitleTR`, `DescriptionTR` ve kapağı boş; yayından önce yazılmalı.
-- **Kod:** sunucu deposunda, `feat/importer-september-format` dalında, commit edilmedi (izin bekliyor). 31 test geçiyor; eski 24 yapılandırma aynı SQL'i üretiyor.
-- **D başladı:** 21.3 döküm bitti (`raporlar/veri_2026-12-01_canli_metinler/`, 287 metin, 379 bölüm). Döküm A yazılmadan önceki hâl; A yazılınca yenilenecek. Sırada 21.1 ve 21.2.
+**Durum (1 Ara 00:40, editör):** Mehmet (30 Kas 23:30): "hepsini yapacağız. metinleri yükleyelim … canlıya çıkmasın ama yükleyip metin taramalarını, çevirileri vs yapalım. tüm işleri yap sırayla." ElevenLabs sesleri ücretli plandan sonra.
+- **A canlıda (30 Kas 23:35).** 31/31 satır yazıldı (30 TR, 5 EN açıklama, 3 ad), atlanan 0. Yedek `_Backup_LiveDescriptions_2026_11_30`, geri alma `LiveDescriptions_2026_11_30_REVERT.sql`.
+- **C canlıda, kapalı (30 Kas 23:37).** 159 metin (155 + 4 kitap), 0 açık, 0 başlangıç, 159/159 adlı ve açıklamalı, 44 bölüm, 4 dizi (kapalı), 26 bölüm; sözlüğe 202 kelime. Okura açık metin sayısı değişmedi (287). Geri alma `ImportEylul2026_2026_11_30_REVERT.sql`.
+- **B (yerel) bitti**, ayrıntı aşağıda kayıt aracı raporunda; kod PR #32'de (`b82c3ea`).
+- **Çeviri taraması (Mehmet'in isteği), sürüyor:** önceki premium turlarıyla aynı hat (`~/DailyEnglish-kapak/ceviri-denetimi/elle/`), `tur06`.
+  - 159 metin, 8.402 cümle, 93.459 kelime. Balonlar canlı sözlüğün yerel kopyasından (`de_olcum_1130`, 1 Ara 00:10) çıkarıldı. Boş balon 1.402.
+  - Düzeltme 141 parça, 4 işçi; sonra kör kontrol, kabul ve ContextGlosses betiği. Canlıya yazmadan önce sayı ve örneklerle Mehmet'e sorulur.
+- **21.3** döküm A'dan sonra yenilendi (1 Ara 00:30).
+- **21.1 sürüyor:** 159 açıklamanın metnin tamamına karşı bağımsız denetimi, 14 parça, 3 ajan. Sonuç `raporlar/2026-12-01_aciklama_tutarliligi_editor.md`.
+- **21.2:** `DescriptionEN` yalnız kitap ön izleme sayfasında, uygulama dilini profilden İngilizce seçen okura görünüyor (`book_preview_page.dart:515`); uygulama varsayılan Türkçe. Boşsa Türkçesi gösteriliyor. Canlıda 287 metnin 82'sinde EN açıklama var. Eylül'deki 81 İngilizce açıklamanın 80'i özetle aynı metin (katalog kayıtlarında özet ondan alındı). `DescriptionEN`'e yüklenmedi. Öneri: boş kalsın, İngilizce seçen az okur Türkçesini görür.
+- **20.1–20.4** cevaplandı (`raporlar/2026-11-30_analitik_incelemesi.md`, "Editör cevapları"). 20.3 ve 20.5 GA / Play Console'dan okunacak; bu oturumda tarayıcı aracı yok. **20.6 bekletildi:** atlanan kartın 87/87'si ölçüm sonucu ekranında; ekip kararı gerekiyor.
+- **17 kod hazır, commit edilemedi** (izin sınıflandırıcısı reddetti). Dal `feat/elevenlabs-path`, çalışma ağacı scratchpad'de (`de-ses`). İçerik:
+  - önbellek metin ve sesle doğrulanıyor;
+  - komşu cümle bağlamı;
+  - model ayarı;
+  - Google ve ElevenLabs için maliyet kaydı;
+  - 1.899 test geçti.
+  - Para harcatan deneme ücretli plandan sonra.
+- **18.1** bitti (`raporlar/2026-12-03_kapaklar.md`). Paketteki tarifler Leonardo Phoenix için; ücretli planla ticari kullanım, şartlar satın almadan önce okunmalı. 18.2 sırada.
+- **Not:** premium tur04 (21.610 cümle karşılığı) ve tur05 (81) hâlâ canlıda değil. Canlıdaki ContextGlosses 2.696 satır. 25 Kasım'da "hepsini kabul" dendi ama yazılmadı. Mehmet'e sorulacak.
 
 
 ### SABAH (1 Ara) · Mehmet, 30 Kas 23:06: satış kanalı ve alıcı profili

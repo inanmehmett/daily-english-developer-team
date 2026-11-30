@@ -110,10 +110,10 @@ Then I took my bag and went to work.
 
 ## Fish on Friday
 
-Kimlik 917 · A1 · 222 kelime · 3 dk · Daily Life · son değişiklik 2026-11-05 · günlük havuz
+Kimlik 917 · A1 · 222 kelime · 3 dk · Daily Life · son değişiklik 2026-11-30 · günlük havuz
 
 **Türkçe ad:** Küçük Balıklar, Lütfen  
-**Açıklama (TR):** Her cuma balıkçıda aynı sıra, aynı kadın ve hep en küçük balıklar. Bu cuma balıkçı kâğıda fazladan bir tane koyuyor ve nedenini söylüyor.  
+**Açıklama (TR):** Her cuma pazarda aynı kadın, aynı eski çanta, hep en küçük balıklar. Bu cuma tezgâhın arkasındaki adam küçük bir şey yapıyor ve kimse bunu yüksek sesle söylemiyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -167,10 +167,10 @@ I walked to the bus with my fish.
 
 ## Ten Steps
 
-Kimlik 928 · A1 · 235 kelime · 3 dk · Sports · son değişiklik 2026-11-05 · günlük havuz
+Kimlik 928 · A1 · 235 kelime · 3 dk · Sports · son değişiklik 2026-11-30 · günlük havuz
 
 **Türkçe ad:** Denize On Adım  
-**Açıklama (TR):** Deniz buz gibi ama Jonas içine on adım gireceğine söz verdi. Kız kardeşi elinde havluyla taşların üstünde bekliyor ve adımları onunla birlikte sayıyor.  
+**Açıklama (TR):** Deniz buz gibi ama Jonas içine on adım gireceğini söyledi; dokuz değil, on. Lena elinde havluyla taşların üstünde bekliyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -303,9 +303,9 @@ She had walked it in eleven minutes.
 
 ## One Hundred
 
-Kimlik 956 · A1 · 189 kelime · 1 dk · Sports · son değişiklik 2026-11-05
+Kimlik 956 · A1 · 189 kelime · 1 dk · Sports · son değişiklik 2026-11-30
 
-**Türkçe ad:** Altmış Birden Yüze  
+**Türkçe ad:** Hedef Yüz  
 **Açıklama (TR):** Nina’nın ip atlama rekoru uzun zamandır altmış bir. Bugün ipi eline alıyor ve “yüz” diyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
@@ -358,10 +358,10 @@ Petra took the rope. She stood in the road. She swung the rope once, slowly, to 
 
 ## The London Eye
 
-Kimlik 1035 · A1 · 132 kelime · 2 dk · Travel · son değişiklik 2026-11-05
+Kimlik 1035 · A1 · 132 kelime · 2 dk · Travel · son değişiklik 2026-11-30
 
-**Türkçe ad:** Londra’nın Durmayan Dönme Dolabı  
-**Açıklama (TR):** London Eye hiç durmaz; kabinler sürekli döner. Peki insanlar ona nasıl biniyor?  
+**Türkçe ad:** Londra’nın Dev Dönme Dolabı  
+**Açıklama (TR):** London Eye, Londra’da nehir kıyısında büyük bir dönme dolap ve bir turu otuz dakika sürüyor. Bu kadar yavaş dönmesinin şaşırtıcı bir nedeni var.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -406,10 +406,10 @@ Emma stays on the grass. Tomorrow: nine steps. Maybe.
 
 ## The Bench
 
-Kimlik 1085 · A1 · 251 kelime · 2 dk · Sports · son değişiklik 2026-11-19 · günlük havuz
+Kimlik 1085 · A1 · 251 kelime · 2 dk · Sports · son değişiklik 2026-11-30 · günlük havuz
 
 **Türkçe ad:** Finalde Yedek  
-**Açıklama (TR):** Final maçı. Tribünde babası. Tom yedek kulübesinde.  
+**Açıklama (TR):** Final maçı. Çitin ardında babası. Tom yedek kulübesinde.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Maya yeni bir şehre taşınıyor. Kapının arkasında istemediği eski bir kutu duruyor.
 
@@ -433,10 +433,10 @@ Four penalties for them, four for us. Tom puts the ball on the spot and takes th
 
 ## The Red Shirt
 
-Kimlik 910 · A1 · 318 kelime · 4 dk · Sports · son değişiklik 2026-09-04 · dizi: Game Day S1B4
+Kimlik 910 · A1 · 318 kelime · 4 dk · Sports · son değişiklik 2026-11-30 · dizi: Game Day S1B4
 
 **Türkçe ad:** Kırmızı Forma  
-**Açıklama (TR):** Stadyum otobüsü mavi formalarla dolu. Tomas kırmızı giymiştir. On bir yaşında, bu şehirdeki ilk maçı ve otobüs yirmi dakika sürecek.  
+**Açıklama (TR):** Stadyum otobüsü mavi formalarla dolu ve Tomas kırmızı giymiş. On bir yaşında, şehre yeni taşınmış ve maça tek başına gidiyor. Yol yirmi dakika sürecek.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -492,10 +492,10 @@ Tomas sang anyway, in his red shirt, with two hundred other red shirts, and it w
 
 ## Box Number Twelve
 
-Kimlik 829 · A1 · 390 kelime · 4 dk · Daily Life · son değişiklik 2026-11-19 · dizi: New in Town S1B1
+Kimlik 829 · A1 · 390 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30 · dizi: New in Town S1B1
 
 **Türkçe ad:** On İki Numaralı Kutu  
-**Açıklama (TR):** Taşınmadan iki gün önce Maya’nın annesi bodrumdan eski bir kutu çıkardı. Maya hayır dedi. Kutu yine geldi. Şimdi yeni bir dairenin köşesinde, kapının arkasında, yanında tek bir kelimeyle duruyor.  
+**Açıklama (TR):** Taşınmadan iki gün önce Maya’nın annesi bodrumdan eski bir kutu çıkardı. Maya istemedi ama kutu yine geldi. Şimdi yeni dairenin köşesinde, kapının arkasında duruyor; yan yüzünde tek bir kelime yazıyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Maya ekmek almaya çıkıyor. Kapı arkasından kapanıyor ve elindeki anahtar yanlış anahtar.
 
@@ -638,10 +638,10 @@ Maya stood alone in front of her open door.
 
 ## Milk and Bread
 
-Kimlik 831 · A1 · 427 kelime · 4 dk · Daily Life · son değişiklik 2026-11-19 · dizi: New in Town S1B3
+Kimlik 831 · A1 · 427 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30 · dizi: New in Town S1B3
 
 **Türkçe ad:** Süt ve Ekmek  
-**Açıklama (TR):** Sabah altıya yirmi kala, dükkân açılmadan önce Bay Costa yarının listesini dün gecenin sayfasından yazar. Çarşamba günü Maya gelmeden tezgâhta süt ve ekmek durur — ve kapıda Maya ona adını söyler, o da bunun için yeni bir sayfa açar.  
+**Açıklama (TR):** Sabah altıya yirmi kala, dükkân açılmadan önce Bay Costa defterindeki dünün sayfasını okur. Çarşamba günü Maya gelmeden tezgâhta süt ve ekmek durur — ve kapıda Maya ona adını söyler, o da bunun için yeni bir sayfa açar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Gri kedi yine kapıda. Maya "Sen benim kedim değilsin" diyor. Kedi hâlâ aynı fikirde değil.
 
@@ -938,10 +938,10 @@ The box waited. It was good at waiting. It had waited for years.
 
 ## Rain and an Umbrella
 
-Kimlik 835 · A1 · 434 kelime · 4 dk · Daily Life · son değişiklik 2026-11-19 · dizi: New in Town S1B7
+Kimlik 835 · A1 · 434 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30 · dizi: New in Town S1B7
 
 **Türkçe ad:** Yağmur ve Bir Şemsiye  
-**Açıklama (TR):** Dokuz yıl önce Ben aynı dükkândan, aynı gün iki siyah şemsiye aldı: biri kendine, biri bir başkasına. İkincisini o günden beri taşıyor. Bugün yağmur Maya’yı durakta paltosuz yakalar — yarın da Maya onun kapısında durup tek bir sandalye görür.  
+**Açıklama (TR):** Dokuz yıl önce Ben aynı gün, aynı dükkândan iki şemsiye aldı: biri kendine, biri bir başkasına. O günden beri kapısının arkasında hep ikinci bir şemsiye bekliyor. Bugün yağmur Maya’yı durakta paltosuz yakalar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Her sabah duvarın arkasından eski şarkılar gelirdi. Pazartesi sessiz. Salı da sessiz.
 
@@ -1149,10 +1149,10 @@ At the door of number five, the cat sat down and looked up.
 
 ## Home
 
-Kimlik 838 · A1 · 445 kelime · 4 dk · Daily Life · son değişiklik 2026-11-19 · dizi: New in Town S1B10
+Kimlik 838 · A1 · 445 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30 · dizi: New in Town S1B10
 
 **Türkçe ad:** Yuva  
-**Açıklama (TR):** Yedi yıl önce biri bahçede bir fotoğraf çekti: bisikletin üstünde küçük bir kız, arkasında selesini tutan ve gülen bir adam. Bu gece rüzgâr denizden gelir, gri bir kedi yalnız bir gecelik içeri girer ve üstünde eski bir kelime olan kutu mutfak masasına çıkar.  
+**Açıklama (TR):** Yedi yıl önce bir bahçede babası Maya’ya bisiklet sürmeyi öğretiyordu. Bu gece rüzgâr denizden gelir ve gri bir kedi bir geceliğine içeri girer. Köşede bekleyen eski kutunun da vakti gelmiştir.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Howard her sabah 8.15'te aynı sandalyeye oturur. Bu sabah sandalye boş.
 

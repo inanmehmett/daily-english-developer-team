@@ -32,10 +32,10 @@ Yesterday I decided to spend a whole day without my phone. It was harder than I 
 
 ## A Bus Ride with a Stranger
 
-Kimlik 140 · A2 · 153 kelime · 3 dk · Inspiration · son değişiklik 2026-11-29
+Kimlik 140 · A2 · 153 kelime · 3 dk · Inspiration · son değişiklik 2026-11-30
 
 **Türkçe ad:** Otobüste Bir Yabancı  
-**Açıklama (TR):** Otobüste yanına bir yabancı oturuyor; yolculuk bitmeden söylediği birkaç söz aklından hiç çıkmayacak.  
+**Açıklama (TR):** Yağmurlu bir salı sabahı, kalabalık otobüste örgü ören yaşlı bir kadının yanına oturuyor. Elindeki kitap bir sohbet açıyor ve kadının hayat üzerine söyledikleri ona ilham veriyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -45,10 +45,10 @@ It was a rainy Tuesday morning, and the bus was more crowded than usual. I found
 
 ## The Neighbour's Pot
 
-Kimlik 918 · A2 · 312 kelime · 4 dk · Daily Life · son değişiklik 2026-11-05
+Kimlik 918 · A2 · 312 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30
 
 **Türkçe ad:** Komşunun Tenceresi  
-**Açıklama (TR):** Alt kattaki kadına pazar günü tencere ödünç verdi. Tencere iki kez yıkanmış ama boş geri geliyor; kadın bunu kendisi söylüyor. O karşılığında verecek bir şey ararken kadın çoktan merdivende.  
+**Açıklama (TR):** Alt kattaki kadına pazar günü tencere ödünç verdi. Kadın tencereyi iki kez yıkayıp getiriyor ve boş olduğunu söylüyor. O karşılığında verecek bir şey ararken kadın çoktan merdivende.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -175,10 +175,10 @@ Tomorrow I will buy two packets of salt.
 
 ## Assembly Required
 
-Kimlik 920 · A2 · 362 kelime · 4 dk · Daily Life · son değişiklik 2026-11-05
+Kimlik 920 · A2 · 362 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30
 
-**Türkçe ad:** Kılavuzsuz Dolap  
-**Açıklama (TR):** Kutudan bir torba vida, bir yığın tahta ve okumaya gerek görmediği bir kurulum kâğıdı çıkıyor. Bu dolap kendini kolay kurdurmayacak.  
+**Türkçe ad:** Kılavuzsuz Masa  
+**Açıklama (TR):** Kutudan bir torba vida, bir yığın tahta ve okumaya gerek görmediği bir kurulum kâğıdı çıkıyor. Bu masa kendini kolay kurdurmayacak.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -240,10 +240,10 @@ Next month we are buying a bookcase. I am not reading the paper for that one eit
 
 ## I Am Good with Maps
 
-Kimlik 921 · A2 · 315 kelime · 4 dk · Daily Life · son değişiklik 2026-11-05
+Kimlik 921 · A2 · 315 kelime · 4 dk · Daily Life · son değişiklik 2026-11-30
 
 **Türkçe ad:** Kırmızı Kapılı Dükkân  
-**Açıklama (TR):** Bu şehri her telefondan iyi bildiğine emin. Kız kardeşinin elinde harita, tabela ve saat var; onunsa aklında kısa bir yol. Köşedeki kırmızı kapılı dükkânı aklınızda tutun.  
+**Açıklama (TR):** Haritalardan iyi anladığına ve bu şehri bildiğine emin. Kız kardeşi tabelaya bakıyor; onunsa aklında kısa bir yol. Köşedeki kırmızı kapılı dükkânı aklınızda tutun.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -374,10 +374,10 @@ Next Saturday I am putting up the second shelf. The bedroom wall is better.
 
 ## Thirty-Six Payments
 
-Kimlik 923 · A2 · 428 kelime · 4 dk · Technology · son değişiklik 2026-11-05
+Kimlik 923 · A2 · 428 kelime · 4 dk · Technology · son değişiklik 2026-11-30
 
 **Türkçe ad:** Otuz Altı Taksit  
-**Açıklama (TR):** Andrei, bavul da satan bir dükkânda o modelden kalan son telefonu otuz altı taksitle alır ve ekrandaki koruyucu filmi hiç çıkarmaz. Yedinci ayda film kenarından kalkmaya başlar.  
+**Açıklama (TR):** Andrei, bavul da satan bir dükkânda o modelden kalan son telefonu otuz altı taksitle alır ve ekrandaki koruyucu filmi aylarca çıkarmaz. Yedinci ayda film kenarından kalkmaya başlar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -435,10 +435,10 @@ The crack went from the corner to the middle, and it was old.
 
 ## The Deposit
 
-Kimlik 925 · A2 · 565 kelime · 5 dk · Work · son değişiklik 2026-10-15
+Kimlik 925 · A2 · 565 kelime · 5 dk · Work · son değişiklik 2026-11-30
 
 **Türkçe ad:** Depozito  
-**Açıklama (TR):** Sibel taşınıyor ve depozito iki aylık kira. Ev sahibinin depozitodan düşülecekler listesi var ve liste, onun binadaki geçmişinden daha eski.  
+**Açıklama (TR):** Sibel taşınıyor ve depozito iki aylık kira. Ev sahibinin depozitodan düşülecekler listesi var ve liste, Sibel’in binaya gelişinden bile eski.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -842,10 +842,10 @@ It was the best apple of the summer.
 
 ## Two More Floors
 
-Kimlik 988 · A2 · 326 kelime · 2 dk · Work · son değişiklik 2026-08-14
+Kimlik 988 · A2 · 326 kelime · 2 dk · Work · son değişiklik 2026-11-30
 
 **Türkçe ad:** İki Kat Daha  
-**Açıklama (TR):** Asansör bozuk ve kutu ağır. Dördüncü katta telefon çalar: siparişte altı yazıyor.  
+**Açıklama (TR):** Asansör bozuk ve kutu ağır. Marko dördüncü kata çıkıp zili çaldığında telefonu çalar: sipariş yanlışmış.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -1086,10 +1086,10 @@ At half past seven the next morning, Daniel stands at his window with his coffee
 
 ## The Plant War
 
-Kimlik 1071 · A2 · 270 kelime · 2 dk · Daily Life · son değişiklik 2026-11-05
+Kimlik 1071 · A2 · 270 kelime · 2 dk · Daily Life · son değişiklik 2026-11-30
 
 **Türkçe ad:** Bitki Savaşı  
-**Açıklama (TR):** Maria masasına küçük bir saksı koydu. Ertesi gün Victor daha büyüğünü getirdi. Kimse tek kelime etmedi. Ofisteki savaş böyle başladı.  
+**Açıklama (TR):** Maria masasına küçük bir saksı koydu. İki gün sonra Victor daha büyüğünü getirdi. Kimse tek kelime etmedi. Ofisteki savaş böyle başladı.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -1208,10 +1208,10 @@ Tomorrow the new fridge comes, white and clever, with a screen. It will never ha
 
 ## Three Stops Too Far
 
-Kimlik 1077 · A2 · 242 kelime · 0 dk · Daily Life · son değişiklik 2026-09-10
+Kimlik 1077 · A2 · 242 kelime · 0 dk · Daily Life · son değişiklik 2026-11-30
 
 **Türkçe ad:** Üç Durak Fazla  
-**Açıklama (TR):** Marco kütüphaneye gitmek için 14 numaraya biniyor. Kütüphaneye varamıyor: otobüste dokuz yıldır görmediği biri oturuyor.  
+**Açıklama (TR):** Marco kütüphaneye gitmek için 14 numaraya biniyor. İkinci durakta otobüse, dokuz yıldır konuşmadığı biri biniyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -1266,10 +1266,10 @@ Eva does not ask what it means. From the sound of it, it means: all of this.
 
 ## The Wrong Bag
 
-Kimlik 1079 · A2 · 232 kelime · 0 dk · Daily Life · son değişiklik 2026-09-10
+Kimlik 1079 · A2 · 232 kelime · 0 dk · Daily Life · son değişiklik 2026-11-30
 
 **Türkçe ad:** Yanlış Çanta  
-**Açıklama (TR):** Sarah’nın sabahı saat gibi işler: spor salonu, okul servisi, havalimanı. Her şey dakikası dakikasına. Ta ki güvenlik kontrolünde çantasını açana kadar.  
+**Açıklama (TR):** Sarah’nın sabahı saat gibi işler: koşu, duş, kızını okula bırakma, havalimanı. Her şey dakikası dakikasına. Ta ki güvenlik kontrolünde çantasını açana kadar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -1295,10 +1295,10 @@ The plane takes off at ten, on time. Sarah is on it, with two sandwiches and a m
 
 ## Gate Change
 
-Kimlik 1080 · A2 · 230 kelime · 0 dk · Travel · son değişiklik 2026-09-10
+Kimlik 1080 · A2 · 230 kelime · 0 dk · Travel · son değişiklik 2026-11-30
 
 **Türkçe ad:** Uçuş Kapısı Değişti  
-**Açıklama (TR):** Uçak rötarlı. Kapı önünde kimse yok. Tomas “kahve alıp geliyorum” deyip gitti — telefonu ceketinde, ceketi sandalyede. Sonra ekrandaki yazı değişiyor.  
+**Açıklama (TR):** Uçak rötarlı. Tomas “kahve alıp geliyorum” deyip gitti — telefonu ceketinde, ceketi Elena’nın yanındaki sandalyede. Sonra ekrandaki yazı değişiyor.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** (boş)
 
@@ -1382,11 +1382,11 @@ The Glacier Express opened in 1930. Back then, the trip took eleven hours. After
 
 ## The Happy Prince
 
-Kimlik 1110 · A2 · 1589 kelime · 9 dk · Literature · son değişiklik 2026-11-05
+Kimlik 1110 · A2 · 1589 kelime · 9 dk · Literature · son değişiklik 2026-11-30
 
 **Türkçe ad:** Mutlu Prens  
-**Açıklama (TR):** Şehrin üstünde altın kaplı bir heykel duruyor ve aşağıdaki her şeyi görüyor. Mısır’a giden bir kırlangıç bir gecelik diye ayaklarının dibinde konaklıyor, sonra bir gece daha. Oscar Wilde’ın bu masalı, ikisinin altın varak, safirler ve kısa bir sonbaharla ne yapmaya karar verdiğini anlatıyor.  
-**Açıklama (EN):** A gilded statue stands above a city and can see everything in it. A swallow on his way to Egypt stops for one night at his feet — and then for another. Wilde's story of what the two of them decide to do with gold leaf, sapphires and one short autumn.  
+**Açıklama (TR):** Şehrin üstünde altın kaplı bir heykel duruyor ve aşağıdaki her şeyi görüyor. Güneye giden bir kırlangıç bir geceliğine ayaklarının dibinde konaklıyor, sonra bir gece daha. Wilde’ın bu masalı, ikisinin altın varak ve değerli taşlarla ne yaptığını anlatıyor.  
+**Açıklama (EN):** A gilded statue stands above a city and can see everything in it. A swallow on his way south stops for one night at his feet — and then for another. Wilde's story of what the two of them decide to do with gold leaf and precious stones.  
 **Merak cümlesi:** (boş)
 
 ### Bölüm 1 — The Statue Above the City
@@ -1705,10 +1705,10 @@ She poured the cold coffee away. It was the second cup she had poured away in tw
 
 ## The First Customer
 
-Kimlik 819 · A2 · 647 kelime · 5 dk · Daily Life · son değişiklik 2026-11-19 · dizi: Coffee Shop Stories S1B3
+Kimlik 819 · A2 · 647 kelime · 5 dk · Daily Life · son değişiklik 2026-11-30 · dizi: Coffee Shop Stories S1B3
 
 **Türkçe ad:** İlk Müşteri  
-**Açıklama (TR):** Yirmi yıl önce, açılışın ilk gününde bütün sabah yağmur yağdı ve bir kadın iki mavi fincan boyayıp birini kapıdan giren ilk müşteriye verdi. Bu salı Rosa’nın bezi fotoğrafı düşürür, cam üç parçaya ayrılır ve Emma o sabahı ilk kez elinde tutar. Tek bir soru sorar. Howard’ın eli cevap verir, ağzı vermez.  
+**Açıklama (TR):** Yirmi yıl önce, açılış sabahı yağmur yağdı ve bir kadın, ilk müşterinin kahvesini kendi boyadığı iki mavi fincandan birinde verdi. Bu salı Rosa’nın bezi fotoğrafı düşürür, cam üç parçaya ayrılır ve Emma o sabahı ilk kez elinde tutar. Tek bir soru sorar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Saat 7:50 ve mutfağın ışığı kapalı. Yirmi yılda ilk kez Rosa yok.
 
@@ -1875,10 +1875,10 @@ Tomorrow the kitchen light would be on at six. Today, that was enough.
 
 ## Flowers on Tuesday
 
-Kimlik 821 · A2 · 564 kelime · 5 dk · Daily Life · son değişiklik 2026-11-19 · dizi: Coffee Shop Stories S1B5
+Kimlik 821 · A2 · 564 kelime · 5 dk · Daily Life · son değişiklik 2026-11-30 · dizi: Coffee Shop Stories S1B5
 
 **Türkçe ad:** Salı Çiçekleri  
-**Açıklama (TR):** Dört yıl önce, bir salı, Howard kafeye küçük bir demet beyaz çiçekle geldi; Rosa hiçbir şey sormadı ve su vermedi. Bu salı Emma takvime bakar ve düzeni ilk kez görür. Howard çiçeklerin burada kalmayacağını söyler. Sonra tepeye doğru yürür — oysa kendi sokağı limanın aşağısında.  
+**Açıklama (TR):** Dört yıl önce, bir salı, Howard kafeye küçük bir demet beyaz çiçekle geldi; Rosa çiçekleri nereye götürdüğünü hiç sormadı. Bu salı Emma takvime bakar ve düzeni ilk kez görür. Sonra Howard tepeye doğru yürür — oysa kendi sokağı limanın aşağısında.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** İki turist duvardaki fotoğrafı soruyor. Howard kimsenin beklemediği üç kelimeyle cevap veriyor.
 
@@ -2051,10 +2051,10 @@ Tuesday was two days away.
 
 ## Rosa's Phone
 
-Kimlik 823 · A2 · 606 kelime · 5 dk · Daily Life · son değişiklik 2026-11-19 · dizi: Coffee Shop Stories S1B7
+Kimlik 823 · A2 · 606 kelime · 5 dk · Daily Life · son değişiklik 2026-11-30 · dizi: Coffee Shop Stories S1B7
 
 **Türkçe ad:** Rosa’nın Telefonu  
-**Açıklama (TR):** Northley’de bir salı akşamı, genç bir adam her hafta yaptığı gibi annesine yazar ve altındaki iletildi yazısına bakar. O gece penceresinin dışındaki ıslak çimende birinin durduğunu bilmez. İki gün sonra, saat beşte boş bir kafede, zor soruyu ilk kez Emma sorar.  
+**Açıklama (TR):** Northley’de bir salı akşamı, genç bir adam her hafta yaptığı gibi annesine yazar ve altındaki iletildi yazısına bakar. O gece penceresinin dışındaki ıslak çimende birinin durduğunu bilmez. Sonra, saat beşte boş bir kafede, zor soruyu ilk kez Emma sorar.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Howard ilk kez kapanış saatinde geliyor. Masaya eski gözlük kutusunu koyuyor ve açıyor.
 
@@ -2292,10 +2292,10 @@ On the shelf behind her, the little ship sailed on the blue mug: going nowhere, 
 
 ## The Broken Mug
 
-Kimlik 826 · A2 · 603 kelime · 5 dk · Daily Life · son değişiklik 2026-11-19 · dizi: Coffee Shop Stories S1B10
+Kimlik 826 · A2 · 603 kelime · 5 dk · Daily Life · son değişiklik 2026-11-30 · dizi: Coffee Shop Stories S1B10
 
 **Türkçe ad:** Kırık Fincan  
-**Açıklama (TR):** Sekize beş kala, kendi mutfağında Howard dört yıldır ilk kez ikinci mavi fincanı eline alır ve rafa geri koyar. On dakika sonra, iki sokak öteki kafede birincisi Emma’nın elinden kayar. Sonra Rosa çalışan bir sabahın ortasında oturur ve Emma’ya o fincanın kimin olduğunu anlatır.  
+**Açıklama (TR):** Sekize beş kala, kendi mutfağında Howard dört yıldır ilk kez ikinci mavi fincanı eline alır ve rafa geri koyar. On dakika sonra kafede birincisi Emma’nın elinden kayar. Sonra Rosa çalışan bir sabahın ortasında oturur ve o fincanın kimin olduğunu anlatır.  
 **Açıklama (EN):** (boş)  
 **Merak cümlesi:** Emma bütün gece söyleyeceklerini hazırladı. Ama bu sabah konuşan Howard.
 
