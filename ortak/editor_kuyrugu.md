@@ -47,6 +47,8 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
 ### SABAH (1 Ara) · Mehmet, 30 Kas 23:06: satış kanalı ve alıcı profili
 G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah sayımı) hemen sonra. Tanım: `ortak/editor_gorevi_2026-11-30_alici_profili.md`. Çıktı: `raporlar/2026-12-01_alici_profili.md`. Canlıya yazma yok.
 
+H. **Kuyruk 24 (salt okuma, kısa soru):** Uygulama belirli bir metni bir bağlantıyla açabiliyor mu (iOS universal link / Android app link / özel şema)? Varsa biçimi ve bir örnek; yoksa eklemek kabaca ne kadar iş. Neden: Instagram'da "yorumlara OKU yaz" çağrısında okura reeldeki metnin devamını doğrudan açan bir bağlantı vermek istiyoruz. Cevap `raporlar/2026-12-01_metin_baglantisi.md`.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
