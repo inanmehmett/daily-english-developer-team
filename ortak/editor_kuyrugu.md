@@ -21,6 +21,35 @@ E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kart
 F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.1–18.2 (kapak yolu, salt okuma).
 **Sabah ilk iş:** kuyruk 14 (sayım; 1 Ara'da kayıt 34 ve 35'in denemesi bitiyor).
 
+**Durum (30 Kas 23:20, editör):**
+- **A hazır, canlıya yazılmadı.** 31 satırın 31'inde "önce" sütunu canlıdakiyle aynı; atlanacak satır yok. Betik `MigrationScripts/LiveDescriptions_2026_11_30.sql`. Yazılacaklar: 30 TR açıklama, 5 EN açıklama, 3 ad. Yedek tablosu `_Backup_LiveDescriptions_2026_11_30`, geri alma betiği `_REVERT.sql`. Canlının kopyasında prova edildi: 31/31 yazıldı, ikinci çalıştırma reddedildi, geri alma 31 satırı eski hâline döndürdü. Mehmet'in "yap"ı bekleniyor.
+- **B bitti (yerelde).**
+  - 159 kayıt yüklü: 155 metin ve 4 kitap, hepsi kapalı. Seviyeler 50/47/33/11/18.
+  - Ad ve açıklama 159/159 TSV ile aynı.
+  - Parti 1 gövdeleri 20/20, quiz satırları 100/100.
+  - Ekip kararları uygulandı:
+    - Owens ve Zatopek özetleri 432 ve 435 karakter.
+    - "Cities" → Travel.
+    - Kalıcı adlar: "The Sixth Key", "Page Two".
+    - Paketteki başlangıç işaretlerinin hepsi hayır.
+    - `NextHook` boş.
+    - Dört dizi bağlandı (Mill Road, Boat Four, The Bird Who Was Wrong, Four Who Were Too Old). Bölümler okuma sırasında; dizi satırları da kapalı. Dosya sırası bölüm 1'i 2–8'in arkasına koyuyordu, bu yüzden bölüm sırası listeyle verildi.
+  - Mini kitaplar kitap olarak değil dizi olarak bağlandı; Steve'in itirazına cevap: daha az iş.
+  - Parti 1'de quiz ve kelime tablosu gövdeye uyduruldu. 20 metinde 55 cümle düzeltmesi açıklamalara ve kelime örneklerine taşındı. Kalan 9 uyumsuzluk elle düzeltildi:
+    - King's Day 4. soru: "2013'te ne oldu?" sorusu "Willem-Alexander kral olunca ne oldu?" oldu. Düzeltilen olguya göre tarih 2014'te değişiyor.
+    - 2 açıklama yeni cümleye uyduruldu.
+    - Metinden çıkan 5 kelime sözlük tohumundan çıkarıldı: catch, iron, crumb, pale, fine.
+    - 3 kelimenin örnek cümlesi yenilendi.
+- **C hazır, canlıya yazılmadı.** Betik `ImportEylul2026_2026_11_30.sql` yeniden üretildi. Kontroller:
+  - Canlıda ön kontrol (salt okuma): slug çakışması 0, dizi çakışması 0, işaretçi tablo yok, şema aynı (20261120220023).
+  - Sözlüğe 202 yeni kelime ekler.
+  - Betik sonunda kendi kendini denetliyor: 159 metin, 0 açık, 0 başlangıç, 159 adlı, 44 bölüm, 4 dizi, 26 bölüm.
+  - Geri alma betiği dizileri de siliyor.
+  - Mehmet'in "yap"ı bekleniyor.
+- **Ekibe:** yeni dört dizinin `TitleTR`, `DescriptionTR` ve kapağı boş; yayından önce yazılmalı.
+- **Kod:** sunucu deposunda, `feat/importer-september-format` dalında, commit edilmedi (izin bekliyor). 31 test geçiyor; eski 24 yapılandırma aynı SQL'i üretiyor.
+- **D başladı:** 21.3 döküm bitti (`raporlar/veri_2026-12-01_canli_metinler/`, 287 metin, 379 bölüm). Döküm A yazılmadan önceki hâl; A yazılınca yenilenecek. Sırada 21.1 ve 21.2.
+
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
