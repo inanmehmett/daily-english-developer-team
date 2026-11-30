@@ -47,9 +47,9 @@ Yeni gelen kullanıcı ilk gün iki hikâye bitirsin; ertesi gün dönsün ya da
 | 4 Ara | Checkpoint: ödeyen abone en az 5. **Bugün 4 ödeyen müşteri**, 6 deneme sürüyor (5'inin yenilemesi açık; bitişler 28 Kas–2 Ara); PMF anketi tutmayacak | Nate | izleniyor |
 
 ## Mehmet'te
-0d. **Canlı açıklamalar (30 Kas):** 92 metinden 31'inin açıklaması metne uymuyor (3'ünde ad). "tamam" ya da düzeltme: `raporlar/veri_2026-11-30_canli_aciklama/once_sonra.tsv`.
-0c. **Eylül adları (30 Kas):** dil ekibi bitirdi; Mehmet 21:57'de 5 adı geri çevirdi, ekip yapaylık taramasıyla 4 adı daha sadeleştirdi; değişen ad 36. Önce/sonra listesine "tamam" ya da düzeltme: `raporlar/2026-11-30_eylul_adlar_dil_ekibi.md`. Açıklamalar (119 değişti) dil ekibi onaylı.
-0b. **Parti 1 (30 Kas):** 20 A1 metnin 19'unda ekip küçük düzeltme yazdı (59 yer), 1'i olduğu gibi geçer. İki düzeltilmiş metni okuyup "tamam" demek (öneri P13 The Light at Three, P16 King's Day): `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md`.
+0d. **Canlı açıklamalar (30 Kas):** **Onaylandı (30 Kas 22:25).** 92 metinden 31'inin açıklaması metne uymuyor (3'ünde ad). "tamam" ya da düzeltme: `raporlar/veri_2026-11-30_canli_aciklama/once_sonra.tsv`.
+0c. **Eylül adları (30 Kas):** **Onaylandı (30 Kas 22:25).** dil ekibi bitirdi; Mehmet 21:57'de 5 adı geri çevirdi, ekip yapaylık taramasıyla 4 adı daha sadeleştirdi; değişen ad 36. Önce/sonra listesine "tamam" ya da düzeltme: `raporlar/2026-11-30_eylul_adlar_dil_ekibi.md`. Açıklamalar (119 değişti) dil ekibi onaylı.
+0b. **Parti 1 (30 Kas):** **Onaylandı (30 Kas 22:25).** 20 A1 metnin 19'unda ekip küçük düzeltme yazdı (59 yer), 1'i olduğu gibi geçer. İki düzeltilmiş metni okuyup "tamam" demek (öneri P13 The Light at Three, P16 King's Day): `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md`.
 0. **A2 başlangıç metni (28 Kas):** Rabbit Island yerine 1036 Santorini, altı cümle düzeltmesiyle (`raporlar/2026-11-28_a2_baslangic_adaylari.md`). Karar ekipte verildi; canlıya yazma ve ses yenilemesi için editör hazırlığından sonra "yap".
 1. Telefonda bir bakış: katalogda yeni adlar; bu akşamki bildirimin yeni metinle gelip gelmediği.
 2. Founder kodları: Mehmet "sonra bakarız" dedi (26 Kas); promosyon 30 Kasım'da bitiyor.
@@ -108,6 +108,8 @@ Profil resmi ve hesap teşviki · yolculuk rozetleri · "kullanıcının sesi" k
 Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve yolculuk adı üzerine yeni tartışma · anlam motorunun kalanları · kampanyalar · kullanıcıya e-posta (Mehmet, 25 Kas).
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
+
+- **30 Kas 22:25:** "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak." → Eylül 36 ad ve 159 açıklama, canlı 3 ad ve 31 açıklama, parti 1'in 20 gövdesi onaylı. Kuyrukta "ŞİMDİ" grubu.
 
 - **30 Kas 21:57 (Eylül adları):** "Yanılan Eller çok zorlama… Hopper'ın İmkânsız Programı daha iyi. Yazsız Yıl sade ve anlamsız. Fil neden satrançta ve benzeri ifadeler Türkçede tam hoş durmuyor, bunlarda bir yapaylık var. Yolunu Bilen Öğle Yemeği de daha iyi." → tur 5, `raporlar/2026-11-30_eylul_adlar_dil_ekibi.md`.
 

@@ -6,6 +6,22 @@
 
 ## Bekleyen
 
+### ŞİMDİ (30 Kas gece; bu sırayla) · Mehmet, 30 Kas 22:25: "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak."
+> Bu onay üç şey için: **(a)** Eylül paketinin 36 Türkçe adı ve 159 açıklaması (dil ekibi son hâli, 63 = "Üç Kâse Su"), **(b)** canlıdaki 3 ad ve 31 açıklama, **(c)** parti 1'in 20 düzeltilmiş A1 gövdesi. Bu işler için canlıya yazma onayı verilmiştir; editör yazmadan önce yine tek satırla ne yazacağını söyler (kaç satır, geri alma), cevap beklemeden devam etmez. Para harcatan çağrı ve silme bu onayın dışında.
+
+A. **Kuyruk 22:** canlıdaki 31 açıklama + 3 ad (`raporlar/veri_2026-11-30_canli_aciklama/once_sonra.tsv`). Yedek, geri alma betiği; "önce" canlıdakiyle aynı değilse o satırı atla ve yaz.
+B. **Eylül paketi son hâli yerelde (kuyruk 16'nın devamı):**
+   1. Ad ve açıklamalar `raporlar/veri_2026-11-30_eylul_adlar/adlar_aciklamalar.tsv`'den (`SubtitleTR`, `DescriptionTR`).
+   2. Parti 1'in 20 A1 metni `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md` gövdesiyle (quiz ve kelime tablosu bu gövdeye uyuyor mu, değişen cümlelerde kontrol et; uymayan soru varsa listele).
+   3. Ekip kararları (`raporlar/2026-11-30_eylul_ekip_kararlari.md`): Owens ve Zatopek özetleri (432 / 435 krk), "Cities" → Travel, "The Sixth Key" / "Page Two" İngilizce adları, `IsStarterPack` hepsi hayır, `NextHook` dizi dışında boş. Dizi bağlama (Mill Road, Boat Four, iki mini kitap) bu adımda ya da ayrı betikle; hangisi az iş, sen seç.
+   4. Doğrula: 159 metin, ad ve açıklama 159/159 TSV ile aynı, parti 1 gövdeleri 20/20.
+C. **Canlıya kapalı yükleme** (`IsActive` = hayır, okura görünmez): B doğrulandıktan sonra. Yayın (etkinleştirme) bu işte yok; kapak ve ses gelmeden hiçbir metin açılmaz.
+D. **Kuyruk 21:** canlı 287 metnin tam dökümü (21.3 önce; ekip bunu bekliyor), sonra Eylül açıklamalarına bağımsız göz (21.1) ve İngilizce açıklama sorusu (21.2).
+E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kartı kodu (20.6, ayrı dal).
+F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.1–18.2 (kapak yolu, salt okuma).
+**Sabah ilk iş:** kuyruk 14 (sayım; 1 Ara'da kayıt 34 ve 35'in denemesi bitiyor).
+
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
