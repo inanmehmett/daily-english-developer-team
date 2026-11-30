@@ -49,6 +49,13 @@ G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah s
 
 H. **Kuyruk 24 (salt okuma, kısa soru):** Uygulama belirli bir metni bir bağlantıyla açabiliyor mu (iOS universal link / Android app link / özel şema)? Varsa biçimi ve bir örnek; yoksa eklemek kabaca ne kadar iş. Neden: Instagram'da "yorumlara OKU yaz" çağrısında okura reeldeki metnin devamını doğrudan açan bir bağlantı vermek istiyoruz. Cevap `raporlar/2026-12-01_metin_baglantisi.md`.
 
+I. **Kuyruk 25: Eylül kapakları hazır, yükleme (1 Ara; 18.2'den sonra)** · gerekçe `raporlar/2026-12-01_kapak_uretimi.md`
+   1. 146 kapak `~/DailyEnglish-kapak/eylul/secilen/<slug>.jpg` (1248×1704, JPEG). Ad = kayıt aracındaki slug. 18.2 betiği `.jpg`'yi de kabul etsin.
+   2. **Önce yerelde:** slug → metin eşlemesi (146/146 eşleşmeli; eşleşmeyeni listele). Yerel uygulamada rafın ekran görüntüsü, mevcut kapaklarla yan yana (Dieter ve Don bakar; 18.3'teki "yan yana" adımı bu).
+   3. **Canlıya:** R2'ye yükleme ve `ImageUrl` güncellemesi yalnız Mehmet'in "yap"ıyla (kaç dosya, kaç satır, geri alma). Metinler kapalı kalır; yayın bu işte yok. Yayına alınmayacak 5 metne kapak yok, bilerek.
+   4. Dizi kapakları: Mill Road ve Boat Four için `tools/cover-generator/` ile yazılı kapak. Palet ve motif Dieter'den gelecek, gelmeden üretme.
+   5. Kapaksız 15 metin (Big Questions 6, One Sitting 9): ekip kararı bekleniyor, bu işte yok.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
