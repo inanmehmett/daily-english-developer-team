@@ -1,6 +1,6 @@
 # Kayıt aracı: Eylül paketi (kuyruk 16) · ara rapor
 
-**Kimden:** editör · **Durum:** 30 Kas 06:00 TR. Adım 1–3 bitti. Adım 4'ün veritabanı kısmı bitti; uygulamada açma kısmı Mehmet'in `.env` kararını bekliyor (aşağıda). Hedef Çar 2 Ara.
+**Kimden:** editör · **Durum:** 30 Kas 07:00 TR. **Adım 1–4 bitti.** Sırada 5 (tam yerel yükleme). Hedef Çar 2 Ara.
 **Kod:** sunucu deposu, `feat/importer-september-format` dalı, **PR #32** (birleştirilmedi). Değişen dosyalar:
 - `tools/content-importer/import_packages.py`
 - yeni `tools/content-importer/package_report.py`
@@ -59,7 +59,7 @@ python3 tools/content-importer/package_report.py <klasörler> > rapor.md
 1. **"Cities" kategorisi** (4 kayıt): The Bridge Was a Boat (TR), The Town Under the Rock (ES), The Streets Under the Streets (MX), The Pink City (IN).
    - Katalogda böyle bir kategori yok, yeni kategori açılmayacak.
    - Öneri **Culture**: canlıdaki "Dünya Şehirleri" yolculuğunun metinleri orada. Diğer seçenek Travel.
-2. **Çoktan seçmelilerde doğru şık dağılımı:** 568 sorunun **380'inde (%67) doğru cevap B**, 124'ünde C, 64'ünde A, hiçbirinde D değil.
+2. ~~**Çoktan seçmelilerde doğru şık dağılımı:**~~ *Çözüldü: sunucu şıkları karıştırıyor (adım 4).* 568 sorunun **380'inde (%67) doğru cevap B**, 124'ünde C, 64'ünde A, hiçbirinde D değil.
    - Uygulama şıkları her seviyede karıştırmıyorsa (sunucu PR #21 B1 için karıştırıyor) okur bunu fark eder.
    - Yüklemede karıştırma mı yapılsın, ekip ve editör kararı. Önce uygulamanın hangi seviyelerde karıştırdığını kontrol ederim.
    - Boşluk doldurmaların 52'sinde de doğru cevap A.
@@ -85,7 +85,25 @@ Yerel `dailyenglish` veritabanına üç dosya yüklendi, kayıt kayıt kontrol e
 
 **Not (araç hatası değil):** kelime sözlüğü bütün metinler için ortak. Pakette "brace = destek, atel" var, ama sözlükte "brace = dayanmak" zaten kayıtlıysa paketinki yazılmaz. Metindeki doğru anlam, gerekirse bağlam karşılığıyla (balon) verilir. Tam yüklemeden sonra sayılır.
 
-**Uygulamada açma bekliyor:** yerel sunucu `.env` dosyasını okuyor ve bu dosya şu an **canlı veritabanını ve canlı ses deposunu** gösteriyor. Yerelde açılan sunucu canlıya yazardı. Dosyaya dokunulmadı, karar Mehmet'in. Ayrıca yerel veritabanı birkaç migration geride (son: 12 Kas).
+**Uygulama yolundan deneme (30 Kas 07:00):**
+- `.env` Mehmet'in sözüyle yerele çevrildi. Eski hâli `~/DailyEnglish-kapak/backups/env_prod_2026_11_30` dosyasında, yalnız Mehmet okuyabilir.
+- Yerel veritabanına 5 eksik migration uygulandı. 2 eski bildirim anahtarı yalnız yerel veritabanında silindi: yerel sunucu gerçek cihazlara bildirim göndermesin.
+- Sunucu yerelde açıldı. Uygulamanın kullandığı API yollarıyla misafir hesap açıldı, metin açılıp quiz çözüldü.
+
+| Deneme | Sonuç |
+|---|---|
+| Wilma (başlangıç paketi) misafire açılıyor; Simit ve kitap Premium istiyor | ✓ erişim kuralı doğru |
+| Wilma quizi, hepsi doğru | 4/4 doğru |
+| Simit quizi, D/Y'ye bilerek "True" (doğrusu False) | 5'te 4, %80: D/Y yanlış sayıldı ✓. Eski araçla bu cevap doğru sayılırdı |
+| Kitap: 1. bölüm, 14. bölüm ve kitap sonu quizleri | Her biri kendi 5 sorusuyla açılıyor ✓ |
+
+Simülatörde ekran görüntüsü alınmadı. Deneme uygulamanın çağırdığı aynı API yollarıyla yapıldı; metnin ekranda görünüşü 5. adımdan sonra cihazda bakılacak.
+
+**Denemenin çıkardığı iki ekip sorusu:**
+1. **Boşluk doldurma soruları okura hiç sorulmuyor.** Sunucu okuma quizlerinde bu tipi bilerek dışarıda bırakıyor (Eylül 2026 kararı, `ReadingQuizController.StartQuiz`). Paketteki 52 boşluk doldurma sorusu dört şıklı; **çoktan seçmeli olarak yüklenirse** sorulur, olduğu gibi yüklenirse ölü kalır. Öneri: çoktan seçmeli olarak yüklemek (kodda tek satırlık seçenek). Ekip kararı.
+2. **Puan hesabı:** quizde boşluk doldurma varsa okura 4 soru gidiyor, ama sonuç "5 sorudan 4 doğru" ve en yüksek puan 80 diyor (yüzde 100 görünüyor). Canlıda 126 boşluk doldurma sorusu da aynı durumda. Yükleme dışı bir sunucu işi; ayrı iş olarak öneriliyor.
+
+**Çözülen soru:** "çoktan seçmelilerin %67'sinde doğru şık B" sorun değil. Sunucu şıkları her gösterimde karıştırıyor.
 
 ## Sırada
 4. Yerel deneme, üç dosya:
