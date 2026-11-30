@@ -7,10 +7,10 @@
 ## Sonuç
 - **159 metnin 33'ü olduğu gibi geçti. 42 ad ve 119 açıklama değişti.** Hiçbir ad 28 karakteri, hiçbir açıklama 260 karakteri aşmıyor. 23 karakterin üstünde 26 ad kaldı: kısaltınca kalite düşüyordu (Mehmet: "kart uzunluğu için ad kalitesinden ödün verilmez").
 - **En önemli bulgu: açıklamaların çoğu metne uymuyordu.** Editörün taslakları özetten yazılmıştı, metin okunmamıştı. Olgu denetçileri 98 açıklamada sorun buldu: 67'sinde metinde olmayan ya da metinle çelişen bilgi, 16'sında sonu ya da asıl sürprizi ele veren cümle, 10'unda Türkçe hatası (bir kayıtta birden çok tür olabilir). Örnekler:
-  - Peynir Yuvarlama: "Peynir hep kazanır." Metin: peynir neredeyse hiç yakalanmaz, kazanan ilk inen kişidir.
-  - Barselona'da Gül ve Kitap: "Kitapçılar o tek günde ayın geri kalanından fazla satar." Metin: yıllık satışın yaklaşık onda biri.
-  - Ölümsüz Hayvanlar: "Salyangoz canlıydı." Bu, metnin sürprizi; açıklamada verilmişti.
-  - Tambora: "Ekinler kurudu." Metin: yağmurdan tarlada çürüdü.
+  - Tepeden Yuvarlanan Peynir (86): "Peynir hep kazanır." Metin: peynir neredeyse hiç yakalanmaz, kazanan ilk inen kişidir.
+  - Bir Gül, Bir Kitap (87): "Kitapçılar o tek günde ayın geri kalanından fazla satar." Metin: yıllık satışın yaklaşık onda biri.
+  - En Uzun Uyku (104): "Salyangoz canlıydı." Bu, metnin sürprizi; açıklamada verilmişti.
+  - Yazsız Yıl (67): "Ekinler kurudu." Metin: yağmurdan tarlada çürüdü.
   - "Salı akşamı yolda dört kişiler": dil bilgisi hatası.
 - **Adlar:** iki bağımsız göz (ekip ve Türkçe denetçi) en zayıf 10 adın 9'unda birleşti. Yeni yakalanan: "Gülle Gelen Kitap" (top güllesi çağrışımı) → "Bir Gül, Bir Kitap".
 - **Canlıyla çakışan iki ad çözüldü:** "Yanlış Anahtar" → **Altıncı Anahtar**, "İkinci Sayfa" → **Mektuptaki Sayı** (İngilizce adlar ekip kararıyla "The Sixth Key", "Page Two").
