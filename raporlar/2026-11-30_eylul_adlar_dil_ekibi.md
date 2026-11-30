@@ -72,7 +72,7 @@ Mehmet: "Yanılan Eller" zorlama; "Hopper'ın İmkânsız Programı" ve "Yolunu 
 **Ders (ad ölçütüne eklendi):** zekice kurulmuş ama kimsenin böyle söylemediği ad yapaydır. Doğal söyleyiş, kurgulanmış nükteden önce gelir. Eski ad yalnız gerçek bir sorunu varsa değişir.
 | No | Tur 4 | Son | Neden |
 |---|---|---|---|
-| 63 | Yanılan Eller | Soğuk Su Neden Ilık Gelir? | Mehmet |
+| 63 | Yanılan Eller | ~~Soğuk Su Neden Ilık Gelir?~~ → **Üç Kâse Su** | Mehmet (iki kez: 21:57, 22:01); son ad metnin açılış sahnesi |
 | 66 | İmkânsız Denen Program | Hopper'ın İmkânsız Programı | Mehmet |
 | 67 | Yazsız Yıl | Yazı Götüren Volkan | Mehmet |
 | 151 | Fil Neden Satrançta? | Satrancın Eski Taşları | Mehmet |
