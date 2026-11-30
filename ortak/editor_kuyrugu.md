@@ -21,15 +21,15 @@ E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kart
 F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.1–18.2 (kapak yolu, salt okuma).
 **Sabah ilk iş:** kuyruk 14 (sayım; 1 Ara'da kayıt 34 ve 35'in denemesi bitiyor).
 
-**Durum (1 Ara 00:40, editör):** Mehmet (30 Kas 23:30): "hepsini yapacağız. metinleri yükleyelim … canlıya çıkmasın ama yükleyip metin taramalarını, çevirileri vs yapalım. tüm işleri yap sırayla." ElevenLabs sesleri ücretli plandan sonra.
+**Durum (1 Ara 00:05, editör):** Mehmet (30 Kas 23:30): "hepsini yapacağız. metinleri yükleyelim … canlıya çıkmasın ama yükleyip metin taramalarını, çevirileri vs yapalım. tüm işleri yap sırayla." ElevenLabs sesleri ücretli plandan sonra.
 - **A canlıda (30 Kas 23:35).** 31/31 satır yazıldı (30 TR, 5 EN açıklama, 3 ad), atlanan 0. Yedek `_Backup_LiveDescriptions_2026_11_30`, geri alma `LiveDescriptions_2026_11_30_REVERT.sql`.
 - **C canlıda, kapalı (30 Kas 23:37).** 159 metin (155 + 4 kitap), 0 açık, 0 başlangıç, 159/159 adlı ve açıklamalı, 44 bölüm, 4 dizi (kapalı), 26 bölüm; sözlüğe 202 kelime. Okura açık metin sayısı değişmedi (287). Geri alma `ImportEylul2026_2026_11_30_REVERT.sql`.
 - **B (yerel) bitti**, ayrıntı aşağıda kayıt aracı raporunda; kod PR #32'de (`b82c3ea`).
 - **Çeviri taraması (Mehmet'in isteği), sürüyor:** önceki premium turlarıyla aynı hat (`~/DailyEnglish-kapak/ceviri-denetimi/elle/`), `tur06`.
-  - 159 metin, 8.402 cümle, 93.459 kelime. Balonlar canlı sözlüğün yerel kopyasından (`de_olcum_1130`, 1 Ara 00:10) çıkarıldı. Boş balon 1.402.
+  - 159 metin, 8.402 cümle, 93.459 kelime. Balonlar canlı sözlüğün yerel kopyasından (`de_olcum_1130`, 30 Kas 23:55) çıkarıldı. Boş balon 1.402.
   - Düzeltme 141 parça, 4 işçi; sonra kör kontrol, kabul ve ContextGlosses betiği. Canlıya yazmadan önce sayı ve örneklerle Mehmet'e sorulur.
-- **21.3** döküm A'dan sonra yenilendi (1 Ara 00:30).
-- **21.1 sürüyor:** 159 açıklamanın metnin tamamına karşı bağımsız denetimi, 14 parça, 3 ajan. Sonuç `raporlar/2026-12-01_aciklama_tutarliligi_editor.md`.
+- **21.3** döküm A'dan sonra yenilendi (30 Kas 23:55).
+- **21.1 bitti:** 159 açıklamanın 154'ü sorunsuz. 5 bulgu var: 2'si sonu ele veriyor, 1 ad, 1 olgu, 1 Türkçe. Karar dil ekibinde. `raporlar/2026-12-01_aciklama_tutarliligi_editor.md`.
 - **21.2:** `DescriptionEN` yalnız kitap ön izleme sayfasında, uygulama dilini profilden İngilizce seçen okura görünüyor (`book_preview_page.dart:515`); uygulama varsayılan Türkçe. Boşsa Türkçesi gösteriliyor. Canlıda 287 metnin 82'sinde EN açıklama var. Eylül'deki 81 İngilizce açıklamanın 80'i özetle aynı metin (katalog kayıtlarında özet ondan alındı). `DescriptionEN`'e yüklenmedi. Öneri: boş kalsın, İngilizce seçen az okur Türkçesini görür.
 - **20.1–20.4** cevaplandı (`raporlar/2026-11-30_analitik_incelemesi.md`, "Editör cevapları"). 20.3 ve 20.5 GA / Play Console'dan okunacak; bu oturumda tarayıcı aracı yok. **20.6 bekletildi:** atlanan kartın 87/87'si ölçüm sonucu ekranında; ekip kararı gerekiyor.
 - **17 kod hazır, commit edilemedi** (izin sınıflandırıcısı reddetti). Dal `feat/elevenlabs-path`, çalışma ağacı scratchpad'de (`de-ses`). İçerik:

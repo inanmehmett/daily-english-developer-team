@@ -1,6 +1,6 @@
 # Canlıdaki 287 metnin dökümü (kuyruk 21.3)
 
-**Çekildiği an:** 1 Aralık 2026, 00:30 TR, canlı veritabanı, salt okuma. Kuyruk 22 (31 açıklama ve 3 ad) yazıldıktan sonraki hâl.
+**Çekildiği an:** 30 Kasım 2026, 23:55 TR, canlı veritabanı, salt okuma. Kuyruk 22 (31 açıklama ve 3 ad) yazıldıktan sonraki hâl.
 
 | Dosya | Metin | Bölümlü kitap |
 |---|---|---|
