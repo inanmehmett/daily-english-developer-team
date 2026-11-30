@@ -62,6 +62,18 @@ I. **Kuyruk 25: Eylül kapaklarını yükle — ŞİMDİ, sıradaki ilk iş** ·
       Diziler kapalı kalır; kapak adresini dizi kaydına yaz.
    7. Bitince Biten'e: kaç dosya, kaç satır, hangi yol, geri alma dosyası, ekran görüntüsü yolu.
 
+J. **Kuyruk 26: ElevenLabs plan ve fiyat tablosu (salt okuma, para harcatmaz; 25'ten sonra)** · Mehmet, 1 Ara 02:47: "kuyruğa ekle. editör işleri yapsın. ona göre hangi planı alacağımıza karar veririz." · çıktı `raporlar/2026-12-01_elevenlabs_plan.md`
+   > Hiçbir şey satın alma, plan değiştirme, deneme üretimi yapma. Giriş ekranı çıkarsa şifre girme; Mehmet'ten oturum açmasını iste ve diğer işlere geç.
+   1. **Kaynak:** elevenlabs.io fiyat sayfaları (`/pricing`, `/pricing/api`) ve Mehmet'in hesabındaki abonelik/ödeme ekranı (oturum açıksa). Her rakamın yanına sayfa adresi ve okunduğu saat.
+   2. **Tablo, plan başına** (Free, Starter, Creator, Pro, Scale, Business; kullandıkça öde ayrı satır): aylık ve yıllık ücret · aylık kredi · krediyle kaç karakter (v3 / Multilingual v2 / Flash ayrı; sayfalar kredi ve karakteri farklı yazıyor, farkı açıkla) · kredi bitince aşan kullanım fiyatı (1.000 karakter, model başına) · ticari lisans var mı · API erişimi, hız sınırı, eşzamanlı istek · kullanılmayan kredi devrediyor mu · ay ortası yükseltme/düşürme ve iptal nasıl işliyor.
+   3. **Belirsiz üç soru, kaynakla cevapla:** (a) ücretsiz hesapta kredi yükleyerek kullandıkça ödeme ticari lisans veriyor mu; (b) fiyat sayfasında 0,08 $ ile 0,10 $ (v3/v2) ve 0,04 $ ile 0,05 $ (Flash) farkı neden (plan kademesi mi, sayfa sürümü mü); (c) bizim kullanacağımız model (17'deki ayar) hangisi ve fiyatı.
+   4. **Hesap:** üç senaryo × her uygun plan, toplam dolar:
+      - A: yalnız Eylül paketi, ~505 bin karakter;
+      - B: Eylül + canlı 287 metin, ~2,76 milyon karakter (tek ayda);
+      - C: sonraki aylar, ayda ~50 bin karakter (yeni metin ve düzeltme).
+      Yeniden üretim payını %15 ekle, ayrı sütunda göster. Karakter sayıları envanterden (`2026-11-27_uc_cephe_envanter.md`); gerekiyorsa seslendirilecek metnin kesin karakterini veritabanından say ve yaz.
+   5. Raporun başına tek satır: her senaryoda en ucuz yol ve tutarı. Plan seçimi ekipte, ödeme onayı Mehmet'te.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
