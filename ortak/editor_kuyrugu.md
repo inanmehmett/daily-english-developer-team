@@ -21,7 +21,7 @@ E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kart
 F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.1–18.2 (kapak yolu, salt okuma).
 **Sabah ilk iş:** kuyruk 14 (sayım; 1 Ara'da kayıt 34 ve 35'in denemesi bitiyor).
 
-**Durum (1 Ara 00:05, editör):** Mehmet (30 Kas 23:30): "hepsini yapacağız. metinleri yükleyelim … canlıya çıkmasın ama yükleyip metin taramalarını, çevirileri vs yapalım. tüm işleri yap sırayla." ElevenLabs sesleri ücretli plandan sonra.
+**Durum (30 Kas 23:59, editör):** Mehmet (30 Kas 23:30): "hepsini yapacağız. metinleri yükleyelim … canlıya çıkmasın ama yükleyip metin taramalarını, çevirileri vs yapalım. tüm işleri yap sırayla." ElevenLabs sesleri ücretli plandan sonra.
 - **A canlıda (30 Kas 23:35).** 31/31 satır yazıldı (30 TR, 5 EN açıklama, 3 ad), atlanan 0. Yedek `_Backup_LiveDescriptions_2026_11_30`, geri alma `LiveDescriptions_2026_11_30_REVERT.sql`.
 - **C canlıda, kapalı (30 Kas 23:37).** 159 metin (155 + 4 kitap), 0 açık, 0 başlangıç, 159/159 adlı ve açıklamalı, 44 bölüm, 4 dizi (kapalı), 26 bölüm; sözlüğe 202 kelime. Okura açık metin sayısı değişmedi (287). Geri alma `ImportEylul2026_2026_11_30_REVERT.sql`.
 - **B (yerel) bitti**, ayrıntı aşağıda kayıt aracı raporunda; kod PR #32'de (`b82c3ea`).
