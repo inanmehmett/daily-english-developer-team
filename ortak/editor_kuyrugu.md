@@ -15,6 +15,7 @@ B. **Eylül paketi son hâli yerelde (kuyruk 16'nın devamı):**
    2. Parti 1'in 20 A1 metni `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md` gövdesiyle (quiz ve kelime tablosu bu gövdeye uyuyor mu, değişen cümlelerde kontrol et; uymayan soru varsa listele).
    3. Ekip kararları (`raporlar/2026-11-30_eylul_ekip_kararlari.md`): Owens ve Zatopek özetleri (432 / 435 krk), "Cities" → Travel, "The Sixth Key" / "Page Two" İngilizce adları, `IsStarterPack` hepsi hayır, `NextHook` dizi dışında boş. Dizi bağlama (Mill Road, Boat Four, iki mini kitap) bu adımda ya da ayrı betikle; hangisi az iş, sen seç.
    4. Doğrula: 159 metin, ad ve açıklama 159/159 TSV ile aynı, parti 1 gövdeleri 20/20.
+B5. **Yayına alınmayacak 5 metin (ekip kararı, `raporlar/2026-12-01_paket_canli_cakisma.md`):** Onions Are Not Sad, Venice Was Built on Trees, The Clock Is Wrong, The Island That Whistles, When Ice Was a Crop. Yüklenebilir ama `IsActive` hiçbir zaman açılmaz; yayın listelerine girmez; dizi, yolculuk ya da başlangıçta kullanılmaz.
 C. **Canlıya kapalı yükleme** (`IsActive` = hayır, okura görünmez): B doğrulandıktan sonra. Yayın (etkinleştirme) bu işte yok; kapak ve ses gelmeden hiçbir metin açılmaz.
 D. **Kuyruk 21:** canlı 287 metnin tam dökümü (21.3 önce; ekip bunu bekliyor), sonra Eylül açıklamalarına bağımsız göz (21.1) ve İngilizce açıklama sorusu (21.2).
 E. **Kuyruk 20:** analitik soruları (20.1–20.5), sonra "sıradaki metin" kartı kodu (20.6, ayrı dal).
