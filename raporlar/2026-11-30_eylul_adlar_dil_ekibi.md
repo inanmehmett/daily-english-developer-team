@@ -5,7 +5,7 @@
 **Turlar (4):** ekip okuması → üç olgu denetçisi (159 açıklamanın her biri metnin kendisine karşı) + bir bağımsız Türkçe denetçi (adlar ve açıklamalar, Mehmet'in yazılı ad ölçütleriyle) → üç son tur editörü (bulgular çeliştiğinde metne bakarak karar, her red gerekçeli) → ekip son kontrolü.
 
 ## Sonuç
-- **159 metnin 33'ü olduğu gibi geçti. 42 ad ve 119 açıklama değişti.** Hiçbir ad 28 karakteri, hiçbir açıklama 260 karakteri aşmıyor. 23 karakterin üstünde 26 ad kaldı: kısaltınca kalite düşüyordu (Mehmet: "kart uzunluğu için ad kalitesinden ödün verilmez").
+- **159 metnin 33'ü olduğu gibi geçti. 36 ad (tur 5'ten sonra) ve 119 açıklama değişti.** Hiçbir ad 28 karakteri, hiçbir açıklama 260 karakteri aşmıyor. 23 karakterin üstünde 26 ad kaldı: kısaltınca kalite düşüyordu (Mehmet: "kart uzunluğu için ad kalitesinden ödün verilmez").
 - **En önemli bulgu: açıklamaların çoğu metne uymuyordu.** Editörün taslakları özetten yazılmıştı, metin okunmamıştı. Olgu denetçileri 98 açıklamada sorun buldu: 67'sinde metinde olmayan ya da metinle çelişen bilgi, 16'sında sonu ya da asıl sürprizi ele veren cümle, 10'unda Türkçe hatası (bir kayıtta birden çok tür olabilir). Örnekler:
   - Tepeden Yuvarlanan Peynir (86): "Peynir hep kazanır." Metin: peynir neredeyse hiç yakalanmaz, kazanan ilk inen kişidir.
   - Bir Gül, Bir Kitap (87): "Kitapçılar o tek günde ayın geri kalanından fazla satar." Metin: yıllık satışın yaklaşık onda biri.
@@ -16,7 +16,7 @@
 - **Canlıyla çakışan iki ad çözüldü:** "Yanlış Anahtar" → **Altıncı Anahtar**, "İkinci Sayfa" → **Mektuptaki Sayı** (İngilizce adlar ekip kararıyla "The Sixth Key", "Page Two").
 - **Uzun metinler:** 9 metin (bölümlü 4 kitap dahil) ilk denetimde yalnız 5.000 karaktere kadar görülmüştü; son turda tam metinle yeniden denetlendi.
 
-## Mehmet'in onayına: değişen 42 ad
+## Mehmet'in onayına: değişen adlar (tur 4 hâli; son hâl tur 5 tablosunda ve `once_sonra.tsv`'de)
 Açıklamalar dil ekibi onayıyla son hâlinde; adlar senin kuralın gereği önce/sonra ile.
 | No | Sv | İngilizce ad | Önce | Sonra |
 |---|---|---|---|---|
@@ -66,6 +66,22 @@ Açıklamalar dil ekibi onayıyla son hâlinde; adlar senin kuralın gereği ön
 **Dikkat edilecek iki ad:**
 - **134 "Kahve İçilmez, Okunur"**: İngilizce adın oyunu ("Coffee Was Read, Not Drunk"). Kahve elbette içiliyor; ad bir şaka. Düz istersen: "Fincanda Kalan Kahve".
 - **151 "Fil Neden Satrançta?"**: Türkçede satrançta fil zaten var; okur "neden fil?" diye merak eder. Metin taşların Hindistan'daki ilk hâlini anlatıyor (fil, danışman, savaş arabası).
+
+## Tur 5 · Mehmet'in geri bildirimi (30 Kas 21:57) ve yapaylık taraması
+Mehmet: "Yanılan Eller" zorlama; "Hopper'ın İmkânsız Programı" ve "Yolunu Bilen Öğle Yemeği" eski hâliyle daha iyi; "Yazsız Yıl" sade ve anlamsız; "Fil Neden Satrançta?" ve benzerlerinde yapaylık var.
+**Ders (ad ölçütüne eklendi):** zekice kurulmuş ama kimsenin böyle söylemediği ad yapaydır. Doğal söyleyiş, kurgulanmış nükteden önce gelir. Eski ad yalnız gerçek bir sorunu varsa değişir.
+| No | Tur 4 | Son | Neden |
+|---|---|---|---|
+| 63 | Yanılan Eller | Soğuk Su Neden Ilık Gelir? | Mehmet |
+| 66 | İmkânsız Denen Program | Hopper'ın İmkânsız Programı | Mehmet |
+| 67 | Yazsız Yıl | Yazı Götüren Volkan | Mehmet |
+| 151 | Fil Neden Satrançta? | Satrancın Eski Taşları | Mehmet |
+| 152 | Yolunu Bulan Sefer Tası | Yolunu Bilen Öğle Yemeği | Mehmet |
+| 30 | Vak Diyemeyen Kuş | Ördek Avlusu | aynı yapaylık, eski ada dönüldü |
+| 131 | Hiç Diye Bir Sayı | Mayaların Sıfırı | aynı yapaylık; eski ad da çeviri kokuyordu |
+| 134 | Kahve İçilmez, Okunur | Fincanda Kalan Kahve | yanlış iddia gibi duruyordu |
+| 19 | Anne, Kız ve Dört Harf | Testi Yazan Anne ve Kızı | kurgulanmış |
+Değişen ad sayısı 42'den 36'ya indi.
 
 ## Turlarda elenenler
 - **"Belediyeden Gelen Mektup"** (ekibin tur 1 önerisi, 5): son tur düz buldu; dizideki öbür adlar ("Kırmızı Tasma", "Dokuz Numaralı Kafes") bir nesneye dayanıyor. "Mektuptaki Sayı" seçildi, ekip kabul etti.
