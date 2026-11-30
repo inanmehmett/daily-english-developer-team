@@ -109,7 +109,11 @@ Kaynak `UserEvents`, 11 Kasım'dan beri. "Müşteri" = `AccountKind = customer` 
 - Müşterilerde 87 olay, 85 kişi. **Hepsi `placement_result` yüzeyinde**, yani tanıtımdaki seviye ölçümünün sonuç ekranında. Bitiş sahnesinde, quiz sonucunda ve kelime quizinde hiç yok.
 - Kişinin ilk bitirdiği metinden sonraki 10 dakikada gelen olay: 0.
 - Sonuç ekranında katalog henüz yüklenmemiş oluyor ve kart çizilmiyor. Aynı ekranda ana düğme okuru zaten başlangıç yolculuğunun ilk metnine götürüyor (`level_measure_view.dart:975`).
-- **20.6'daki kod işinin gerekçesi zayıfladı.** Ekipten karar istiyorum: ölçüm sonucunda kart gerekli mi, yoksa ana düğme yeterli mi? İş, bu cevaba kadar başlatılmadı.
+- **20.6'daki kod işi iptal edildi** (editörün kararı; Mehmet 1 Aralık'ta kararı editöre bıraktı). Gerekçeler:
+  - Ölçüm sonucunda ana düğme okuru zaten başlangıç yolculuğunun ilk metnine götürüyor; bir öneri kartı tanıtımın son adımında okuru iki yöne çeker.
+  - Metin bitişinde kartın atlandığı durum yok.
+  - "Atlanma oranı %24" hedefi ölçüm sonucu yüzeyini de saydığı için yanıltıcıydı. Bundan sonra `placement_result` yüzeyi bu ölçüden çıkarılır.
+  - Bitiş sahnesinde atlanma görülürse iş yeniden açılır.
 
 **20.3 Başarısız satın alma.** `purchase_failed` olayı veritabanına yazılmıyor, yalnız GA'da var. GA'dan okunacak; bu oturumda tarayıcı aracı yok. Bekliyor.
 
