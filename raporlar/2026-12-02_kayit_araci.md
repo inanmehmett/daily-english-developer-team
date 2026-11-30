@@ -1,7 +1,7 @@
 # Kayıt aracı: Eylül paketi (kuyruk 16) · ara rapor
 
-**Kimden:** editör · **Durum:** 30 Kas 05:15 TR, adım 1–3 bitti, adım 4 (yerel deneme) sırada. Hedef Çar 2 Ara.
-**Kod:** sunucu deposu, `feat/importer-september-format` dalı. Henüz commit ve PR yok. Değişen dosyalar:
+**Kimden:** editör · **Durum:** 30 Kas 06:00 TR. Adım 1–3 bitti. Adım 4'ün veritabanı kısmı bitti; uygulamada açma kısmı Mehmet'in `.env` kararını bekliyor (aşağıda). Hedef Çar 2 Ara.
+**Kod:** sunucu deposu, `feat/importer-september-format` dalı, **PR #32** (birleştirilmedi). Değişen dosyalar:
 - `tools/content-importer/import_packages.py`
 - yeni `tools/content-importer/package_report.py`
 - yeni `tools/content-importer/tests/test_import_packages.py`
@@ -63,6 +63,29 @@ python3 tools/content-importer/package_report.py <klasörler> > rapor.md
    - Uygulama şıkları her seviyede karıştırmıyorsa (sunucu PR #21 B1 için karıştırıyor) okur bunu fark eder.
    - Yüklemede karıştırma mı yapılsın, ekip ve editör kararı. Önce uygulamanın hangi seviyelerde karıştırdığını kontrol ederim.
    - Boşluk doldurmaların 52'sinde de doğru cevap A.
+
+## Adım 4: yerel deneme (30 Kas)
+Yerel `dailyenglish` veritabanına üç dosya yüklendi, kayıt kayıt kontrol edildi:
+- `Tekiller - Spotlight A1 - 2 Parca`: çok kayıtlı;
+- `TR - The Ferry Simit`: ülke kataloğu;
+- `Literature - Great Expectations (Bolumlu)`: bölümlü kitap.
+
+| Kontrol | Sonuç |
+|---|---|
+| İki Spotlight metni ayrı kayıt, A1, Famous People, kapalı (`IsActive` = hayır) | ✓ |
+| D/Y doğru cevabı ✓ işaretinden (Wilma "True", Simit "False") | ✓ |
+| Boşluk doldurma 4 şık, doğru şık işaretli | ✓ |
+| Üç sütunlu tablodan gelen kelimeler seviye 0 (sesame, seagull) | ✓ |
+| Kitap: 14 bölüm, her birinde kendi 5 sorusu, bölüm metninde quiz yok | ✓ (düzeltmeden sonra) |
+
+**Denemede bulunan ve düzeltilen üç sorun** (PR #32, ikinci commit):
+1. **Bölümlü kitaplar:** dört kitapta bölüm quizleri son bölümden sonra toplu duruyor. Son bölümün metni quiz başlığını yutuyor ve 1. bölümün quizini alıyordu, öbür bölümlere quiz düşmüyordu. Artık 44 bölümün hepsi kendi quiziyle.
+2. **Okuma süresi:** ülke kataloğu kayıtlarında süre yok, rafta "0 dk" görünecekti. Artık kelime sayısından hesaplanıyor (canlıda A1–A2 ortalaması dakikada 111 kelime).
+3. **Kapak:** kitap aracı da kapak yokken klasör adresini yazıyordu; artık alana dokunmuyor.
+
+**Not (araç hatası değil):** kelime sözlüğü bütün metinler için ortak. Pakette "brace = destek, atel" var, ama sözlükte "brace = dayanmak" zaten kayıtlıysa paketinki yazılmaz. Metindeki doğru anlam, gerekirse bağlam karşılığıyla (balon) verilir. Tam yüklemeden sonra sayılır.
+
+**Uygulamada açma bekliyor:** yerel sunucu `.env` dosyasını okuyor ve bu dosya şu an **canlı veritabanını ve canlı ses deposunu** gösteriyor. Yerelde açılan sunucu canlıya yazardı. Dosyaya dokunulmadı, karar Mehmet'in. Ayrıca yerel veritabanı birkaç migration geride (son: 12 Kas).
 
 ## Sırada
 4. Yerel deneme, üç dosya:
