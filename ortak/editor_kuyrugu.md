@@ -59,6 +59,9 @@
    2. **İngilizce açıklamalar (`DescriptionEN`):** uygulamada nerede ve kime görünüyor (koddan; 21 Kas notu: uygulama İngilizce kullanılırken, boşsa Türkçesi). Eylül'deki 81 İngilizce açıklama da özetten mi yazılmış; görünüyorsa aynı kontrol.
    3. **Canlıdaki 287 metnin dökümü:** kimlik, seviye, İngilizce ad, Türkçe ad, TR ve EN açıklama, merak cümlesi ve **metnin tamamı** (dizi bölümleri ve kitap bölümleri dahil), `veri_2026-11-21/A2_metinleri.md` biçiminde, seviye başına bir dosya: `raporlar/veri_2026-12-01_canli_metinler/`. Ekip A1, A2 ve 14 B1 metni 21–27 Kas dökümlerinden şimdi denetliyor; **B1'in kalanı, B2, C1, C2 eksik.** 28–30 Kas'ta değişen metinler (Santorini, 127, 140, 1032 vb.) güncel hâliyle.
 
+22. **Canlıdaki 31 açıklamanın düzeltilmesi (canlıya yazma; Mehmet'in "tamam"ından sonra, yine bir kez sor)** · gerekçe `raporlar/2026-11-30_canli_aciklama_denetimi.md` · veri `raporlar/veri_2026-11-30_canli_aciklama/once_sonra.tsv`
+   `DescriptionTR`, `DescriptionEN` (sonra sütunu doluysa) ve 3 satırda `SubtitleTR`. Önce yedek ve geri alma betiği; "önce" sütunu canlıdakiyle aynı değilse o satırı yazma, rapora yaz (21 Kas'tan beri değişmiş olabilir). Doğrula: 31/31.
+
 ### Önce (bu sırayla; 1. hafta yol haritası)
 10. *Bitti (28 Kas), Biten'de.*
 11. *Bitti (28 Kas), Biten'de.*
