@@ -109,6 +109,12 @@ Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
 
+- **1 Ara 02:47:** "Kuyruğa ekle. Editör işleri yapsın. Ona göre hangi planı alacağımıza karar veririz." → editör kuyruğu 26 (ElevenLabs plan ve fiyat tablosu, salt okuma). Bağlam ücret ölçümü (birkaç sent) Mehmet'in "evet"ini bekliyor. Ekip kararı: Burt Reynolds kullanılmaz (Iconic Marketplace, ayrı lisans); aksan ilkesi kabul.
+
+- **1 Ara 02:29:** "Editöre iş ver kapakları yüklesin." → editör kuyruğu 25, yükleme onaylı (metinler kapalı kalır).
+
+- **30 Kas – 1 Ara:** "Tüm metinlerin kapakları Leonardo AI ile yapılsın … süresi bitmeden kullanalım." / "Tamam şimdi kalanların kapaklarını üret." → 146 kapak hazır, 4.992 jeton; `raporlar/2026-12-01_kapak_uretimi.md`. Kapaksız 15 metin (Big Questions, One Sitting) "22 klasik ve Big Questions" ekip kararını bekliyor.
+
 - **30 Kas 22:25:** "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak." → Eylül 36 ad ve 159 açıklama, canlı 3 ad ve 31 açıklama, parti 1'in 20 gövdesi onaylı. Kuyrukta "ŞİMDİ" grubu.
 
 - **30 Kas 21:57 (Eylül adları):** "Yanılan Eller çok zorlama… Hopper'ın İmkânsız Programı daha iyi. Yazsız Yıl sade ve anlamsız. Fil neden satrançta ve benzeri ifadeler Türkçede tam hoş durmuyor, bunlarda bir yapaylık var. Yolunu Bilen Öğle Yemeği de daha iyi." → tur 5, `raporlar/2026-11-30_eylul_adlar_dil_ekibi.md`.
