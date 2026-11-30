@@ -107,6 +107,8 @@ Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
 
+- **30 Kas 20:13:** "Mobil ekip sistem analitiklerini incelesin." → `raporlar/2026-11-30_analitik_incelemesi.md`, editör kuyruğu 20. App Store Connect oturumu kapalı (Mehmet açacak).
+
 - **30 Kas 00:32:** "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla." (Ekibin beş önerisinin hepsi için: Santorini A2 ilk metni; paket önce kayıt aracı düzeltilerek; ElevenLabs önce kod düzeltmesiyle; Founder kodları bitmeye bırakılır; yeni yıl.) → Editör kuyruğu 14–19, yol haritasına "1. hafta, sıkıştırılmış" eklendi. Kod işleri onaylı; canlıya yazma, yayın, para harcatan çağrı yine tek tek sorulur.
 
 - **28 Kas 12:50:** "Tamam, değişiklikleri yaptıktan sonra ses dosyaları da güncellenmeli. Aynı ses dosyaları ile güncellenebilir. Şu an Santorini sesi fena değil. Editöre ilet." → Editör kuyruğu 13 (önce 10–12). Santorini ElevenLabs'e geçecek "düşük kalite" listesine girmez.

@@ -46,6 +46,14 @@
 > **Sıra kuralı (28 Kas, ekip):** "kuyruğu çalıştır" denince editör numara sırasına değil bu gruplara bakar. "Önce" bitmeden "Sonra"ya geçmez; "Bekliyor" altındakileri koşulu yazılmadan yapmaz. Her işin numarası değişmez (raporlar numarayla gönderme yapıyor). Oturum sınırına yaklaşınca yarım işi bırakmaz; bitirdiğini Biten'e yazar, kalanı not eder.
 > Bekleme nedenleri: 5 köprü reelinin metinleri belli değil · 6 ekip hikâyesiz metinleri vermedi · 7 panel oturumu Mehmet'te.
 
+20. **Analitik incelemesinden (30 Kas 20:30; salt okuma + bir kod işi)** · gerekçe `raporlar/2026-11-30_analitik_incelemesi.md` · çıktı: aynı raporun sonuna "Editör cevapları" bölümü
+   1. **Tanıtım kaybı:** müşteri hesaplarında (testçi hariç, 11 Kas'tan beri) `onboarding_started` → `onboarding_completed` arasında hangi adımda kaç kişi bırakıyor (`onboarding_step` adım parametresiyle), iOS/Android ayrı. GA'da %21 kayıp görünüyor.
+   2. **`next_reading_skipped_no_catalog`:** müşterilerde kaç kez, hangi `surface`'te (finish_ceremony / reading_quiz_result / vocab_quiz_result / assessment_report / level_measure); kaçı kullanıcının **ilk** bitirdiği metin.
+   3. **Başarısız satın alma:** `purchase_failed` 3 olay, 1 kullanıcı: hata kodu (STORE_NOT_READY / mağaza hatası / RECEIPT_MISSING), platform, müşteri mi, sonra satın aldı mı.
+   4. **Ödeme ekranı nerede görülüyor:** `paywall_shown` müşterilerde yüzeye göre (tanıtım sonu, limit, kilitli metin, kampanya…) ve her yüzeyde `purchase_started` oranı.
+   5. **Android açılmayan yüklemeler:** Play'de 28 günde 173 edinme / 99 ilk açılış. Mağaza girişleri kaynak bazında (Instagram `bio`, `hikaye`, arama, diğer) edinme ve ilk açılış; fark hangi kaynakta. Play Console'dan okunur (Chrome'da `/u/1/`).
+   6. **Kod (onaylı, 30 Kas 00:32 sözü; ayrı dal, testli, sonraki derlemeye):** "sıradaki metin" kartı katalog bellekte değilse çizilmiyor (`next_reading_card.dart:68-73`, `book_list_view_model.dart` `hasCatalog`). İstenen: kart açılırken katalog yoksa yüklemeyi başlat; yüklenene kadar kartın yerinde küçük bekleme göstergesi (yer zıplamasın); gelince öneri; yükleme başarısız ya da öneri yoksa bugünkü gibi atla ve `next_reading_skipped_no_catalog` say (yeni parametre `reason`: `load_failed` / `empty`). Yeni olay: `next_reading_catalog_loaded` (bekleme süresi ms). Kilitli kitap önerilmez kuralı aynen kalsın. Ölçü: atlanma oranı bugün %24 (61 / 258), hedef %5'in altı.
+
 ### Önce (bu sırayla; 1. hafta yol haritası)
 10. *Bitti (28 Kas), Biten'de.*
 11. *Bitti (28 Kas), Biten'de.*
