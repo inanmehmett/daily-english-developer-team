@@ -49,12 +49,18 @@ G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah s
 
 H. **Kuyruk 24 (salt okuma, kısa soru):** Uygulama belirli bir metni bir bağlantıyla açabiliyor mu (iOS universal link / Android app link / özel şema)? Varsa biçimi ve bir örnek; yoksa eklemek kabaca ne kadar iş. Neden: Instagram'da "yorumlara OKU yaz" çağrısında okura reeldeki metnin devamını doğrudan açan bir bağlantı vermek istiyoruz. Cevap `raporlar/2026-12-01_metin_baglantisi.md`.
 
-I. **Kuyruk 25: Eylül kapakları hazır, yükleme (1 Ara; 18.2'den sonra)** · gerekçe `raporlar/2026-12-01_kapak_uretimi.md`
-   1. 146 kapak `~/DailyEnglish-kapak/eylul/secilen/<slug>.jpg` (1248×1704, JPEG). Ad = kayıt aracındaki slug. 18.2 betiği `.jpg`'yi de kabul etsin.
-   2. **Önce yerelde:** slug → metin eşlemesi (146/146 eşleşmeli; eşleşmeyeni listele). Yerel uygulamada rafın ekran görüntüsü, mevcut kapaklarla yan yana (Dieter ve Don bakar; 18.3'teki "yan yana" adımı bu).
-   3. **Canlıya:** R2'ye yükleme ve `ImageUrl` güncellemesi yalnız Mehmet'in "yap"ıyla (kaç dosya, kaç satır, geri alma). Metinler kapalı kalır; yayın bu işte yok. Yayına alınmayacak 5 metne kapak yok, bilerek.
-   4. Dizi kapakları: Mill Road ve Boat Four için `tools/cover-generator/` ile yazılı kapak. Palet ve motif Dieter'den gelecek, gelmeden üretme.
-   5. Kapaksız 15 metin (Big Questions 6, One Sitting 9): ekip kararı bekleniyor, bu işte yok.
+I. **Kuyruk 25: Eylül kapaklarını yükle — ŞİMDİ, sıradaki ilk iş** · Mehmet, 1 Ara 02:29: "editöre iş ver kapakları yüklesin" · gerekçe `raporlar/2026-12-01_kapak_uretimi.md`
+   > Bu söz kapakların canlıya yüklenmesi için onaydır: dosyaların R2'ye (ya da sunucunun kapak klasörüne) konması ve 146 metnin `ImageUrl` alanının güncellenmesi. Editör yazmadan önce yine tek satırla ne yapacağını söyler (kaç dosya, kaç satır, geri alma) ve devam eder. Metinler kapalı kalır (`IsActive` değişmez); yayın bu işte yok. Para harcatan çağrı ve silme bu onayın dışında.
+   1. **Kaynak:** 146 kapak `~/DailyEnglish-kapak/eylul/secilen/<slug>.jpg` (1248×1704, JPEG). Ad = kayıt aracındaki slug.
+   2. **Eşleme:** slug → canlıdaki metin kimliği (30 Kas 23:37 kapalı yüklemedeki 159 metin). 146/146 eşleşmeli; eşleşmeyeni yazma, listele. Kapağı olmaması doğru olanlar: yayına alınmayacak 5 metin, Big Questions 6, One Sitting 9 (ekip kararı bekliyor).
+   3. **Yol:** 18.2 (R2 betiği) hazırsa R2; değilse önce 18.2'yi yalnız bu 146 kapak için bitir (mevcut 287 kapağın taşınması ayrı iş, bekleyebilir). R2 kurulamıyorsa sunucunun kendi klasörü (`/images/readingtexts/<slug>.jpg`) + yayın; o da "yap" satırıyla. Hangisi az iş ve geri alınabilir, sen seç, raporda gerekçesini yaz.
+   4. **Yedek ve geri alma:** `ImageUrl` için `_Backup_EylulCovers_2026_12_01` ve `EylulCovers_2026_12_01_REVERT.sql`. Yüklemeden sonra 146 adresin her biri HTTP 200 dönüyor mu, kontrol et.
+   5. **Görüntü:** uygulamada (kapalı metinleri gösteren yerel/yönetici görünüm) rafın ekran görüntüsü, mevcut kapaklarla yan yana, `raporlar/veri_2026-12-01_kapaklar/` altına. Dieter ve Don buna bakıp "zayıf" listesindeki 15 kapaktan hangilerinin yeniden üretileceğini seçecek.
+   6. **Dizi kapakları (Dieter'in seçimi, bölüm kapaklarının paletinden):** `tools/cover-generator/` ile yazılı kapak, ücretsiz.
+      - *Shelter: Mill Road* — adaçayı yeşili + krem zemin, tek vurgu koyu yeşil; motif: ince kafes ızgarası çizgileri.
+      - *Boat Four* — soğuk sabah mavisi + tebeşir beyazı, tek vurgu sinyal kırmızısı; motif: yatay su çizgileri ve tek kürek.
+      Diziler kapalı kalır; kapak adresini dizi kaydına yaz.
+   7. Bitince Biten'e: kaç dosya, kaç satır, hangi yol, geri alma dosyası, ekran görüntüsü yolu.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
