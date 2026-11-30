@@ -1,6 +1,6 @@
 # Kayıt aracı: Eylül paketi (kuyruk 16) · ara rapor
 
-**Kimden:** editör · **Durum:** 30 Kas 07:00 TR. **Adım 1–4 bitti.** Sırada 5 (tam yerel yükleme). Hedef Çar 2 Ara.
+**Kimden:** editör · **Durum:** 30 Kas 08:00 TR. **Adım 1–5 bitti** (5'te iki kitap özet uzunluğu yüzünden bekliyor). Sırada 6: canlıya kapalı yükleme, yalnız Mehmet'in "yap"ıyla. Hedef Cum 4 Ara.
 **Kod:** sunucu deposu, `feat/importer-september-format` dalı, **PR #32** (birleştirilmedi). Değişen dosyalar:
 - `tools/content-importer/import_packages.py`
 - yeni `tools/content-importer/package_report.py`
@@ -104,6 +104,35 @@ Simülatörde ekran görüntüsü alınmadı. Deneme uygulamanın çağırdığ�
 2. **Puan hesabı:** quizde boşluk doldurma varsa okura 4 soru gidiyor, ama sonuç "5 sorudan 4 doğru" ve en yüksek puan 80 diyor (yüzde 100 görünüyor). Canlıda 126 boşluk doldurma sorusu da aynı durumda. Yükleme dışı bir sunucu işi; ayrı iş olarak öneriliyor.
 
 **Çözülen soru:** "çoktan seçmelilerin %67'sinde doğru şık B" sorun değil. Sunucu şıkları her gösterimde karıştırıyor.
+
+## Adım 5: tam yerel yükleme (30 Kas 08:00)
+**Mehmet (30 Kas):** "çoktan seçmeli olarak yükle". 52 boşluk doldurma sorusu çoktan seçmeli yazıldı (`fillInTheBlankAsMultipleChoice`).
+
+**Yapılandırma:** `tools/content-importer/configs/eylul-2026.json`. 111 dosya, 155 kayıt, hepsi `IsActive` = hayır. İki geçici karar ekip seçene kadar böyle:
+- "Cities" → Culture (4 metin);
+- çakışan iki ada geçici ek:
+  - "The Second Page — Mill Road" (canlıda 958 aynı adda);
+  - "The Wrong Key — Quiet Trouble" (canlıda 830 aynı adda).
+
+**Yerel veritabanında sonuç:**
+
+| | Sayı |
+|---|---|
+| Yüklenen metin | **157** = 155 + 2 bölümlü kitap (Great Expectations, Sense and Sensibility). Hepsi kapalı |
+| Seviye | A1 50 · A2 47 · B1 32 · B2 10 · C1 18 (2 kitap eksik: aşağıda) |
+| Soru | 915: 732 çoktan seçmeli, 183 D/Y. Her soruda tek doğru cevap; etiketli soru 0 |
+| D/Y'de doğru cevabı "False" olan | 160 |
+| Bölüm | 26 (14 + 12), her birinde 5 soru |
+| Kapak adresi boş | 91 (kapaklar 18. işte) |
+| Okuma süresi 0 | 0 |
+| Adres (slug) çakışması | 0, hem yerelde hem canlıda |
+
+**Bekleyen iki kitap:** Forty-Five Minutes (Owens) ve Four Hundred Metres (Zatopek). Özetleri 629 ve 587 karakter; `ReadingTexts.Summary` alanı canlıda da 500 karakter. Araç artık bunu baştan söylüyor (önceden yükleme Postgres'te patlıyordu). **Ekip iki özeti 500 karakterin altına indirmeli.**
+
+**Ekibe yeni sorular:**
+1. **Başlangıç paketi işareti:** paketteki 19 metin `IsStarterPack: true` diyor (14 A1, 5 A2). Açıldıklarında bunlar herkese ücretsiz olur. Eski derlemelerde (45, 47) ilk metin kuralı "en kısa açık metin" olduğu için de **"Onions Are Not Sad" (202 kelime) A1'in ilk metni olur** (bugün Two Cups, 217). Öneri: canlıya yüklerken işaret paketten alınmasın, hepsi hayır girsin; başlangıç paketi ayrı karar olsun. Mehmet ve ekip.
+2. **Dizi bağlantısı:** The Shelter on Mill Road (8 bölüm), Boat Four (8), mini kitaplar (2 × 5 bölüm) ve Where That Feeling Came From (6) ayrı metinler olarak girdi; dizi ve bölüm sırasına bağlanmadı. Araç yapılandırma başına tek dizi bağlıyor. Hangi dizilerin "dizi" olarak görüneceği ekip kararı; karar gelince dizi başına küçük bir betik.
+3. **Parti 1:** 20 A1 metin şimdilik **paketteki gövdeyle** yüklendi. Ekibin düzeltilmiş gövdeleri (`veri_2026-11-30_parti1/metinler_duzeltilmis.md`) Mehmet'in onayını bekliyor; onay gelince bu 20 metnin gövdesi değiştirilir.
 
 ## Sırada
 4. Yerel deneme, üç dosya:
