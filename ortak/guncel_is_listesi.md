@@ -47,6 +47,7 @@ Yeni gelen kullanıcı ilk gün iki hikâye bitirsin; ertesi gün dönsün ya da
 | 4 Ara | Checkpoint: ödeyen abone en az 5. **Bugün 4 ödeyen müşteri**, 6 deneme sürüyor (5'inin yenilemesi açık; bitişler 28 Kas–2 Ara); PMF anketi tutmayacak | Nate | izleniyor |
 
 ## Mehmet'te
+0c. **Eylül adları (30 Kas):** dil ekibi bitirdi; 42 ad değişti. Önce/sonra listesine "tamam" ya da düzeltme: `raporlar/2026-11-30_eylul_adlar_dil_ekibi.md`. Açıklamalar (119 değişti) dil ekibi onaylı.
 0b. **Parti 1 (30 Kas):** 20 A1 metnin 19'unda ekip küçük düzeltme yazdı (59 yer), 1'i olduğu gibi geçer. İki düzeltilmiş metni okuyup "tamam" demek (öneri P13 The Light at Three, P16 King's Day): `raporlar/veri_2026-11-30_parti1/metinler_duzeltilmis.md`.
 0. **A2 başlangıç metni (28 Kas):** Rabbit Island yerine 1036 Santorini, altı cümle düzeltmesiyle (`raporlar/2026-11-28_a2_baslangic_adaylari.md`). Karar ekipte verildi; canlıya yazma ve ses yenilemesi için editör hazırlığından sonra "yap".
 1. Telefonda bir bakış: katalogda yeni adlar; bu akşamki bildirimin yeni metinle gelip gelmediği.
