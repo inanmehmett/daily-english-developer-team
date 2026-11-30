@@ -79,6 +79,7 @@
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 14 Sabah sayımı (30 Kas) | 30 Kas | Ödeyen müşteri **6** (hepsi iOS; dün kayıt 32 ücrete döndü), süren deneme 5 (3'ünün yenilemesi açık), dün 10 yeni müşteri (7 iOS, 3 Android), Android derleme 50'de 15 müşteri (yayın 27 Kas'tan beri ulaşıyor). Dünkü tek abonelik olayı (11:12) Slack düzeltmesinden önceydi, kanala düşmedi. `raporlar/2026-11-30_sabah_sayimi.md` |
 | 15 A2 ilk metni: 1037 "The Eiffel Tower They Wanted to Destroy" | 30 Kas | **Canlıda** (Mehmet'in sözü, dinleyip onayladı). Metin A2'ye sadeleştirildi (174 → 162 kelime; edilgenler, "tear down", "permanent", "grows/leans", soyut kapanış çıktı; ziyaretçi 7 → ~6 milyon). Aynı ses (chirp3-hd-algieba): 6 klip korundu, 11 yeni, 17/17 zamanlı. Quizde 3 açıklama ve 1 cevap güncellendi; 26 bağlam karşılığı (take down = sökmek, were over = bitti…). `IsStarterPack` = evet; 1023 Rabbit Island başlangıç paketinde kaldı (yarıda kalan okurlar için ücretsiz), ama artık A2 ilk metni değil (162 < 287). Not: 127 Ali's First Snow (121 kelime) günlük hakla açıldığı gün A2 yeni okurun ilk metni o olur (kural en kısa *açık* metin). Ölçüm başlangıcı 30 Kas 01:00 TR: ilk 100 A2 müşteri, bitirme / ikinci metin / ertesi gün; taban Rabbit Island %74. Betikler `EiffelRewrite_2026_11_30*.sql`, `StarterA2_2026_11_30*.sql` |
 | 25 Kasım görevi, koddan cevaplananlar (A6, A8, A9, A10'un bir kısmı) | 26 Kas | `raporlar/2026-11-26_editor_cevap.md` |
 | B1 şıkların karıştırılması; B2 dört yeni B2 sorusu ve iki şık düzeltmesi | 26 Kas | Sunucu PR #21, **canlıda** (26 Kas 17:22) |
