@@ -109,6 +109,8 @@ Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
 
+- **1 Ara 09:03:** "Bağlamın ücrete girip girmediğini kısa ölçümle yap, izin verdim." → kuyruk 26.6 onaylı (en çok 1.000 karakter).
+
 - **1 Ara 02:47:** "Kuyruğa ekle. Editör işleri yapsın. Ona göre hangi planı alacağımıza karar veririz." → editör kuyruğu 26 (ElevenLabs plan ve fiyat tablosu, salt okuma). Bağlam ücret ölçümü (birkaç sent) Mehmet'in "evet"ini bekliyor. Ekip kararı: Burt Reynolds kullanılmaz (Iconic Marketplace, ayrı lisans); aksan ilkesi kabul.
 
 - **1 Ara 02:29:** "Editöre iş ver kapakları yüklesin." → editör kuyruğu 25, yükleme onaylı (metinler kapalı kalır).
