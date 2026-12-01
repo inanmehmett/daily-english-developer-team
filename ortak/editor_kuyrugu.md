@@ -97,6 +97,16 @@ J. **Kuyruk 26: ElevenLabs plan ve fiyat tablosu (salt okuma, para harcatmaz; 25
       - **Aksan ilkesi kabul:** varsayılan genel Amerikan; İngiltere'de geçen metinlerde İngiliz; B2 altında yöresel ağız yok; bir dizi baştan sona tek ses; kadro en çok 6 ses. Aday tablosu dinleme denemesine aynen girer; aksan etiketlerini ses kütüphanesinden doğrula, yanlış olanı raporda düzelt.
       - Dinleme denemesi (15 ses × ~400 karakter) plan alındıktan sonra; seçim Mehmet'in kulağında.
 
+K. **Kuyruk 27: ElevenLabs yolunun son kod işleri (17'nin dalı `feat/elevenlabs-path`; kod işi, 30 Kas onayı kapsamında)** · gerekçe `raporlar/2026-12-02_elevenlabs_arastirma.md` bölüm 7
+   1. **Maliyet kaydı:** `text.Length` yerine cevaptaki `character-cost` başlığını kaydet (yoksa `text.Length`, günlüğe uyarı). Bağlam ücretliyse doğru sayı bu.
+   2. **Seed:** metin başına sabit seed (ör. metin kimliğinden türet), isteğe `seed` alanı. Aynı metin yeniden üretilince ton yakın kalsın.
+   3. **Bağlam uzunluğu ayarı:** `ElevenLabs:ContextChars` (varsayılan: cümlenin tamamı). Ölçümde bağlam ücretli çıkarsa ~150'ye indirilecek; kod değişmeden ayarla.
+   4. **İstek kimlikleri (isteğe bağlı):** toplu üretimde aynı metnin son 3 `request-id`'si `previous_request_ids` olarak; tek cümle düzeltmede gönderme (kimlik 2 saatte geçersiz).
+   5. **Hız:** `voice_settings.speed` ayarla verilebilsin (seviye başına); varsayılan 1,0. Değeri dinleme denemesi belirler.
+   6. **Model:** kod değişmez; denemede `eleven_v4` ve `eleven_multilingual_v2` ayarla karşılaştırılacak (ikisi de bağlamı destekliyor, v3 desteklemiyor).
+   7. Her madde için test; dal birleştirilmez, sunucu yayını yok. Bitince Biten'e commit kimliği.
+   **Anahtar gelince (26.6 onayı, ≤1.000 karakter):** aynı cümle bağlamsız / bağlam metinli / istek kimlikli, her birinin `character-cost` başlığı + hesabın sayacı önce ve sonra. Sonuç `raporlar/2026-12-01_elevenlabs_plan.md` bölüm 6'ya.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
