@@ -44,6 +44,21 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
 - **Not:** premium tur04 (21.610 cümle karşılığı) ve tur05 (81) hâlâ canlıda değil. Canlıdaki ContextGlosses 2.696 satır. 25 Kasım'da "hepsini kabul" dendi ama yazılmadı. Mehmet'e sorulacak.
 
 
+**Durum (1 Ara 10:00, editör):**
+- **14** bitti: `raporlar/2026-12-01_sabah_sayimi.md`. Ödeyen 6, süren deneme 8, dün 23 yeni müşteri. Bugün 34 (yenileme kapalı) ve 35 (açık) bitiyor.
+- **23** bitti: `raporlar/2026-12-01_alici_profili.md`. 16 abonelik kaydı; 9'u kayıttan sonraki ilk 15 dakikada. Android'den gelen 2 abonenin kanalı belirsiz; Instagram'dan gelen 108 Android müşteriden abone yok.
+- **24** bitti: `raporlar/2026-12-01_metin_baglantisi.md`. Bugün metne doğrudan bağlantı yok. Bildirimin hikâye açan işlevi var; eklemek ~1,5 gün kod ve yeni derleme.
+- **25** hazır, PR #33. Yol: sunucunun kapak klasörü, gerekçesi PR'da:
+  - dosyalar 146 kapak, 832 px JPEG + WebP; Mill Road ve Boat Four dizi kapakları ayrıca;
+  - betik `EylulCovers_2026_12_01.sql` 154 satır (144 metin + mini kitapların 10 bölümü) ve 4 dizi yazıyor; geri alma betiği hazır, yerelde provalı;
+  - yan yana görüntü `raporlar/veri_2026-12-01_kapaklar/`;
+  - **Bekleyen:** PR #33'ün birleşmesi (canlı yayın) için Mehmet'in "yap"ı. Sonra 154 adresin 200 kontrolü ve betik.
+- **26** tablo bitti: `raporlar/2026-12-01_elevenlabs_plan.md`.
+  - **Pro yıllık kampanyası bugün bitiyor.**
+  - **26.6 yapılamadı:** canlıdaki `ELEVENLABS_API_KEY` anahtarın kendisi değil, kimliği ("API key ID used as API key"); sunucu bugün ElevenLabs ile üretim yapamıyor. Mehmet'in yeni `sk_` anahtarı gerekiyor.
+  - **26.7** kodu 17'nin dalında: varsayılan ses George, ünlü ses pazarı sesleri reddediliyor. Testler çalışıyor.
+- **Çeviri taraması tur06:** 141 parçanın 19'u bitti (02:14). Sürüyor.
+
 ### SABAH (1 Ara) · Mehmet, 30 Kas 23:06: satış kanalı ve alıcı profili
 G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah sayımı) hemen sonra. Tanım: `ortak/editor_gorevi_2026-11-30_alici_profili.md`. Çıktı: `raporlar/2026-12-01_alici_profili.md`. Canlıya yazma yok.
 

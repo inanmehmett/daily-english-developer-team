@@ -1,0 +1,86 @@
+# ElevenLabs: plan ve fiyat tablosu (kuyruk 26)
+
+**Tek satır:**
+- **A (yalnız Eylül):** Creator + kullandıkça öde, ~45 $; ya da tek ay Pro, 99 $.
+- **B (Eylül + bütün katalog):** tek ay Scale, 299 $, sonra Starter.
+- **C (sonraki aylar):** Starter, ayda 6 $.
+- **Bugün biten yıllık Pro kampanyası** (ilk yıl 445,50 $) üç senaryoyu bir yıla yayıyor.
+
+Bağlamın ücreti ölçülemedi: canlıdaki anahtar geçersiz (bkz. 6).
+
+**Tarih:** 1 Aralık 2026 · **Kaynak:** [elevenlabs.io/pricing](https://elevenlabs.io/pricing) ve [elevenlabs.io/pricing/api](https://elevenlabs.io/pricing/api), bugün okundu. Hesabın abonelik ekranı okunamadı (bkz. 6). Hiçbir şey satın alınmadı.
+
+## 1. Planlar
+| Plan | Aylık | Yıllık (aylığa düşen) | Aylık kredi | API ile Multilingual v2 karakteri* | Ticari lisans |
+|---|---|---|---|---|---|
+| Free | 0 $ | – | 10 bin | 10 bin | Listede yok (ilk Starter'da) |
+| Starter | 6 $ (ilk ay 1 $, 15 Ara'ya kadar) | 60 $ (5 $) | 30 bin | 75 bin | Var |
+| Creator | 22 $ (ilk ay 11 $) | ilk yıl **99 $**, sonra 220 $ (18,33 $) — **kampanya 1 Ara'da bitiyor** | 121 bin | 275 bin | Var |
+| Pro | 99 $ | ilk yıl **445,50 $**, sonra 990 $ (82,50 $) — **1 Ara'da bitiyor** | 600 bin | 1,238 milyon | Var |
+| Scale | 299 $ | 2.990 $ (249,17 $) | 1,8 milyon | 3,738 milyon | Var |
+| Business | 990 $ | 9.900 $ (825 $) | 6 milyon | 12,375 milyon | Var |
+
+\* **API karakteri:**
+- API fiyat sayfası her planın "dahil karakter" sayısını veriyor; bu sayı planın ücreti bölü 1.000 karakterde 0,08 $'a eşit (ör. 22 $ / 0,08 $ = 275 bin).
+- Sayfa: "Dollar prices are the same on every plan. Self-serve plans deduct credits at a plan-specific rate." Yani API'de fiyat bütün planlarda 1.000 karakterde 0,08 $.
+- Web sayfasındaki SSS bunun yerine "API'de Multilingual v2 karakter başına 1 kredi" diyor. Bu durumda Creator'da yalnız 121 bin karakter olur.
+- İki sayfa çelişiyor. Kesin sayıyı ilk üretimden sonra hesabın sayacı gösterir.
+
+**Model fiyatı (API, bütün planlarda aynı):**
+
+| Model | 1.000 karakter |
+|---|---|
+| v4, v3, Multilingual v2 | 0,08 $ |
+| Flash, Turbo, v4 Turbo | 0,04 $ |
+
+0,10 $ ve 0,05 $ fiyatları bugünkü sayfalarda yok; fark plandan değil modelden geliyor.
+
+## 2. Üç belirsiz soru
+- **(a) Ücretsiz hesap ve kullandıkça öde, ticari lisans:** sayfalar açıkça söylemiyor. Ticari lisans ilk olarak Starter'da listeleniyor, kullandıkça öde tanımında lisans geçmiyor. **En az Starter alınmalı.**
+- **(b) 0,08 / 0,10 ve 0,04 / 0,05 farkı:** bugünkü sayfada yalnız 0,08 $ (v4, v3, Multilingual v2) ve 0,04 $ (Flash, Turbo) var; fark modelden. Önceki rakamlar sayfanın eski sürümü olmalı.
+- **(c) Bizim model:** 17'nin dalında varsayılan `eleven_multilingual_v2`, 1.000 karakterde **0,08 $**. Seçimin nedeni: bağlam ve istek bağlama `eleven_v3`'te çalışmıyor.
+
+## 3. Kural notları
+- **Kredi devri:** ücretli planda kullanılmayan kredi 2 ay devrediyor. Üst sınır kotanın 2 katı (bakiye en çok 3 kat). Plan düşürülür ya da iptal edilirse devir biter.
+- **Yükseltme:** dönem hemen yeniden başlar, kalan kredi yeni kotaya eklenir.
+- **Düşürme ya da iptal:** dönem sonuna kadar plan sürer, sonra hesap Free'ye iner ve kalan ücretli kredi kaybolur.
+- **Kullandıkça öde:** ücretli planda kredi satın alınabiliyor, "planın oranında" çevriliyor, 12 ayda bitiyor. Kredi bitince otomatik aşım fiyatı sayfada yazmıyor.
+- **İstek sınırı:** Multilingual v2'de istek başına en çok 10.000 karakter; cümle cümle üretimde sorun değil.
+- **Eşzamanlı istek sayısı:** seslendirme için sayfada okunur biçimde yok.
+
+## 4. Senaryolar
+Karakter sayıları canlı veritabanından:
+- Eylül paketi 492.967 karakter (cümle cümle).
+- Canlıdaki 287 metin 2.284.366 karakter (bölümler dahil).
+- Hepsine %15 yeniden üretim payı eklendi.
+- Fiyat 1.000 karakterde 0,08 $.
+
+| Senaryo | Karakter | +%15 | Saf fiyat | En ucuz yol | Toplam |
+|---|---|---|---|---|---|
+| A: yalnız Eylül | 493 bin | 567 bin | 45 $ | Creator (22 $, 275 bin) + kullandıkça öde ~292 bin (~23 $) | **~45 $** |
+| | | | | ya da tek ay Pro (1,24 milyon; artan ~670 bin 2 ay devreder, C'ye yeter) | 99 $ |
+| B: Eylül + katalog, tek ay | 2,78 milyon | 3,19 milyon | 255 $ | Tek ay Scale (3,74 milyon), sonra Starter'a düş | **299 $** |
+| C: sonraki aylar | 50 bin/ay | 57,5 bin/ay | 4,6 $ | Starter (75 bin) | **6 $/ay** (yıllık 60 $) |
+| A + C bir yıl | | | | Creator + kullandıkça öde, sonra 11 ay Starter | **~111 $** |
+| B + C bir yıl | | | | Scale bir ay + 11 ay Starter | **~365 $** |
+| | | | | ya da Pro yıllık kampanya: ayda 1,24 milyon, B üç aya yayılır | **445,50 $** (bugün bitiyor) |
+
+**Bağlam ücretliyse:**
+- Bağlam metni (`previous_text` + `next_text`) ücretlendirilirse karakter yaklaşık 3 katına çıkar: A ~1,7 milyon, B ~9,6 milyon.
+- İstek bağlama (`previous_request_ids`) metin göndermiyor; ücretsiz olması bekleniyor ama ölçülmedi.
+
+## 5. Öneri
+- **Önce dinleme denemesi ve bağlam ölçümü:** Starter, ilk ay 1 $. Ticari lisans var; 75 bin karakter 15 ses denemesine (~6 bin) ve ölçüme yeter.
+- **Sonra karar:**
+  - yalnız Eylül sesleniyorsa A: Creator + kullandıkça öde;
+  - katalog da yeniden sesleniyorsa B: tek ay Scale.
+- **Pro yıllık kampanyası bugün bitiyor.** Katalog yeniden seslenecekse en sade yol o; seslenmeyecekse gereksiz. Karar bugün verilmezse kaçar.
+
+## 6. Engel: canlıdaki ElevenLabs anahtarı geçersiz
+- Canlıda `ELEVENLABS_API_KEY` diye kayıtlı değer anahtarın kendisi değil, **anahtarın kimliği**.
+- ElevenLabs cevabı: `"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_'"`.
+- **Sonuç:**
+  - sunucu bugün ElevenLabs ile ses üretemiyor;
+  - bağlam ölçümü (26.6) yapılamadı, hiç karakter harcanmadı;
+  - hesabın planı ve sayacı okunamadı.
+- **Gereken:** Mehmet ElevenLabs panelinde yeni bir API anahtarı oluşturup (`sk_` ile başlar) Railway'de `ELEVENLABS_API_KEY`'e yazmalı. Anahtar yalnız oluşturulduğu anda görünür. Sonra ölçümü hemen yaparım.
