@@ -58,7 +58,7 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
   - **26.6 yapılamadı:** canlıdaki `ELEVENLABS_API_KEY` anahtarın kendisi değil, kimliği ("API key ID used as API key"); sunucu bugün ElevenLabs ile üretim yapamıyor. Mehmet'in yeni `sk_` anahtarı gerekiyor.
   - **26.7** kodu 17'nin dalında: varsayılan ses George, ünlü ses pazarı sesleri reddediliyor. Testler çalışıyor.
 - **Çeviri taraması tur06 (2 Ara 02:20):** 141 parçanın 43'ü bitti. Gece ağ kesintilerinde 26 parça, betik düzeltmesi sırasında 4 parça düştü; ana tur bitince kendiliğinden yeniden çalışacaklar. Ağ hatasında işçi artık 5 dakika bekleyip yeniden deniyor; bilgisayar uyumuyor (`caffeinate`).
-- **Quiz toplamı düzeltmesi:** sunucu PR #34 (`fix/quiz-served-total`), birleştirilmedi. Boşluk doldurma sorulmadığı hâlde toplama giriyordu ("4/5"); canlıda 126 quiz, 155 sonuç.
+- **Quiz toplamı düzeltmesi canlıda:** sunucu PR #34 birleşti (`2f547fc`, Mehmet'in sözü), yayın 2 Ara 02:37'de başarılı, sağlık kontrolü 200. Eski sonuçlar yeniden yazılmadı. Boşluk doldurma sorulmadığı hâlde toplama giriyordu ("4/5"); canlıda 126 quiz, 155 sonuç.
 - **26.7 commit'li:** `feat/elevenlabs-path` `b7b4a7d`. Burt Reynolds varsayılandan çıktı, yerine George geldi; ünlü ses pazarındaki sesler istek atılmadan reddediliyor. 1.902 test geçti; 3'ü yalnız yük altında düştü, tek başına geçti.
 - **Makinede disk doldu (11:00):** 228 GB'ın 166 MB'ı boştu, testler bu yüzden düştü. Editör yalnız kendi geçici çalışma ağaçlarını ve prova veritabanlarını sildi; şimdi 2,5 GB boş. Asıl yeri kaplayan bu oturum değil: ana klasör 84 GB (Library 33, Desktop 12). Mehmet'in yer açması gerekiyor, yoksa tarama yeniden durabilir.
 
