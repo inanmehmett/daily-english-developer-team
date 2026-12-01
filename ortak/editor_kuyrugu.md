@@ -57,7 +57,9 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
   - **Pro yıllık kampanyası bugün bitiyor.**
   - **26.6 yapılamadı:** canlıdaki `ELEVENLABS_API_KEY` anahtarın kendisi değil, kimliği ("API key ID used as API key"); sunucu bugün ElevenLabs ile üretim yapamıyor. Mehmet'in yeni `sk_` anahtarı gerekiyor.
   - **26.7** kodu 17'nin dalında: varsayılan ses George, ünlü ses pazarı sesleri reddediliyor. Testler çalışıyor.
-- **Çeviri taraması tur06:** 141 parçanın 19'u bitti (02:14). Sürüyor.
+- **Çeviri taraması tur06 (12:00):** 141 parçanın 33'ü bitti. 03:00–04:30 arasındaki ağ kesintisinde 8 parça düştü; ana tur bitince kendiliğinden yeniden çalışacak.
+- **26.7 commit'li:** `feat/elevenlabs-path` `b7b4a7d`. Burt Reynolds varsayılandan çıktı, yerine George geldi; ünlü ses pazarındaki sesler istek atılmadan reddediliyor. 1.902 test geçti; 3'ü yalnız yük altında düştü, tek başına geçti.
+- **Makinede disk doldu (11:00):** 228 GB'ın 166 MB'ı boştu, testler bu yüzden düştü. Editör yalnız kendi geçici çalışma ağaçlarını ve prova veritabanlarını sildi; şimdi 2,5 GB boş. Asıl yeri kaplayan bu oturum değil: ana klasör 84 GB (Library 33, Desktop 12). Mehmet'in yer açması gerekiyor, yoksa tarama yeniden durabilir.
 
 ### SABAH (1 Ara) · Mehmet, 30 Kas 23:06: satış kanalı ve alıcı profili
 G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah sayımı) hemen sonra. Tanım: `ortak/editor_gorevi_2026-11-30_alici_profili.md`. Çıktı: `raporlar/2026-12-01_alici_profili.md`. Canlıya yazma yok.
