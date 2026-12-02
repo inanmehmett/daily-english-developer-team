@@ -6,7 +6,7 @@
 - **C (sonraki aylar):** Starter, ayda 6 $.
 - **Bugün biten yıllık Pro kampanyası** (ilk yıl 445,50 $) üç senaryoyu bir yıla yayıyor.
 
-Bağlamın ücreti ölçülemedi: canlıdaki anahtar geçersiz (bkz. 6).
+**Bağlam ücrete girmiyor** (2 Ara ölçümü, bkz. 6): komşu cümle metni de istek bağlama da ücretsiz. Senaryo rakamları olduğu gibi geçerli.
 
 **Tarih:** 1 Aralık 2026 · **Kaynak:** [elevenlabs.io/pricing](https://elevenlabs.io/pricing) ve [elevenlabs.io/pricing/api](https://elevenlabs.io/pricing/api), bugün okundu. Hesabın abonelik ekranı okunamadı (bkz. 6). Hiçbir şey satın alınmadı.
 
@@ -65,9 +65,7 @@ Karakter sayıları canlı veritabanından:
 | B + C bir yıl | | | | Scale bir ay + 11 ay Starter | **~365 $** |
 | | | | | ya da Pro yıllık kampanya: ayda 1,24 milyon, B üç aya yayılır | **445,50 $** (bugün bitiyor) |
 
-**Bağlam ücretliyse:**
-- Bağlam metni (`previous_text` + `next_text`) ücretlendirilirse karakter yaklaşık 3 katına çıkar: A ~1,7 milyon, B ~9,6 milyon.
-- İstek bağlama (`previous_request_ids`) metin göndermiyor; ücretsiz olması bekleniyor ama ölçülmedi.
+**Bağlam:** ölçüldü, ücretsiz (bölüm 6). Bağlam metni (`previous_text` + `next_text`) de istek bağlama (`previous_request_ids`) da yalnız seslendirilen cümlenin karakterini harcatıyor; yukarıdaki rakamlar değişmiyor. Kodda `ElevenLabs:ContextChars`'ı kısaltmaya gerek yok.
 
 ## 5. Öneri
 - **Önce dinleme denemesi ve bağlam ölçümü:** Starter, ilk ay 1 $. Ticari lisans var; 75 bin karakter 15 ses denemesine (~6 bin) ve ölçüme yeter.
@@ -76,11 +74,22 @@ Karakter sayıları canlı veritabanından:
   - katalog da yeniden sesleniyorsa B: tek ay Scale.
 - **Pro yıllık kampanyası bugün bitiyor.** Katalog yeniden seslenecekse en sade yol o; seslenmeyecekse gereksiz. Karar bugün verilmezse kaçar.
 
-## 6. Engel: canlıdaki ElevenLabs anahtarı geçersiz
-- Canlıda `ELEVENLABS_API_KEY` diye kayıtlı değer anahtarın kendisi değil, **anahtarın kimliği**.
-- ElevenLabs cevabı: `"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_'"`.
-- **Sonuç:**
-  - sunucu bugün ElevenLabs ile ses üretemiyor;
-  - bağlam ölçümü (26.6) yapılamadı, hiç karakter harcanmadı;
-  - hesabın planı ve sayacı okunamadı.
-- **Gereken:** Mehmet ElevenLabs panelinde yeni bir API anahtarı oluşturup (`sk_` ile başlar) Railway'de `ELEVENLABS_API_KEY`'e yazmalı. Anahtar yalnız oluşturulduğu anda görünür. Sonra ölçümü hemen yaparım.
+## 6. Bağlam ücret ölçümü (26.6, 2 Ara 2026)
+**Önceki engel çözüldü:** canlıdaki `ELEVENLABS_API_KEY` anahtar kimliğiydi; Mehmet 2 Aralık'ta yeni `sk_` anahtarı girip yayınladı (Railway yayını başarılı). Anahtarın izinleri: Text to Speech, Voices (okuma), User. Hesap **Free** katmanında (10.000 karakter/ay).
+
+**Yöntem:** aynı cümle, aynı ses (George), `eleven_multilingual_v2`, üç istek. Her isteğin `character-cost` başlığı ve hesabın sayacı okundu.
+- Cümle (74 karakter): "A boy sold warm simit on the deck, and everyone on the boat knew his name."
+- Önceki cümle 70, sonraki cümle 75 karakter.
+
+| İstek | Gönderilen | `character-cost` |
+|---|---|---|
+| 1. Düz | yalnız cümle | **74** |
+| 2. Metin bağlamlı | cümle + `previous_text` (70) + `next_text` (75) | **74** |
+| 3. İstek kimlikli | cümle + `previous_request_ids` (1. isteğin kimliği) | **74** |
+
+- **Sayaç:** önce 0, sonra **222** (= 3 × 74). Sayaç ~30 saniye gecikmeli güncelleniyor.
+- **Sonuç:** bağlam ücrete girmiyor; iki yolla da yalnız seslendirilen cümle sayılıyor. Senaryo rakamları (bölüm 4) bağlamlı üretim için de geçerli.
+- **Kredi/karakter:** Free'de Multilingual v2'de 1 karakter = 1 sayaç birimi. Ücretli planlarda API sayfasının dediği gibi "plana özel oran" uygulanıyor mu, bu ölçüm göstermiyor; ilk ücretli üretimde sayaçtan bakılmalı.
+- Toplam harcama 222 karakter, onaylı sınırın (1.000) içinde. Para harcanmadı (ücretsiz katman).
+- Üç ses dosyası yalnız ölçüm için üretildi, uygulamaya girmedi. Ücretsiz katmanda ticari lisans yok; bunlar yayında kullanılmamalı. Dinlemek için: `scratchpad/olcum_1_duz.mp3`, `olcum_2_metin_baglam.mp3`, `olcum_3_istek_kimlikli.mp3` (editörün geçici klasörü).
+- **Sunucu:** artık ElevenLabs'e bağlanabilir. Ama hesap Free olduğu için, plan alınana kadar sunucuda ElevenLabs üretimi yapılmamalı (lisans).
