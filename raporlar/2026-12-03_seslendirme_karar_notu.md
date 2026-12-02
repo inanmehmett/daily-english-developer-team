@@ -181,3 +181,31 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 - **Mehmet'in değerlendirmesi:** beş sesin beşi de "Beğendim".
 - **Okuma:** v4 turbo'da tek bir sese bağlı kalmak gerekmiyor. Bugün canlıda metinler farklı Google seslerine dağılmış (Charon, Algieba, Aoede, Vindemiatrix…); aynı düzen kadın ve erkek ElevenLabs sesleriyle sürdürülebilir.
 - **Harcama:** 1.160 karakter. Ücretsiz katmanda 9.520/10.000; kalan 480 karakter yeni bir teste yetmez. Bundan sonraki üretim ücretli plan ister.
+
+## Ekip kararı: model ve plan (3 Ara, 01:45)
+Model seçimi ürün kararı; ekipte (Mehmet, 30 Kas: "kararları ben vermiyorum … uzman sizsiniz"). Para Mehmet'te.
+
+1. **Geçiş eşiği (toplantı kararı 2) tuttu:**
+   - ElevenLabs 4, Google 1.
+   - İki diyaloglu paragrafta Google seçilmedi.
+   - Dinleyen tek kişi; hipotez olarak kaydedildi. Toplantı kararı 6'daki 14 günlük izleme ve geri dönüş yolu bu riski karşılıyor.
+2. **Model: `eleven_v4_turbo`, üretim varsayılanı.** Gerekçe:
+   - kulakta v3 ile berabere (1–1);
+   - teknikte açık önde: diyalogda hiç bölünme hatası yok (v3'te 2), kelime zamanları daha doğru;
+   - güncel nesil;
+   - fiyatı yarı.
+   v3 elendi: diyalogda bölünemiyor, bağlamı desteklemiyor, önceki nesil.
+3. **Açık kalan tek soru, tam v4 (`eleven_v4`):** hiç dinlenmedi (kuyruk 31'de istenmişti, testte v4 turbo kullanıldı). Ücretsiz katmanda 480 karakter kaldı; yetmiyor.
+   - **Karar:** plan alınınca ilk üretimden önce aynı iki diyaloglu paragraf (Tom Sawyer, Peter Pan) tam v4 ve v4 turbo ile, hız eşit, Mehmet'e kör dinletilir (~1.000 karakter, ~0,06 $).
+   - Tam v4 iki paragrafta da seçilirse Eylül paketi tam v4'le üretilir (~45 $). Aksi hâlde v4 turbo (~23 $).
+   - Kod aynı; yalnız ayar değişir (`ELEVENLABS_MODEL_ID`).
+4. **Sesler:** vitrindeki beş ses (Matilda, Eric, Sarah, Chris, Alice) kadroda; beşi de beğenildi. Dağılım 1 Aralık aksan ilkesine göre: genel Amerikan; İngiltere'de geçen metinlerde Alice; dizi baştan sona tek ses; B2 altında yöresel ağız yok. Metin–ses eşlemesini Paul yazar.
+5. **Hız:** seviyeye göre (vitrindeki öğrenen hızı). A1 %15 yavaş, A2 %10 yavaş, B1 %5 yavaş; B2 ve üstü doğal.
+6. **Plan önerisi: Creator, ilk ay 11 $** (sonraki aylar 22 $).
+   - API fiyat sayfasında Creator v4 turbo için 550 bin karakter içeriyor.
+   - Eylül paketi 493 bin karakter + v4 kör dinlemesi sığıyor. %15 yeniden üretim payının tamamı gerekirse ~17 bin karakter aşar; aşım ödenir ya da kalan cümleler ertesi aya kalır.
+   - Paket bitince plan Starter'a (6 $) düşürülür; aylık yeni metinlere yeter.
+   - Tam v4 seçilirse Creator 275 bin karakter verir. O zaman Pro (99 $, 1,24 milyon) ya da Creator + aşım; seçim kör dinlemeden sonra yeniden hesaplanır.
+7. **Sıra değişmedi:** ses parti parti, metin gözden geçirildikten sonra. İlk üretim parti 1 (20 A1 metni).
+
+**Mehmet'ten beklenen:** Creator planını almak (ilk ay 11 $). Sonra tam v4 – v4 turbo kör dinlemesi (iki paragraf).
