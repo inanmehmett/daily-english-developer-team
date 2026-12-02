@@ -64,3 +64,11 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 ## Ölçüm notu
 - İkinci kör testin sonuçları bu dosyaya eklenecek.
 - Seçenekler, dinleyicilere görünmeyen bir anahtarla eşleniyor; anahtar editörde.
+
+## İkinci kör test sonuçları
+| Dinleyen | Sahra (P1) | Treasure Island (P2) |
+|---|---|---|
+| Mehmet (3 Ara) | **Eric v3** | **Google** |
+
+- Mehmet'in üç paragraftaki toplamı: v3 2, Google 1. Diyaloglu Treasure Island paragrafında Google seçildi.
+- Sayfanın kaydı çalışıyor: cevap sayfa veritabanına düştü.
