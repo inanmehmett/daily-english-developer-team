@@ -126,7 +126,7 @@ M. *Bitti (3 Ara), Biten'de.* **Kuyruk 29: Deneme iptalleri ne zaman ve iptalden
    5. App Store Connect > Abonelikler'de deneme iptal sayıları (oturum açıksa); yoksa yalnız veritabanı.
    Sonuç `raporlar/2026-12-02_deneme_iptalleri.md`. Kişisel bilgi yok, kayıt numarasıyla.
 
-N. **Kuyruk 30: Haftalık ilerleme, bugünkü durum (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Onlara haftalık ilerleme gösterelim. İlerleme hissi edinsinler. Somutlaştıralım ilerlemeyi."
+N. *Bitti (3 Ara, ekran görüntüsü hariç), Biten'de.* **Kuyruk 30: Haftalık ilerleme, bugünkü durum (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Onlara haftalık ilerleme gösterelim. İlerleme hissi edinsinler. Somutlaştıralım ilerlemeyi."
    - Kodda haftalık özet sayfası var (`/weekly-summary`, `GamificationController.GetWeeklySummary`: dakika, quiz, kelime, aktif gün, seri, yol yüzdesi). Ama yalnız 7 günlük seride bir kez çıkan bildirimle açılıyor; sunucudan `weekly_summary` bildirimi gönderen kod yok. 
    1. Son 30 günde bu sayfayı kaç kişi açtı?
    2. Sunucu bir okur için haftada şunları doğru sayabiliyor mu: okunan İngilizce kelime, bitirilen hikâye, deftere eklenen kelime, okuma günü, geçen haftayla fark? Hangileri hazır, hangileri yeni sorgu ister?
@@ -261,6 +261,7 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 30 Haftalık ilerleme, bugünkü durum | 3 Ara | Sayfa olay göndermiyor, açılış ölçülmüyor; tek giriş 7. gün seri bildirimi, sunucudan haftalık bildirim yok. **Sayfadaki "kelime" yanlış kaynaktan:** geçen hafta deftere 381 kelime eklendi, uç nokta 25 sayıyor. Okunan kelime (WordCount toplamı, 38.821), bitirilen hikâye (150), defter, okuma günü sayılabiliyor; hepsi yeni sorgu. Ekran görüntüsü alınamadı. `raporlar/2026-12-03_haftalik_ilerleme.md` |
 | 29 Deneme iptalleri | 3 Ara | 13 müşteri denemesi, 7'sinde yenileme kapandı (ortanca 21 saat sonra). Denemeyi hikâye bitirmeden başlatan 8 kişinin 6'sı kapattı; bitirip başlatan 5 kişiden 3'ü ödüyor (hipotez). Kapatan 34 ve 41 okumaya devam etti. Deneme hatırlatması 8 kişiye gitti, **Android 37'ye gitmedi** (sebep sunucu günlüğünde, okunamadı). `WebhookEventLogs` boş. `raporlar/2026-12-02_deneme_iptalleri.md` |
 | 31 Kör test: v4 ve diyalog | 3 Ara | Mehmet'in sözüyle (3 Ara) tanımdan farklı yapıldı: diyalog paragrafları Tom Sawyer ve Peter Pan (Mill Road ya da Boat Four değil), seçenekler Google / v3 / v4 / v4 turbo, hızlar eşitlenmiş. v4'te hız ayarı yok (belgeyle doğrulandı); v3 diyalogda 2/21 sınırda bölünemedi; v4 ve v4 turbo 0/21. Mehmet: Tom → v4 turbo, Peter → v3; beş paragrafta ElevenLabs 4, Google 1. Ses vitrini: beş ses (v4 turbo), beşi "Beğendim". Ücretsiz katman 9.520/10.000. `raporlar/2026-12-03_seslendirme_karar_notu.md` |
 | Çeviri taraması tur06: kabul ve betik | 3 Ara | **5.370 balon düzeltmesi hazır, canlıya yazılmadı** (Mehmet'in sözü bekleniyor). 4.119 düzeltme + 1.258 boş balon, 158 metin; canlıyla çakışma 0. Kör kontrolde 6 parça kimlik yerine sıra numarası yazmıştı; sırayla eşlenip doğrulandı (ret 56 → 413). `raporlar/2026-12-03_tur06_ceviri.md` |
