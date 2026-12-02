@@ -62,6 +62,16 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
 - **26.7 commit'li:** `feat/elevenlabs-path` `b7b4a7d`. Burt Reynolds varsayılandan çıktı, yerine George geldi; ünlü ses pazarındaki sesler istek atılmadan reddediliyor. 1.902 test geçti; 3'ü yalnız yük altında düştü, tek başına geçti.
 - **Makinede disk doldu (11:00):** 228 GB'ın 166 MB'ı boştu, testler bu yüzden düştü. Editör yalnız kendi geçici çalışma ağaçlarını ve prova veritabanlarını sildi; şimdi 2,5 GB boş. Asıl yeri kaplayan bu oturum değil: ana klasör 84 GB (Library 33, Desktop 12). Mehmet'in yer açması gerekiyor, yoksa tarama yeniden durabilir.
 
+**Durum (3 Ara 03:35, editör):**
+- **tur06 hazır, canlıya yazılmadı:** 5.370 balon, çakışma 0, geri alma tek satır. Kör kontrolde 6 parçanın numara hatası düzeltildi. Mehmet'in "yap"ı bekleniyor. `raporlar/2026-12-03_tur06_ceviri.md`.
+- **31, 29, 30 bitti**, 28 kısmen (Biten'de).
+- **Yeni bulgular, Mehmet'e soruldu:**
+  - aynı cihaz anahtarı 102 profilde ortak, eski hesabın "son hatırlatma"sı aktif okura gidiyor (sunucu düzeltmesi küçük);
+  - yolculuk yolu okunmamış durağın üstünden yanıyor (istemci);
+  - Android 37'ye deneme hatırlatması gitmedi;
+  - haftalık özetin "kelime" sayısı 15 kat eksik.
+- **Bugün sırada:** 14 sabah sayımı (32: 37'nin siparişi 21:00 sonrası; 33: 22'nin yenilemesi 15:00 sonrası), 28.3–28.4, 33 kodu, 32.5 teşhisi.
+
 **Durum (2 Ara 15:40, editör):**
 - **14 (2 Ara)** bitti: `raporlar/2026-12-02_sabah_sayimi.md`. **Ödeyen 7** (35 yıllık ücrete döndü), 34 ve 36 ücretsiz bitti, süren deneme 6 (bugün yeni: 42). Dün 14 yeni müşteri. Bu gece 37 (Android, yenileme açık), yarın 22'nin ilk aylık yenilemesi.
 - **Çeviri taraması tur06:** düzeltme 141/141 bitti (2 Ara 13:31). 6.783 öneri; kör kontrol 85 parça, 4 işçi, 15:37'de başladı. Sonra kabul, betik ve çakışma ölçümü; canlıya yazmadan önce Mehmet'e sayı ve örnek.
@@ -111,7 +121,7 @@ K. **Kuyruk 27: ElevenLabs yolunun son kod işleri (17'nin dalı `feat/elevenlab
    7. Her madde için test; dal birleştirilmez, sunucu yayını yok. Bitince Biten'e commit kimliği.
    **Anahtar gelince (26.6 onayı, ≤1.000 karakter):** aynı cümle bağlamsız / bağlam metinli / istek kimlikli, her birinin `character-cost` başlığı + hesabın sayacı önce ve sonra. Sonuç `raporlar/2026-12-01_elevenlabs_plan.md` bölüm 6'ya.
 
-L. **Kuyruk 28: "Son hatırlatmamız" bildirimi ve üç ekran (salt okuma; 2 Ara)** · Mehmet, 2 Ara 17:35: "Geçen bana bir bildirim geldi: kitap ismi, 5 dakika ve canın isterse gel. Bu nasıl bir davet, ne amaçlıyor?" + yolculuk, ana sayfa, kariyer ekran görüntüleri
+L. *Kısmen (3 Ara): 1 ve 2 bitti, 3–4 sırada; `raporlar/2026-12-02_bildirim_ve_ekranlar.md`.* **Kuyruk 28: "Son hatırlatmamız" bildirimi ve üç ekran (salt okuma; 2 Ara)** · Mehmet, 2 Ara 17:35: "Geçen bana bir bildirim geldi: kitap ismi, 5 dakika ve canın isterse gel. Bu nasıl bir davet, ne amaçlıyor?" + yolculuk, ana sayfa, kariyer ekran görüntüleri
    1. **Bildirim:** Mehmet'in hesabına giden son 14 günün bildirim kayıtları (anahtar E1…E14, saat, hikâye). "Canın isteyince" geçen iki metin E10 ("İlk hikâyen …; bundan sonra yazmayacağız") ve E14 ("Bundan sonra seni dürtmeyeceğiz …"). Hangisi gitti, hangi koşul tetikledi (son okuma tarihi, ilk hikâye bitmiş mi)? Mehmet uygulamayı kullanıyorsa koşul yanlış mı çalışıyor, kodla birlikte yaz. Ayrıca E10 ve E14 bugüne kadar kaç kişiye gitti, kaçı 7 gün içinde uygulamayı açtı.
    2. **Yolculuk (Başlangıç 1/4):** 1. durak Eiffel "sıradaki", 2. durak The Cat Knows the Time okundu işaretli. Yol 1. duraktan 2.ye dolu çiziliyor (`litSegments = doneCount`), okunmamış durağın ötesi yanmış görünüyor. Sırasız okumada yol ve ilerleme çubuğu nasıl davranıyor, koddan ve ekrandan doğrula.
    3. **Ana sayfa:** 0 günlük seri, ama bir hikâye okunmuş; seri ne zaman sayılıyor? "Başka hikâyeler"de A2 okura ilk kart 92 dakikalık B1 kitap (Around the World): sıralama kuralı ne? "Bugünün işi" alt çubuğun altında kalıyor mu?
