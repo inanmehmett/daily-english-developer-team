@@ -116,7 +116,7 @@ Karakter sayıları canlı veritabanından:
 **Tek parça üretimi sisteme bağlama (denendi, kod yazılmadı):**
 - Paragraf tek istekte zaman damgalı üretiliyor. Harf zamanlarından cümle sonları bulunuyor ve ses sessizlikten kesiliyor. Her parça bugünkü gibi ayrı cümle sesi olarak kaydedilebilir; uygulama değişmez.
 - **v2:** zaman damgası doğru; kesim noktaları sessizliğin ortasına ~0,05 sn yakın (10/10).
-- **v3:** zaman damgası cümle sınırında 0,45 sn'ye kadar kayıyor (George'ta 4/5, Eric'te 1/5 sınır). Kesimi sessizlik arayarak düzeltmek gerekiyor; kelime vurgulaması için de hizalama betiğinden geçirilmeli.
+- **v3:** zaman damgası cümle sınırında 0,45 sn'ye kadar kayıyor (0,3 sn'den fazla kayma: George'ta 3/5, Eric'te 1/5 sınır). Kesimi sessizlik arayarak düzeltmek gerekiyor; kelime vurgulaması için de hizalama betiğinden geçirilmeli.
 - v3 ile tek parça üretimde bağlam gerekmiyor (v3'te bağlam zaten çalışmıyordu).
 
 **Harcama:** ~1.800 karakter, ücretsiz katmanda. Ses dosyaları yalnız test için; uygulamaya ve canlıya girmedi.
