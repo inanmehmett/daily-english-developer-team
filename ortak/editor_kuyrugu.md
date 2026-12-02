@@ -133,7 +133,7 @@ N. **Kuyruk 30: Haftalık ilerleme, bugünkü durum (salt okuma; 2 Ara)** · Meh
    3. Ekran görüntüsü: haftalık özet sayfası, bugünkü hâliyle.
    Tasarım ve metin ekipte (Don, Dieter, Paul); kod bu cevaplardan sonra.
 
-O. **Kuyruk 31: Kör testin ikinci turuna v4 ve diyalog (ücretsiz katman, kod yok; 3 Ara)** · gerekçe `raporlar/2026-12-03_seslendirme_karar_notu.md` "Ekibin cevabı"
+O. ~~**Kuyruk 31: Kör testin ikinci turuna v4 ve diyalog~~ *Bitti (3 Ara), Biten'de.* (ücretsiz katman, kod yok; 3 Ara)** · gerekçe `raporlar/2026-12-03_seslendirme_karar_notu.md` "Ekibin cevabı"
    1. Test sayfasına dördüncü seçenek: **Eric `eleven_v4` tek parça** (Sahra ve Treasure Island paragrafları; bağlam yok, tek istek). v4 zaman damgası kayması v2/v3'teki gibi ölçülsün.
    2. Üçüncü paragraf: diyalog ağırlıklı, Mill Road ya da Boat Four bölümünden 6–8 cümle; dört seçenekle.
    3. Mehmet'e yeni bağlantı. Mehmet'in 3 Ara cevabı geçerli kalır, yeni paragraf ve seçenekler eklenir.
@@ -261,6 +261,8 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 31 Kör test: v4 ve diyalog | 3 Ara | Mehmet'in sözüyle (3 Ara) tanımdan farklı yapıldı: diyalog paragrafları Tom Sawyer ve Peter Pan (Mill Road ya da Boat Four değil), seçenekler Google / v3 / v4 / v4 turbo, hızlar eşitlenmiş. v4'te hız ayarı yok (belgeyle doğrulandı); v3 diyalogda 2/21 sınırda bölünemedi; v4 ve v4 turbo 0/21. Mehmet: Tom → v4 turbo, Peter → v3; beş paragrafta ElevenLabs 4, Google 1. Ses vitrini: beş ses (v4 turbo), beşi "Beğendim". Ücretsiz katman 9.520/10.000. `raporlar/2026-12-03_seslendirme_karar_notu.md` |
+| Çeviri taraması tur06: kabul ve betik | 3 Ara | **5.370 balon düzeltmesi hazır, canlıya yazılmadı** (Mehmet'in sözü bekleniyor). 4.119 düzeltme + 1.258 boş balon, 158 metin; canlıyla çakışma 0. Kör kontrolde 6 parça kimlik yerine sıra numarası yazmıştı; sırayla eşlenip doğrulandı (ret 56 → 413). `raporlar/2026-12-03_tur06_ceviri.md` |
 | 26.6 ElevenLabs bağlam ücret ölçümü | 2 Ara | **Bağlam ücretsiz.** Mehmet yeni `sk_` anahtarını girdi. Aynı 74 karakterlik cümle düz / `previous_text`+`next_text` / `previous_request_ids` ile: üçünde de `character-cost` 74, sayaç 0 → 222. Hesap Free; plan alınana kadar üretim yok. `raporlar/2026-12-01_elevenlabs_plan.md` bölüm 6 |
 | 14 Sabah sayımı (2 Ara) | 2 Ara | Ödeyen **7** (kayıt 35 yıllık ücrete döndü, 1 Ara 12:26); 34 ve 36 yenilemesiz bitti; süren deneme 6, yenilemesi açık 4; bugün yeni deneme 42; dün 14 yeni müşteri (9 iOS, 5 Android); Android derleme 50'de 34 müşteri. `raporlar/2026-12-02_sabah_sayimi.md` |
 | 27 ElevenLabs yolunun son kod işleri | 2 Ara | Dal `feat/elevenlabs-path` `769c9f0` (birleştirilmedi, yayın yok). Maliyet `character-cost` başlığından (yoksa cümle uzunluğu + uyarı) · metin başına sabit seed · `ElevenLabs:ContextChars` (0 = tam cümle) · `ElevenLabs:StitchRequests` (açıkken son 3 istek kimliği, metnin cümleleri sırayla üretilir; 2 saatten eski kimlik gönderilmez) · `ElevenLabs:Speed` ve `SpeedByLevel:<seviye>` (1,0 istekte yazılmaz) · model ayarda. 1.907 test geçti. Anahtar gelince 26.6 ölçümü |
