@@ -147,6 +147,15 @@ P. **Kuyruk 32: Kayıt 37'nin yenilemesi (salt okuma; 3 Ara, yarınki sabah say�
    3. Play Console'da bu ürünün ödemesiz süre (grace) ve hesap askıya alma (account hold) ayarı ne?
    4. Önceki Android deneme dönüşü var mı? (28 doğrudan yıllıktı.) Varsa onlarda yenileme siparişi nasıl sonuçlandı?
 
+Q. **Kuyruk 33: Yönetim panelinde yenilemeleri görmek (kod, ayrı dal; yayın "yap" ile; 3 Ara)** · Mehmet, 3 Ara 00:39: "Bugün birisinin aylık planı yenilenecekti, ne oldu? Bunu admin panelde görüp kontrol edemiyorum."
+   - Bugün: abonelik listesinde yalnız başlangıç, bitiş ve "yenileme açık/kapalı" var. Yenileme olayları (`Renewed`, `BillingFailed`, `AutoRenewDisabled`) yalnız Slack #abonelikler akışına gidiyor (`SubscriptionFeed`); panelde olay geçmişi yok.
+   1. **"Yaklaşan yenilemeler"** kutusu: önümüzdeki 7 günde dönemi biten ücretli ve deneme abonelikleri, yenileme açık/kapalı, kalan saat.
+   2. **"Son abonelik olayları"** listesi: son 30 gün, `SubscriptionFeed`'in yazdığı olaylar, aynı Türkçe etiketlerle ("Yenilendi, ücret alındı", "Ödeme alınamadı", "Yenilemeyi kapattı"); kayıt no, platform, plan, tutar varsa.
+   3. Abonelik ayrıntısında o aboneliğin olay geçmişi.
+   4. Yalnız `customer` varsayılan; test hesapları süzgeçle.
+   5. Önce yerelde ekran görüntüsü, sonra Mehmet'e "yap".
+   **Bugünkü soru için ayrıca (salt okuma, hemen):** 22'nin dönemi **3 Ara 14:41**'de bitiyor, yani yenileme henüz olmadı. 15:00'ten sonra App Store sunucu bildirimi (`DID_RENEW` / `DID_FAIL_TO_RENEW`) geldi mi, kayıt yeni bitiş tarihine geçti mi, Slack'e düştü mü; sonucu Mehmet'e tek satır.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
