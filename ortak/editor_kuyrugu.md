@@ -133,6 +133,13 @@ N. **Kuyruk 30: Haftalık ilerleme, bugünkü durum (salt okuma; 2 Ara)** · Meh
    3. Ekran görüntüsü: haftalık özet sayfası, bugünkü hâliyle.
    Tasarım ve metin ekipte (Don, Dieter, Paul); kod bu cevaplardan sonra.
 
+O. **Kuyruk 31: Kör testin ikinci turuna v4 ve diyalog (ücretsiz katman, kod yok; 3 Ara)** · gerekçe `raporlar/2026-12-03_seslendirme_karar_notu.md` "Ekibin cevabı"
+   1. Test sayfasına dördüncü seçenek: **Eric `eleven_v4` tek parça** (Sahra ve Treasure Island paragrafları; bağlam yok, tek istek). v4 zaman damgası kayması v2/v3'teki gibi ölçülsün.
+   2. Üçüncü paragraf: diyalog ağırlıklı, Mill Road ya da Boat Four bölümünden 6–8 cümle; dört seçenekle.
+   3. Mehmet'e yeni bağlantı. Mehmet'in 3 Ara cevabı geçerli kalır, yeni paragraf ve seçenekler eklenir.
+   4. Toplam ≤4.000 karakter, ücretsiz katman; dosyalar yalnız test için.
+   Sıra: 28–30'dan önce yapılabilir (salt deneme), sunucu kodu yok.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 

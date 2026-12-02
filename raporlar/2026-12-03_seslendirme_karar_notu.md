@@ -72,3 +72,22 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 
 - Mehmet'in üç paragraftaki toplamı: v3 2, Google 1. Diyaloglu Treasure Island paragrafında Google seçildi.
 - Sayfanın kaydı çalışıyor: cevap sayfa veritabanına düştü.
+
+## Ekibin cevabı (3 Ara, 00:30)
+**Okuma:** Bağlam ölçümü işi kapattı: bağlam ücretsiz, Eylül paketi ~45 $. Kör testler değerli ama 1 dinleyici, 3 paragraf, 2–1; Treasure Island'da (diyalog) Google kazandı. Hipotez, ders değil.
+
+**İtirazlar ve kararlar:**
+1. **v4 denenmedi (Nassim, kabul).** `eleven_v4` 28 Eylül'de çıktı: bağlam destekli, istek başına 10.000 karakter, ElevenLabs'e göre uzun anlatımda v3'ten kararlı (`raporlar/2026-12-02_elevenlabs_arastirma.md` bölüm 3–4). v3'ün iki sorunu (bağlam yok, cümle sınırında 0,45 sn kayma) v4'te olmayabilir. **Karar:** ikinci kör teste dördüncü seçenek olarak **Eric v4 tek parça** eklensin; aynı iki paragraf, ücretsiz katmanın içinde (~1.500 karakter). Zaman damgası kayması v4 için de ölçülsün (v2'deki 10/10 ölçümün aynısı).
+2. **Diyalog (Paul, kabul).** Google'ın kazandığı tek paragraf diyaloglu. v3 diyalogda sesleri karıştırıyor ya da abartıyor olabilir. Üçüncü test metni diyalog ağırlıklı seçilsin (Mill Road ya da Boat Four bölümünden 6–8 cümle).
+3. **Dinleyici (Nassim).** En az 3 kişi, Mehmet dışında en az 2. Kazanma ölçütü: 3 paragrafın en az 2'sinde, dinleyicilerin çoğunluğu.
+4. **Tek ses mi (Don, kısmen kabul).** A aşamasında tek ses: Eric, kazanan modelle. 1 Aralık'taki aksan ilkesi (İngiltere'de geçen metinler İngiliz sesi) kalkmadı, **ertelendi.** Test 1'de George (İngiliz) Google'a 2–4 kaybetti; İngiliz sesi ayrıca seçilmeden kullanılmaz. Mill Road da A'da Eric'le okunur.
+5. **Paragraf üretiminde düzeltme maliyeti (Kent).** Bir cümle değişince bütün paragraf yeniden üretilir. Paragraf ~400–600 karakter, ~0,04 $; sorun değil. Ama paragrafın öbür cümlelerinin sesi de değişir; değişen paragrafın hizalaması yeniden çalıştırılmalı. Sunucu işine yazılsın.
+6. **Başarı ölçütü (Nate).** Eylül metinleri yeni sesle, Kasım metinleri eski sesle; metinler farklı olduğu için karşılaştırma kirli. Bu yüzden ölçüt iki parçalı:
+   - (a) aynı seviyede, metin açan okurda "en az bir cümle dinledi" oranı;
+   - (b) dinleyen okurda metni bitirme oranı.
+   - Yayından 14 gün sonra; Kasım metinlerinin aynı seviyesine göre (a)'da en az 5 puan fark varsa B (bütün katalog) masaya gelir. Fark yoksa katalog Google'da kalır, yeni metinler ElevenLabs'le devam eder.
+   - Test hesapları hariç sayılır.
+7. **Kuyruktaki yeri (Sean, Nate).** Önce 28 (bildirim metinleri ve ekranlar), 29 (deneme iptalleri) ve 30 (haftalık ilerleme); bunlar satış ve tutmayı doğrudan etkiliyor ve salt okuma, hızlı. Ses işi bunların arkasından. Kör test ve v4 denemesi ise beklemeden yapılabilir; kod değil, ücretsiz.
+8. **Fiyat tablosu (küçük düzeltme).** B için "~299 $ Scale" şart değil: 2,28 milyon karakter × 0,08 $ ≈ 182 $. Pro (99 $, 1,24 milyon) ile kalanı ücretli üst plana geçmek ya da kullandıkça ödemek daha ucuz olabilir. B kararı gelirse yeniden hesaplanır.
+
+**Mehmet'ten beklenen:** test sayfasını Mehmet dışında 2 kişiye dinletmek (v4 seçeneği eklenince editör yeni bağlantı verecek). Plan satın alma ve sunucu işi, test sonucu gelince ekip önerisiyle sorulacak.
