@@ -146,3 +146,30 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 **Dinleme sayfası:** "Hangi ses daha doğal? Diyalog" (2 paragraf × 4 ses: Google, v3, v4, v4 turbo). Dinleyen: Mehmet, varsa bir İngilizce öğretmeni.
 
 **Harcama:** bu tur 2.047 karakter. Ücretsiz katmanda toplam 8.360/10.000.
+
+### Üçüncü tur sonucu (Mehmet, 3 Ara)
+| Paragraf | Seçim |
+|---|---|
+| Tom Sawyer (diyalog) | **v4 turbo** |
+| Peter Pan (diyalog) | **v3** |
+
+**Mehmet'in beş paragraftaki toplamı:**
+
+| Paragraf | Seçim |
+|---|---|
+| Eiffel | v3 |
+| Sahra | v3 |
+| Treasure Island | Google |
+| Tom Sawyer | v4 turbo |
+| Peter Pan | v3 |
+
+- **ElevenLabs 4, Google 1.** Hız eşitlenince iki diyaloglu paragrafta da Google seçilmedi. Toplantıdaki geçiş eşiği (2. karar) tutuyor; tek dinleyici olduğu için bu hâlâ hipotez.
+- **v3 ile v4 ailesi kulakta berabere:** ikisinin birlikte sunulduğu iki paragrafta 1'e 1.
+- **Teknik doğrulama v4 turbo'dan yana:**
+  - v3 diyalogda iki yerde bölünemedi; v4 turbo hiç takılmadı.
+  - Kelime zamanları v4 turbo'da daha doğru.
+  - v4 turbo şu anki model ailesinde (v3 önceki nesil) ve fiyatı yarısı.
+- **v4 turbo ile maliyet** (1.000 karakterde 0,04 $, %15 yeniden üretim payıyla):
+  - Eylül paketi: ~23 $ saf fiyat.
+  - Bütün katalog: ~105 $.
+  - Hangi planın yeteceği, satın almadan önce plan sayfasından kesinleştirilmeli.
