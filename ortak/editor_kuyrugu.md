@@ -160,6 +160,13 @@ Q. **Kuyruk 33: Yönetim paneli, Abonelikler ve Kullanıcılar (kod, ayrı dal; 
    3. Önce yerelde ekran görüntüsü, sonra Mehmet'e "yap".
    **Salt okuma, bugün:** 22'nin dönemi 3 Ara 14:41'de bitiyor. 15:00'ten sonra `DID_RENEW` / `DID_FAIL_TO_RENEW` geldi mi, kayıt yeni bitişe geçti mi, Slack'e düştü mü; Mehmet'e tek satır.
 
+R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; ilk ücretli iş)** · gerekçe ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "İlke ve eleme" · Mehmet, 3 Ara 01:52: "Teknik olarak yapamayacak ya da kötü deneyim verecekler varsa onları sil … en iyisi olmalıyız."
+   1. **Teknik sınav:** beş paragraf × iki model, tek parça. Her cümle sınırı: kesim sessizlikte mi, zaman damgası kayması (sn), hizalama sonrası kelime vurgusu, cümle sonu bozuk ses, konuşma tanıma hatası. Tablo; bir sınırda bile kesilemeyen model elenir.
+   2. **Kör dinleme sayfası:** teknik sınavı geçenlerle Tom Sawyer, Peter Pan, Sahra; hız eşit; Mehmet'e bağlantı.
+   3. v3 ve v2 elendi; sayfaya konmaz.
+   4. Harcama ≤5.000 karakter; dosyalar yalnız sınav için.
+   Sonra: kazanan modelle parti 1 (20 A1 metni), toplantı kararı 5'teki kod sırasıyla.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 

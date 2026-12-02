@@ -209,3 +209,27 @@ Model seçimi ürün kararı; ekipte (Mehmet, 30 Kas: "kararları ben vermiyorum
 7. **Sıra değişmedi:** ses parti parti, metin gözden geçirildikten sonra. İlk üretim parti 1 (20 A1 metni).
 
 **Mehmet'ten beklenen:** Creator planını almak (ilk ay 11 $). Sonra tam v4 – v4 turbo kör dinlemesi (iki paragraf).
+
+## İlke ve eleme (Mehmet, 3 Ara 01:52)
+"Metni tek parça üretip paragraflara böleceksek önce teknik olarak bunu yapamayacak ya da kötü deneyim verecekler varsa onları sil. … Biz bir kitap okuma uygulamasıyız ve en iyisi olmalıyız. Kullanıcılara en iyi deneyimi vermeliyiz. Bu işten para kazanıyoruz; o yüzden seçimlerimizi doğru yapmalıyız."
+
+**İlke:** model seçiminde sıra **1) teknik olarak kusursuz bölünme ve kelime zamanı, 2) kulak, 3) fiyat.** Fiyat yalnız ilk ikisi eşitse karar verir.
+
+**Elenenler:**
+| Model | Neden | Kanıt (bu notta ve `2026-12-01_elevenlabs_plan.md` §7) |
+|---|---|---|
+| **v3** | Tek parça üretimde cümlelere güvenilir bölünmüyor; okur cümleye dokununca yanlış yerden başlar ya da iki cümle birden çalar | Diyalogda 2 yerde bölünemedi. Cümle sınırında zaman damgası 0,45 sn'ye kadar kayıyor (5 sınırdan 1–3'ü 0,3 sn üstü). Bağlam desteklemiyor |
+| **Multilingual v2** | Teknikte sorunsuz (10/10 kesim), ama kulakta kaybetti | Eiffel paragrafında v3'e kaybetti. v4 ailesi aynı fiyatta ve yeni nesil |
+| **Google (Chirp 3 HD)** | Tek parça üretim yok; bugünkü cümle cümle ses yeni metinlerde **yedek** olarak kalır, canlıdaki sesler silinmez | 5 paragrafın 1'inde seçildi |
+
+Üstteki "v3'ü de dinletelim" önerisi (01:49) bu ilkeyle **geri çekildi**.
+
+**Kalan iki aday: tam v4 (`eleven_v4`) ve v4 turbo.** Seçim iki adımla, plan alındıktan sonra:
+1. **Teknik sınav** (editör, ~4.000 karakter, ~0,30 $): beş paragrafın beşi (Eiffel, Sahra, Treasure Island, Tom Sawyer, Peter Pan), ikisiyle de tek parça.
+   - **Ölçüt:** her cümle sınırı sessizlikte kesilir. Sınırda zaman damgası kayması 0,3 sn altında. Hizalama betiğinden sonra kelime vurgusu doğru. Cümle sonunda bozuk ses yok. Konuşma tanıma hatası özel adlar dışında %2 altında.
+   - Bir sınırda bile kesilemeyen model elenir.
+2. **Kulak** (Mehmet, kör, hız eşit): teknik sınavı geçenlerle iki diyaloglu paragraf (Tom Sawyer, Peter Pan) ve bir anlatı paragrafı (Sahra).
+   - Çoğunlukta seçilen model üretim modeli olur.
+   - Eşitse fiyat karar verir (v4 turbo).
+
+**Plan:** Creator, ilk ay 11 $ (sınav + dinleme + v4 turbo seçilirse paketin tamamı). Tam v4 seçilirse paket ~45 $; Creator'ın v4 karakteri (275 bin) yetmez, Pro (99 $) ya da Creator + aşım hesaplanıp Mehmet'e sorulur.
