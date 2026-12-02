@@ -139,7 +139,8 @@ K. **Kuyruk 27: ElevenLabs yolunun son kod işleri (17'nin dalı `feat/elevenlab
 18. **Kapaklar: yol ve deneme (hedef Cum 4 Ara ilk 20)** · çıktı: `raporlar/2026-12-03_kapaklar.md`
    1. Salt okuma: `tools/cover-generator/` bugün ne üretiyor, hangi servis, birim maliyet, ticari lisans (resmî sayfa linkiyle); paketteki 151 kapak tarifi kullanılabilir mi.
    2. Kapakları R2'ye taşıma betiği (envanter: uygulama güncellemesi gerektirmiyor), yedekli `ImageUrl` güncellemesi; önce yerelde.
-   3. **10 kapaklık deneme: para harcatır, önce Mehmet'e sor.** Rafta mevcut kapaklarla yan yana görüntü (Dieter ve Don bakar).
+   3. *Aşıldı (2 Ara, editör):* 146 Eylül kapağı Leonardo'da üretildi ve canlıda (kuyruk 25). Jeton 18.171, o günden beri harcama yok. Kalan Leonardo işi iki karara bağlı: zayıf 15 kapaktan hangileri yeniden (Dieter ve Don, `veri_2026-12-01_kapaklar/`) ve Big Questions + One Sitting'in 15 kapağı (480 jeton). İkisi de tarayıcı oturumu ister (`claude --chrome`); VS Code oturumunda Chrome aracı yok.
+   ~~3. **10 kapaklık deneme: para harcatır, önce Mehmet'e sor.** Rafta mevcut kapaklarla yan yana görüntü (Dieter ve Don bakar).
    4. Onaylanırsa ekibin ilk parti listesindeki 20 metin.
 
 19. **Yeni yıl ve kampanya soruları (salt okuma; sabah toplantısı için, bugün)** · çıktı: `raporlar/2026-11-30_yeni_yil_kod_cevaplari.md`
