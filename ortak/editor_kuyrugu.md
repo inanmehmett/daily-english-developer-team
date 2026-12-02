@@ -62,6 +62,10 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
 - **26.7 commit'li:** `feat/elevenlabs-path` `b7b4a7d`. Burt Reynolds varsayılandan çıktı, yerine George geldi; ünlü ses pazarındaki sesler istek atılmadan reddediliyor. 1.902 test geçti; 3'ü yalnız yük altında düştü, tek başına geçti.
 - **Makinede disk doldu (11:00):** 228 GB'ın 166 MB'ı boştu, testler bu yüzden düştü. Editör yalnız kendi geçici çalışma ağaçlarını ve prova veritabanlarını sildi; şimdi 2,5 GB boş. Asıl yeri kaplayan bu oturum değil: ana klasör 84 GB (Library 33, Desktop 12). Mehmet'in yer açması gerekiyor, yoksa tarama yeniden durabilir.
 
+**Durum (2 Ara 15:40, editör):**
+- **14 (2 Ara)** bitti: `raporlar/2026-12-02_sabah_sayimi.md`. **Ödeyen 7** (35 yıllık ücrete döndü), 34 ve 36 ücretsiz bitti, süren deneme 6 (bugün yeni: 42). Dün 14 yeni müşteri. Bu gece 37 (Android, yenileme açık), yarın 22'nin ilk aylık yenilemesi.
+- **Çeviri taraması tur06:** düzeltme 141/141 bitti (2 Ara 13:31). 6.783 öneri; kör kontrol 85 parça, 4 işçi, 15:37'de başladı. Sonra kabul, betik ve çakışma ölçümü; canlıya yazmadan önce Mehmet'e sayı ve örnek.
+
 ### SABAH (1 Ara) · Mehmet, 30 Kas 23:06: satış kanalı ve alıcı profili
 G. **Kuyruk 23: satın alanların profili (salt okuma).** Kuyruk 14'ten (sabah sayımı) hemen sonra. Tanım: `ortak/editor_gorevi_2026-11-30_alici_profili.md`. Çıktı: `raporlar/2026-12-01_alici_profili.md`. Canlıya yazma yok.
 
@@ -200,6 +204,7 @@ K. **Kuyruk 27: ElevenLabs yolunun son kod işleri (17'nin dalı `feat/elevenlab
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 14 Sabah sayımı (2 Ara) | 2 Ara | Ödeyen **7** (kayıt 35 yıllık ücrete döndü, 1 Ara 12:26); 34 ve 36 yenilemesiz bitti; süren deneme 6, yenilemesi açık 4; bugün yeni deneme 42; dün 14 yeni müşteri (9 iOS, 5 Android); Android derleme 50'de 34 müşteri. `raporlar/2026-12-02_sabah_sayimi.md` |
 | 27 ElevenLabs yolunun son kod işleri | 2 Ara | Dal `feat/elevenlabs-path` `769c9f0` (birleştirilmedi, yayın yok). Maliyet `character-cost` başlığından (yoksa cümle uzunluğu + uyarı) · metin başına sabit seed · `ElevenLabs:ContextChars` (0 = tam cümle) · `ElevenLabs:StitchRequests` (açıkken son 3 istek kimliği, metnin cümleleri sırayla üretilir; 2 saatten eski kimlik gönderilmez) · `ElevenLabs:Speed` ve `SpeedByLevel:<seviye>` (1,0 istekte yazılmaz) · model ayarda. 1.907 test geçti. Anahtar gelince 26.6 ölçümü |
 | 25 Eylül kapakları | 2 Ara | **Canlıda, metinler kapalı** (Mehmet: "PR #33 yap"). Sunucu PR #33 (`3048c47`) yayında; 148 adresin 148'i 200, WebP isteyene WebP. `EylulCovers_2026_12_01.sql`: 154 metin (144 + mini kitapların 10 bölümü) ve 4 dizi kapak aldı, yedek `_Backup_EylulCovers_2026_12_01`, geri alma `_REVERT.sql`. Açık metin sayısı 287 (değişmedi). Yan yana görüntü `raporlar/veri_2026-12-01_kapaklar/`; zayıf listesi kararı Dieter ve Don'da |
 | Başlangıç yolculuklarının 1. durağı (19'un ek bulgusu) | 30 Kas | **Canlıda** (Mehmet'in sözü). `starter-a2` 1. durak 127 → **1037 Eiffel**, `starter-b1` 1. durak 1024 → **1032 Egypt**. Derleme 50'de onboarding'in ilk metni yolculuğun 1. durağı; artık eski ve yeni derlemede ilk metin aynı. Canlı API'de doğrulandı (`/api/Journey/starter`). Ölçüm başlangıcı 30 Kas 03:50 TR. Betik `JourneyStarterStops_2026_11_30*.sql` (sunucu deposunda, henüz commit edilmedi) |
