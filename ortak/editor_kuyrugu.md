@@ -146,15 +146,19 @@ P. **Kuyruk 32: Kayıt 37'nin yenilemesi (salt okuma; 3 Ara, yarınki sabah say�
    2. Bizim sunucu bu sırada 37'yi ne sayıyor? "Deneme" olarak kalması bekleme durumunu gösteremediğimizden mi? RTDN geldi mi (`SUBSCRIPTION_RENEWED` / `SUBSCRIPTION_IN_GRACE_PERIOD` / `SUBSCRIPTION_ON_HOLD`), kaydı nasıl güncelledi?
    3. Play Console'da bu ürünün ödemesiz süre (grace) ve hesap askıya alma (account hold) ayarı ne?
    4. Önceki Android deneme dönüşü var mı? (28 doğrudan yıllıktı.) Varsa onlarda yenileme siparişi nasıl sonuçlandı?
+   5. **ÖNCELİKLİ (kod, panel incelemesi bölüm 1):** panelde 37 "Deneme ödemeye dönmedi", erişim **Yok**. Play'de yenileme beklemedeyken (sessiz 24 saat, ödemesiz süre) erişim sürmeli. Android'de bitişi geçmiş ama yenilemesi açık abonelik, Google'ın son durumu gelene kadar erişimli ve "Ödeme bekleniyor" sayılsın; iOS'ta faturalama yeniden denemesi ve ödemesiz süre için aynı kural. 37'nin erişimini canlıda düzeltmek "yap" ister; önce teşhis ve Mehmet'e tek satır.
 
-Q. **Kuyruk 33: Yönetim panelinde yenilemeleri görmek (kod, ayrı dal; yayın "yap" ile; 3 Ara)** · Mehmet, 3 Ara 00:39: "Bugün birisinin aylık planı yenilenecekti, ne oldu? Bunu admin panelde görüp kontrol edemiyorum."
-   - Bugün: abonelik listesinde yalnız başlangıç, bitiş ve "yenileme açık/kapalı" var. Yenileme olayları (`Renewed`, `BillingFailed`, `AutoRenewDisabled`) yalnız Slack #abonelikler akışına gidiyor (`SubscriptionFeed`); panelde olay geçmişi yok.
-   1. **"Yaklaşan yenilemeler"** kutusu: önümüzdeki 7 günde dönemi biten ücretli ve deneme abonelikleri, yenileme açık/kapalı, kalan saat.
-   2. **"Son abonelik olayları"** listesi: son 30 gün, `SubscriptionFeed`'in yazdığı olaylar, aynı Türkçe etiketlerle ("Yenilendi, ücret alındı", "Ödeme alınamadı", "Yenilemeyi kapattı"); kayıt no, platform, plan, tutar varsa.
-   3. Abonelik ayrıntısında o aboneliğin olay geçmişi.
-   4. Yalnız `customer` varsayılan; test hesapları süzgeçle.
-   5. Önce yerelde ekran görüntüsü, sonra Mehmet'e "yap".
-   **Bugünkü soru için ayrıca (salt okuma, hemen):** 22'nin dönemi **3 Ara 14:41**'de bitiyor, yani yenileme henüz olmadı. 15:00'ten sonra App Store sunucu bildirimi (`DID_RENEW` / `DID_FAIL_TO_RENEW`) geldi mi, kayıt yeni bitiş tarihine geçti mi, Slack'e düştü mü; sonucu Mehmet'e tek satır.
+Q. **Kuyruk 33: Yönetim paneli, Abonelikler ve Kullanıcılar (kod, ayrı dal; yayın "yap" ile; 3 Ara)** · Mehmet, 3 Ara 00:39 ve 00:43 · gerekçe ve tam liste `raporlar/2026-12-03_admin_panel_inceleme.md`
+   > Düzeltme: canlı Abonelikler sayfasında "Son abonelik olayları" (14 gün) zaten var; önceki "olay geçmişi yok" tespiti yanlıştı.
+   1. **Bu hafta:**
+      - 2.1 "Önümüzdeki 7 gün" yenilemeler kutusu.
+      - 2.4 tek durum sütunu: "Ödeme bekleniyor" dahil.
+      - 2.3 yanlış "Ücretli" etiketi (36).
+      - 3.1 satırdaki hesap türü seçicisi ayrıntıya taşınsın, onaylı.
+      - 4: adresteki `?token=` yerine oturum çerezi.
+   2. **Sonra:** 2.2 gelir · 2.5 Türkçe · 2.6 süzgeç varsayılanı · 2.7–2.9 · 3.2–3.8.
+   3. Önce yerelde ekran görüntüsü, sonra Mehmet'e "yap".
+   **Salt okuma, bugün:** 22'nin dönemi 3 Ara 14:41'de bitiyor. 15:00'ten sonra `DID_RENEW` / `DID_FAIL_TO_RENEW` geldi mi, kayıt yeni bitişe geçti mi, Slack'e düştü mü; Mehmet'e tek satır.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
