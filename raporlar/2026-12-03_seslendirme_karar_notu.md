@@ -97,3 +97,52 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 - Ses, metin partisi gözden geçirilip onaylandıktan sonra üretilir; parti parti. Bugün yalnız parti 1 (20 A1 metni) gözden geçirilmiş; 139 metin sırada.
 - Parti onaylanınca o partinin sesi üretilir; sonraki partiyi beklemez.
 - **v4 neden ilk testte yoktu:** editörün notlarında gerekçe yok. Test, koddaki ayar (Multilingual v2) ve bilinen "duygulu" model (v3) üzerinden kuruldu; 2 Aralık araştırmasındaki "v4'ü v2'yle karşılaştırın" önerisi teste taşınmadı. Atlanmış; kuyruk 31'de ekleniyor.
+
+## Üçüncü tur: diyalog, v4 ve doğrulamalar (3 Ara)
+**Neden:** v4 ilk turlarda hiç denenmemişti (editörün eksiği). Diyalog riski (Paul'un şerhi) ve hız eşitsizliği (Charles) açıktı.
+
+**Belgeden** (elevenlabs.io/docs, 3 Ara'da okundu):
+- `eleven_v4` şu anki en yeni model; v3 "önceki nesil".
+- v4'te hız ayarı yok: "Style and Speed sliders are not available in Eleven v4". Hız yalnız metin yazımı ve noktalamayla etkilenebiliyor.
+- v4 sayfası, modelin davranışının zamanla değişebileceğini yazıyor ("its behavior may shift over time"). Üretilen dosyalar bizde kaldığı için bu yalnız sonradan üretilecek seslerde fark yaratır.
+- Fiyat (1.000 karakter): v4 0,08 $, v4 turbo 0,04 $, v3 0,08 $.
+- İstek başına üst sınır: v4 100 bin karakter, v3 5 bin.
+
+**Ölçüm: hız ayarı ve bağlam** (Eric, aynı cümle, hız 0,8 ve 1,1):
+
+| Model | Hız ayarı | Önceki cümle bağlamı |
+|---|---|---|
+| v3 | kısmen çalışıyor (0,8 → 1,1 arasında konuşma hızı %11 değişti) | reddediliyor (HTTP 400) |
+| v4 | **çalışmıyor** (fark yok) | kabul ediliyor |
+| v4 turbo | **çalışmıyor** (fark yok) | kabul ediliyor |
+
+**Hız eşitleme yöntemi:**
+- v3'e hız 0,8 verildi, v4'e hız verilemedi.
+- Sonra her ses ffmpeg `atempo` ile Google'ın konuşma hızına çekildi: v3 ×0,88–0,92, v4 ×0,89–0,90.
+- Son hızlar Google'ın ±%4'ü içinde.
+- v4'te gerçek üretimde de bu yavaşlatma gerekecek.
+
+**Doğrulamalar** (Tom Sawyer 13 cümle ve Peter Pan 10 cümle; kısa replikler bilerek seçildi):
+
+| | v3 | v4 | v4 turbo |
+|---|---|---|---|
+| Cümle arasında boşluk (en kısa) | **40 ms** | 400 ms | 400 ms |
+| Kesimin konuşmanın içine düştüğü sınır | **2/21** ("No, no." → "Aunt Polly…", "Let me just try." → "I'll give you…") | 0/21 | 0/21 |
+| ElevenLabs kelime zamanı, 0,1 sn içinde | %25–36 | %84–85 | %82–86 |
+| ElevenLabs kelime zamanı, en kötü | 0,76 sn | 0,44 sn | 0,45 sn |
+| ElevenLabs cümle sınırı hatası (ortanca) | 0,17–0,20 sn | 0,24–0,31 sn | 0,25–0,33 sn |
+| Cümle sonundaki bozuk ses | yok | yok | yok |
+| Konuşma tanıma hata oranı (Google %0 / %3,3) | %1,4 / %3,3 | %0 / %1,6 | %0 / %1,6 |
+
+**Okuma:**
+- **v3 diyalogda bölünemiyor.** Aynı replik içindeki cümleleri duraksamadan bağlıyor; iki yerde kesim sözün ortasına düştü. Bu kusur dinleme sayfasındaki v3 sesinde de duyulur, gerçek üretimde de olurdu.
+- **v4 ve v4 turbo her cümleden sonra belirgin duruyor**; kesim her yerde sessizlikte.
+- **ElevenLabs'in zaman damgası hiçbir modelde kesime yetmiyor:** cümle sınırında 0,2–0,6 sn sapıyor.
+  - Sağlam yol: sınırı kendi hizalama betiğimiz bulur, kesim o aralığın en sessiz noktasından yapılır. Bu turda böyle yapıldı.
+  - Bu, kesimin sunucu yerine hizalama betiğinde yapılması demek (mimari değişiklik, Kent'e).
+- **v4 turbo, v4 ile neredeyse aynı ses** (ses zarfı benzerliği r = 0,95 ve 0,995), fiyatı yarısı.
+- Anlaşılırlıkta fark yok.
+
+**Dinleme sayfası:** "Hangi ses daha doğal? Diyalog" (2 paragraf × 4 ses: Google, v3, v4, v4 turbo). Dinleyen: Mehmet, varsa bir İngilizce öğretmeni.
+
+**Harcama:** bu tur 2.047 karakter. Ücretsiz katmanda toplam 8.360/10.000.
