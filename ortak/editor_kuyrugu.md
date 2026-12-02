@@ -118,6 +118,21 @@ L. **Kuyruk 28: "Son hatırlatmamız" bildirimi ve üç ekran (salt okuma; 2 Ara
    4. **Kariyer:** "Aydın'a yaklaşık 89 günlük okuma kaldı" ve %57 aynı ekranda; yeni bir okur için bu iki sayı nereden hesaplanıyor? Üstte dağ biçimi düz bir çizgiyle kesiliyor ve "Efsane" etiketi başlığın altına giriyor (ekran görüntüsü).
    Sonuç `raporlar/2026-12-02_bildirim_ve_ekranlar.md`; Don ve Dieter okur, Sean bildirim metnini yeniden yazar (Mehmet'e önce/sonra).
 
+M. **Kuyruk 29: Deneme iptalleri ne zaman ve iptalden sonra ne oluyor (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Deneme alanlar birer birer denemeyi kapatıyorlar. Bu bende uygulamanın onları mutlu etmediği hissi oluşturdu."
+   1. Bugüne kadar açılan her deneme (iOS ve Android, yalnız `customer`): deneme başlangıcı → yenilemenin kapandığı an (App Store sunucu bildirimi `DID_CHANGE_RENEWAL_STATUS` / Play `SUBSCRIPTION_CANCELED` ya da kayıttaki değişiklik saati). **Aradaki süre** (dakika/saat/gün) tablo.
+   2. Kapatmadan önce ve sonra: bitirilen hikâye, okuma günü, son açılış. Kapattıktan sonra uygulamayı kullanmaya devam ediyor mu?
+   3. Deneme kayıttan kaç dakika sonra açıldı, öncesinde hikâye bitirmiş mi (23'teki tabloyla birleştir).
+   4. Deneme başlarken "bitmeden hatırlatacağız" sözü ekranda görünüyor mu (`trialReminderOn` metni hangi ekranda, kodla) ve D1–D4 hatırlatması kaç kişiye gitti.
+   5. App Store Connect > Abonelikler'de deneme iptal sayıları (oturum açıksa); yoksa yalnız veritabanı.
+   Sonuç `raporlar/2026-12-02_deneme_iptalleri.md`. Kişisel bilgi yok, kayıt numarasıyla.
+
+N. **Kuyruk 30: Haftalık ilerleme, bugünkü durum (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Onlara haftalık ilerleme gösterelim. İlerleme hissi edinsinler. Somutlaştıralım ilerlemeyi."
+   - Kodda haftalık özet sayfası var (`/weekly-summary`, `GamificationController.GetWeeklySummary`: dakika, quiz, kelime, aktif gün, seri, yol yüzdesi). Ama yalnız 7 günlük seride bir kez çıkan bildirimle açılıyor; sunucudan `weekly_summary` bildirimi gönderen kod yok. 
+   1. Son 30 günde bu sayfayı kaç kişi açtı?
+   2. Sunucu bir okur için haftada şunları doğru sayabiliyor mu: okunan İngilizce kelime, bitirilen hikâye, deftere eklenen kelime, okuma günü, geçen haftayla fark? Hangileri hazır, hangileri yeni sorgu ister?
+   3. Ekran görüntüsü: haftalık özet sayfası, bugünkü hâliyle.
+   Tasarım ve metin ekipte (Don, Dieter, Paul); kod bu cevaplardan sonra.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
