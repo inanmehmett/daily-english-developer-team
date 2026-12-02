@@ -71,8 +71,8 @@
 ## Kararlar
 | # | Karar | Sahibi | Tarih |
 |---|---|---|---|
-| 1 | Plan **şimdi satın alınmıyor**. Önce ikinci kör test en az 3 gerçek dinleyiciyle tamamlanıyor. Biri diyaloglu metne alışkın, tercihen başlangıç ya da A2 düzeyinde bir öğrenen olsun. | Mehmet | 7 Ara |
-| 2 | Geçiş eşiği: dinleyenlerin çoğu iki paragrafın en az birinde v3'ü seçer **ve** diyaloglu paragrafta v3 belirgin şekilde kaybetmez. İkisi tutmazsa Google'da kalınır. | Steve (karar), editör (sayım) | test bitince |
+| 1 | ~~Önce ikinci kör test en az 3 gerçek dinleyiciyle tamamlanıyor.~~ **Değişti (3 Ara, Mehmet'in kararı):** dinleme okuyuculara yaptırılmıyor. Gerekçe: işin ehli olmadıkları için seçimde zorlanırlar. Yerine: Mehmet hızı eşitlenmiş v3 ile iki diyaloglu paragrafı daha kör dinliyor; bir İngilizce öğretmeni bulunursa o da dinliyor. Plan şimdi satın alınmıyor. | Mehmet | 7 Ara |
+| 2 | Geçiş eşiği: hızı eşitlenmiş v3, diyaloglu paragrafların çoğunda Google'a kaybetmez **ve** Mehmet'in toplam seçiminde önde olur. İkisi tutmazsa Google'da kalınır. | Steve (karar), editör (sayım) | test bitince |
 | 3 | v3'ün hız ayarı ücretsiz katmanda denenir (~300 karakter, yalnız ölçüm, uygulamaya girmez). Çalışırsa seviyeye göre hız önerisi: A1 0,85, A2 0,9, B1 ve üstü 1,0. | editör | 5 Ara |
 | 4 | Eşik geçilirse ilk adım yalnız Eylül paketi (~45 $). Katalog ancak Eylül'den sonra tartışılır. | Steve, Mehmet (para) | eşikten sonra |
 | 5 | Kod sırası: önce bekleyen zaman damgalı üretim işi dala alınıyor, sonra paragraf üretimi ayrı dalda testleriyle yapılıyor. Her yeni sesli metin için hizalama betiği çalıştırılıyor; çalışmazsa metin yayına girmiyor. | Kent (takip), editör (kod) | Mehmet'in onayıyla |
@@ -82,7 +82,19 @@
 - **Nassim Talip:** v3'ün kararlılığı ve fiyatın sabit kalacağı satın almadan önce sağlayıcının kendi sayfasından doğrulansın. **Kabul edildi**, 4. kararın önkoşulu.
 - **Paul Ulus:** Diyalog riski kör testteki tek paragrafla sınırlı kalmasın. Eşik geçilse bile Eylül paketinde diyaloglu bir metin yayından önce baştan sona dinlenmeli. **Kabul edildi**, 4. karara eklendi.
 
+## Toplantı sonrası (3 Ara)
+- **Mehmet:** dinleme okuyuculara yaptırılmayacak (1. karar değişti).
+- **Nesnel netlik ölçümü** (editör, konuşma tanıma modeliyle; ücretsiz): üç paragrafta, modelin seste anlayamadığı kelime oranı.
+
+  | Paragraf | Google | Eric v2 | Eric v3 |
+  |---|---|---|---|
+  | Eiffel (41 kelime) | %2,4 | %0 | %0 |
+  | Sahra (75 kelime) | %4,0 | %4,0 | %5,3 |
+  | Treasure Island (63 kelime) | %0 | %0 | %0 |
+
+  Üçü de makine için eşit anlaşılır; hatalar özel adlarda ("Prosperi"). Bu ölçüm sesleri ayırmıyor. Aradaki fark tonlama ve doğallıkta; bu da ancak kulakla değerlendirilir.
+
 ## Mehmet'ten beklenen
-1. Test sayfasını Paylaş menüsünden en az 3 kişiyle paylaşmak, kodları bana iletmek (7 Ara'ya kadar).
+1. Hızı eşitlenmiş v3 ile hazırlanacak ikinci dinleme sayfasını dinlemek (7 Ara'ya kadar); varsa bir İngilizce öğretmenine de dinletmek.
 2. Bekleyen zaman damgalı işin dala alınmasına (commit ve push) onay.
 3. Eşik geçilirse plan satın alma kararı.
