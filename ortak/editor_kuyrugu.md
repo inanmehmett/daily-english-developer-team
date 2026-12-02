@@ -111,6 +111,13 @@ K. **Kuyruk 27: ElevenLabs yolunun son kod işleri (17'nin dalı `feat/elevenlab
    7. Her madde için test; dal birleştirilmez, sunucu yayını yok. Bitince Biten'e commit kimliği.
    **Anahtar gelince (26.6 onayı, ≤1.000 karakter):** aynı cümle bağlamsız / bağlam metinli / istek kimlikli, her birinin `character-cost` başlığı + hesabın sayacı önce ve sonra. Sonuç `raporlar/2026-12-01_elevenlabs_plan.md` bölüm 6'ya.
 
+L. **Kuyruk 28: "Son hatırlatmamız" bildirimi ve üç ekran (salt okuma; 2 Ara)** · Mehmet, 2 Ara 17:35: "Geçen bana bir bildirim geldi: kitap ismi, 5 dakika ve canın isterse gel. Bu nasıl bir davet, ne amaçlıyor?" + yolculuk, ana sayfa, kariyer ekran görüntüleri
+   1. **Bildirim:** Mehmet'in hesabına giden son 14 günün bildirim kayıtları (anahtar E1…E14, saat, hikâye). "Canın isteyince" geçen iki metin E10 ("İlk hikâyen …; bundan sonra yazmayacağız") ve E14 ("Bundan sonra seni dürtmeyeceğiz …"). Hangisi gitti, hangi koşul tetikledi (son okuma tarihi, ilk hikâye bitmiş mi)? Mehmet uygulamayı kullanıyorsa koşul yanlış mı çalışıyor, kodla birlikte yaz. Ayrıca E10 ve E14 bugüne kadar kaç kişiye gitti, kaçı 7 gün içinde uygulamayı açtı.
+   2. **Yolculuk (Başlangıç 1/4):** 1. durak Eiffel "sıradaki", 2. durak The Cat Knows the Time okundu işaretli. Yol 1. duraktan 2.ye dolu çiziliyor (`litSegments = doneCount`), okunmamış durağın ötesi yanmış görünüyor. Sırasız okumada yol ve ilerleme çubuğu nasıl davranıyor, koddan ve ekrandan doğrula.
+   3. **Ana sayfa:** 0 günlük seri, ama bir hikâye okunmuş; seri ne zaman sayılıyor? "Başka hikâyeler"de A2 okura ilk kart 92 dakikalık B1 kitap (Around the World): sıralama kuralı ne? "Bugünün işi" alt çubuğun altında kalıyor mu?
+   4. **Kariyer:** "Aydın'a yaklaşık 89 günlük okuma kaldı" ve %57 aynı ekranda; yeni bir okur için bu iki sayı nereden hesaplanıyor? Üstte dağ biçimi düz bir çizgiyle kesiliyor ve "Efsane" etiketi başlığın altına giriyor (ekran görüntüsü).
+   Sonuç `raporlar/2026-12-02_bildirim_ve_ekranlar.md`; Don ve Dieter okur, Sean bildirim metnini yeniden yazar (Mehmet'e önce/sonra).
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
