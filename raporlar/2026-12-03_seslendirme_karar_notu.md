@@ -173,3 +173,11 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
   - Eylül paketi: ~23 $ saf fiyat.
   - Bütün katalog: ~105 $.
   - Hangi planın yeteceği, satın almadan önce plan sayfasından kesinleştirilmeli.
+
+## Ses vitrini (3 Ara)
+- **Ne:** beş metnin başı (~350–510 karakter), beş farklı ses, v4 turbo, tek parça. Her metin iki hızda verildi: öğrenen hızı (A1 %15, A2 %10, B1 %5 yavaşlatılmış) ve doğal hız.
+- **Sesler:** Matilda (kadın, Amerikan), Eric (erkek, Amerikan), Sarah (kadın, Amerikan, genç), Chris (erkek, Amerikan), Alice (kadın, İngiliz).
+- **Doğrulama:** 10 dosyanın hepsinde cümle sonunda bozuk ses yok. Konuşma tanıma hatası %0–2; tek istisna Ramazan metni (%5,9), hataların tamamı özel adlarda (Ramadan, suhur, Quran, Ahmed).
+- **Mehmet'in değerlendirmesi:** beş sesin beşi de "Beğendim".
+- **Okuma:** v4 turbo'da tek bir sese bağlı kalmak gerekmiyor. Bugün canlıda metinler farklı Google seslerine dağılmış (Charon, Algieba, Aoede, Vindemiatrix…); aynı düzen kadın ve erkek ElevenLabs sesleriyle sürdürülebilir.
+- **Harcama:** 1.160 karakter. Ücretsiz katmanda 9.520/10.000; kalan 480 karakter yeni bir teste yetmez. Bundan sonraki üretim ücretli plan ister.
