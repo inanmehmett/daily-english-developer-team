@@ -93,3 +93,30 @@ Karakter sayıları canlı veritabanından:
 - Toplam harcama 222 karakter, onaylı sınırın (1.000) içinde. Para harcanmadı (ücretsiz katman).
 - Üç ses dosyası yalnız ölçüm için üretildi, uygulamaya girmedi. Ücretsiz katmanda ticari lisans yok; bunlar yayında kullanılmamalı. Dinlemek için: `scratchpad/olcum_1_duz.mp3`, `olcum_2_metin_baglam.mp3`, `olcum_3_istek_kimlikli.mp3` (editörün geçici klasörü).
 - **Sunucu:** artık ElevenLabs'e bağlanabilir. Ama hesap Free olduğu için, plan alınana kadar sunucuda ElevenLabs üretimi yapılmamalı (lisans).
+
+## 7. Kör dinleme testleri (2 Ara 2026)
+**Yöntem:**
+- Eiffel'in canlı metninden 8 cümle (canlıda Google Chirp 3 HD Algieba, Amerikan aksanı).
+- ElevenLabs sesleri `eleven_multilingual_v2` ile, hız 0,94 (Google'ın hızıyla aynı).
+- Ses düzeyleri eşitlendi; seçenekler her soruda rastgele sıralı, isimler cevaptan sonra açıldı.
+- Dinleyen: Mehmet (tek kişi).
+
+| Test | Seçenekler | Sonuç |
+|---|---|---|
+| 1. Cümle | Google Algieba / George (İngiliz) | Google 4, George 2 (6 cevap) |
+| 2. Cümle | Google Algieba / Eric / Brian (üçü Amerikan) | **Eric 5**, Google 3, Brian 0 |
+| 3. Paragraf (6 cümle) | Google cümle cümle / Eric v2 tek parça / Eric v3 tek parça | **Eric v3** |
+
+**Okuma:**
+- Ses seçimi motordan önemli: aynı motorda Eric 5/8, Brian 0/8. Test 1'deki Google üstünlüğü İngiliz aksanından.
+- Cümle cümle üretimde fark küçük (Eric 5 – Google 3).
+- Tek parça üretilen paragraf v3 ile seçildi. ElevenLabs'in farkı akış ve tonlamada.
+- Tek dinleyici, tek paragraf: hipotez. Karar öncesi başka bir metin ve ikinci bir dinleyiciyle tekrarlanmalı.
+
+**Tek parça üretimi sisteme bağlama (denendi, kod yazılmadı):**
+- Paragraf tek istekte zaman damgalı üretiliyor. Harf zamanlarından cümle sonları bulunuyor ve ses sessizlikten kesiliyor. Her parça bugünkü gibi ayrı cümle sesi olarak kaydedilebilir; uygulama değişmez.
+- **v2:** zaman damgası doğru; kesim noktaları sessizliğin ortasına ~0,05 sn yakın (10/10).
+- **v3:** zaman damgası cümle sınırında 0,45 sn'ye kadar kayıyor (George'ta 4/5, Eric'te 1/5 sınır). Kesimi sessizlik arayarak düzeltmek gerekiyor; kelime vurgulaması için de hizalama betiğinden geçirilmeli.
+- v3 ile tek parça üretimde bağlam gerekmiyor (v3'te bağlam zaten çalışmıyordu).
+
+**Harcama:** ~1.800 karakter, ücretsiz katmanda. Ses dosyaları yalnız test için; uygulamaya ve canlıya girmedi.
