@@ -140,6 +140,13 @@ O. **Kuyruk 31: Kör testin ikinci turuna v4 ve diyalog (ücretsiz katman, kod y
    4. Toplam ≤4.000 karakter, ücretsiz katman; dosyalar yalnız test için.
    Sıra: 28–30'dan önce yapılabilir (salt deneme), sunucu kodu yok.
 
+P. **Kuyruk 32: Kayıt 37'nin yenilemesi (salt okuma; 3 Ara, yarınki sabah sayımına ekle)** · Mehmet, 3 Ara 00:34: "37 numaralı hem denemede hem yenileme açık hem de denemeden ödemeye dönmedi görünüyor."
+   - Play Console (3 Ara 00:40): yenileme siparişi `GPA.3335-2515-0619-94603..0`, 2 Ara 20:46 UTC, 999,99 TL, durum **Beklemede**. Google ödemeyi henüz alamadı; Play'in 24 saatlik sessiz ödemesiz süresi içinde.
+   1. 3 Ara 21:00'den sonra sipariş durumu (İşlendi / İptal) ve abonelik durumu (`subscriptionsv2.get`: ACTIVE, IN_GRACE_PERIOD, ON_HOLD, EXPIRED).
+   2. Bizim sunucu bu sırada 37'yi ne sayıyor? "Deneme" olarak kalması bekleme durumunu gösteremediğimizden mi? RTDN geldi mi (`SUBSCRIPTION_RENEWED` / `SUBSCRIPTION_IN_GRACE_PERIOD` / `SUBSCRIPTION_ON_HOLD`), kaydı nasıl güncelledi?
+   3. Play Console'da bu ürünün ödemesiz süre (grace) ve hesap askıya alma (account hold) ayarı ne?
+   4. Önceki Android deneme dönüşü var mı? (28 doğrudan yıllıktı.) Varsa onlarda yenileme siparişi nasıl sonuçlandı?
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
