@@ -91,3 +91,9 @@ ElevenLabs fiyatı: v3 ve v2'de 1.000 karakterde 0,08 $. Google'ın bugünkü fi
 8. **Fiyat tablosu (küçük düzeltme).** B için "~299 $ Scale" şart değil: 2,28 milyon karakter × 0,08 $ ≈ 182 $. Pro (99 $, 1,24 milyon) ile kalanı ücretli üst plana geçmek ya da kullandıkça ödemek daha ucuz olabilir. B kararı gelirse yeniden hesaplanır.
 
 **Mehmet'ten beklenen:** test sayfasını Mehmet dışında 2 kişiye dinletmek (v4 seçeneği eklenince editör yeni bağlantı verecek). Plan satın alma ve sunucu işi, test sonucu gelince ekip önerisiyle sorulacak.
+
+## Sıra kuralı (Mehmet, 3 Ara 00:29)
+"Kısa metinlerde yeniden üretim maliyeti de düşük olur. Metinleri gözden geçiririz öncesinde, ardından sesleri üretiriz."
+- Ses, metin partisi gözden geçirilip onaylandıktan sonra üretilir; parti parti. Bugün yalnız parti 1 (20 A1 metni) gözden geçirilmiş; 139 metin sırada.
+- Parti onaylanınca o partinin sesi üretilir; sonraki partiyi beklemez.
+- **v4 neden ilk testte yoktu:** editörün notlarında gerekçe yok. Test, koddaki ayar (Multilingual v2) ve bilinen "duygulu" model (v3) üzerinden kuruldu; 2 Aralık araştırmasındaki "v4'ü v2'yle karşılaştırın" önerisi teste taşınmadı. Atlanmış; kuyruk 31'de ekleniyor.
