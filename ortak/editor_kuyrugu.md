@@ -118,7 +118,7 @@ L. **Kuyruk 28: "Son hatırlatmamız" bildirimi ve üç ekran (salt okuma; 2 Ara
    4. **Kariyer:** "Aydın'a yaklaşık 89 günlük okuma kaldı" ve %57 aynı ekranda; yeni bir okur için bu iki sayı nereden hesaplanıyor? Üstte dağ biçimi düz bir çizgiyle kesiliyor ve "Efsane" etiketi başlığın altına giriyor (ekran görüntüsü).
    Sonuç `raporlar/2026-12-02_bildirim_ve_ekranlar.md`; Don ve Dieter okur, Sean bildirim metnini yeniden yazar (Mehmet'e önce/sonra).
 
-M. **Kuyruk 29: Deneme iptalleri ne zaman ve iptalden sonra ne oluyor (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Deneme alanlar birer birer denemeyi kapatıyorlar. Bu bende uygulamanın onları mutlu etmediği hissi oluşturdu."
+M. *Bitti (3 Ara), Biten'de.* **Kuyruk 29: Deneme iptalleri ne zaman ve iptalden sonra ne oluyor (salt okuma; 2 Ara)** · Mehmet, 2 Ara 19:14: "Deneme alanlar birer birer denemeyi kapatıyorlar. Bu bende uygulamanın onları mutlu etmediği hissi oluşturdu."
    1. Bugüne kadar açılan her deneme (iOS ve Android, yalnız `customer`): deneme başlangıcı → yenilemenin kapandığı an (App Store sunucu bildirimi `DID_CHANGE_RENEWAL_STATUS` / Play `SUBSCRIPTION_CANCELED` ya da kayıttaki değişiklik saati). **Aradaki süre** (dakika/saat/gün) tablo.
    2. Kapatmadan önce ve sonra: bitirilen hikâye, okuma günü, son açılış. Kapattıktan sonra uygulamayı kullanmaya devam ediyor mu?
    3. Deneme kayıttan kaç dakika sonra açıldı, öncesinde hikâye bitirmiş mi (23'teki tabloyla birleştir).
@@ -261,6 +261,7 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 29 Deneme iptalleri | 3 Ara | 13 müşteri denemesi, 7'sinde yenileme kapandı (ortanca 21 saat sonra). Denemeyi hikâye bitirmeden başlatan 8 kişinin 6'sı kapattı; bitirip başlatan 5 kişiden 3'ü ödüyor (hipotez). Kapatan 34 ve 41 okumaya devam etti. Deneme hatırlatması 8 kişiye gitti, **Android 37'ye gitmedi** (sebep sunucu günlüğünde, okunamadı). `WebhookEventLogs` boş. `raporlar/2026-12-02_deneme_iptalleri.md` |
 | 31 Kör test: v4 ve diyalog | 3 Ara | Mehmet'in sözüyle (3 Ara) tanımdan farklı yapıldı: diyalog paragrafları Tom Sawyer ve Peter Pan (Mill Road ya da Boat Four değil), seçenekler Google / v3 / v4 / v4 turbo, hızlar eşitlenmiş. v4'te hız ayarı yok (belgeyle doğrulandı); v3 diyalogda 2/21 sınırda bölünemedi; v4 ve v4 turbo 0/21. Mehmet: Tom → v4 turbo, Peter → v3; beş paragrafta ElevenLabs 4, Google 1. Ses vitrini: beş ses (v4 turbo), beşi "Beğendim". Ücretsiz katman 9.520/10.000. `raporlar/2026-12-03_seslendirme_karar_notu.md` |
 | Çeviri taraması tur06: kabul ve betik | 3 Ara | **5.370 balon düzeltmesi hazır, canlıya yazılmadı** (Mehmet'in sözü bekleniyor). 4.119 düzeltme + 1.258 boş balon, 158 metin; canlıyla çakışma 0. Kör kontrolde 6 parça kimlik yerine sıra numarası yazmıştı; sırayla eşlenip doğrulandı (ret 56 → 413). `raporlar/2026-12-03_tur06_ceviri.md` |
 | 26.6 ElevenLabs bağlam ücret ölçümü | 2 Ara | **Bağlam ücretsiz.** Mehmet yeni `sk_` anahtarını girdi. Aynı 74 karakterlik cümle düz / `previous_text`+`next_text` / `previous_request_ids` ile: üçünde de `character-cost` 74, sayaç 0 → 222. Hesap Free; plan alınana kadar üretim yok. `raporlar/2026-12-01_elevenlabs_plan.md` bölüm 6 |
