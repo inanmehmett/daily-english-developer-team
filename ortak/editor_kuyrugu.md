@@ -215,6 +215,13 @@ T3. **Kuyruk 41: Instagram edinme ölçümü (Mehmet, 3 Ara 23:39 rapor isteği;
    2. `/indir` tıklamasını sunucuda say (kaynak, kampanya, platform; kişisel veri yok). Admin Analitik'te gün gün göster.
    3. İçerik türüne göre kampanya adları: `bio`, `story`, `reel-<kısa ad>`; Mehmet'e kopyalanabilir bağlantı listesi.
    4. Salt okuma: tanıtımı bitirmeyen %28 hangi adımda çıkıyor (`onboarding_step`); ses dinleyen kişi sayısı ve kullanıcı başına bitirilen metin (son 30 gün); "sıradaki metin" kartı düzeltmesi canlıda mı; ödeme ekranı ilk metin bitmeden kaç kişide açılıyor.
+   5. **Onboarding ölçümünü doğrula (öncelikli, salt okuma):**
+      - Aynı kişiyi izleyen huni: son 30 günde ilk kez açan cihaz ya da kurulum başına onboarding'e başladı mı, hangi son ekranda kaldı, bitirdi mi.
+      - Sürüme göre ayrı.
+      - Hesap açılış yolu ayrı: plan sonu, seviye ölçümü, giriş ekranı.
+      - Kimliksiz ekran sayacı neden tutarsız: 1. ekran 214, 14. ekran 254; toplam da hesapların yarısı.
+      - `onboarding_completed` olayı olmayan 125 hesap neyi temsil ediyor.
+      - Çıktı: gerçek bitirme oranı ve en çok bırakılan ekran. Rapor `2026-12-04_instagram_edinme_raporu.md`'nin "Düzeltme" bölümüne eklenir.
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
