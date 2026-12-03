@@ -233,3 +233,21 @@ Model seçimi ürün kararı; ekipte (Mehmet, 30 Kas: "kararları ben vermiyorum
    - Eşitse fiyat karar verir (v4 turbo).
 
 **Plan:** Creator, ilk ay 11 $ (sınav + dinleme + v4 turbo seçilirse paketin tamamı). Tam v4 seçilirse paket ~45 $; Creator'ın v4 karakteri (275 bin) yetmez, Pro (99 $) ya da Creator + aşım hesaplanıp Mehmet'e sorulur.
+
+## Kredi mi, karakter mi: netleşti (3 Ara 15:15)
+Mehmet: "Creator 275 bin karakter ile 121 bin karakter karmaşasını neden yaşıyoruz? Netleştir."
+
+- **Tek abonelik, tek para havuzu, iki sayaç.**
+  - Web uygulaması (ElevenCreative) **kredi** sayar: Creator 121 bin kredi, web'de v4 ile ~121 bin karakter.
+  - API (ElevenAPI) **dolar** sayar: v4 1.000 karakteri 0,08 $, v4 turbo 0,04 $. Creator'ın 22 $'ı API'de 22 $ / 0,08 $ = **275 bin karakter v4** ya da **550 bin karakter v4 turbo** eder.
+  - İki rakam aynı paranın iki farklı birimle ifadesi. Kaynaklar: [ElevenAPI fiyatı](https://elevenlabs.io/pricing/api) ("275k characters of TTS (v4) included"), [ElevenCreative fiyatı](https://elevenlabs.io/pricing) (121.000 kredi), üçüncü taraf açıklamalar ([toolcolumn](https://www.toolcolumn.com/learn/elevenlabs-api-pricing-vs-app-plans), [podcasthostlab](https://podcasthostlab.com/elevenlabs-pricing/)).
+- **Sonuç: API web'den ~2,3 kat ucuz.** Ses yalnız API'den üretilir; web arayüzünde (Studio, Text to Speech sayfası) deneme yapılmaz. Havuz ortak, web kullanımı API payından düşer.
+- **Plan bitince aşım faturası yok.**
+  - Kullandıkça öde (Top Up) önceden yüklenen bakiye: en az 5 $, 12 ay geçerli.
+  - Önce plan payı harcanır, sonra bakiye. Bakiye sıfırlanırsa üretim durur ([Pay As You Go belgesi](https://elevenlabs.io/docs/overview/administration/pay-as-you-go)).
+  - Otomatik yükleme kapalı tutulur.
+- **Karar (ekip):** Creator, aylık, ilk ay 11 $, ElevenAPI üzerinden.
+  - v4 turbo kazanırsa 550 bin karakter Eylül paketine yeter (~498 bin).
+  - Tam v4 kazanırsa 275 bin yeter; kalan ~225 bin karakter için ~18 $ Top Up ya da ikinci ay. Parti parti ilerlendiği için ikinci ay da olur.
+  - Paket bitince Starter'a düşürülür.
+- **Doğrulama (kuyruk 34'ün ilk adımı):** ilk 1.000 karakterlik API üretiminden önce ve sonra Developers > Analytics'te harcanan tutar okunur. v4 turbo için ~0,04 $, v4 için ~0,08 $ görünmeli. Farklıysa üretim durur, Mehmet'e yazılır.
