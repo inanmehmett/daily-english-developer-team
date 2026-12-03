@@ -1,0 +1,17 @@
+# The Sleeping Tree — Bağımsız Denetim
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | kabul | "The trees look still." doğal İngilizce, A1 yapısına uyuyor (edilgen/perfect yok, 4 kelime), yeni bir tuzak kelime getirmiyor (bir önceki cümle "There is no wind." bağlamı zaten "still"i açıklığa kavuşturuyor, metindeki ikinci "still" kullanımıyla — "on a still night" — da tutarlı). Anlamı bozmuyor. Açılışın "ne hakkında" sorusunu erken cevaplaması yararlı; "Nothing moves."ın daha keskin, bilmece tadındaki tonunu hafifçe yumuşatıyor ama bu açılış cümlesi, kuralın özellikle korunmasını istediği *kapanış* cümlelerinden değil; kayıp kabul edilebilir düzeyde. | — |
+| 2 | kabul | "in" zaman belirteci olarak tek anlamlı ve A1'e uygun; "by"ın "yanında/tarafından" önceliği gerçek bir tuzak. Cümle 11 kelimede kalıyor, edilgen/perfect yok, anlam (gece yarısında ağacın alçalmış olması) korunuyor. | — |
+| 3 | kabul | "over" ("üstünde / bitti") yerine "in" süre belirtimini tek anlamlı yapıyor ve İngilizcede "X birimi Y saatte hareket eder" kalıbı (örn. "20 km in 2 hours") A1 öğrencisine zaten tanıdık; anlam ve olgu değişmiyor, cümle 11 kelime. | — |
+| 4 | kabul | "all over" ("bitti" anlamıyla karışma riski) yerine "everywhere" tek anlamlı; akşam/gece yarısı/gün doğumu üçlü ritmini ve anlamı (ağacın her yerinde alçalma) koruyor, seviyeye uygun. | — |
+| 5 | kabul | "push" önce fiil olarak bilindiği için isim kullanımı boşluk yaratıyor; "firmness" bir önceki paragraftaki "full and firm" ifadesine bağlanarak zaten tanıdık bir kelimeyi yeniden kullanıyor, yeni bir tuzak kelime getirmiyor, anlamı bozmuyor. | — |
+| 6 | kabul | Orijinaldeki "does the same" neyin yapıldığını açık bırakıyor, benzetme havada kalıyor; "A tired person's shoulders drop..." somut ve doğal bir insan davranışıyla benzetmeyi tamamlıyor, A1 kelime dağarcığında (shoulders, drop), 12 kelime, edilgen/perfect yok. | — |
+| 7 | ret | "Every morning, it stands up." kapanışı, başlığın kurduğu "sleeping tree" (uyuyan ağaç, sabah kalkan ağaç) mecazını tamamlıyor ve metindeki "The tree is standing tall" ifadesiyle aynı kelime ailesini (stand) tekrar kullanarak A1 okuru için yük azaltıyor; bu kasıtlı bir üslup/son-cümle tercihi, hata değil. "stands up" ne edilgen ne perfect, tuzak kelime değil, anlamı/olguyu bozmuyor — tek gerekçe üslup, ama orada da kuralın asıl korumak istediği "hikâyenin tadı" bu cümlede zedeleniyor. "goes back up" düz ve doğru olsa da ormanı insan gibi "kalkıyor" diye anlatma fikrini tam olarak düz anlatıma çevirip başlıktaki uyku/kalkış metaforunu söndürüyor; bu değişikliğe gerek yok. | — |
+
+**Genel değerlendirme:** Uzmanın yedi düzeltmesinden altısı (1-6) doğru, doğal, seviyeye uygun ve anlamı/olguyu bozmuyor; sadece 7 numaralı düzeltme reddedilmeli, çünkü "stands up" kapanışı başlıktaki uyuma/kalkma mecazını ve metin içindeki "stand" kelime tekrarını taşıyan kasıtlı bir üslup seçimidir ve kuralın özellikle korunmasını istediği kapanış cümlesini gereksiz yere düzleştirir.
+
+## Ek bulgu
+
+Uzman, "By the middle of the night" ifadesindeki "by"ı (madde 2) zaman belirteci olarak kafa karıştırıcı bulup "in" ile değiştirmiş, ama aynı paragraftaki bir sonraki cümlede geçen **"The tree is standing tall by morning, as if nothing happened."** içindeki aynı "by" (zaman belirteci, "yanında/tarafından" tuzağıyla aynı çakışma) hiç ele alınmamış. Tutarlılık için bu da düzeltilmeli. Öneri: **"The tree is standing tall in the morning, as if nothing happened."**

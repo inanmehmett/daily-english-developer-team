@@ -1,0 +1,33 @@
+# Why Do They Give Books With Roses? — Uzman Değerlendirmesi
+
+## 1. Karar
+**Küçük düzeltme.**
+
+## 2. Gerekçe
+Betik ölçümlerine göre metin 31 cümle, cümle başına ortalama 12.2 kelime, 20 kelimeyi aşan cümle yok; edilgen 6, perfect 2 kullanım — 31 cümle içinde bu seyrek sayılır ve A2 seviye yapısına uygundur. Kör okur anlama puanını 3 vermiş ve ilk üç cümle testini geçmiş ("nerede" ve "ne hakkında" üçüncü cümlede netleşiyor; "kim" genel ("people") kalması bu tür açıklayıcı metin için kabul edilebilir). Kör okurun "takıldığı yerler" listesindeki sorunların çoğu gerçek: "close" kelimesinin başka anlamla çakışması (Kural 4), "patron saint" teriminin açıklanmaması (Kural 3), "years" kelimesinin düşürülmesiyle cümlenin havada kalması ve "the two gifts met" ifadesinin cansız nesneye öznelik vermesi (Kural 6). Ayrıca metnin kendi anlattığı olay sırasıyla çelişen bir cümle bulundu: son bölümde tarihin "kitapçının seçtiği gün" olarak sunulması, ilk bölümde tarihin zaten var olan gül bayramından geldiğinin anlatılmasıyla çelişiyor (Kural 5); bu düzeltilince kör okurun özette kaçırdığı "gül önce geldi" ironisi de daha net oturuyor. Kör okurun zaman referanslarının kronolojik sırayla verilmediğine dair notu da doğru bir gözlem, ama bu sıralamayı zorunlu kılan bir kural yok ve düzeltmesi paragrafların yeniden düzenlenmesini gerektirir; bu, toplu yeniden yazım sayılacağından kapsam dışı bırakıldı. Bu altı küçük düzeltme dışında metin olduğu gibi kalabilir.
+
+## 3. Düzeltmeler
+
+| # | Önce (metindeki tam cümle ya da ara başlık) | Sonra | Kural | Neden |
+|---|---|---|---|---|
+| 1 | On the morning of 23 April, the main streets of Barcelona close to cars. | On the morning of 23 April, the main streets of Barcelona are closed to cars. | 4 | "close" sıfat olarak ("yakın") da bilinir; okur "close to cars" kalıbını "arabalara yakın" diye okuyabilir (kör okur notu doğruluyor). "are closed" tek anlamlıdır, başka kelime değişmez. |
+| 2 | The book has been given for about one hundred. | But the book has been given for about one hundred years. | 7 | "years" kelimesi düşürülmüş, cümle tek başına havada kalıyor (kör okur notu doğruluyor). Ayrıca önceki cümleyle (altı yüz yıl) arasındaki karşıtlık bağlaçsız kalmıştı; "but" eklenmesi Kural 7 gereği (kör okur notunun ötesinde). |
+| 3 | The day belongs to Sant Jordi, Saint George, who is the patron saint of Catalonia. | The day belongs to Sant Jordi, Saint George, the special saint of Catalonia. | 3 | "patron saint" alan/kültür terimi geçtiği yerde açıklanmıyor, okurun bilmediği dinî arka plana ihtiyaç duyuyor (kör okur notu doğruluyor). "özel aziz" karşılığı aynı anlamı arka plan bilgisi gerektirmeden taşır. |
+| 4 | It did not work very well. | But it did not work very well. | 7 | Önceki cümledeki (kralın kabulü, Ekim'de kutlama) ile bu cümle arasındaki zıtlık bağlaçsız kalmış; "but" eklenmesi Kural 7 gereği (kör okur notunun ötesinde, kör okur bu cümleyi işaretlememiş). |
+| 5 | In 1930 the date was moved to 23 April, the day of the rose, and the two gifts met. | So in 1930 the date was moved to 23 April, the day of the rose, and people gave both gifts. | 6, 7 | "the two gifts met" cansız nesnelere (hediyelere) öznelik veriyor, mecazlı (kör okur notu doğruluyor). "people gave both gifts" düz anlamla değiştirir. Ayrıca önceki cümledeki başarısızlıkla bu değişiklik arasında "so" bağlacı eksikti (Kural 7, kör okur notunun ötesinde). |
+| 6 | So now the whole world has a book day on the day a bookseller chose. | So now the whole world has a book day on 23 April. | 5 | Metnin başında tarihin kitapçının önerdiği gün (Ekim) değil, zaten var olan gül bayramının günü olduğu anlatılmıştı; "a bookseller chose" ifadesi bunu çelişkili biçimde tersine çeviriyor (kör okur notu doğruluyor, "kopukluk"). Tarihi doğrudan vermek çelişkiyi kaldırır, hikâyenin asıl konusunu (gül önce geldi) örtmez. |
+
+## 4. Olgu
+- Barselona'da bir günde yaklaşık yedi milyon gül ve bir buçuk milyon kitap satıldığı rakamı — yaygın kaynaklarda Katalonya geneli için bundan daha düşük rakamlar (genelde birkaç milyon gül) geçiyor; tek şehir için yedi milyon rakamı yüksek görünüyor — **doğrulanmalı**.
+- Gül verme geleneğinin ~600 yıldır (15. yüzyıldan beri) ve kitap verme geleneğinin ~100 yıldır (1926'dan beri) sürdüğü bilgisi — metin içi tarihlerle tutarlı, yüksek güven.
+- 1926'da Barselonalı bir "kitapçının" (Vicente Clavel) Kitap Günü'nü önerdiği bilgisi — Clavel gerçek bir tarihî şahıs, ama genelde yayıncı/editör (Cervantes-Valenciana yayınevi) olarak tanınır; "kitapçı" biraz gevşek bir basitleştirme, unvanın kesinliği — **doğrulanmalı**.
+- Cervantes ve Shakespeare'in ikisinin de 23 Nisan 1616'da öldüğü iddiası — metin bunu zaten "people say" ile temkinli veriyor, bu doğru bir tercih: Cervantes'in resmî ölüm tarihi genelde 22 Nisan olarak kayıtlıdır (23'ünde gömülmüştür) ve o dönem İspanya Gregoryen, İngiltere ise Julian takvimini kullandığından "aynı gün" iddiası takvim farkı yüzünden de tartışmalıdır.
+- İlk Kitap Günü'nün 1926'da Ekim ayında kutlanıp 1930'da 23 Nisan'a taşınması ve 1995'te UNESCO'nun 23 Nisan'ı Dünya Kitap Günü ilan etmesi — bilinen tarihle uyumlu, yüksek güven.
+- Sant Jordi'nin (Aziz George) Katalonya'nın koruyucu azizi olduğu bilgisi ve ejderha kanından gül büyüdüğü efsanesi — doğru bilgi/efsane; metin zaten "the story says" ile bunun bir efsane olduğunu belirtiyor.
+- Barselona'daki kitapçıların yıllık kitap satışlarının onda birini bu günde yaptığı rakamı — kesin kaynağını teyit edemiyorum — **doğrulanmalı**.
+- Güllerin her zaman kırmızı olup genelde bir buğday başağıyla bağlı verildiği bilgisi — bilinen Sant Jordi gül detaylarıyla uyumlu, yüksek güven.
+
+## 5. Kör okurun haksız olduğu yerler
+Kör okur büyük ölçüde haklı; "close", "patron saint", düşen "years", "the two gifts met" ve son cümledeki çelişki maddelerinin hepsi gerçek ve metinde düzeltildi. İki noktada ayrılıyorum:
+- "People walk slowly, buy one of each, and give them to someone." için "one of each" göndermesinin belirsiz olduğu notu: referans hemen önceki cümlede (tables of books and buckets of roses) veriliyor. Bu kadar yakın bir geriye dönük gönderim A2 okuru için normal kabul edilir ve yedi kuraldan hiçbiri bunu kapsamıyor.
+- "That part is old and simple, and it has not changed much." için "o kısım"ın henüz tanıtılmamış "kitap kısmı"yla kıyaslandığı, bu nedenle kıyasın ancak sonraki bölümde anlaşıldığı notu: cümle kendi başına (gül geleneğinin eski ve değişmediği) anlaşılırdır; kitapla kıyas yalnızca başlıkların ("### The rose" / "### The book") doğal olarak kurduğu ek bir katmandır ve temel anlamayı engellemez. Kural 5 yalnızca ana konunun örtülü kalmamasını istiyor, bu zaten sağlanmış.

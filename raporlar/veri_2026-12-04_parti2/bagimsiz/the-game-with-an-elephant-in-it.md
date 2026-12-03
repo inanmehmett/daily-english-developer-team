@@ -1,0 +1,9 @@
+# The Game With an Elephant in It — Bağımsız Değerlendirme
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | değiştir | Amaç doğru: "chariot" tanımsız bir alan kelimesi ve okur "pulled by horses" ipucuyla ne tür bir araç olduğunu çözemiyor olabilir. Ama önerilen çözüm ("and chariots, carts pulled by horses") hatalı: "and" zaten "chariots"a bağlanmış, hemen ardından bağlaçsız "carts pulled by horses" eklenmesi listeyi bozuyor ve okura beşinci, bağlaçsız bir öğe gibi görünüyor — doğal İngilizce değil. Metinde zaten "which" kullanılan bir emsal var ("chaturanga, which means..."), aynı yapı burada da doğal ve seviyeye uygun olur. | There were soldiers on foot, soldiers on horses, war elephants, and chariots, which were carts pulled by horses. |
+| 2 | kabul | "Places" ifadesinin taşların tahtadaki konumunun sabit kaldığı şeklinde (mecazsız) okunma riski gerçek bir tuzak; "roles" bu belirsizliği olgusal bir değişiklik yapmadan, doğal ve seviyeye uygun şekilde çözüyor. | — |
+| 3 | ret | Orijinal cümle zaten doğru ve doğal İngilizce; "as far as she liked" bir dilbilgisi hatası değil. Metin boyunca vezir zaten "she/her" ile kişileştiriliyor ("his adviser, a wise man who helped him" gibi), bu da yazarın bilinçli bir üslup seçimi. Bu kişileştirme tam olarak vezirin güçlendiği, hikâyenin duygusal zirve noktasında kaldırılıyor; "any number of squares" ifadesi bu anı mekanik bir dile indirip hikâyenin tadını (Kural 5) zayıflatıyor. Anlam veya olgu açısından hiçbir kazanç yok, sadece gereksiz bir müdahale. | — |
+
+Genel değerlendirme: Uzmanın üç düzeltmesinden biri (roles) sağlam ve doğrudan kabul edilebilir, biri (chariots/carts) doğru yönde ama hatalı İngilizce ile uygulanmış ve düzeltilmesi gerekiyor, biri (queen'in hareketi) ise gereksiz ve metnin üslubuna/duygusuna zarar veriyor; olgu ve "kör okurun haksız olduğu yerler" bölümleri isabetli ve dengeli.

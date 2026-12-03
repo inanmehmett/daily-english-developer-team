@@ -1,0 +1,9 @@
+# The Ferry Simit — Bağımsız denetim
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | kabul | "is called" gerçekten edilgen bir yapı, A1 kuralını ihlal ediyor; "Its name is simit." doğru, doğal ve kısa (4 kelime). "Its" zamirinin göndergesi önceki bölümdeki "the bread"e dayanıyor ve ara başlıktan sonra geliyor — küçük bir bağ kopukluğu ama A1 okuru için anlaşılmaz değil, anlamı ya da üslubu bozmuyor. | — |
+| 2 | kabul | Metin "glass" kelimesini önce "bardak" anlamında kullanmış ("a glass of black tea... a small glass, not a cup"), sonra aynı kelimeyi "cam/şeffaf kutu" anlamında kullanmak gerçek bir çakışma yaratıyor (Kural 3). "Clear" bu çakışmayı çözüyor, doğal ve A1 seviyesine uygun, metnin anlattığı olguyu (görebildiğin bir kutu) değiştirmiyor, yeni bir tuzak kelime getirmiyor. | — |
+| 3 | değiştir | Bağlantı kurma niyeti doğru: dördüncü bölüm, hikâyenin açılış sahnesiyle (adam-martı) hiç buluşmuyor, bu gerçek bir boşluk. Ama "like the man at the start" ifadesi metnin kendi yapısına ("start" = metnin başı) gönderme yapıyor; bu, hikâyenin içinden değil dışından bakan açıklayıcı bir ses katıyor ve parçanın "göstererek anlatan", okura kendi bağlantısını kurdurtan sessiz tadını zayıflatıyor (Kural 5, son bölümde geçiyor). Ayrıca "the boats" → "boats" değişikliği gerekçede açıklanmıyor (küçük, muhtemelen kazara); yeni cümle de tam 15 kelimeye çıkıyor, A1 sınırını payı bırakmadan zorluyor. | They follow boats with people on the open deck, like the man with the bread. |
+
+**Genel değerlendirme:** 1 ve 2 numaralı düzeltmeler gerçek sorunları (edilgen yapı, "glass" çakışması) doğru ve doğal biçimde çözüyor; 3 numaralı düzeltme doğru bir boşluğu fark ediyor ama çözümü fazla açıklayıcı ve metne dışarıdan bakan bir ifade ("at the start") ekliyor, bunun yerine hikâye içi bir ifadeyle ("the man with the bread") aynı bağ daha sessiz kurulabilir.

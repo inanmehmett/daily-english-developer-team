@@ -1,0 +1,13 @@
+# The Pink City — Bağımsız Denetim
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | kabul | "ruler" gerçek bir tuzak kelime (cetvel anlamıyla çakışıyor) ve metin 2. bölümde aynı kişiyi zaten "king" diye anıyor; "king" doğal, seviyeye uygun (9 kelime), terim tutarsızlığını düzeltiyor, anlamı bozmuyor. | — |
+| 2 | değiştir | "cross each other like the lines on a sheet of paper" doğal ve "right angles" tuzağını çözüyor, ama orijindeki 90°/ızgara bilgisini kaybediyor: düz bir kağıttaki çizgiler zorunlu olarak birbirini kesmez, bu yüzden benzetme tek başına muğlak kalıyor ve metnin ilerisinde "şehrin sokak planı"na (madde 6) verilen referansın temelini zayıflatıyor. Kelime sayısı da tam sınırda (20/20). | "The main streets are wide and straight, and they cross each other to make squares, like a chessboard." |
+| 3 | kabul | "So" neden-sonuç ilişkisini netleştiriyor, doğal ve seviyeye uygun (15 kelime); yeni bir tuzak kelime yok, anlam/olgu değişmiyor, metnin söylemediği bir şey eklenmiyor. | — |
+| 4 | kabul | "But" karşıtlığı netleştiriyor, doğal ve kısa (4 kelime); orijinaldeki vurgulu kısa cümleyi biraz yumuşatıyor ama bu bir final cümlesi olmadığı için hikâyenin tadını bozacak düzeyde değil. | — |
+| 5 | değiştir | "there" tuzağını çözüyor, ama "in effect" bir deyim olarak A2 için daha az tanıdık ve "effect" kelimesinin yaygın bilinen "sonuç/etki" anlamıyla karışabilir — aynı tür yeni bir belirsizlik riski taşıyor; ayrıca metnin sade anlatım tonuna göre yarı-resmî kaçıyor. | "This law still exists today." |
+| 6 | kabul | "the city's street plan" göndermesi açık ve doğru (UNESCO kararında anılan gerçek gerekçe grid planı), seviyeye uygun (9 kelime), tuzak kelime yok; "its" belirsizliğini gerçekten düzeltiyor. | — |
+| 7 | ret | "it welcomes millions of visitors" zaten doğru ve doğal İngilizce — bir şehir/rengin özne olarak "welcome" ile kullanılması günlük dilde yaygındır ve bağlamdan anlaşılır; bu ifade metin boyunca kurulan "welcome" temasını (guest, welcoming, a colour of welcome) son cümlede bilerek yankılıyor. Bu kapanışı kırmak, kuralın özellikle uyardığı son cümle/hikâye tadı sorununu kendisi yaratıyor. Ayrıca "every year" orijinalde söylenmeyen bir ayrıntı ekliyor. Değişiklik yapılmamalı, orijinal cümle korunmalı. | — |
+
+Genel değerlendirme: Uzmanın "küçük düzeltme" kararı doğru ve 1, 3, 4, 6 numaralı düzeltmeler sağlam; ancak 2 ve 5 bir tuzak kelimeyi çözerken daha az bariz yeni bir belirsizlik/kayıp getiriyor ve 7 numaralı değişiklik, metnin "welcome" temasını taşıyan kapanış cümlesini gereksiz yere zayıflattığı için reddedilmelidir.

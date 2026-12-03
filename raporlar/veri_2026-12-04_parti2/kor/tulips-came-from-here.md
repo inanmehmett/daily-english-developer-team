@@ -1,0 +1,17 @@
+1. **Anlama puanı:** 3
+
+2. **Okurun özeti:** Laleler şimdi Hollanda'nın simgesi gibi görünüyor ama aslında Orta Asya ve Anadolu'dan, İstanbul'dan gelmiş; önce Osmanlı saray bahçelerinde tek tek yetiştirilmiş, sonra bir elçi sayesinde Avrupa'ya geçmiş ve orada çok pahalı bir moda olmuş. Hollanda'da fiyatlar bir süre çok yükselip sonra çökmüş, daha sonra lale modası İstanbul'a geri dönmüş, ve bugün Hollanda'da yetiştirilen lale eski ince-sivri Osmanlı lalesinden farklı, yuvarlak bir tür.
+   **Kaçırdığı:** Metnin asıl vurgusu — bugün herkesin "lale = Hollanda" sanmasının bir yanılgı olduğu ve işin aslında tam tersi olduğu (lale "buradan", yani Türk/Osmanlı topraklarından gitmiş) ve orijinal ince-sivri Osmanlı lalesinin artık neredeyse yok olup yerini kopyasının almış olmasının ironisi. Okur bunu bir kronoloji (önce şurada, sonra burada) olarak anlar ama altındaki "orijinal unutulmuş, taklit ünlü olmuş" fikrini kendi başına çıkaramaz; başlıktaki "Came From Here" da bu sonucu okura açık açık söylemiyor.
+
+3. **Takıldığı yerler:**
+   - "The first bulbs came to Europe from Istanbul" — [kelime] "bulb" okurun bildiği anlam ampul (elektrik ampulü); bu bilgiyle cümle "Avrupa'ya ampuller geldi" gibi okunabilir, kelime tanıdık geldiği için dokunulmaz.
+   - "planted one by one, in small beds" — [kelime] "bed" = yatak anlamıyla bilinir; "küçük yataklara dikildiler" cümlesi anlamsızlaşır ama okur kelimeyi bildiğini sandığından bakmaz, sadece tuhaf bulup geçer.
+   - "on the borders of books" — [kelime] "border" ülke sınırı anlamıyla bilinir; kitapların "sınırı" olması okuru şaşırtır, burada kastedilen sayfa kenarı/süsleme çıkarılamaz.
+   - "Men in Istanbul wore a turban." — [arka plan] Türkçede "türban" kadınların başörtüsü anlamına geldiğinden, okur bunun erkeklerin sardığı Osmanlı sarığı olduğunu bağdaştıramayabilir; kelime kendi dilinden tanıdık geldiği için sorgulanmaz, yanlış bir görüntü oluşur.
+   - "the hat became the flower" — [mecaz] cümle düz okunduğunda şapkanın gerçekten çiçeğe dönüştüğü gibi anlaşılabilir; aslında anlatılan kelimenin anlam kaymasıdır, bu soyut fikir A2 okuru için çıkarılamaz.
+   - "could cost more than a canal house in Amsterdam" — [arka plan] Amsterdam'daki kanal kenarı evlerin pahalı/elit statüsünü bilmeyen okur için bu karşılaştırma gücünü kaybeder; "kanal evi" sıradan bir ev gibi algılanabilir, lalenin ne kadar aşırı pahalı olduğu hissedilmez.
+   - "tortoises walked among them with small lamps on their backs" — [sahne] bu ayrıntı gerçek bir tarihsel detay olarak değil, saçma/anlaşılmaz bir görüntü olarak gelebilir; metin "neden kaplumbağanın sırtında lamba var" sorusuna cevap vermediği için okur sahneyi doğru kurduğundan şüphe edebilir.
+   - "Most of them are the round, cup-shaped kind." — [kelime] "kind" okurun bildiği anlam "kibar/nazik"tir; burada "çeşit/tür" anlamında kullanılması cümleyi anlamsız kılar, kelime tanıdık geldiği için dokunulmaz ve cümle atlanır.
+   - "the city went tulip-mad" — [gönderim] "the city"nin İstanbul olduğu bir önceki cümleden çıkarılmalı; bölümler arasında geri referans takip etmek A2 okuru yorar, hangi şehirden bahsedildiği bir an kaybolabilir.
+
+4. **İlk üç cümle testi:** Evet: "nerede" (Hollanda'nın batısındaki tarlalar) ilk cümlede belli; "ne hakkında" (lale) üçüncü cümlede netleşiyor. Metnin bir kişi değil bir nesne üzerine kurulu olması nedeniyle "kim" sorusu burada tam uygulanmıyor, ama konu kafada nettir.

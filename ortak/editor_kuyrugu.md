@@ -371,6 +371,11 @@ Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehme
    - Metin başına üç ayrı `claude -p` (sonnet) okuması, 4 işçi; hat `~/DailyEnglish-kapak/kalite/parti2/` (`isci.sh`, `kos.sh`, çıktı `kor/ uzman/ bagimsiz/ betik/`). Başladı 3 Ara 21:29.
    - **Sonra:** editör birleşik raporu yazar (metin başına karar, düzeltme tablosu, olgu şüpheleri). Mehmet onaylar. Ardından kapalı metinlere yazma betiği.
    - **Etkisi:** değişen cümlelerin balonları (tur06) ve quiz soruları yeniden kontrol edilir; değişen cümlenin anahtarı değiştiği için o cümlelerin tur06 balonu düşer.
+   - **Bitti (4 Ara 00:30):**
+     - 49/49 metin rafında kalıyor;
+     - 304 öneriden 282'si uygulandı, 18'i reddedildi, 5'i ekibe bırakıldı;
+     - 43 metinde olgu doğrulaması gerekiyor.
+     - Rapor `raporlar/2026-12-04_metin_partisi_2.md`, veri `veri_2026-12-04_parti2/`. Canlıya yazma Mehmet'in onayıyla.
    - **Sıradaki partiler:** B1 (31), sonra B2–C1 (29) ve diziler (26). Pilotun önerisine göre B1–C1'de daha hafif bir kontrol.
 
 Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #38; yayın "yap" ile; 3 Ara gece)** · Mehmet: "yeni metin gelince bildirim işi vardı, onu yapalım"

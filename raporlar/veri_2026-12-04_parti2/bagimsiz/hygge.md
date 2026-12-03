@@ -1,0 +1,18 @@
+# Hygge — Bağımsız Değerlendirme
+
+| # | Karar | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | değiştir | "flat → apartment" değişimi haklı: "flat" A2 okuru için "düz" anlamıyla çakışan gerçek bir tuzak kelime. Ama "a family" eklemesi metnin hiçbir yerinde söylenmeyen bir bilgi (metin sadece "the people inside" diyor, aile olduğu belirtilmiyor); eklenen ikinci cümle de "hygge" kelimesini metnin en başında açıkça yazarak, kelimeyi gövdede hiç adlandırmadan başlığa bağlama bilmecesi üzerine kurulu üslubu ilk cümlede bozuyor. | In the window of an apartment on the second floor, a candle is burning. |
+| 2 | kabul | Fiilsiz parçaya fiil eklenmesi anlamı değiştirmiyor, yeni bilgi getirmiyor, seviye sınırını (A2, ≤20 kelime) aşmıyor; sahnenin kısa cümle ritmini bozmadan netlik kazandırıyor. | — |
+| 3 | kabul | 2 ile aynı gerekçe; üç mum cümlesi arasında tutarlılık için gerekli. | — |
+| 4 | değiştir | "come out" düz okunduğunda mumların pencereden "dışarı çıkması" gibi saçma bir görüntü oluşturması gerçek bir tuzak-ifade sorunu. Ama önerilen "You can see them" metinde hiç kullanılmayan bir "you" (ikinci şahıs) sesi getiriyor ve mumları, metnin sonraki "living light" temasıyla örtüşen kişileştirmeden (yıldızlar gibi "çıkma") çıkarıyor. | They appear in every window on the street. |
+| 5 | kabul | "the room feels" kişileştirmesini insana taşıması doğru ve gerekli; anlamı bozmuyor, yeni bilgi getirmiyor, 16 kelimeyle A2 sınırında, üslubu bozmuyor. | — |
+| 6 | ret | Metin gövdesinde "hygge" kelimesi hiçbir yerde yazılmıyor; bu cümle zaten "kapaktaki kelime" diyerek başlığa bilerek gönderme yapan bir bilmece kurgusu. Kelimeyi düz yazmak bu kurguyu ve metnin tadını bozuyor. | — |
+| 7 | ret | 6 ile aynı gerekçe; kelimenin adı burada da bilerek verilmiyor. | — |
+| 8 | ret | Paragraf boyunca "it" zaten net ve tek bir gönderime sahip ("It describes... It describes..."); sorun gönderim belirsizliği değil, kelimenin hiç adlandırılmaması — yani 6 ve 7 ile aynı tasarım meselesi. Metin olduğu gibi kalmalı. | — |
+| 9 | kabul | Aynı cümlede iki ayrı "it" (kelime ve oda) gerçek bir gönderim çatışması yaratıyor; ikincisini "that room" ile adlandırmak kelimeyi hiç telaffuz etmeden belirsizliği çözüyor, anlamı bozmuyor, 16 kelime. | — |
+| 10 | ret | "crossed the sea" doğal ve coğrafi olarak yerinde bir mecaz (Danimarka'dan Britanya'ya deniz geçişi) ve bir sonraki cümledeki "Bookshops in Britain" ile doğrudan bağlantılı; "spread to other countries" bu bağı ve metnin tadını düzleştiriyor. "Come out" örneğindeki gibi ciddi bir tuzak-kelime riski yok. | — |
+| 11 | kabul | "But" bağlacı, İngilizce çevirilerin bedenle, Danca kelimenin ışıkla ilgili olması arasındaki zıtlığı netleştiriyor; bu zıtlık metnin asıl mesajı. Yeni bilgi getirmiyor, doğal ve kısa. | — |
+| 12 | değiştir | "it" belirsizliğini "that light" ile çözmek makul (9 ile aynı mantık). Ama "is different:" eklemesi 11'deki "But" ile aynı zıtlığı tekrar ediyor ve metnin en hassas yeri olan kapanış cümlesini fazla açıklayıcı hâle getirip sade/şiirsel tadını zayıflatıyor. | The Danish word is about the light, and about who is sitting in that light. |
+
+Genel değerlendirme: Küçük netlik düzeltmeleri (2, 3, 5, 9, 11) isabetli ve risksiz; ama "hygge" kelimesini gövdede ilk kez veya tekrar tekrar adlandıran düzeltmeler (1'in ikinci cümlesi, 6, 7, 8) ile kapanış cümlesini fazla açıklayan "is different" eklemesi (12) ve metnin tadını düzleştiren "crossed the sea" değişimi (10), metnin kelimeyi hiç adlandırmadan başlığa bağlama bilmecesini ve genel üslubunu bozduğu için reddedildi ya da daraltılarak önerildi.

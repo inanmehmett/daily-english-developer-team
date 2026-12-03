@@ -1,0 +1,8 @@
+# Underground Cities — Bağımsız Denetim
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | değiştir | İngilizce doğru ve doğal; A2 sınırının çok altında (14 kelime); metni ya da olguyu bozmuyor — savunma amacı metnin kendisinde zaten "They hid in it from armies passing above" cümlesiyle teyit ediliyor, yani uzman uydurmuyor, sadece öne çekiyor. Son cümleleri ya da bölümün atmosferik kapanışını ("When the doors were closed, the city was dark, silent, and shut.") etkilemiyor. Tek sorun: "enemies" metinde hiç geçmeyen yeni bir kelime; metin birkaç cümle sonra aynı fikir için zaten "armies" kelimesini kullanıyor. A2 gibi kısa, kelime dağarcığı sınırlı bir metinde aynı kavram için iki farklı kelime (enemies/armies) getirmek gereksiz yük; "armies" tekrar kullanılırsa hem tutarlılık sağlanır hem de yeni kelime eklenmez. | They could be moved only from the inside, so armies could not open them. |
+| 2 | kabul | İngilizce doğru ve doğal, A2 sınırının çok altında (12 kelime), yeni bir tuzak kelime getirmiyor ("touches" yaygın ve tek anlamlı), anlamı ya da olguyu bozmuyor (hâlâ: hava kayayla temas edince kuruyup sertleşiyor). Bu bölüm ("Soft rock, hard rock") hikâyenin final cümlesi değil, bilgi paragrafı; üslup ya da "tat" açısından bir kayıp yok. "Meets" zaten çok güçlü bir kişileştirme değildi ama "touches" daha düz, daha fiziksel bir fiil olduğu için değişiklik zararsız ve hafif netleştirici. | — |
+
+**Genel değerlendirme:** Uzmanın iki düzeltmesi de metnin A2 yapısına, anlamına ve üslubuna uygun; yalnızca ilk düzeltmede "enemies" yerine metnin kendi kelimesi olan "armies" kullanılırsa gereksiz yeni kelime eklenmeden aynı kazanç (savunma nedeninin öne çekilmesi) elde edilir.

@@ -1,0 +1,9 @@
+# The Town Under the Rock — Bağımsız Değerlendirme
+
+| # | Karar (kabul / değiştir / ret) | Gerekçe | Değiştir ise önerin (İngilizce) |
+|---|---|---|---|
+| 1 | kabul | "sticks out" doğal ve doğru İngilizce; A2 sınır (≤20 kelime) ve edilgen/perfect kısıtına uygun (13 kelime, yalın şimdiki zaman). "Hang out" öğrencinin ilk bildiği "arkadaşlarla vakit geçirmek" anlamıyla çakışan gerçek bir tuzak kelimeydi, "stick out" bu rekabeti kaldırıyor ve yeni bir tuzak getirmiyor. Olgu ya da anlamda değişiklik yok (kayanın öne çıkması aynı şekilde anlatılıyor), üslup kaybı önemsiz. | — |
+| 2 | kabul | Aynı tuzağın aynı metin içinde tekrarı; düzeltme tutarlı şekilde uygulanmış (12 kelime, kural ihlali yok). "So the rock at the top stayed" ile nedensellik bağı ve "like a shelf" benzetmesi düzeltmeden sonra da bozulmadan, aksine daha açık kalıyor. | — |
+| 3 | değiştir | Terim tutarlılığı amacı haklı ama düzeltme eksik: aynı paragrafta "rock" iki kez kullanıldıktan iki cümle sonra "down the front of **the cliff**" ifadesi değişmeden kalıyor — tam da metnin kapanışından önceki son görsel anda ("Nobody inside gets wet" öncesi) kör okurun işaret ettiği bağlama sorunu yine ortaya çıkıyor. Ayrıca "cliff"/"rock" eşdeğerliği okura zaten 1. paragrafta kurulmuş ("a huge grey cliff ... The other walls and the roof are rock"), bu da sorunun göründüğünden daha hafif olduğunu gösteriyor. Düzeltmeyi yapacaksa 4. bölümdeki üç geçişi birlikte ele almak gerekir. | The other side is under the rock and gets almost no sun at all. [...] When it rains, the water runs down the front of the rock and drops past the windows. |
+
+**Genel değerlendirme:** Uzmanın "hang out" düzeltmeleri (1-2) sağlam ve olduğu gibi kabul edilmeli; "cliff/rock" düzeltmesi (3) doğru yönde ama yarım kalmış, metnin kapanışına en yakın "cliff" geçişini de kapsayacak şekilde tamamlanmalı, aksi halde amaçladığı tutarlılığı sağlamaz.
