@@ -294,6 +294,22 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
       - Sonraki günler aynı onayla, her gün tek satırlık rapor.
    6. **Ölçüm:** yayından 7 gün sonra metin başına açan, dinleyen oranı, dinleyen başına cümle, bitiren, bildirim açılma; test hesapları hariç.
    7. Kod sırası toplantı kararı 5: bekleyen zaman damgalı üretim işi önce dala, paragraf üretimi ayrı dalda testli; sunucuya ffmpeg.
+   - **İlk metin üretildi (3 Ara gece, editör; Mehmet: "uygun, önce ilkini üret"):** P11 Basamaktaki Ekmek (canlı kimlik 1150), Jessa, `eleven_v4`, 656 kredi.
+     - **Ses dağılımı (Mehmet onayladı):** A Jessa, B Christopher, C Amsdell (deneme çifti), D Jessa; her çiftte bir v4, bir v4 turbo.
+     - **Yöntem:**
+       - cümleler sunucunun kendi `SentenceUtils.SplitIntoSentences` koduyla bölündü (48 cümle);
+       - her paragraf tek istek (22 istek), önceki paragraf `previous_text` olarak gönderildi;
+       - `atempo` 0,85 ve ses düzeyi eşitleme;
+       - cümle sınırı hizalama betiğiyle bulunup en sessiz noktadan kesildi;
+       - 8 ms yumuşak giriş/çıkış ve 60 ms sessizlik eklendi;
+       - kelime zamanları canlıdaki `align-word-timings.py`'nin kendisiyle çıkarıldı.
+     - **Teknik sınav:**
+       - paragraf içi 26 sınırın 26'sı sessizlikte (en kısa boşluk 40 ms);
+       - 48 sesin 48'inde kelime zamanı var;
+       - konuşma tanıma farkları yalnız yazım ("Nina" → "mina");
+       - cümle sonunda bozuk ses yok.
+     - Önizleme sayfası Mehmet'e verildi. Dosyalar: `scratchpad/uretim/p11/final/`.
+     - **Canlıya alma bekliyor:** (a) yolu, yani dosyaları ses deposuna yükleme ve `SentenceAudioClips` satırları için depo anahtarını ekrana basmadan okuyan yardımcı araç. Mehmet'in onayı gerekiyor.
 
 W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
    - **Mehmet'in seçtikleri, adları olduğu gibi kalıyor:** Hindistan'a Buz Satmak (P05), Kar Maymunları (P20), Basamaktaki Ekmek (P11).
