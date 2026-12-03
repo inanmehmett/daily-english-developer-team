@@ -300,6 +300,10 @@ W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · 
    - **Mehmet: "Yürüyemeyen Koşucu" adı kötü** (P14 Wilma Rudolph). Editörün önerisi "Yürüyemez Dediler"; kesin ad Mehmet'te.
    - **Kural (Mehmet):** Eylül adları ondan geçmedi. Vitrin ve reklam adları genel geçer, herkese çağrışım yapan adlar olsun. Ad değişikliği yalnız Mehmet'in seçtiği metinlerde, seçtiği adla.
    - Kalan seçimler sayfadan okunacak; seçilenlerden kalite okumasına girmemiş olan (parti 1 dışı) yayından önce okumadan geçer.
+   - **Marka kararı (Mehmet, 3 Ara):** başlıklar sürekli "Neden / Nasıl / Nereden" olmasın; keşif duygusu. 68 metnin tamamı için tek son başlık listesi; her birinde başlık, harf sayısı ve vitrin uygunluğu.
+     - **Liste hazır (editör):** `raporlar/2026-12-03_baslik_listesi.md`, veri `veri_2026-12-03_basliklar/basliklar.tsv`.
+     - 2 soru, 40 keşif, 13 gizem, 13 hikâye. En çok 28 harf; canlıyla çakışma 0.
+     - Mehmet'in onayını bekliyor; canlıya yazma onaydan sonra betikle.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
