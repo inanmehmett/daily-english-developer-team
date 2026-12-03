@@ -177,7 +177,7 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
    4. Harcama ≤5.000 karakter; dosyalar yalnız sınav için.
    Sonra: kazanan modelle parti 1 (20 A1 metni), toplantı kararı 5'teki kod sırasıyla.
 
-S. **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; düzeltme "yap" ile; 3 Ara 11:30)** · Mehmet'in Slack'e düşen hatası, 3 Ara sabahı, üç kez:
+S. *Teşhis bitti (3 Ara 15:00), Biten'de; düzeltme yayın bekliyor.* **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; düzeltme "yap" ile; 3 Ara 11:30)** · Mehmet'in Slack'e düşen hatası, 3 Ara sabahı, üç kez:
    `AUDIT: Webhook processing failed - Platform: "Apple", Type: "SUBSCRIBED", ID: "31d85237-8d07-4171-b3ab-4007ef59f27d" | "016a2851-685a-40b3-a0e5-e7200ac90225" | "08f2e30e-9415-44cc-bef5-c730b2c087d9", Error: null`
    1. **Ne zaman ve hangi abonelik:** üç bildirimin gelme saati, ortam (Production/Sandbox), `originalTransactionId`, `appAccountToken`. Hangi kayıtla eşleşiyor ya da eşleşemiyor? Sandbox/TestFlight ise yalnız gürültü mü?
    2. **Neden "Error: null":** işleyici hata mesajı olmadan başarısız dönüyor. Hangi dalda? Kullanıcı ya da abonelik bulunamadı, imza, çift kayıt, eksik alan? Kodla ve günlükle (Railway logları) yaz.
@@ -280,6 +280,7 @@ S. **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; d�
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| 35 Apple SUBSCRIBED hataları (acil) | 3 Ara | **Zarar yok.** Üç hata bugünkü denemeler 43/44/45: Apple bildirimi uygulamanın makbuzundan 3–4 sn önce geliyor, sunucu kaydı bulamayıp nedensiz `false` dönüyor. Yayından beri 17/17 ilk satın almada aynı. Kayıt 22'nin yenilemesi 06:42'de işlendi (bitiş 3 Oca). 37: Google 09:20'de iptal + süresi doldu, kayıt Cancelled. Düzeltme `fix/apple-subscribed-before-receipt` dalında, 6 yeni test, takım 1.894 geçti; commit ve yayın Mehmet'in sözüyle. `raporlar/2026-12-03_apple_bildirim_hatasi.md` |
 | 30 Haftalık ilerleme, bugünkü durum | 3 Ara | Sayfa olay göndermiyor, açılış ölçülmüyor; tek giriş 7. gün seri bildirimi, sunucudan haftalık bildirim yok. **Sayfadaki "kelime" yanlış kaynaktan:** geçen hafta deftere 381 kelime eklendi, uç nokta 25 sayıyor. Okunan kelime (WordCount toplamı, 38.821), bitirilen hikâye (150), defter, okuma günü sayılabiliyor; hepsi yeni sorgu. Ekran görüntüsü alınamadı. `raporlar/2026-12-03_haftalik_ilerleme.md` |
 | 29 Deneme iptalleri | 3 Ara | 13 müşteri denemesi, 7'sinde yenileme kapandı (ortanca 21 saat sonra). Denemeyi hikâye bitirmeden başlatan 8 kişinin 6'sı kapattı; bitirip başlatan 5 kişiden 3'ü ödüyor (hipotez). Kapatan 34 ve 41 okumaya devam etti. Deneme hatırlatması 8 kişiye gitti, **Android 37'ye gitmedi** (sebep sunucu günlüğünde, okunamadı). `WebhookEventLogs` boş. `raporlar/2026-12-02_deneme_iptalleri.md` |
 | 31 Kör test: v4 ve diyalog | 3 Ara | Mehmet'in sözüyle (3 Ara) tanımdan farklı yapıldı: diyalog paragrafları Tom Sawyer ve Peter Pan (Mill Road ya da Boat Four değil), seçenekler Google / v3 / v4 / v4 turbo, hızlar eşitlenmiş. v4'te hız ayarı yok (belgeyle doğrulandı); v3 diyalogda 2/21 sınırda bölünemedi; v4 ve v4 turbo 0/21. Mehmet: Tom → v4 turbo, Peter → v3; beş paragrafta ElevenLabs 4, Google 1. Ses vitrini: beş ses (v4 turbo), beşi "Beğendim". Ücretsiz katman 9.520/10.000. `raporlar/2026-12-03_seslendirme_karar_notu.md` |
