@@ -348,4 +348,4 @@ Mehmet, 3 Ara 15:51: "Senden 8 parça seçmeni istiyorum yeni planda. 4 tanesi b
 - **Elenen:** Millie. Sahibinin kayıttaki tam adı "Geordie female character", yani yöresel ağız; 1 Aralık aksan ilkesine aykırı.
 - **Kör sayfa:** "Ses Adayları". 16 ses, aynı 251 karakterlik A1 paragrafı (P01 Ketchup), v4, ses düzeyi eşit, sıra karışık. Önce puan ve en iyi 4, sonra çarpan ve Eylül maliyetiyle son seçim.
 
-**Kalan risk:** ticari kullanım şartları için ElevenLabs'in kullanım koşulları sayfası okunmadı. Ücretli plan ticari lisans veriyor (plan sayfası); kütüphane seslerine ek bir kısıt olup olmadığı satın almadan önce koşullardan doğrulanmalı.
+**Kalan risk:** ticari kullanım şartları için ElevenLabs'in kullanım koşulları sayfası okunmadı. Ücretli plan ticari lisans veriyor (plan sayfası); kütüphane seslerine ek bir kısıt olup olmadığı, bir kütüphane sesiyle yayına çıkmadan önce koşullardan doğrulanmalı.
