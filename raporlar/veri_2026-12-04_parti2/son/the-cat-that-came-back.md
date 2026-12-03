@@ -1,7 +1,7 @@
 # The Cat That Came Back
 Seviye: A2 · Kimlik: 1224
 
-The Iberian lynx is a wild cat about twice the size of a house cat. It has long legs and a short tail. Black hair stands up on the tips of its ears, like small brushes. It lives only in Spain and Portugal. In 2002, scientists went out to count them. They found about ninety-four. It was the rarest wild cat in the world.
+The Iberian lynx is a wild cat about twice the size of a house cat. It has long legs and a short tail. Black hair stands up on the tips of its ears, like small brushes. It lives only in Spain and Portugal. In 2002, scientists went out to count them. They found about ninety-four. It was one of the rarest wild cats in the world.
 
 ### A cat that eats one thing
 

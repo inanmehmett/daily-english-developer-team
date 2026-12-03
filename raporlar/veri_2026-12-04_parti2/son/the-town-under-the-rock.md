@@ -5,11 +5,11 @@ In most towns, a house has four walls and a roof. In Setenil, a small white town
 
 ### A river made the space
 
-The town is in a deep, narrow valley. A small river runs through the bottom of it. Over thousands of years, the water cut into the soft rock at the sides of the valley. It cut more at the bottom than at the top. So the rock at the top stayed. Now it sticks out over the empty space below, like a shelf. People found these long, dry spaces under the rock and used them. Some spaces were first used for animals and food. Later they built a white wall at the front, put in a door and some windows, and lived inside.
+The town is in a deep, narrow valley. A small river runs through the bottom of it. Over a very long time, the water cut into the soft rock at the sides of the valley. It cut more at the bottom than at the top. So the rock at the top stayed. Now it sticks out over the empty space below, like a shelf. People found these long, dry spaces under the rock and used them. Some spaces were first used for animals and food. Later they built a white wall at the front, put in a door and some windows, and lived inside.
 
 ### Cool in summer, warm in winter
 
-A house under a rock does not need a roof, and it does not need much else. The rock is very thick. It takes a long time to get hot and a long time to get cold. In summer, when the street is over forty degrees, the back rooms stay cool. In winter they stay a little warm. The town's full name has a word that means "cellars". For hundreds of years, people here kept food, oil, and wine in the cool rooms at the back.
+A house under a rock does not need a roof, and it does not need much else. The rock is very thick. It takes a long time to get hot and a long time to get cold. In summer, when the street is very hot, the back rooms stay cool. In winter they stay a little warm. The town's full name has a word that means "cellars". For hundreds of years, people here kept food, oil, and wine in the cool rooms at the back.
 
 ### Sun and shade
 

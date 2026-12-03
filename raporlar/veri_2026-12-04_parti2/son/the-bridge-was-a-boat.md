@@ -1,7 +1,7 @@
 # The Bridge Was a Boat
 Seviye: A2 · Kimlik: 1250
 
-Istanbul is the only large city in the world that sits on two continents. Europe is on one side, and Asia is on the other. Between them is a narrow sea. At its narrowest point, it is about seven hundred metres wide. A person can see the other side clearly. A person can shout across it, almost. But for more than two thousand years, nobody built a real bridge across it.
+Istanbul is the biggest city in the world that sits on two continents. Europe is on one side, and Asia is on the other. Between them is a narrow sea. At its narrowest point, it is about seven hundred metres wide. A person can see the other side clearly. A person can shout across it, almost. But for more than two thousand years, nobody built a real bridge across it.
 
 ### Ships tied together
 

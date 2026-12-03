@@ -1,7 +1,7 @@
 # One Tree, a Whole Forest
 Seviye: A1 · Kimlik: 1264
 
-In a big garden near Kolkata, there is a small forest. People walk between hundreds of grey tree trunks. Birds sit in the branches above. It is cool and dark under the leaves. But this is not a forest. It is one tree.
+In a big garden near Kolkata, there is a small forest. People walk between thousands of grey tree trunks. Birds sit in the branches above. It is cool and dark under the leaves. But this is not a forest. It is one tree.
 
 ### Roots from the branches
 

@@ -5,11 +5,11 @@ In 1988, a student in Italy was studying small sea animals. He kept some tiny je
 
 ### Two shapes
 
-This jellyfish is very small, about the size of a fingernail. Like all jellyfish, it has two shapes. It starts as a polyp. This is a small tube on a rock, with arms in a circle, like a tiny plant. The polyp grows. One day it lets go of the rock and becomes a swimming bell, shaped like a small cup. Long threads hang down from it. That is the jellyfish everyone knows. For every other jellyfish, the road goes one way: polyp, then bell, then death. This one has found the road back.
+This jellyfish is very small, smaller than a fingernail. Like all jellyfish, it has two shapes. It starts as a polyp. This is a small tube on a rock, with arms in a circle, like a tiny plant. The polyp grows. One day it lets go of the rock and becomes a swimming bell, shaped like a small cup. Long threads hang down from it. That is the jellyfish everyone knows. For every other jellyfish, the road goes one way: polyp, then bell, then death. This one has found the road back.
 
 ### Starting again
 
-When the bell is old, or hurt, or has not eaten for a long time, it does something strange. It sinks to the bottom. Its body folds up into a small ball. Inside the ball, the cells change. Cells from a swimming bell become cells of a polyp. In two or three days, the ball opens. A new polyp stands on the ground. Then it grows and lets go and swims again. In a laboratory in Japan, one scientist watched a single jellyfish do this ten times. He does not know when it will stop.
+When the bell is old, or hurt, or has not eaten for a long time, it does something strange. It sinks to the bottom. Its body folds up into a small ball. Inside the ball, the cells change. Cells from a swimming bell become cells of a polyp. In a few days, the ball opens. A new polyp stands on the ground. Then it grows and lets go and swims again. In a laboratory in Japan, one scientist watched his jellyfish do this more than ten times. He does not know when it will stop.
 
 ### Not quite immortal
 

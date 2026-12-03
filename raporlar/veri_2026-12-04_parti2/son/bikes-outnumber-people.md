@@ -1,7 +1,7 @@
 # Bikes Outnumber People
 Seviye: A2 · Kimlik: 1190
 
-The Netherlands has about eighteen million people and about twenty-three million bicycles. Outside Amsterdam Central Station there is a parking garage for eleven thousand bikes, and it is often full. The country is flat, the distances are short, and the Dutch have cycled for more than a century. So it looks natural. But it is not. Fifty years ago, Dutch streets were built for cars, and the bicycle was disappearing.
+The Netherlands has about eighteen million people and about twenty-three million bicycles. Outside Amsterdam Central Station there are two parking garages for eleven thousand bikes, and they are often full. The country is flat, the distances are short, and the Dutch have cycled for more than a century. So it looks natural. But it is not. Fifty years ago, Dutch streets were built for cars, and the bicycle was disappearing.
 
 ### The years of the car
 
@@ -13,4 +13,4 @@ Cars brought accidents. In 1971 more than three thousand people died on Dutch ro
 
 ### Building for the bike
 
-The government listened. From the late 1970s, cities built separate bike paths. They were not painted lines but real roads with their own kerb. Towns such as Delft and Tilburg tested whole networks. Traffic rules changed: when a car hits a cyclist, the driver is usually the one who pays. Today the country has about thirty-five thousand kilometres of bike paths. Children ride to school alone from about the age of eight. The flat land was always there, but the bike paths were not.
+The government listened. From the late 1970s, cities built separate bike paths. They were not painted lines but real roads with their own kerb. Tilburg tested a long bike route, and Delft tested a whole network. Traffic rules changed: when a car hits a cyclist, the driver is usually the one who pays. Today the country has about thirty-five thousand kilometres of bike paths. Children ride to school alone from about the age of eight. The flat land was always there, but the bike paths were not.

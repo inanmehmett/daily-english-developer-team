@@ -382,6 +382,11 @@ Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehme
      - 304 öneriden 282'si uygulandı, 18'i reddedildi, 5'i ekibe bırakıldı;
      - 43 metinde olgu doğrulaması gerekiyor.
      - Rapor `raporlar/2026-12-04_metin_partisi_2.md`, veri `veri_2026-12-04_parti2/`. Canlıya yazma Mehmet'in onayıyla.
+   - **Olgu kontrolü bitti (4 Ara):**
+     - 132 iddia: 79 doğru, 43 yaklaşık, 6 yanlış, 4 kaynaksız; 55 cümle düzeltildi.
+     - Quizde 72 açıklama, 6 soru ve 9 cevap yeni metne uyduruldu.
+     - Betik `MigrationScripts/EylulParti2Metin_2026_12_04.sql` (+ `_REVERT`, yedek tablolar) Mehmet'in onayını bekliyor.
+     - Ardından değişen cümleler için gloss partisi (tur07) gerekiyor; metinler açılmadan önce.
    - **Sıradaki partiler:** B1 (31), sonra B2–C1 (29) ve diziler (26). Pilotun önerisine göre B1–C1'de daha hafif bir kontrol.
 
 Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #38; yayın "yap" ile; 3 Ara gece)** · Mehmet: "yeni metin gelince bildirim işi vardı, onu yapalım"

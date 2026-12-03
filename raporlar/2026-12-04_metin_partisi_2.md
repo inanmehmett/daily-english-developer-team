@@ -99,3 +99,36 @@ Uzmanın "doğrulanmalı" dediği iddialar metin metin `uzman/<slug>.md` 4. böl
 ## Canlıya yazma (onaydan sonra)
 - 49 metnin `OriginalText`'i `son/` hâliyle güncellenir; yedek ve geri alma ile. Metinler kapalı olduğu için okur değişikliği metin açılınca görür.
 - **Etkisi:** değişen cümlelerin tur06 balonları anahtar değiştiği için düşer; değişen cümleler için balon turu yeniden koşulur. Quiz soruları değişen cümlelere göre kontrol edilir. Ses henüz üretilmedi, ek iş yok.
+
+## Olgu kontrolü (4 Ara)
+
+Uzmanın şüpheli bulduğu 132 iddia tek tek kaynakla kontrol edildi. Kaynaklar `veri_2026-12-04_parti2/olgu.tsv` dosyasında.
+
+| Sonuç | Adet | Ne yapıldı |
+|---|---|---|
+| Doğru | 79 | Dokunulmadı |
+| Yaklaşık | 43 | Cümle kaynağa göre düzeltildi |
+| Yanlış | 6 | Cümle düzeltildi |
+| Kaynak yok | 4 | İddia yumuşatıldı ya da cümle çıkarıldı |
+
+Yanlış çıkan 6 iddia:
+- Kahve Avrupa'ya Viyana'dan değil, Venedik'ten girdi.
+- Salyangozun resmi o öldükten sonra değil, canlıyken çizildi.
+- Mumbai'de günde 100 binden fazla değil, on binlerce yemek kabı taşınıyor.
+- Ağacın dalları gün doğumunda değil, birkaç saat sonra kalkıyor.
+- İstasyon kedisi Nitama 2025'te öldü; görevi Yontama'da.
+- Japonya'da toplamda değil, kişi başına en çok otomat var.
+
+Metindeki "a man who sold books" ifadesi, yeni "publisher" bilgisiyle çeliştiği için "made books" olarak değiştirildi. Tüm değişiklikler `olgu_uygulanan.tsv` dosyasında (56 satır).
+
+**Quizler.** Prod'daki quizler yeni metinle karşılaştırıldı.
+- 72 açıklama, artık metinde olmayan cümleleri alıntılıyordu; yeni cümlelerle güncellendi.
+- 6 soru metni ve 9 cevap değişti: peynir yarışının ilk kaydı, gülün yanına kitabı ekleyen yayıncı, salyangozun resmi, ağacın ölçüldüğü yıl, nehir tüneli, kaya vadisi, lale hikâyesi, hug.
+
+**Prod betiği.** `MigrationScripts/EylulParti2Metin_2026_12_04.sql` ve `_REVERT` hazır.
+- Yerel veritabanında ROLLBACK ile çalıştırıldı, hatasız.
+- Önce yedek tablo alır.
+- Yalnızca kapalı metinlere yazar: 49 metnin hepsi kapalı; ses kaydı yok, cümle verisi yok.
+- Mehmet'in onayını bekliyor.
+
+**Sonraki adım.** Değişen cümlelerin bağlam çevirileri (gloss) yok. Metinler açılmadan önce tur07 gloss partisi çalıştırılmalı.

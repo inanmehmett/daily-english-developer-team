@@ -9,7 +9,7 @@ Holi happens at the end of winter and at the first full moon of spring. The date
 
 ### Flowers, leaves, and roots
 
-For most of its history, the powder came from plants. Yellow was turmeric, a root that is also a spice. Green came from the leaves of the neem tree.<br><br>Red and orange came from the flowers of the palash tree. This tree blooms bright orange in exactly these weeks. Its flowers cover the ground. Blue came from the indigo plant. People dried the flowers and leaves, crushed them into powder, and mixed some with water. These plants were not chosen for their colour alone. In Indian villages, turmeric and neem are used on the skin for cuts, rashes, and fever. Spring is the season when colds and skin illnesses spread. So a face covered in turmeric and neem was also a face covered in medicine.
+For most of its history, the powder came from plants. Yellow was turmeric, a root that is also a spice. Green came from leaves, such as henna and neem leaves.<br><br>Red and orange came from the flowers of the palash tree. This tree blooms bright orange in exactly these weeks. Its flowers cover the ground. Blue came from the indigo plant. People dried the flowers and leaves, crushed them into powder, and mixed some with water. These plants were not chosen for their colour alone. In Indian villages, turmeric and neem are used on the skin for cuts, rashes, and fever. Spring is the season when colds and skin illnesses spread. So a face covered in turmeric and neem was also a face covered in medicine.
 
 ### What changed
 

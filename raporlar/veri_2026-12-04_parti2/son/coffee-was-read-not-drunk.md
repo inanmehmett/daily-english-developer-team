@@ -9,7 +9,7 @@ The cup is very small, and it is finished in three or four sips. Then the drinke
 
 ### From Yemen to Vienna
 
-Coffee came to Istanbul from Yemen in the 1500s. The first coffee house in the city opened around 1554. From Istanbul, coffee travelled to Vienna and then across Europe. For a long time, Europeans called all coffee "Turkish coffee". In 2013, this way of making coffee was put on the UNESCO list of cultural heritage.
+Coffee came to Istanbul from Yemen in the 1500s. The first coffee house in the city opened around 1554. From Istanbul, coffee travelled to Venice and then across Europe. For a long time, Europeans called all coffee "Turkish coffee". In 2013, this way of making coffee was put on the UNESCO list of cultural heritage.
 
 ### The cup comes first
 

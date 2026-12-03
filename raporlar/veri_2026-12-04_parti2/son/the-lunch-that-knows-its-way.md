@@ -13,4 +13,4 @@ There is no address on the tin. But on the top there are small painted signs. Th
 
 ### The way back
 
-More than a hundred thousand tins travel like this every day. After lunch, the carriers collect the empty tins. They go back the same way: office, station, train, bicycle, door. By evening, the tin is at home again. It goes out again the next morning.
+Tens of thousands of tins travel like this every day. After lunch, the carriers collect the empty tins. They go back the same way: office, station, train, bicycle, door. By evening, the tin is at home again. It goes out again the next morning.

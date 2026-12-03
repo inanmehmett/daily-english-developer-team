@@ -5,7 +5,7 @@ The fog came from the valley and it came fast. At four o'clock Nour could see th
 
 Her uncle was two hundred metres ahead with the dog. She could hear him whistling, and then she could not.
 
-She stood still and shouted twice. Nothing came back. The fog stops sound as well as light.
+She stood still and shouted twice. Nothing came back. In fog, sounds can be hard to hear, too.
 
 ---
 

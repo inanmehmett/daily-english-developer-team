@@ -13,6 +13,6 @@ A small river ran along the bottom of the valley, straight through the middle of
 
 ### A road in an empty river
 
-The floods did not stop. Then, in 1905, a terrible flood filled the town. After that, engineers dug a new tunnel through the mountain and sent the river another way. The old river bed under the town was now empty and dry. It was long stone tunnels with nothing in them. For years, nobody used them. Then, in the 1960s, the city had too many cars and no space for new roads. So it put the cars in the old river bed. Today the tunnels carry most of the traffic in the centre. The streets above are quiet enough to walk in.
+The floods did not stop. Then, in 1905, a terrible flood filled the town. Later, engineers dug new tunnels and sent the river another way. The old river bed under the town was now empty and dry. It was long stone tunnels with nothing in them. For years, nobody used them. Then, in the 1960s, the city had too many cars and no space for new roads. So it put the cars in the old river bed. Today the tunnels carry most of the traffic in the centre. The streets above are quiet enough to walk in.
 
 The water has not gone far. When heavy rain comes, water still runs down into the tunnels. For a short time, water fills the old tunnels again.

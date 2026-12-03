@@ -13,7 +13,7 @@ Most people today count in tens. The Maya counted in twenties. Perhaps it starte
 
 ### Why they needed it
 
-The Maya counted days, a very large number of days, from one fixed day far in the past. Their dates were long, with five levels, and many of the levels were empty. They could not leave a space and hope the reader understood. They needed a sign for "nothing here". So they had one. People in this part of the world were writing a sign for zero about two thousand years ago.
+The Maya counted days, a very large number of days, from one fixed day far in the past. Their dates were long, with five levels, and many of the levels were empty. They could not leave a space and hope the reader understood. They needed a sign for "nothing here". So they had one. People in this part of the world were using zero almost two thousand years ago.
 
 ### The long way round
 

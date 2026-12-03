@@ -9,7 +9,7 @@ The cheese is a Double Gloucester, hard and heavy, about four kilos, and it is m
 
 ### Nobody knows why
 
-The race is at least two hundred years old. The first written record, a letter, is from 1826, and it already says the event is old. Some historians think it began as a way to protect the villagers' right to keep animals on the hill. Others think it comes from a spring festival. In that story, the cheese is the sun, rolling back into the year. Nobody has proof. The village of Brockworth is at the bottom of the hill. Its people simply say their grandparents did it.
+The race is at least two hundred years old. The first written record is from the 1830s, but the race is probably older. Some historians think it began as a way to protect the villagers' right to keep animals on the hill. Others think it comes from a spring festival. In that story, the cheese is the sun, rolling back into the year. Nobody has proof. The village of Brockworth is at the bottom of the hill. Its people simply say their grandparents did it.
 
 ### The year it was cancelled
 

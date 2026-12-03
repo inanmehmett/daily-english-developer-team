@@ -9,8 +9,8 @@ The insect is a water bug. It is two millimetres long, smaller than a fingernail
 
 ### How it sings
 
-The bug does not sing with its mouth, and it does not use wings. It sings with its belly. It rubs one small part of its body against its belly, very fast. There is a ridge on the belly, like a very small comb. A finger on a comb makes a sound in the same way. The part it rubs is thinner than a human hair. How can something so small make a sound so big? Scientists still do not know.
+The bug does not sing with its mouth, and it does not use wings. It sings with its belly. It rubs one small part of its body against its belly, very fast. There is a ridge on the belly, like a very small comb. A finger on a comb makes a sound in the same way. The part it rubs is about as wide as a human hair. How can something so small make a sound so big? Scientists still do not know.
 
 ### Why so loud
 
-Only the males sing. They sing to find a female in the dark water. The river is full of small sounds. But the female hears the loudest bug first. She goes to him. So every summer, the loudest bugs win. Year after year, the sound of the river gets a little sharper.
+Only the males sing. They sing to find a female in the dark water. The river is full of small sounds. But the female hears the loudest bug first. She goes to him. So every summer, the loudest bugs win. That may be why these small bugs are so loud.

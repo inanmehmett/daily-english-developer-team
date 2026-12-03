@@ -1,7 +1,7 @@
 # The Vending Machine
 Seviye: A2 · Kimlik: 1237
 
-A narrow road climbs a mountain in the north of Japan. There are trees, a river, and no houses for many kilometres. Then, at a turn in the road, there is a vending machine, with its light on. It stands alone in the dark, humming, full of cold drinks and hot coffee in cans. Nobody guards it. Nobody has broken it. Somebody comes once a week to fill it. In Japan, there is one machine like this for every thirty people. It has the most machines in the world.
+A narrow road climbs a mountain in the north of Japan. There are trees, a river, and no houses for many kilometres. Then, at a turn in the road, there is a vending machine, with its light on. It stands alone in the dark, humming, full of cold drinks and hot coffee in cans. Nobody guards it. Nobody has broken it. Somebody comes once a week to fill it. In Japan, there is one vending machine for about every thirty people. No other country has so many machines for each person.
 
 ### What they sell
 

@@ -9,7 +9,7 @@ Two of the hearts are small. They sit next to the gills, the parts that take oxy
 
 ### Why blue
 
-Our blood is red because it carries iron, a metal. Octopus blood carries copper instead. Copper blood turns blue when it carries oxygen. The cold, deep sea has very little oxygen. There, copper blood works better than iron blood does. So the octopus is blue on the inside.
+Our blood is red because it carries iron, a metal. Octopus blood carries copper instead. Copper blood turns blue when it carries oxygen. Some octopuses live in cold, deep water with very little oxygen. There, copper blood can work better than iron blood. So the octopus is blue on the inside.
 
 ### Why it walks
 

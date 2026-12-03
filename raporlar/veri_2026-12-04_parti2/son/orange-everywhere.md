@@ -13,4 +13,4 @@ But for a while, orange was on the flag. The first Dutch flag, in the 1570s, had
 
 ### Orange days
 
-Today the colour stands for two things: the royal family and the national team. On King's Day, 27 April, the country wears it for one day. Football fans wear it for every match, and the team is called Oranje. The carrots in Dutch shops are orange for a related reason. The first carrots that people grew were purple or yellow. Orange ones were bred in the Netherlands in the seventeenth century, possibly in honour of the royal family. A colour that faded off the flag now covers the streets, the shirts, and the vegetables.
+Today the colour stands for two things: the royal family and the national team. On King's Day, 27 April, the country wears it for one day. Football fans wear it for every match, and the team is called Oranje. The carrots in Dutch shops are orange for a related reason. The first carrots that people grew were purple or yellow. Dutch farmers made orange ones popular in the seventeenth century, and later people linked them to the royal family. A colour that faded off the flag now covers the streets, the shirts, and the vegetables.

@@ -5,7 +5,7 @@ A path goes through a wood on a morning in early summer. The sun is high and the
 
 ### Three small pictures
 
-Japanese is written with characters, and each character is a small picture with a meaning. The word for the light on the path is made of three of them. The first means tree. The last means sun. The one in the middle means to leak, or to come through. Water comes through a crack in the same way. Tree, coming through, sun. The word does not say bright, or green, or beautiful. It says what the light is doing. It is leaking through the tree.
+Japanese is written with characters, and each character is a small picture with a meaning. The word for the light on the path uses three of them. The first means tree. The last means sun. The one in the middle means to leak, or to come through. Water comes through a crack in the same way. Tree, coming through, sun. The word does not say bright, or green, or beautiful. It says what the light is doing. It is leaking through the tree.
 
 ### Not the light, the leaking
 

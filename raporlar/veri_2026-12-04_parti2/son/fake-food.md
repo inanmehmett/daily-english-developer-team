@@ -1,7 +1,7 @@
 # Fake Food
 Seviye: A2 · Kimlik: 1232
 
-At lunchtime, a visitor walks along a busy street in Osaka. Outside a small restaurant, there is a glass case as high as a person's eyes. Inside there is a bowl of noodles in brown soup. Steam is rising from it. A pair of chopsticks lifts the noodles into the air. Next to it there is fried rice, curry and a slice of strawberry cake. The chopsticks do not move. The steam does not move. Nothing in the case has changed for ten years. All of it is plastic, and every piece was made by hand.
+At lunchtime, a visitor walks along a busy street in Osaka. Outside a small restaurant, there is a glass case as high as a person's eyes. Inside there is a bowl of noodles in brown soup. Steam is rising from it. A pair of chopsticks lifts the noodles into the air. Next to it there is fried rice, curry and a slice of strawberry cake. The chopsticks do not move. The steam does not move. Nothing in the case has changed for ten years. All of it is plastic, and most of it was made by hand.
 
 ### The window is the menu
 

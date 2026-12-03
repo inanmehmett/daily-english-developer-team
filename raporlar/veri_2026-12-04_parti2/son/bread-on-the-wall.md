@@ -9,7 +9,7 @@ Turkey eats a lot of bread. People there eat more bread than people in almost an
 
 ### Who takes it
 
-The bread on the wall has many places to go. Some people take it for their hens or their sheep. Some give it to the cats and dogs in the street. Others give it to the pigeons in the square. A neighbour with a big family may take a bag home. In some cities, the council collects old bread from special bread boxes. It sends the bread to farms for the animals.
+The bread on the wall has many places to go. Some people take it for their hens or their sheep. Some give it to the cats and dogs in the street. Others give it to the pigeons in the square. A neighbour with a big family may take a bag home. In some cities, the council collects old bread from special bread boxes. It gives the bread to animals in shelters and on farms.
 
 Old bread in the kitchen
 

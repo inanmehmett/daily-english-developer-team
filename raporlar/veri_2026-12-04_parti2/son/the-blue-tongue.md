@@ -13,4 +13,4 @@ A giraffe's favourite trees have thorns as long as a finger. So other animals st
 
 ### A long day
 
-A giraffe eats for up to sixteen hours a day. It eats about thirty kilos of leaves. It sleeps very little, a few minutes at a time, often standing up. In a whole day, it often sleeps less than an hour. It has no time for more. The leaves are small, and the tree is tall. The tongue has to go out again and again. It is half a metre long, dark blue, and it comes out all day long.
+A giraffe eats for sixteen to twenty hours a day. It eats about thirty kilos of leaves. It sleeps very little, a few minutes at a time, often standing up. In a whole day, it often sleeps less than an hour. It has no time for more. The leaves are small, and the tree is tall. The tongue has to go out again and again. It is half a metre long, dark blue, and it comes out all day long.

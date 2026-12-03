@@ -13,4 +13,4 @@ The town council did not want it. In the early 1950s the tomato fight was banned
 
 ### Twenty thousand tickets
 
-Today the tomatoes come from farms outside the region. They are grown for throwing, not eating: cheap, soft, and not very tasty. After the second rocket, fire trucks wash the square. The water comes from an old Roman aqueduct, a stone channel built long ago to carry water. The acid in the tomatoes leaves the stone cleaner than before. Since 2013 the town has sold tickets and limited the crowd to about twenty thousand. The fight lasts sixty minutes. The washing takes the rest of the afternoon.
+Today the tomatoes come from farms outside the region. They are grown for throwing, not eating: cheap, soft, and not very tasty. After the second rocket, fire trucks wash the square. The acid in the tomatoes leaves the stone cleaner than before. Since 2013 the town has sold tickets and limited the crowd to about twenty thousand. The fight lasts sixty minutes. The washing takes the rest of the afternoon.

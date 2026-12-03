@@ -9,8 +9,8 @@ The cat was called Tama. She belonged to the woman who had a small shop next to 
 
 ### The passengers come back
 
-Newspapers wrote about the cat with the hat. Then television wrote about her too. People came from Osaka, then from Tokyo, then from other countries. They rode the small train to the last station to see a cat. In one year, the number of passengers went up by seventeen percent. So the railway did not close. The company painted a train with cat ears and whiskers. In 2010, they built a new station building in the shape of a cat's face. It has two round windows for eyes. Tama got a bigger title, then a bigger one. She kept sleeping on the platform.
+Newspapers wrote about the cat with the hat. Then television wrote about her too. People came from Osaka, then from Tokyo, then from other countries. They rode the small train to the last station to see a cat. In her first month, the number of passengers went up by seventeen percent. So the railway did not close. The company painted a train with cat ears and whiskers. In 2010, they built a new station building in the shape of a cat's face. It has two round windows for eyes. Tama got a bigger title, then a bigger one. She kept sleeping on the platform.
 
 ### The next cat
 
-Tama worked at the station for eight years. She died in 2015, at the age of sixteen. Three thousand people came to the station for her funeral. The company gave her the title of Honorary Eternal Station Master. Her job went to a younger cat, Nitama, which means Tama the Second. Nitama sits in a small glass office, in the same small hat, and sleeps for most of the day. The little train still runs.
+Tama worked at the station for eight years. She died in 2015, at the age of sixteen. Three thousand people came to the station for her funeral. The company gave her the title of Honorary Eternal Station Master. Her job went to a younger cat, Nitama, which means Tama the Second. Nitama did the job for ten years, and today a new cat, Yontama, has it. The little train still runs.
