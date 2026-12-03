@@ -373,6 +373,20 @@ Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehme
    - **Etkisi:** değişen cümlelerin balonları (tur06) ve quiz soruları yeniden kontrol edilir; değişen cümlenin anahtarı değiştiği için o cümlelerin tur06 balonu düşer.
    - **Sıradaki partiler:** B1 (31), sonra B2–C1 (29) ve diziler (26). Pilotun önerisine göre B1–C1'de daha hafif bir kontrol.
 
+Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #38; yayın "yap" ile; 3 Ara gece)** · Mehmet: "yeni metin gelince bildirim işi vardı, onu yapalım"
+   - **Bulgu:**
+     - E6, kaydı okurun bugününde oluşturulmuş metne bakıyordu. Kapalı yüklenip sonra açılan Eylül metinleri hiç "yeni" sayılmıyordu; 3 Ara'da açılan 8 metin için de gitmedi.
+     - Geri dönüş bildiriminin "Bu hafta N hikâye eklendi" sayımı (E13) da aynıydı.
+   - **Düzeltme (PR #38):**
+     - `ReadingTexts.PublishedAt` sütunu (boş olabilir; boşsa kayıt tarihi geçer, mevcut metinler etkilenmez);
+     - yönetim panelinden açılınca otomatik doluyor;
+     - E6 ve E13 bu tarihe bakıyor.
+     - 4 yeni test, takım 1.898 geçti.
+   - **Mehmet'in kararı gerekiyor:**
+     1. **Bekleme süresi:** bugün aynı kişiye 7 günde bir E6. Günde bir yeni metinle okur haftada birini duyar. Editörün önerisi 2 gün.
+     2. **Kime:** E6 yalnız metni bugün açabilen (Premium ya da ücretsiz havuz/yolculuk metni) ve ilgi alanı metnin kategorisiyle eşleşen okura gidiyor. Ücretli metinler yalnız Premium ve deneme okurlarına (~15 kişi) duyurulur. Okuma yolculuğu ve ücretsiz metin stratejisiyle birlikte düşünülmeli.
+   - **Birleşince:** editör betiklerle açılan metinlerde `PublishedAt = now()` yazar; 3 Ara'da açılan 8 metin için tek satırlık veri düzeltmesi.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
