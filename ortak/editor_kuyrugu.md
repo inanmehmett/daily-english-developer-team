@@ -207,6 +207,17 @@ T. **Kuyruk 36: Makbuzu hiç gelmeyen satın alma için güvenlik ağı (kod, ay
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
+V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
+   1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
+   2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
+   3. **Teknik sınav, metin başına:** her cümle sınırı (kesim sessizlikte mi, kayma sn, kelime vurgusu, bozuk ses). Tablo. Tutmayan metin yeniden üretilir; bir model 4'ün 2'sinde tutmazsa elenir.
+   4. **Önizleme:** her metni kapalıyken uygulamada dinleme yolu (yönetici önizlemesi ya da yerel); Mehmet'e bağlantı.
+   5. **Yayın takvimi:** günde bir metin, tablodaki sırayla, okurun en çok okuduğu saatte; E6 bildirimi; o gün başka pazarlama bildirimi yok.
+      - **İlk yayından önce Mehmet'e tek "yap" satırı:** takvim, saat, geri alma (`IsActive` kapat + Google sesine dönüş).
+      - Sonraki günler aynı onayla, her gün tek satırlık rapor.
+   6. **Ölçüm:** yayından 7 gün sonra metin başına açan, dinleyen oranı, dinleyen başına cümle, bitiren, bildirim açılma; test hesapları hariç.
+   7. Kod sırası toplantı kararı 5: bekleyen zaman damgalı üretim işi önce dala, paragraf üretimi ayrı dalda testli; sunucuya ffmpeg.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 

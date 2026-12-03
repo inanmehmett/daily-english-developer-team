@@ -251,3 +251,52 @@ Mehmet: "Creator 275 bin karakter ile 121 bin karakter karmaşasını neden yaş
   - Tam v4 kazanırsa 275 bin yeter; kalan ~225 bin karakter için ~18 $ Top Up ya da ikinci ay. Parti parti ilerlendiği için ikinci ay da olur.
   - Paket bitince Starter'a düşürülür.
 - **Doğrulama (kuyruk 34'ün ilk adımı):** ilk 1.000 karakterlik API üretiminden önce ve sonra Developers > Analytics'te harcanan tutar okunur. v4 turbo için ~0,04 $, v4 için ~0,08 $ görünmeli. Farklıysa üretim durur, Mehmet'e yazılır.
+
+## Canlı deneme: 8 metin, 4 v4 + 4 v4 turbo, tek tek yayın (3 Ara 16:00)
+Mehmet, 3 Ara 15:51: "Senden 8 parça seçmeni istiyorum yeni planda. 4 tanesi biriyle, 4 tanesi diğeriyle yapılacak. Canlıda yayına alacak şekilde planlıyoruz. Bunları tek tek bildirim göndererek yayına alacağız."
+
+**Seçim ölçütü:**
+- Yalnız gözden geçirilmiş ve onaylı gövdeler (parti 1).
+- Kapağı canlıda ve zayıf listesinde olmayanlar.
+- Yayına alınmayacak 5 metin dışında.
+- Türler eşleşik **çiftler**: her çiftte iki metin aynı türde, aynı seste. Biri v4, biri v4 turbo. Böylece fark modelden gelir, ses ya da türden değil.
+- Elenenler: P07 Onions (yayına alınmayacak), P19 Flamingos (kapakta damga izi).
+
+| Gün | Çift | Metin | Türkçe ad | Tür | Ses | Model | Karakter |
+|---|---|---|---|---|---|---|---|
+| 1 | A | P11 The Bread on the Step | Basamaktaki Ekmek | kısa öykü, diyalog | Sarah | **v4** | 1.542 |
+| 2 | A | P12 The Same Blue Shoes | Aynı Mavi Ayakkabılar | kısa öykü, diyalog | Sarah | **v4 turbo** | 1.548 |
+| 3 | B | P01 Ketchup Had No Tomatoes | Domatessiz Ketçap | yemek tarihi | Eric | **v4 turbo** | 1.262 |
+| 4 | B | P03 England Rented Its Pineapples | Kiralık Ananas | yemek tarihi | Eric | **v4** | 1.221 |
+| 5 | C | P20 Snow Monkeys | Kar Maymunları | doğa | Matilda | **v4** | 1.440 |
+| 6 | C | P10 This Frog Freezes Every Winter | Her Kış Donan Kurbağa | doğa | Matilda | **v4 turbo** | 1.279 |
+| 7 | D | P14 Wilma Rudolph Could Not Walk | Yürüyemeyen Koşucu | biyografi | Chris | **v4 turbo** | 1.258 |
+| 8 | D | P15 Rosa Parks Was Not Tired | Rosa Parks Yorgun Değildi | biyografi | Chris | **v4** | 1.291 |
+
+- **Toplam ~10.800 karakter**: v4 ~5.500 (~0,44 $), v4 turbo ~5.300 (~0,21 $). Creator payından düşer.
+- **Hız:** A1, %15 yavaş. Tek parça paragraf üretimi, sessizlikten bölme, hizalama betiği (toplantı kararı 5).
+- **Sıra:** modeller her gün dönüşümlü. Çiftin iki metni ardışık günlerde, böylece aynı haftanın okuru ikisini de duyar.
+- **Öncelik:** ilk gün en güçlü öykü (Basamaktaki Ekmek), bildirimi en çok açtıracak olan.
+
+**Yayından önce (teknik ilke, 01:52):**
+- 8 metnin 8'i teknik sınavdan geçer: her cümle sınırı sessizlikte kesilmiş, kayma 0,3 sn altında, kelime vurgusu doğru, bozuk ses yok.
+- Bir metinde bir sınır bile tutmazsa o metin o modelle yayına girmez; yeniden üretilir.
+- Bir model 4 metninin ikisinde tutmazsa o model elenir; kalan metinler öbür modelle üretilir.
+- Mehmet her metni yayından önce uygulamada dinler (yerel ya da kapalı metin önizlemesi).
+
+**Bildirim:**
+- Her yayın günü tek bildirim: E6 "Yeni hikâye geldi · {ad} bugün eklendi, 5 dakikalık. Hemen oku."
+- Aynı gün başka pazarlama bildirimi gitmez: günlük hatırlatma o gün bu bildirime dönüşür, iki bildirim gitmez.
+- Saat, okurun en çok okuduğu saat (editör `ReadingSessions`'tan çıkarır).
+- Yeni bildirim metinleri onaylanırsa onlarla.
+
+**Ölçüm** (her metin, yayından sonraki 7 gün, test hesapları hariç):
+- metni açan;
+- en az bir cümle dinleyen oranı;
+- dinleyen başına cümle;
+- bitirme oranı;
+- bildirim açılma oranı.
+
+**Dürüst sınır (Nate):** metin başına haftada ~20–40 okur. 4'e 4'lük farkı ölçüm ancak çok büyükse gösterir. Asıl karar yine Mehmet'in kulağı ve teknik sınav. Ölçüm, "yeni ses zarar vermiyor mu"yu söyler.
+
+**Geri dönüş:** düşüş görülürse o metin Google sesine alınır (toplantı kararı 6).
