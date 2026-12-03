@@ -211,16 +211,16 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
    0. **Ses seçimi önce (Mehmet, 3 Ara 15:54: "Premium, en iyi sesleri istiyorum. Bunlar en iyiler mi?"):**
       - Voice Library'den (yalnız Professional Voice Clone) 10–12 aday. Koleksiyon: Narration ve Educational.
       - **Şartlar:**
-        - kredi çarpanı yok (1x);
+        - kredi çarpanı serbest, ama her adayın çarpanı ve Eylül paketine maliyeti tabloda (Mehmet, 3 Ara 15:57: "Bizi iki üst seviyeye çıkaracaksa para da verilir. Görmek, duymak isterim."). En az 4 aday çarpansız (1x), en az 4 aday çarpanlı olsun;
         - bildirim süresi (notice period) en az 1 yıl ya da ElevenLabs'in varsayılan sesi;
         - ticari kullanıma açık;
         - 1 Aralık aksan ilkesi (genel Amerikan; İngiltere metinleri için İngiliz);
         - yöresel ağız B2 altında yok;
         - ünlü ses taklidi diye tanıtılan ses yok.
-      - Iconic Marketplace sesleri (Burt Reynolds vb.) bu listeye girmez.
+      - **Telif ve hak riski taşıyan hiçbir ses yok** (Mehmet, 15:57: "Telif sorunu yaşama riski varsa onlara hiç girmeyelim"): Iconic Marketplace yok; ünlü bir sesin taklidi, benzeri ya da adını anan ses yok; lisansı belirsiz ya da sahibi doğrulanmamış (sarı tiksiz) ses yok.
       - Mevcut 5 varsayılan ses (Matilda, Eric, Sarah, Chris, Alice) de listede kalır.
       - Her aday aynı ~400 karakterlik A1 paragrafını v4 ile okur (toplam ≤5.000 karakter, ~0,40 $).
-      - Kör dinleme sayfası: isimsiz, sıra karışık, ses düzeyi eşit. Mehmet "en iyi 4"ü seçer.
+      - Kör dinleme sayfası: isimsiz, sıra karışık, ses düzeyi eşit. Mehmet önce fiyatı görmeden dinler, her sese 1–5 puan verir ve "en iyi 4"ü seçer. Sonra sayfa her sesin çarpanını ve Eylül paketine maliyetini (v4 ve v4 turbo) açar. Mehmet son seçimi fiyatı görerek yapar.
       - Tablodaki ses sütunu bu seçimle güncellenir: çift başına bir ses.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
