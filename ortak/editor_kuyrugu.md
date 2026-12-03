@@ -235,6 +235,13 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
         - **Değerlendirme formu sayfada** (rubrik `raporlar/2026-12-03_ses_rubrigi.md`): her ikili seçimde "neden?" etiketi (birden çok seçilebilir); uzun parçada her ses için kırmızı bayrak kutuları ve 1–3 tutturmalı puan.
         - Maliyet (düzeltildi): ikili tur ~5.400 + uzun parça 4 × 1.500 = ~11.400 karakter; çarpanlarla ~7 bin kredi, Creator'ın ~%6'sı. Önceki "≤6.000 karakter" ve "%2'den az" hesabı uzun parçayı saymıyordu.
         - Çarpanlı ses (7, 12, 13) ancak en iyi çarpansız sesi ikili karşılaştırmada açıkça (≥%70) yenerse son seçime girer.
+      - **2. tur, 1. kısım hazır (3 Ara 17:30, editör):** sayfa "Ses Adayları · İkili Tur". 9 ses, 14 eşleşme, her ses en az 3 kez (13 Angela 4 kez); eşleşme sırası ve A/B yeri rastgele. Etiketler ve bayraklar rubrikten.
+        - Metin, editörün yazdığı 502 karakterlik A1 öyküsü (Tom, büyükanne, Brighton treni). Diyalog, iki soru, sayılar (two, twenty, nineteen) ve yer adı içeriyor. Parti 1'de dördünü birden içeren parça yoktu.
+        - v4, tek istek, %15 yavaşlatma (atempo; v4'te hız ayarı yok).
+        - **Nesnel ön kontrol (sayfada gösterilmiyor):** 9 sesin 8'i metni hatasız okudu. 8 Christopher'da konuşma tanıma "Tom asked" yerine "masked", "cows" yerine "cow" duydu. Kelime sonu yutma olabilir (ölçüt 1, eleyici); Mehmet'in kulağıyla teyit edilecek.
+        - Harcama 1.989 kredi.
+        - **2. kısım (uzun parça) Mehmet'in ikili sonucundan sonra:** kazanan 4 ses, P01, P15 ve P10'dan ~500'er karakter.
+        - **Yöntem notu:** 38.0 "cümle cümle, bağlamlı (previous/next)" diyor; 38.2 ve toplantı kararı 5 "tek parça paragraf, sessizlikten bölme". 2 Aralık ölçümünde `next_text` cümle sonunda bozuk ses yaptı. Editör uzun parçayı 38.2'deki gerçek üretim yöntemiyle üretecek: paragraf tek istek, sessizlikten cümlelere bölme, uygulamadaki gibi 0,3 sn arayla birleştirme. Ek yerleri böylece duyulur. Ekip cümle cümle isterse söylesin.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
    3. **Teknik sınav, metin başına:** her cümle sınırı (kesim sessizlikte mi, kayma sn, kelime vurgusu, bozuk ses). Tablo. Tutmayan metin yeniden üretilir; bir model 4'ün 2'sinde tutmazsa elenir.
