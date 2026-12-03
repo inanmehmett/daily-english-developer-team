@@ -322,6 +322,18 @@ X. **Kuyruk 39: Zayıf 15 kapağın yeniden üretimi (ekibin işi; Mehmet, 3 Ara
    - **Teslim:** `~/DailyEnglish-kapak/eylul/secilen/<slug>.jpg` aynı adla (1248×1704); eski dosya `eski/` altına taşınır, silinmez.
    - **Değiştirme (editör, Mehmet'in "yap"ıyla):** sunucu kapak klasörüne yükleme (832 px JPEG + WebP, kuyruk 25 yolu). Adres aynı kalırsa uygulama ve CDN önbelleği eskiyi gösterebilir; dosya adına sürüm eki (`<slug>-v2`) ve `ImageUrl` güncellemesi, yedek ve geri alma ile.
 
+Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehmet, 3 Ara akşam: "şimdi kalite kontrol işlerini hallet")**
+   - **Kapsam:** başlık listesindeki 68 A1/A2 metninin parti 1 dışındaki 49'u. 16'sı 27 Kas pilotunda okunmuştu ama düzeltilmemişti; tutarlılık için onlar da yeniden okunuyor.
+   - **Yöntem (parti 1 ile aynı):**
+     1. betik (cümle uzunluğu, kısa cümle oranı, bağlaç, edilgen, perfect);
+     2. kör okur (seviyeye uygun Türk yetişkin);
+     3. uzman düzeltme (Charles, Paul, Tomris; okunabilirlik kuralları 1–7, olgu kontrolü);
+     4. düzeltmelere bağımsız göz.
+   - Metin başına üç ayrı `claude -p` (sonnet) okuması, 4 işçi; hat `~/DailyEnglish-kapak/kalite/parti2/` (`isci.sh`, `kos.sh`, çıktı `kor/ uzman/ bagimsiz/ betik/`). Başladı 3 Ara 21:29.
+   - **Sonra:** editör birleşik raporu yazar (metin başına karar, düzeltme tablosu, olgu şüpheleri). Mehmet onaylar. Ardından kapalı metinlere yazma betiği.
+   - **Etkisi:** değişen cümlelerin balonları (tur06) ve quiz soruları yeniden kontrol edilir; değişen cümlenin anahtarı değiştiği için o cümlelerin tur06 balonu düşer.
+   - **Sıradaki partiler:** B1 (31), sonra B2–C1 (29) ve diziler (26). Pilotun önerisine göre B1–C1'de daha hafif bir kontrol.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
