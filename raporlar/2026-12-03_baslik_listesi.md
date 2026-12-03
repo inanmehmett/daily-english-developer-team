@@ -23,7 +23,7 @@
 ## Vitrin durumu
 - **hazır (18):** kalite okumasından geçmiş (parti 1), kapağı sorunsuz.
 - **önce kalite okuması (44):** başlık hazır, ama metin yayından önce parti 1 gibi kör okuma ve seviye kontrolünden geçmeli; bilgilerin doğruluğu da bu okumada denetlenir.
-- **kapak düzeltilmeli (6):** Flamingo, Tek Ağaçlık Orman, Zürafa, Karga, Komorebi, Üç Kâse Su. Ayrıntı `Sorunlu Kapaklar` sayfasında.
+- **Kapak notu (6):** Flamingo, Tek Ağaçlık Orman, Zürafa, Karga, Komorebi, Üç Kâse Su. Mehmet (3 Ara): zayıf kapak yayını engellemez; ekip yeniden üretir, gelince değiştirilir (kuyruk 39). Bu 6 metin tabloda öbür durumlarına göre sayıldı.
 - **Vitrin adayı (20)** sütunu editörün önerisi; reklam ve vitrinde öne çıkacak metinleri Mehmet seçer.
 
 ## Liste

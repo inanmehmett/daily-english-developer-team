@@ -18,7 +18,7 @@ no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_a
 60	quiet-trouble-follow-the-fence	A2	Follow the Fence	Sisteki Çit	Sisteki Çit	11	hayır	gizem	şimdiki		önce kalite okuması	
 61	quiet-trouble-the-thursday-bus	A2	The Thursday Bus	Perşembe Otobüsü	Perşembe Otobüsü	16	hayır	hikâye	şimdiki		önce kalite okuması	
 62	wild-facts-why-bridges-have-gaps	A2	Why Bridges Have Gaps	Köprüdeki Boşluk	Köprüdeki Boşluk	16	hayır	keşif	şimdiki		önce kalite okuması	
-63	wild-facts-cold-water-feels-warmer	A2	Cold Water Feels Warmer	Üç Kâse Su	Aynı Su, İki Farklı His	23	evet	keşif	ChatGPT		kapak düzeltilmeli	kapak: tarife uymuyor
+63	wild-facts-cold-water-feels-warmer	A2	Cold Water Feels Warmer	Üç Kâse Su	Aynı Su, İki Farklı His	23	evet	keşif	ChatGPT		önce kalite okuması	kapak: tarife uymuyor (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 65	wild-facts-rome-drank-from-the-hills	A2	Rome Drank From the Hills	Tepelerden Gelen Su	Roma'nın Gizli Su Yolları	25	evet	keşif	editör		önce kalite okuması	
 75	bikes-outnumber-people	A2	Bikes Outnumber People	İnsandan Çok Bisiklet	İnsandan Çok Bisiklet	21	hayır	keşif	şimdiki		önce kalite okuması	
 78	kings-day	A1	King's Day	Kral Günü	Hollanda'nın En Büyük Pazarı	28	evet	keşif	ChatGPT		hazır	
@@ -31,11 +31,11 @@ no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_a
 87	why-do-they-give-books-with-roses	A2	Why Do They Give Books With Roses?	Bir Gül, Bir Kitap	Bir Gül, Bir Kitap	18	hayır	hikâye	şimdiki	evet	önce kalite okuması	
 91	why-do-they-throw-colour-at-each-other	A2	Why Do They Throw Colour at Each Other?	Renk Savaşı	Renk Savaşı	11	hayır	keşif	şimdiki		önce kalite okuması	
 92	why-do-they-throw-tomatoes-at-each-other	A2	Why Do They Throw Tomatoes at Each Other?	Domates Savaşı	Domates Savaşı	14	hayır	keşif	şimdiki	evet	önce kalite okuması	
-98	pink-flamingos-are-not-pink	A1	Pink Flamingos Are Not Pink	Pembe Doğmayan Flamingo	Flamingo Neden Pembe?	21	evet	soru	editör	evet	kapak düzeltilmeli	kapak: damga izi
+98	pink-flamingos-are-not-pink	A1	Pink Flamingos Are Not Pink	Pembe Doğmayan Flamingo	Flamingo Neden Pembe?	21	evet	soru	editör	evet	hazır	kapak: damga izi (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 99	rain-that-never-lands	A2	Rain That Never Lands	Yere Düşmeyen Yağmur	Sisten Su Toplamak	18	evet	keşif	editör		önce kalite okuması	
 100	snow-monkeys	A1	Snow Monkeys	Kar Maymunları	Kar Maymunları	14	hayır	keşif	Mehmet	evet	hazır	
-101	the-blue-tongue	A2	The Blue Tongue	Zürafanın Mavi Dili	Zürafanın Mavi Dili	19	hayır	keşif	şimdiki		kapak düzeltilmeli	kapak: tarife uymuyor
-102	the-crow-and-the-mask	A2	The Crow and the Mask	Karga ve Maske	Kargalar Yüzleri Unutmaz	24	evet	keşif	editör	evet	kapak düzeltilmeli	kapak: tarife uymuyor
+101	the-blue-tongue	A2	The Blue Tongue	Zürafanın Mavi Dili	Zürafanın Mavi Dili	19	hayır	keşif	şimdiki		önce kalite okuması	kapak: tarife uymuyor (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
+102	the-crow-and-the-mask	A2	The Crow and the Mask	Karga ve Maske	Kargalar Yüzleri Unutmaz	24	evet	keşif	editör	evet	önce kalite okuması	kapak: tarife uymuyor (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 103	the-immortal-jellyfish	A2	The Immortal Jellyfish	Ölümsüz Denizanası	Ölümsüz Denizanası	18	hayır	keşif	şimdiki	evet	önce kalite okuması	
 104	the-longest-sleep	A1	The Longest Sleep	En Uzun Uyku	Dört Yıl Uyuyan Salyangoz	25	evet	gizem	editör	evet	önce kalite okuması	
 105	the-loudest-animal	A1	The Loudest Animal	En Gürültülü Hayvan	Dünyanın En Gürültülü Böceği	28	evet	keşif	editör		önce kalite okuması	
@@ -60,9 +60,9 @@ no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_a
 140	tulips-came-from-here	A2	Tulips Came From Here	Laleler Buradan Gitti	İstanbul'dan Giden Lale	23	evet	keşif	editör		önce kalite okuması	
 141	underground-cities	A2	Underground Cities	Yeraltı Şehirleri	Duvarın Arkasındaki Şehir	25	evet	gizem	editör	evet	önce kalite okuması	
 143	hygge	A2	Hygge	Hygge	Hygge: Mum Işığının Adı	23	evet	keşif	editör		önce kalite okuması	
-144	komorebi	A2	Komorebi	Komorebi	Yaprakların Arasındaki Işık	27	evet	keşif	editör		kapak düzeltilmeli	kapak: tarife uymuyor
+144	komorebi	A2	Komorebi	Komorebi	Yaprakların Arasındaki Işık	27	evet	keşif	editör		önce kalite okuması	kapak: tarife uymuyor (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 147	sobremesa	A2	Sobremesa	Sobremesa	Yemekten Sonraki Sohbet	23	evet	keşif	editör		önce kalite okuması	
-149	one-tree-a-whole-forest	A1	One Tree, a Whole Forest	Tek Ağaçlık Orman	Tek Ağaçlık Orman	17	hayır	gizem	şimdiki	evet	kapak düzeltilmeli	kapak: silik imza olabilir
+149	one-tree-a-whole-forest	A1	One Tree, a Whole Forest	Tek Ağaçlık Orman	Tek Ağaçlık Orman	17	hayır	gizem	şimdiki	evet	önce kalite okuması	kapak: silik imza olabilir (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 150	the-bridges-that-grow	A2	The Bridges That Grow	Büyüyen Köprüler	Ağaçtan Yaşayan Köprüler	24	evet	keşif	editör	evet	önce kalite okuması	
 151	the-game-with-an-elephant-in-it	A2	The Game With an Elephant in It	Satrancın Eski Taşları	Satrançtaki Kayıp Fil	21	evet	gizem	editör		önce kalite okuması	
 152	the-lunch-that-knows-its-way	A1	The Lunch That Knows Its Way	Yolunu Bilen Öğle Yemeği	Hindistan'ın Dakik Yemekleri	28	evet	keşif	editör		önce kalite okuması	

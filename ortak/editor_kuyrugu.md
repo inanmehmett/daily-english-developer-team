@@ -305,6 +305,23 @@ W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · 
      - 2 soru, 40 keşif, 13 gizem, 13 hikâye. En çok 28 harf; canlıyla çakışma 0.
      - Mehmet'in onayını bekliyor; canlıya yazma onaydan sonra betikle.
 
+X. **Kuyruk 39: Zayıf 15 kapağın yeniden üretimi (ekibin işi; Mehmet, 3 Ara akşam)** · Mehmet: "bunları tekrar üretmesi için ekibe not yaz. ekip üretir görselleri. ama bunlar düzelene kadar da devam edelim. böyle yayın sorun olmaz. yenileri üretilince de değiştirilir."
+   - **Karar:** zayıf kapaklar yayını engellemez. Metinler bugünkü kapaklarıyla yayına alınabilir; yeni kapak gelince değiştirilir. Başlık listesindeki "kapak düzeltilmeli" durumu bu yüzden engel değil, not.
+   - **Kim:** ekip (Dieter seçer ve kontrol eder). Üretim Leonardo'da, tarayıcı oturumuyla (`claude --chrome`); editörün VS Code oturumunda Chrome aracı yok.
+   - **Liste ve sorunlar:** `raporlar/2026-12-01_kapak_uretimi.md` "Kabul edildi ama zayıf"; görüntüler "Sorunlu Kapaklar" sayfasında ve `veri_2026-12-01_kapaklar/zayif_ve_canli_yan_yana.png`.
+   - **Öncelik:**
+     1. **Yazı ya da rakam izi (4):**
+        - pink-flamingos-are-not-pink (damga izi; vitrin adayı);
+        - one-tree-a-whole-forest (silik imza; vitrin adayı);
+        - boat-four-s1e3-ottos-own-rate (duvarda rakamlar);
+        - where-that-feeling-binets-warning-about-iq (sahte başlık).
+     2. **Görünüm (1):** why-do-they-make-skulls-out-of-sugar (gerçek kafatası gibi; şeker kafatası, renkli süslerle).
+     3. **Tarife uymuyor (10):** the-blue-tongue, the-crow-and-the-mask, learned-helplessness, originals-hoppers-impossible-compiler, originals-tambora-took-the-summer, the-oldest-temple, komorebi, wild-facts-cold-water-feels-warmer, boat-four-s1e7-lina-in-seat-two, the-closed-country.
+   - **Maliyet:** kapak başına 32 jeton, 15'i ~480 jeton (kalan 18.171). 1 ve 2 önce (5 kapak, ~160 jeton).
+   - **Ölçüt (1 Ara yöntemi):** tek nesne, üst üçte bir boş, yazı ve yüz yok, tek vurgu rengi, tarifin kontrol satırı. Her üretimin 4 varyantı kontak tablosunda görülür, biri seçilir.
+   - **Teslim:** `~/DailyEnglish-kapak/eylul/secilen/<slug>.jpg` aynı adla (1248×1704); eski dosya `eski/` altına taşınır, silinmez.
+   - **Değiştirme (editör, Mehmet'in "yap"ıyla):** sunucu kapak klasörüne yükleme (832 px JPEG + WebP, kuyruk 25 yolu). Adres aynı kalırsa uygulama ve CDN önbelleği eskiyi gösterebilir; dosya adına sürüm eki (`<slug>-v2`) ve `ImageUrl` güncellemesi, yedek ve geri alma ile.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
