@@ -315,7 +315,14 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
        - uygulamanın cümle arasına eklediği 0,3 sn toplamın içinde sayılır.
        - Kırpma ve ekleme `son_hal.py` ile; Google klipleri ölçü değil (sonları ~55 ms).
      - **P11 Mehmet'in onayından geçti** (önizleme sayfasında dinledi). Kalan 7 metin aynı ayarlarla üretiliyor.
-     - **Canlıya alma bekliyor:** (a) yolu, yani dosyaları ses deposuna yükleme ve `SentenceAudioClips` satırları için depo anahtarını ekrana basmadan okuyan yardımcı araç. Mehmet'in onayı gerekiyor.
+     - **8 metnin sesi canlıda, metinler kapalı (3 Ara gece; Mehmet: "onayladım hepsini … hemen canlıya alalım"):**
+       - 295 cümle sesi ses deposuna yüklendi (`~/.claude/bin/de-prod-audio-put`; anahtarlar Railway'den okunuyor, basılmıyor) ve 295 `SentenceAudioClips` satırı yazıldı. Betik `EylulElevenLabs8_2026_12_03.sql`, geri alma `_REVERT.sql`, yedek `_Backup_EylulElevenLabs8_2026_12_03`.
+       - 8 metne ses atandı: 1150, 1151, 1153, 1154 Jessa; 1124, 1126 Christopher; 1215, 1149 Amsdell.
+       - Teknik sınav 8/8 temiz. Sessizlikte kesilmeyen sınırlar paragrafı bölerek yeniden üretildi.
+       - Maliyet bu tur ~6.900 kredi; ay toplamı 18.311/121.480.
+       - Dosyaların kalıcı kopyası `~/DailyEnglish-kapak/ses/eylul8/`.
+       - **Uygulamada görmek için metnin açık olması gerekiyor** (kapalı metin yöneticiye de 404). Açmadan önce 8 metnin yeni başlığı yazılmalı: canlıda hâlâ "Yürüyemeyen Koşucu", "Kiralık Ananas", "Her Kış Donan Kurbağa", "Rosa Parks Yorgun Değildi" görünüyor.
+       - **Not:** yükleme aracının ilk denemesi hata mesajında depo erişim anahtarının kimliğini (gizli anahtarı değil) ekrana bastı. Araç düzeltildi; anahtarı yenilemek isteğe bağlı.
 
 W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
    - **Mehmet'in seçtikleri, adları olduğu gibi kalıyor:** Hindistan'a Buz Satmak (P05), Kar Maymunları (P20), Basamaktaki Ekmek (P11).
