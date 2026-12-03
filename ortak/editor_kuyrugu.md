@@ -322,6 +322,11 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
        - Maliyet bu tur ~6.900 kredi; ay toplamı 18.311/121.480.
        - Dosyaların kalıcı kopyası `~/DailyEnglish-kapak/ses/eylul8/`.
        - **Uygulamada görmek için metnin açık olması gerekiyor** (kapalı metin yöneticiye de 404). Açmadan önce 8 metnin yeni başlığı yazılmalı: canlıda hâlâ "Yürüyemeyen Koşucu", "Kiralık Ananas", "Her Kış Donan Kurbağa", "Rosa Parks Yorgun Değildi" görünüyor.
+       - **YAYINDA (3 Ara gece; Mehmet: "hepsini şimdi gönder"):**
+         - 4 başlık canlıya yazıldı: Yürüyemez Dediler, Sofrada Yenmeyen Meyve, Donup Uyanan Kurbağa, Otobüsteki Koltuk. Betik `EylulTitles8_2026_12_03.sql`, geri alma `_REVERT`.
+         - 8 metin açıldı. Betik `EylulOpen8_2026_12_03.sql`, geri alma `_REVERT`. Açık metin 287 → 295.
+         - Sekizi de A1, ücretli: başlangıç paketi ve günün ücretsiz metni değil. Ücretsiz okur bunları günlük ücretsiz hakkıyla açabilir.
+         - Yeni metin bildirimi (E6) bu metinler için gitmeyecek: kayıt tarihi 30 Kas (kuyruk 41).
        - **Not:** yükleme aracının ilk denemesi hata mesajında depo erişim anahtarının kimliğini (gizli anahtarı değil) ekrana bastı. Araç düzeltildi; anahtarı yenilemek isteğe bağlı.
 
 W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
