@@ -4,7 +4,7 @@
 **Veri:** `veri_2026-12-03_basliklar/basliklar.tsv` (geliştirici için; `slug` canlıdaki kayıtla eşleşir, yazılacak alan `SubtitleTR`). **Durum:** öneri; canlıya yazılmadı, Mehmet'in onayını bekliyor.
 
 ## İsimlendirme standardı
-1. **Keşif duygusu, soru değil.** Başlık soru sormadan merak uyandırır: Duvarın Arkasındaki Şehir, Sofranın En Pahalı Meyvesi, Bir Gül Bir Kitap. 68 başlığın yalnız 2'si soru (Havuç Neden Turuncu?, Flamingo Neden Pembe?); ikisi de en güçlü görsel vaat.
+1. **Keşif duygusu, soru değil.** Başlık soru sormadan merak uyandırır: Duvarın Arkasındaki Şehir, Sofrada Yenmeyen Meyve, Bir Gül Bir Kitap. 68 başlığın yalnız 2'si soru (Havuç Neden Turuncu?, Flamingo Neden Pembe?); ikisi de en güçlü görsel vaat.
 2. **Üç model:**
    - keşif: bir gerçeği somut bir nesneyle verir (Ağaçtan Yaşayan Köprüler);
    - gizem: bir şeyi açık bırakır (Altıncı Anahtar);
@@ -16,7 +16,7 @@
 ## Özet
 - 68 başlık: 40 keşif, 13 gizem, 13 hikâye, 2 soru. 45'i değişiyor, 23'ü şimdiki adıyla kalıyor.
 - Mehmet'in kararıyla şimdiki adı kalanlar: Hindistan'a Buz Satmak, Kar Maymunları, Basamaktaki Ekmek.
-- ChatGPT yorumundan alınanlar: Aynı Su, İki Farklı His · Hollanda'nın En Büyük Pazarı · Kahvenin Üstündeki Waffle. Ayrıca şimdiki adlarına dönülenler: Altıncı Anahtar, Sisteki Çit, Perşembe Otobüsü, Renk Savaşı. Önerdiği üç ad 28 harfi aştığı için kısaltıldı.
+- ChatGPT yorumundan alınanlar: Aynı Su, İki Farklı His · Hollanda'nın En Büyük Pazarı · Kahvenin Üstündeki Waffle. Ayrıca şimdiki adlarına dönülenler: Altıncı Anahtar, Sisteki Çit, Perşembe Otobüsü, Önerdiği üç ad 28 harfi aştığı için kısaltıldı.
 - Yürüyemeyen Koşucu → Yürüyemez Dediler (Mehmet: eski ad kötü).
 - Canlıdaki 287 adla çakışma yok; liste içinde çift ad yok.
 
@@ -32,7 +32,7 @@
 |---|---|---|---|---|---|---|---|
 | 9 | A1 | Ketchup Had No Tomatoes | Domatessiz Ketçap | Domatessiz Ketçap | 17 | keşif | hazır |
 | 10 | A1 | Before Holland, Carrots Were Purple | Havuç Eskiden Mordu | **Havuç Neden Turuncu?** | 20 | soru | hazır ★ |
-| 11 | A1 | England Rented Its Pineapples | Kiralık Ananas | **Sofranın En Pahalı Meyvesi** | 26 | hikâye | hazır ★ |
+| 11 | A1 | England Rented Its Pineapples | Kiralık Ananas | **Sofrada Yenmeyen Meyve** | 26 | hikâye | hazır ★ |
 | 12 | A1 | Italy Called the Fork Rude | Çatal Neden Ayıptı? | **Ayıp Sayılan Çatal** | 18 | keşif | hazır |
 | 13 | A1 | Boston Sold Ice to India | Hindistan'a Buz Satmak | Hindistan'a Buz Satmak | 22 | hikâye | hazır ★ |
 | 14 | A1 | Mexico Drank Its Chocolate | Çikolata İçilirdi | **Çikolatanın İlk Hâli** | 20 | keşif | hazır |
@@ -60,7 +60,7 @@
 | 84 | A1 | The Open Curtains | Açık Perdeler | **Perdesi Kapanmayan Evler** | 24 | gizem | hazır |
 | 86 | A2 | Why Do They Chase a Cheese Down a Hill? | Tepeden Yuvarlanan Peynir | **Peynirin Peşinden Koşmak** | 24 | hikâye | önce kalite okuması ★ |
 | 87 | A2 | Why Do They Give Books With Roses? | Bir Gül, Bir Kitap | Bir Gül, Bir Kitap | 18 | hikâye | önce kalite okuması ★ |
-| 91 | A2 | Why Do They Throw Colour at Each Other? | Renk Savaşı | Renk Savaşı | 11 | keşif | önce kalite okuması |
+| 91 | A2 | Why Do They Throw Colour at Each Other? | **Renklerin Bayramı** | Renk Savaşı | 11 | keşif | önce kalite okuması |
 | 92 | A2 | Why Do They Throw Tomatoes at Each Other? | Domates Savaşı | Domates Savaşı | 14 | keşif | önce kalite okuması ★ |
 | 98 | A1 | Pink Flamingos Are Not Pink | Pembe Doğmayan Flamingo | **Flamingo Neden Pembe?** | 21 | soru | hazır (kapak notu) ★ |
 | 99 | A2 | Rain That Never Lands | Yere Düşmeyen Yağmur | **Sisten Su Toplamak** | 18 | keşif | önce kalite okuması |
@@ -90,7 +90,7 @@
 | 136 | A1 | The Ferry Simit | Vapurdaki Simit | **Martıların Simidi** | 17 | hikâye | önce kalite okuması ★ |
 | 140 | A2 | Tulips Came From Here | Laleler Buradan Gitti | **İstanbul'dan Giden Lale** | 23 | keşif | önce kalite okuması |
 | 141 | A2 | Underground Cities | Yeraltı Şehirleri | **Duvarın Arkasındaki Şehir** | 25 | gizem | önce kalite okuması ★ |
-| 143 | A2 | Hygge | Hygge | **Hygge: Mum Işığının Adı** | 23 | keşif | önce kalite okuması |
+| 143 | A2 | Hygge | Hygge | **Hygge: Bir Odanın Duygusu** | 23 | keşif | önce kalite okuması |
 | 144 | A2 | Komorebi | Komorebi | **Yaprakların Arasındaki Işık** | 27 | keşif | önce kalite okuması (kapak notu) |
 | 147 | A2 | Sobremesa | Sobremesa | **Yemekten Sonraki Sohbet** | 23 | keşif | önce kalite okuması |
 | 149 | A1 | One Tree, a Whole Forest | Tek Ağaçlık Orman | Tek Ağaçlık Orman | 17 | gizem | önce kalite okuması (kapak notu) ★ |
@@ -104,3 +104,9 @@
 ## Sonraki adım
 - Mehmet onaylarsa: `basliklar.tsv`'den `SubtitleTR` güncelleme betiği (yedek ve geri alma ile), kapalı metinlere yazılır. Okur bugün bir şey görmez.
 - Açıklamalar (`DescriptionTR`) yeni başlıkla çelişiyorsa ayrıca gözden geçirilir; bugünkü açıklamaların hiçbiri başlığa bağlı cümle içermiyor.
+
+## İkinci gözden geçirme (3 Ara, ChatGPT yorumu metinle karşılaştırıldı)
+- Aynı Su, İki Farklı His: metne uyuyor, kalıyor.
+- Sofranın En Pahalı Meyvesi → **Sofrada Yenmeyen Meyve**: metin ananasın pahalı olduğunu ve kiralanıp yenmediğini söylüyor, "en pahalı" iddiası yok.
+- Hygge: Mum Işığının Adı → **Hygge: Bir Odanın Duygusu**: metnin ara başlığı "A word for a feeling in a room"; mumlar ışık için yanmıyor.
+- Renk Savaşı → **Renklerin Bayramı**: Holi bir bahar bayramı; "Domates Savaşı" ile aynı kalıbı tekrar etmiyor.

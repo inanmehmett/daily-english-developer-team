@@ -1,7 +1,7 @@
 no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_adayi	vitrin_durumu	not
 9	wasnt-always-ketchup-had-no-tomatoes	A1	Ketchup Had No Tomatoes	Domatessiz Ketçap	Domatessiz Ketçap	17	hayır	keşif	şimdiki		hazır	
 10	wasnt-always-before-holland-carrots-were-purple	A1	Before Holland, Carrots Were Purple	Havuç Eskiden Mordu	Havuç Neden Turuncu?	20	evet	soru	editör	evet	hazır	
-11	wasnt-always-england-rented-its-pineapples	A1	England Rented Its Pineapples	Kiralık Ananas	Sofranın En Pahalı Meyvesi	26	evet	hikâye	editör	evet	hazır	
+11	wasnt-always-england-rented-its-pineapples	A1	England Rented Its Pineapples	Kiralık Ananas	Sofrada Yenmeyen Meyve	22	evet	gizem	"editör (metinde ""en pahalı"" iddiası yok)"	evet	hazır	
 12	wasnt-always-italy-called-the-fork-rude	A1	Italy Called the Fork Rude	Çatal Neden Ayıptı?	Ayıp Sayılan Çatal	18	evet	keşif	editör		hazır	
 13	wasnt-always-boston-sold-ice-to-india	A1	Boston Sold Ice to India	Hindistan'a Buz Satmak	Hindistan'a Buz Satmak	22	hayır	hikâye	Mehmet	evet	hazır	
 14	wasnt-always-mexico-drank-its-chocolate	A1	Mexico Drank Its Chocolate	Çikolata İçilirdi	Çikolatanın İlk Hâli	20	evet	keşif	editör		hazır	
@@ -29,7 +29,7 @@ no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_a
 84	the-open-curtains	A1	The Open Curtains	Açık Perdeler	Perdesi Kapanmayan Evler	24	evet	gizem	editör		hazır	
 86	why-do-they-chase-a-cheese-down-a-hill	A2	Why Do They Chase a Cheese Down a Hill?	Tepeden Yuvarlanan Peynir	Peynirin Peşinden Koşmak	24	evet	hikâye	editör	evet	önce kalite okuması	
 87	why-do-they-give-books-with-roses	A2	Why Do They Give Books With Roses?	Bir Gül, Bir Kitap	Bir Gül, Bir Kitap	18	hayır	hikâye	şimdiki	evet	önce kalite okuması	
-91	why-do-they-throw-colour-at-each-other	A2	Why Do They Throw Colour at Each Other?	Renk Savaşı	Renk Savaşı	11	hayır	keşif	şimdiki		önce kalite okuması	
+91	why-do-they-throw-colour-at-each-other	A2	Why Do They Throw Colour at Each Other?	Renk Savaşı	Renklerin Bayramı	17	evet	keşif	editör (Domates Savaşı ile tekrarı önler)		önce kalite okuması	
 92	why-do-they-throw-tomatoes-at-each-other	A2	Why Do They Throw Tomatoes at Each Other?	Domates Savaşı	Domates Savaşı	14	hayır	keşif	şimdiki	evet	önce kalite okuması	
 98	pink-flamingos-are-not-pink	A1	Pink Flamingos Are Not Pink	Pembe Doğmayan Flamingo	Flamingo Neden Pembe?	21	evet	soru	editör	evet	hazır	kapak: damga izi (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 99	rain-that-never-lands	A2	Rain That Never Lands	Yere Düşmeyen Yağmur	Sisten Su Toplamak	18	evet	keşif	editör		önce kalite okuması	
@@ -59,7 +59,7 @@ no	slug	seviye	title_en	ad_simdiki	ad_son	karakter	degisti	model	kaynak	vitrin_a
 136	the-ferry-simit	A1	The Ferry Simit	Vapurdaki Simit	Martıların Simidi	17	evet	hikâye	editör	evet	önce kalite okuması	
 140	tulips-came-from-here	A2	Tulips Came From Here	Laleler Buradan Gitti	İstanbul'dan Giden Lale	23	evet	keşif	editör		önce kalite okuması	
 141	underground-cities	A2	Underground Cities	Yeraltı Şehirleri	Duvarın Arkasındaki Şehir	25	evet	gizem	editör	evet	önce kalite okuması	
-143	hygge	A2	Hygge	Hygge	Hygge: Mum Işığının Adı	23	evet	keşif	editör		önce kalite okuması	
+143	hygge	A2	Hygge	Hygge	Hygge: Bir Odanın Duygusu	25	evet	keşif	"editör (metin: ""a feeling in a room"")"		önce kalite okuması	
 144	komorebi	A2	Komorebi	Komorebi	Yaprakların Arasındaki Işık	27	evet	keşif	editör		önce kalite okuması	kapak: tarife uymuyor (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
 147	sobremesa	A2	Sobremesa	Sobremesa	Yemekten Sonraki Sohbet	23	evet	keşif	editör		önce kalite okuması	
 149	one-tree-a-whole-forest	A1	One Tree, a Whole Forest	Tek Ağaçlık Orman	Tek Ağaçlık Orman	17	hayır	gizem	şimdiki	evet	önce kalite okuması	kapak: silik imza olabilir (yayını engellemez, yeni kapak gelince değişir; kuyruk 39)
