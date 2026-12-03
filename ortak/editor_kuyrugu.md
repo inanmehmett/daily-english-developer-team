@@ -265,6 +265,25 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
         - **Uzun parçaya:** Jessa, Christopher, Jessica Anne Bogart ve dördüncü olarak Eric ya da Jane (ikisi de 1/3).
           - Editörün önerisi Eric: Christopher İngiliz olduğu için Amerikan metinlerde tek erkek ses o.
           - Jane yedek.
+      - **Uzun parça hazır (3 Ara akşam, editör; Mehmet: "ses sayısını artırabiliriz … tekdüze düşüp sıkıcılaşan ses istemiyoruz"):** sayfa "Uzun Parça · Tekdüzelik Sınavı". Mehmet'in isteğiyle isimli; her sesin adı, türü, artı ve eksileri yazıyor.
+        - 7 ses: Jessa, Christopher, Jessica Anne Bogart, Eric, Jane ve karşılaştırma için elenen Matthew ve Amsdell.
+        - Üç parça arka arkaya, ~500'er karakter: P01 komik, P15 ciddi, P10 bilgi. Üretim 38.2 yöntemiyle: tek istek, cümlelere bölme, 0,3 sn ara, %15 yavaş. Ses başına ~2,5 dk.
+        - **Ölçüm:**
+
+          | Ses | Cümle sonu sert iniş | Sonların çeşitliliği |
+          |---|---|---|
+          | Amsdell | %31 | 12,6 |
+          | Jessa | %25 | 10,1 |
+          | Matthew | %57 | 10,6 |
+          | Jane | %49 | 6,7 |
+          | Christopher | %42 | 6,0 |
+          | Eric | %75 | 6,4 |
+          | Jessica Anne Bogart | %62 | 5,6 |
+
+          - Hiçbir ses bölümler arasında perdesini 1 yarım tondan fazla değiştirmiyor; havaya uyumu kulak ayıracak.
+          - Kelime hatası yok.
+          - Jessa'da bir cümle sınırında duraklama yok (kesim sözün içine düştü).
+        - Harcama 4.746 kredi; ay toplamı 11.380/121.480.
         - **Yöntem notu:** 38.0 "cümle cümle, bağlamlı (previous/next)" diyor; 38.2 ve toplantı kararı 5 "tek parça paragraf, sessizlikten bölme". 2 Aralık ölçümünde `next_text` cümle sonunda bozuk ses yaptı. Editör uzun parçayı 38.2'deki gerçek üretim yöntemiyle üretecek: paragraf tek istek, sessizlikten cümlelere bölme, uygulamadaki gibi 0,3 sn arayla birleştirme. Ek yerleri böylece duyulur. Ekip cümle cümle isterse söylesin.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
