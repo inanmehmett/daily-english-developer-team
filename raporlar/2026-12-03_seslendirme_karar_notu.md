@@ -309,3 +309,43 @@ Mehmet, 3 Ara 15:51: "Senden 8 parça seçmeni istiyorum yeni planda. 4 tanesi b
 - **Iconic Marketplace** (Burt Reynolds, Michael Caine…) self-servis değil. Her proje için hak sahibinin onayı ve imzalı sözleşme gerekiyor, ses ondan önce üretilemiyor; ücret ayrı. Ana anlatıcı olamaz (1 Ara kararı). İleride özel bir dizi için ayrı başvuru düşünülebilir.
 - **Ünlü bir sesin taklidi diye tanıtılan kütüphane sesleri kullanılmaz** (hukuki risk).
 - **Karar:** kuyruk 38.0'da Voice Library'den 10–12 aday + 5 varsayılan ses, aynı paragraf, v4, kör dinleme; Mehmet en iyi 4'ü seçer.
+
+## Kuyruk 38.0: ses adayları ve ilk ücretli ölçüm (3 Ara akşam, editör)
+
+**Kredi ölçümü** (34.0, API'den; Developers > Analytics ekranı bu oturumdan okunamadı):
+- **v4:** 251 karakter = 110 kredi, yani 1.000 karakterde **438 kredi**.
+- **v4 turbo:** aynı metin 55 kredi, 1.000 karakterde **219 kredi**.
+- Creator'da API karakteri 1 kredi değil, planın oranıyla düşüyor. 1 Ara plan raporundaki "iki sayfa çelişiyor" sorusunun cevabı bu.
+- **Çarpanlı sesler:** istek başlığı (`character-cost`) çarpanı göstermiyor (hepsi 110). Hesabın ses başına kullanım kaydı gösteriyor: "x2" ses 223 kredi (2,03 kat), "x3" ses 261 kredi (2,37 kat).
+- **Harcama:** bu turda 2.642 kredi (121.480'den). Hesap sayacı ses başına kullanımla birebir tutuyor.
+- **Eylül paketi** (567 bin karakter, %15 payla):
+
+  | Ses | v4 | v4 turbo |
+  |---|---|---|
+  | Çarpansız | 248 bin kredi (~45 $) | 124 bin kredi (~22 $) |
+  | x2 | ~91 $ | ~46 $ |
+  | x3 | ~107 $ | ~53 $ |
+
+  Dolar karşılığı Creator'ın kredi fiyatıyla yaklaşık (22 $ / 121.480 kredi).
+
+**Aday seçimi:**
+- Voice Library'den yalnız profesyonel klonlar (Studio Quality öncelikli), anlatım ve eğitim, İngilizce. 553 seslik havuz.
+- **Şartlar:**
+  - bildirim süresi en az 365 gün (boşsa sahibi kaldırınca ses hemen gidiyor; elendi);
+  - v4'te doğrulanmış İngilizce;
+  - "famous" kategorisi yok;
+  - adında ya da açıklamasında ünlü, taklit, parodi, çocuk geçen ses yok.
+  - 409 ses geçti.
+- **Belgeden** (elevenlabs.io/docs, 3 Ara):
+  - kütüphaneye yalnız insan tarafından doğrulanmış profesyonel klonlar konabiliyor;
+  - başkasının sesini klonlayıp paylaşmak kurallarla yasak;
+  - adlarda ünlü adı yasak.
+- **Seçilen 12 aday:**
+  - Amerikan, çarpansız: Jon, Andrew, Jessa, Nichalia Schwartz, Jessica Anne Bogart.
+  - Amerikan, çarpanlı: Amsdell x2, Matthew x3, Angela x3, Amelia x3.
+  - İngiliz: Christopher, Jane, Millie x3.
+  - Yanlarına mevcut 5 ses (Matilda, Eric, Sarah, Chris, Alice).
+- **Elenen:** Millie. Sahibinin kayıttaki tam adı "Geordie female character", yani yöresel ağız; 1 Aralık aksan ilkesine aykırı.
+- **Kör sayfa:** "Ses Adayları". 16 ses, aynı 251 karakterlik A1 paragrafı (P01 Ketchup), v4, ses düzeyi eşit, sıra karışık. Önce puan ve en iyi 4, sonra çarpan ve Eylül maliyetiyle son seçim.
+
+**Kalan risk:** ticari kullanım şartları için ElevenLabs'in kullanım koşulları sayfası okunmadı. Ücretli plan ticari lisans veriyor (plan sayfası); kütüphane seslerine ek bir kısıt olup olmadığı satın almadan önce koşullardan doğrulanmalı.
