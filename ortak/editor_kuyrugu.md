@@ -210,6 +210,12 @@ T2. **Kuyruk 40: 3 Ara akşam #hatalar (Mehmet, 23:31: "hataları kontrol edelim
    2. **Antiforgery "key … not found in the key ring", 22:36:** Data Protection anahtarları kalıcı değil (`Program.cs`'te `AddDataProtection` yok; konteyner yeniden başlayınca anahtarlar kayboluyor). Eski çerezle gelen bir tarayıcı web sayfası açınca loglanıyor; istek düşmüyor (`GetCookieTokenDoesNotThrow`). Uygulama kullanıcılarının oturumu etkilenmez (OpenIddict sabit sertifikayla imzalıyor). **İş (düşük öncelik):** anahtarları kalıcı yere yaz (`PersistKeysToDbContext` ya da konteynere kalıcı birim) ve uygulama adını sabitle (`SetApplicationName`). Önce 22:36'da sunucu yeniden başladı mı, logdan bak.
    3. Apple SUBSCRIBED 11:26 (kayıt 45): bilinen yarış, PR #35 bekliyor.
 
+T3. **Kuyruk 41: Instagram edinme ölçümü (Mehmet, 3 Ara 23:39 rapor isteği; ekip kararı)** · gerekçe `raporlar/2026-12-04_instagram_edinme_raporu.md` bölüm 5 ve 7
+   1. App Store bağlantısına `pt=` (sağlayıcı kodu, App Store Connect → Campaigns) ekle; `/indir` iOS'ta `pt` + `ct` taşısın. Yayın "yap" ile.
+   2. `/indir` tıklamasını sunucuda say (kaynak, kampanya, platform; kişisel veri yok). Admin Analitik'te gün gün göster.
+   3. İçerik türüne göre kampanya adları: `bio`, `story`, `reel-<kısa ad>`; Mehmet'e kopyalanabilir bağlantı listesi.
+   4. Salt okuma: tanıtımı bitirmeyen %28 hangi adımda çıkıyor (`onboarding_step`); ses dinleyen kişi sayısı ve kullanıcı başına bitirilen metin (son 30 gün); "sıradaki metin" kartı düzeltmesi canlıda mı; ödeme ekranı ilk metin bitmeden kaç kişide açılıyor.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
