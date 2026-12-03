@@ -295,6 +295,12 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
    6. **Ölçüm:** yayından 7 gün sonra metin başına açan, dinleyen oranı, dinleyen başına cümle, bitiren, bildirim açılma; test hesapları hariç.
    7. Kod sırası toplantı kararı 5: bekleyen zaman damgalı üretim işi önce dala, paragraf üretimi ayrı dalda testli; sunucuya ffmpeg.
 
+W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
+   - **Mehmet'in seçtikleri, adları olduğu gibi kalıyor:** Hindistan'a Buz Satmak (P05), Kar Maymunları (P20), Basamaktaki Ekmek (P11).
+   - **Mehmet: "Yürüyemeyen Koşucu" adı kötü** (P14 Wilma Rudolph). Editörün önerisi "Yürüyemez Dediler"; kesin ad Mehmet'te.
+   - **Kural (Mehmet):** Eylül adları ondan geçmedi. Vitrin ve reklam adları genel geçer, herkese çağrışım yapan adlar olsun. Ad değişikliği yalnız Mehmet'in seçtiği metinlerde, seçtiği adla.
+   - Kalan seçimler sayfadan okunacak; seçilenlerden kalite okumasına girmemiş olan (parti 1 dışı) yayından önce okumadan geçer.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
