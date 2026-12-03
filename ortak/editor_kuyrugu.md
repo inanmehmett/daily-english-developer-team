@@ -177,7 +177,7 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
    4. Harcama ≤5.000 karakter; dosyalar yalnız sınav için.
    Sonra: kazanan modelle parti 1 (20 A1 metni), toplantı kararı 5'teki kod sırasıyla.
 
-S. *Teşhis bitti (3 Ara 15:00), Biten'de; düzeltme yayın bekliyor.* **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; düzeltme "yap" ile; 3 Ara 11:30)** · Mehmet'in Slack'e düşen hatası, 3 Ara sabahı, üç kez:
+S. *Teşhis bitti (3 Ara 15:00), Biten'de; düzeltme PR #35 (birleştirme "yap" ile); güvenlik ağı kuyruk 36.* **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; düzeltme "yap" ile; 3 Ara 11:30)** · Mehmet'in Slack'e düşen hatası, 3 Ara sabahı, üç kez:
    `AUDIT: Webhook processing failed - Platform: "Apple", Type: "SUBSCRIBED", ID: "31d85237-8d07-4171-b3ab-4007ef59f27d" | "016a2851-685a-40b3-a0e5-e7200ac90225" | "08f2e30e-9415-44cc-bef5-c730b2c087d9", Error: null`
    1. **Ne zaman ve hangi abonelik:** üç bildirimin gelme saati, ortam (Production/Sandbox), `originalTransactionId`, `appAccountToken`. Hangi kayıtla eşleşiyor ya da eşleşemiyor? Sandbox/TestFlight ise yalnız gürültü mü?
    2. **Neden "Error: null":** işleyici hata mesajı olmadan başarısız dönüyor. Hangi dalda? Kullanıcı ya da abonelik bulunamadı, imza, çift kayıt, eksik alan? Kodla ve günlükle (Railway logları) yaz.
@@ -185,6 +185,17 @@ S. *Teşhis bitti (3 Ara 15:00), Biten'de; düzeltme yayın bekliyor.* **Kuyruk 
    4. **Başka türler de düşüyor mu:** son 7 günde Apple ve Google bildirimlerinin tür başına işlenen/başarısız sayısı. Özellikle `DID_RENEW` ve `DID_FAIL_TO_RENEW`: **22'nin bugün 14:41'deki ilk aylık yenilemesi bu yoldan kaydedilecek.** Yenileme de düşerse 22 ödediği hâlde erişimini kaybeder; 14:41'den önce bak.
    5. **Mehmet'e tek satır:** ne oldu, kimi etkiliyor, düzeltme ne (kod + test; canlıya yayın "yap" ile). Hata mesajı da düzeltilsin (`Error: null` yerine neden).
    **Sıra: kuyruğun en başı, 32'den (37) bile önce.** İkisi aynı kökten olabilir: mağaza bildirimi işlenemiyor.
+
+T. **Kuyruk 36: Makbuzu hiç gelmeyen satın alma için güvenlik ağı (kod, ayrı dal; yayın "yap" ile; 3 Ara)** · Mehmet, 3 Ara: "güvenlik ağını kuyruğa al" · gerekçe `raporlar/2026-12-03_apple_bildirim_hatasi.md` bölüm 3 ve 5
+   - **Sorun:** abonelik kaydını yalnız uygulamanın makbuz çağrısı açıyor. Uygulama satın almadan hemen sonra kapanır ya da ağ koparsa kayıt hiç açılmaz ve okur ödediği hâlde erişimsiz kalır. Apple'ın ilk satın alma bildirimi (PR #35'ten sonra) bunu yalnız not ediyor. Bugüne kadar 17/17 satın almada makbuz geldi; risk gerçekleşmedi.
+   1. İlk satın alma bildirimi (`SUBSCRIBED` / `INITIAL_BUY`) geldiğinde kayıt yoksa bekleyen iş olarak sakla: `originalTransactionId`, `appAccountToken`, ürün, bitiş, ortam, geliş saati.
+   2. 10 dakika sonra kayıt hâlâ yoksa:
+      - **(a)** `appAccountToken` bir kullanıcıyla eşleşiyorsa kaydı bildirimdeki işlemle aç. Makbuz çağrısıyla aynı alanlar, aynı geçmiş satırı (`Purchased` ya da `TrialStarted`). `OriginalTransactionId` tekil, makbuz geç gelirse çift kayıt olmaz.
+      - **(b)** eşleşmiyorsa Slack #hatalar'a gerçek uyarı (kayıt numarası yok; işlem kimliğinin son 6 hanesi ve ürün).
+   3. Google için aynı soru: satın alma bildirimi (4) kayıtsız gelirse ne oluyor? Bugün "unknown subscription" deyip düşüyor. Hesap kimliği (`obfuscatedExternalAccountId`) uygulamada satın almaya gömülüyor mu, koddan bak; gömülüyorsa aynı yol.
+   4. Testler: makbuz önce gelir / bildirim önce gelir / makbuz hiç gelmez / hesap kimliği eşleşmez / Sandbox bildirimi. Sandbox bildirimi Production kaydı açmaz.
+   5. Sabah sayımına satır: "kaydı bildirimden açılan satın alma" (0 olmalı; 0 değilse makbuz yolu bozuk demektir).
+   Sıra: PR #35 birleştikten sonra; 32.5'ten (37 erişimi) önce.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
