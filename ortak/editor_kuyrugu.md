@@ -208,6 +208,20 @@ T. **Kuyruk 36: Makbuzu hiç gelmeyen satın alma için güvenlik ağı (kod, ay
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
+   0. **Ses seçimi önce (Mehmet, 3 Ara 15:54: "Premium, en iyi sesleri istiyorum. Bunlar en iyiler mi?"):**
+      - Voice Library'den (yalnız Professional Voice Clone) 10–12 aday. Koleksiyon: Narration ve Educational.
+      - **Şartlar:**
+        - kredi çarpanı yok (1x);
+        - bildirim süresi (notice period) en az 1 yıl ya da ElevenLabs'in varsayılan sesi;
+        - ticari kullanıma açık;
+        - 1 Aralık aksan ilkesi (genel Amerikan; İngiltere metinleri için İngiliz);
+        - yöresel ağız B2 altında yok;
+        - ünlü ses taklidi diye tanıtılan ses yok.
+      - Iconic Marketplace sesleri (Burt Reynolds vb.) bu listeye girmez.
+      - Mevcut 5 varsayılan ses (Matilda, Eric, Sarah, Chris, Alice) de listede kalır.
+      - Her aday aynı ~400 karakterlik A1 paragrafını v4 ile okur (toplam ≤5.000 karakter, ~0,40 $).
+      - Kör dinleme sayfası: isimsiz, sıra karışık, ses düzeyi eşit. Mehmet "en iyi 4"ü seçer.
+      - Tablodaki ses sütunu bu seçimle güncellenir: çift başına bir ses.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
    3. **Teknik sınav, metin başına:** her cümle sınırı (kesim sessizlikte mi, kayma sn, kelime vurgusu, bozuk ses). Tablo. Tutmayan metin yeniden üretilir; bir model 4'ün 2'sinde tutmazsa elenir.

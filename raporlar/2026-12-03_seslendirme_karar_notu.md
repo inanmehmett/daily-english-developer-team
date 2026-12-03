@@ -300,3 +300,12 @@ Mehmet, 3 Ara 15:51: "Senden 8 parça seçmeni istiyorum yeni planda. 4 tanesi b
 **Dürüst sınır (Nate):** metin başına haftada ~20–40 okur. 4'e 4'lük farkı ölçüm ancak çok büyükse gösterir. Asıl karar yine Mehmet'in kulağı ve teknik sınav. Ölçüm, "yeni ses zarar vermiyor mu"yu söyler.
 
 **Geri dönüş:** düşüş görülürse o metin Google sesine alınır (toplantı kararı 6).
+
+### Ses seçimi: "en iyi sesler" (Mehmet, 3 Ara 15:54)
+- **Tablodaki 5 ses** ElevenLabs'in varsayılan sesleri. Her zaman erişilebilir, kaldırılma riski yok. "En iyi" oldukları kanıtlı değil.
+- **Voice Library:** topluluğun paylaştığı binlerce profesyonel ses (Professional Voice Clone), ücretli planda kullanılabilir. İki şart var:
+  - bazılarında kredi çarpanı (ör. 2x maliyet);
+  - bazılarında bildirim süresi: sahibi kaldırırsa ses o süre boyunca erişilebilir, üretilmiş sesler bizde kalır.
+- **Iconic Marketplace** (Burt Reynolds, Michael Caine…) self-servis değil. Her proje için hak sahibinin onayı ve imzalı sözleşme gerekiyor, ses ondan önce üretilemiyor; ücret ayrı. Ana anlatıcı olamaz (1 Ara kararı). İleride özel bir dizi için ayrı başvuru düşünülebilir.
+- **Ünlü bir sesin taklidi diye tanıtılan kütüphane sesleri kullanılmaz** (hukuki risk).
+- **Karar:** kuyruk 38.0'da Voice Library'den 10–12 aday + 5 varsayılan ses, aynı paragraf, v4, kör dinleme; Mehmet en iyi 4'ü seçer.
