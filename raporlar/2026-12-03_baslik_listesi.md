@@ -21,8 +21,8 @@
 - Canlıdaki 287 adla çakışma yok; liste içinde çift ad yok.
 
 ## Vitrin durumu
-- **hazır (18):** kalite okumasından geçmiş (parti 1), kapağı sorunsuz.
-- **önce kalite okuması (44):** başlık hazır, ama metin yayından önce parti 1 gibi kör okuma ve seviye kontrolünden geçmeli; bilgilerin doğruluğu da bu okumada denetlenir.
+- **hazır (19):** kalite okumasından geçmiş (parti 1), kapağı sorunsuz.
+- **önce kalite okuması (49):** başlık hazır, ama metin yayından önce parti 1 gibi kör okuma ve seviye kontrolünden geçmeli; bilgilerin doğruluğu da bu okumada denetlenir.
 - **Kapak notu (6):** Flamingo, Tek Ağaçlık Orman, Zürafa, Karga, Komorebi, Üç Kâse Su. Mehmet (3 Ara): zayıf kapak yayını engellemez; ekip yeniden üretir, gelince değiştirilir (kuyruk 39). Bu 6 metin tabloda öbür durumlarına göre sayıldı.
 - **Vitrin adayı (20)** sütunu editörün önerisi; reklam ve vitrinde öne çıkacak metinleri Mehmet seçer.
 
@@ -49,7 +49,7 @@
 | 60 | A2 | Follow the Fence | Sisteki Çit | Sisteki Çit | 11 | gizem | önce kalite okuması |
 | 61 | A2 | The Thursday Bus | Perşembe Otobüsü | Perşembe Otobüsü | 16 | hikâye | önce kalite okuması |
 | 62 | A2 | Why Bridges Have Gaps | Köprüdeki Boşluk | Köprüdeki Boşluk | 16 | keşif | önce kalite okuması |
-| 63 | A2 | Cold Water Feels Warmer | Üç Kâse Su | **Aynı Su, İki Farklı His** | 23 | keşif | kapak düzeltilmeli |
+| 63 | A2 | Cold Water Feels Warmer | Üç Kâse Su | **Aynı Su, İki Farklı His** | 23 | keşif | önce kalite okuması (kapak notu) |
 | 65 | A2 | Rome Drank From the Hills | Tepelerden Gelen Su | **Roma'nın Gizli Su Yolları** | 25 | keşif | önce kalite okuması |
 | 75 | A2 | Bikes Outnumber People | İnsandan Çok Bisiklet | İnsandan Çok Bisiklet | 21 | keşif | önce kalite okuması |
 | 78 | A1 | King's Day | Kral Günü | **Hollanda'nın En Büyük Pazarı** | 28 | keşif | hazır |
@@ -62,11 +62,11 @@
 | 87 | A2 | Why Do They Give Books With Roses? | Bir Gül, Bir Kitap | Bir Gül, Bir Kitap | 18 | hikâye | önce kalite okuması ★ |
 | 91 | A2 | Why Do They Throw Colour at Each Other? | Renk Savaşı | Renk Savaşı | 11 | keşif | önce kalite okuması |
 | 92 | A2 | Why Do They Throw Tomatoes at Each Other? | Domates Savaşı | Domates Savaşı | 14 | keşif | önce kalite okuması ★ |
-| 98 | A1 | Pink Flamingos Are Not Pink | Pembe Doğmayan Flamingo | **Flamingo Neden Pembe?** | 21 | soru | kapak düzeltilmeli ★ |
+| 98 | A1 | Pink Flamingos Are Not Pink | Pembe Doğmayan Flamingo | **Flamingo Neden Pembe?** | 21 | soru | hazır (kapak notu) ★ |
 | 99 | A2 | Rain That Never Lands | Yere Düşmeyen Yağmur | **Sisten Su Toplamak** | 18 | keşif | önce kalite okuması |
 | 100 | A1 | Snow Monkeys | Kar Maymunları | Kar Maymunları | 14 | keşif | hazır ★ |
-| 101 | A2 | The Blue Tongue | Zürafanın Mavi Dili | Zürafanın Mavi Dili | 19 | keşif | kapak düzeltilmeli |
-| 102 | A2 | The Crow and the Mask | Karga ve Maske | **Kargalar Yüzleri Unutmaz** | 24 | keşif | kapak düzeltilmeli ★ |
+| 101 | A2 | The Blue Tongue | Zürafanın Mavi Dili | Zürafanın Mavi Dili | 19 | keşif | önce kalite okuması (kapak notu) |
+| 102 | A2 | The Crow and the Mask | Karga ve Maske | **Kargalar Yüzleri Unutmaz** | 24 | keşif | önce kalite okuması (kapak notu) ★ |
 | 103 | A2 | The Immortal Jellyfish | Ölümsüz Denizanası | Ölümsüz Denizanası | 18 | keşif | önce kalite okuması ★ |
 | 104 | A1 | The Longest Sleep | En Uzun Uyku | **Dört Yıl Uyuyan Salyangoz** | 25 | gizem | önce kalite okuması ★ |
 | 105 | A1 | The Loudest Animal | En Gürültülü Hayvan | **Dünyanın En Gürültülü Böceği** | 28 | keşif | önce kalite okuması |
@@ -91,9 +91,9 @@
 | 140 | A2 | Tulips Came From Here | Laleler Buradan Gitti | **İstanbul'dan Giden Lale** | 23 | keşif | önce kalite okuması |
 | 141 | A2 | Underground Cities | Yeraltı Şehirleri | **Duvarın Arkasındaki Şehir** | 25 | gizem | önce kalite okuması ★ |
 | 143 | A2 | Hygge | Hygge | **Hygge: Mum Işığının Adı** | 23 | keşif | önce kalite okuması |
-| 144 | A2 | Komorebi | Komorebi | **Yaprakların Arasındaki Işık** | 27 | keşif | kapak düzeltilmeli |
+| 144 | A2 | Komorebi | Komorebi | **Yaprakların Arasındaki Işık** | 27 | keşif | önce kalite okuması (kapak notu) |
 | 147 | A2 | Sobremesa | Sobremesa | **Yemekten Sonraki Sohbet** | 23 | keşif | önce kalite okuması |
-| 149 | A1 | One Tree, a Whole Forest | Tek Ağaçlık Orman | Tek Ağaçlık Orman | 17 | gizem | kapak düzeltilmeli ★ |
+| 149 | A1 | One Tree, a Whole Forest | Tek Ağaçlık Orman | Tek Ağaçlık Orman | 17 | gizem | önce kalite okuması (kapak notu) ★ |
 | 150 | A2 | The Bridges That Grow | Büyüyen Köprüler | **Ağaçtan Yaşayan Köprüler** | 24 | keşif | önce kalite okuması ★ |
 | 151 | A2 | The Game With an Elephant in It | Satrancın Eski Taşları | **Satrançtaki Kayıp Fil** | 21 | gizem | önce kalite okuması |
 | 152 | A1 | The Lunch That Knows Its Way | Yolunu Bilen Öğle Yemeği | **Hindistan'ın Dakik Yemekleri** | 28 | keşif | önce kalite okuması |
