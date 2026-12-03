@@ -241,6 +241,30 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
         - **Nesnel ön kontrol (sayfada gösterilmiyor):** 9 sesin 8'i metni hatasız okudu. 8 Christopher'da konuşma tanıma "Tom asked" yerine "masked", "cows" yerine "cow" duydu. Kelime sonu yutma olabilir (ölçüt 1, eleyici); Mehmet'in kulağıyla teyit edilecek.
         - Harcama 2.825 kredi (çarpanlarla; sayaç 2.642 → 5.467 / 121.480).
         - **2. kısım (uzun parça) Mehmet'in ikili sonucundan sonra:** kazanan 4 ses, P01, P15 ve P10'dan ~500'er karakter.
+      - **İkili tur sonucu (Mehmet, 3 Ara, kod IKILI):**
+
+        | Ses | Galibiyet |
+        |---|---|
+        | Jessa | 3/3 |
+        | Christopher | 3/3 |
+        | Matthew x3 | 2/3 |
+        | Jessica Anne Bogart | 2/3 |
+        | Amsdell x2 | 2/3 |
+        | Eric | 1/3 |
+        | Jane | 1/3 |
+        | Jon | 0/3 |
+        | Angela x3 | 0/4 |
+
+        - Bayrak işaretlenmedi.
+        - Mehmet ayrımı çoğunlukla "One, two, three" sayımındaki tonlamadan yaptı: sayma bitti gibi mi, sürüyor gibi mi.
+        - Ölçüm ("three"nin perde hareketi, yarım ton): yükselenler Christopher +3,7, Matthew +3,6, Amsdell +6,4; düşenler Eric −12,4, Angela −14,8, Jessa −11,4, Jessica Anne Bogart −5,7, Jon −4,6, Jane −8,4.
+        - Jane "three"den sonra yalnız 40 ms duruyor (öbürleri 660–760 ms), yani saymayı sürdürüyor.
+        - **Kurala göre elenenler:**
+          - Jon ve Angela (galibiyetsiz).
+          - Matthew ve Amsdell (kural 4: çarpanlı ses en iyi çarpansız sesi yenmeli; Matthew Christopher'a, Amsdell Jessa'ya kaybetti).
+        - **Uzun parçaya:** Jessa, Christopher, Jessica Anne Bogart ve dördüncü olarak Eric ya da Jane (ikisi de 1/3).
+          - Editörün önerisi Eric: Christopher İngiliz olduğu için Amerikan metinlerde tek erkek ses o.
+          - Jane yedek.
         - **Yöntem notu:** 38.0 "cümle cümle, bağlamlı (previous/next)" diyor; 38.2 ve toplantı kararı 5 "tek parça paragraf, sessizlikten bölme". 2 Aralık ölçümünde `next_text` cümle sonunda bozuk ses yaptı. Editör uzun parçayı 38.2'deki gerçek üretim yöntemiyle üretecek: paragraf tek istek, sessizlikten cümlelere bölme, uygulamadaki gibi 0,3 sn arayla birleştirme. Ek yerleri böylece duyulur. Ekip cümle cümle isterse söylesin.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
