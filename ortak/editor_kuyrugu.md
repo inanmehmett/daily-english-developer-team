@@ -222,6 +222,17 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
       - Her aday aynı ~400 karakterlik A1 paragrafını v4 ile okur (toplam ≤5.000 karakter, ~0,40 $).
       - Kör dinleme sayfası: isimsiz, sıra karışık, ses düzeyi eşit. Mehmet önce fiyatı görmeden dinler, her sese 1–5 puan verir ve "en iyi 4"ü seçer. Sonra sayfa her sesin çarpanını ve Eylül paketine maliyetini (v4 ve v4 turbo) açar. Mehmet son seçimi fiyatı görerek yapar.
       - Tablodaki ses sütunu bu seçimle güncellenir: çift başına bir ses.
+      - **1. tur sonucu (Mehmet, 3 Ara 16:58, kod ADAY-1):**
+        - En iyi 4: 3 Eric, 4 Jessa, 8 Christopher, 13 Angela (x3).
+        - 16 sesin 11'i 5 puan; puanlar tavana dayandı, ayırt etmiyor.
+        - Ölçülen: v4 1.000 karakter 438 kredi, v4 turbo 219. Creator 121 bin kredi ≈ 277 bin v4 karakteri; 275 bin hesabı doğrulandı.
+      - **2. tur (ekip kararı, yalnız 5 puanlılar arasında, ikili karşılaştırma):**
+        - Metin: ~600 karakter. Diyalog (iki konuşan), bir soru, bir sayı ve bir yer adı içersin; A1 hızı (%15 yavaş).
+        - Adaylar: 3, 4, 8, 13, 9, 11, 6, 7, 12.
+        - Sayfa iki sesi yan yana çalar ("hangisi daha iyi?"); her ses en az 3 eşleşmeye girer. Sonuç Elo ya da galibiyet sayısıyla sıralanır.
+        - Ardından ayrıca yalnız kazanan 4 ses, aynı ses için uzun parça (~1.500 karakter, bir metnin tamamı).
+        - Maliyet ≤6.000 karakter (~2.600 kredi).
+        - Çarpanlı ses (7, 12, 13) ancak en iyi çarpansız sesi ikili karşılaştırmada açıkça (≥%70) yenerse son seçime girer.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
    3. **Teknik sınav, metin başına:** her cümle sınırı (kesim sessizlikte mi, kayma sn, kelime vurgusu, bozuk ses). Tablo. Tutmayan metin yeniden üretilir; bir model 4'ün 2'sinde tutmazsa elenir.
