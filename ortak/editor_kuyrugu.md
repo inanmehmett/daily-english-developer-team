@@ -397,6 +397,8 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
      1. **Bekleme süresi:** bugün aynı kişiye 7 günde bir E6. Günde bir yeni metinle okur haftada birini duyar. Editörün önerisi 2 gün.
      2. **Kime:** E6 yalnız metni bugün açabilen (Premium ya da ücretsiz havuz/yolculuk metni) ve ilgi alanı metnin kategorisiyle eşleşen okura gidiyor. Ücretli metinler yalnız Premium ve deneme okurlarına (~15 kişi) duyurulur. Okuma yolculuğu ve ücretsiz metin stratejisiyle birlikte düşünülmeli.
    - **Birleşince:** editör betiklerle açılan metinlerde `PublishedAt = now()` yazar; 3 Ara'da açılan 8 metin için tek satırlık veri düzeltmesi.
+   - **Canlıda (4 Ara 00:12; Mehmet: "onaylandı devam et"):** PR #36 (`e9829ff`), #37 (`4b85e98`) ve #38 (`455538c`) birleşti. Migration `AddReadingTextPublishedAt` uygulandı, sağlık 200.
+   - 8 metnin `PublishedAt` betiği hazır (`EylulPublishedAt8_2026_12_04.sql`), Mehmet'in açık onayını bekliyor: yazılınca E6 bugün onları duyurur.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
