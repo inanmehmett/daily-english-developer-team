@@ -197,6 +197,13 @@ T. **Kuyruk 36: Makbuzu hiç gelmeyen satın alma için güvenlik ağı (kod, ay
    4. Testler: makbuz önce gelir / bildirim önce gelir / makbuz hiç gelmez / hesap kimliği eşleşmez / Sandbox bildirimi. Sandbox bildirimi Production kaydı açmaz.
    5. Sabah sayımına satır: "kaydı bildirimden açılan satın alma" (0 olmalı; 0 değilse makbuz yolu bozuk demektir).
    Sıra: PR #35 birleşti (3 Ara 15:19), sıradaki kod işi; 32.5'ten (37 erişimi) önce.
+   **Durum (3 Ara 16:30, editör):** 1, 2, 4 ve 5 kodda; dal `fix/purchase-safety-net` (`origin/master` 628d2fc'den), commit edilmedi, Mehmet'in sözünü bekliyor.
+   - Yeni tablo ve migration yok: bekleyen satın alma `AuditLogs`'a `FirstPurchaseAwaitingReceipt` olarak yazılıyor.
+   - `PurchaseSafetyNetJob` 5 dakikada bir çalışıyor. 10 dakikası dolmuş ve kaydı olmayan satın almayı `appAccountToken` ile eşleşen hesaba açıyor; açınca `FirstPurchaseRecoveredFromNotice` yazıp #hatalar'a uyarı düşüyor. Eşleşmeyen, süresi dolmuş ya da başka hesaba ait olan için `FirstPurchaseUnresolved` yazıp yine uyarı düşüyor. Her satın alma bir kez karara bağlanıyor.
+   - Ortam bildirimden yazılıyor (Sandbox kaydı Sandbox kalır). Hesap türü makbuz yolundaki gibi güncelleniyor (`OnPurchaseAsync`).
+   - Testler: 10 yeni, bütün takım 1.904 geçti, 3 atlandı.
+   - Sabah sayımı sorgusuna satır eklendi (0 olmalı).
+   - **3 (Google):** uygulama Android'de de hesap kimliğini gömüyor (`applicationUserName` → `obfuscatedExternalAccountId`). Ama Google bildirimi yalnız satın alma anahtarını taşıyor; kimliği almak için sunucunun Play API'sine (`subscriptionsv2.get`) sorması gerekiyor. Ayrı iş, yapılmadı.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
