@@ -177,6 +177,15 @@ R. **Kuyruk 34: Üretim modelinin seçimi, tam v4 ve v4 turbo (plan alınınca; 
    4. Harcama ≤5.000 karakter; dosyalar yalnız sınav için.
    Sonra: kazanan modelle parti 1 (20 A1 metni), toplantı kararı 5'teki kod sırasıyla.
 
+S. **Kuyruk 35: ACİL, Apple bildirimleri işlenemiyor (salt okuma + teşhis; düzeltme "yap" ile; 3 Ara 11:30)** · Mehmet'in Slack'e düşen hatası, 3 Ara sabahı, üç kez:
+   `AUDIT: Webhook processing failed - Platform: "Apple", Type: "SUBSCRIBED", ID: "31d85237-8d07-4171-b3ab-4007ef59f27d" | "016a2851-685a-40b3-a0e5-e7200ac90225" | "08f2e30e-9415-44cc-bef5-c730b2c087d9", Error: null`
+   1. **Ne zaman ve hangi abonelik:** üç bildirimin gelme saati, ortam (Production/Sandbox), `originalTransactionId`, `appAccountToken`. Hangi kayıtla eşleşiyor ya da eşleşemiyor? Sandbox/TestFlight ise yalnız gürültü mü?
+   2. **Neden "Error: null":** işleyici hata mesajı olmadan başarısız dönüyor. Hangi dalda? Kullanıcı ya da abonelik bulunamadı, imza, çift kayıt, eksik alan? Kodla ve günlükle (Railway logları) yaz.
+   3. **Zarar var mı:** bu üç kişinin aboneliği veritabanında doğru mu (uygulamadan gelen makbuz doğrulamasıyla kaydedilmiş olabilir)? Erişimleri açık mı?
+   4. **Başka türler de düşüyor mu:** son 7 günde Apple ve Google bildirimlerinin tür başına işlenen/başarısız sayısı. Özellikle `DID_RENEW` ve `DID_FAIL_TO_RENEW`: **22'nin bugün 14:41'deki ilk aylık yenilemesi bu yoldan kaydedilecek.** Yenileme de düşerse 22 ödediği hâlde erişimini kaybeder; 14:41'den önce bak.
+   5. **Mehmet'e tek satır:** ne oldu, kimi etkiliyor, düzeltme ne (kod + test; canlıya yayın "yap" ile). Hata mesajı da düzeltilsin (`Error: null` yerine neden).
+   **Sıra: kuyruğun en başı, 32'den (37) bile önce.** İkisi aynı kökten olabilir: mağaza bildirimi işlenemiyor.
+
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
 
