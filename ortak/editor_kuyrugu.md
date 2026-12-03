@@ -309,6 +309,12 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
        - konuşma tanıma farkları yalnız yazım ("Nina" → "mina");
        - cümle sonunda bozuk ses yok.
      - Önizleme sayfası Mehmet'e verildi. Dosyalar: `scratchpad/uretim/p11/final/`.
+     - **Duraklama standardı (Mehmet, 3 Ara gece: "Google'ı baz alma … yüzde 20 kadar daha uzun olmalı … şimdi güzel oldu, okeyledim"):**
+       - paragraf içi cümle arası = sesin kendi doğal duraklaması × 1,2 (en az 0,54 sn), ortanca ~0,92 sn;
+       - paragraf ve replik geçişi ~1,02 sn;
+       - uygulamanın cümle arasına eklediği 0,3 sn toplamın içinde sayılır.
+       - Kırpma ve ekleme `son_hal.py` ile; Google klipleri ölçü değil (sonları ~55 ms).
+     - **P11 Mehmet'in onayından geçti** (önizleme sayfasında dinledi). Kalan 7 metin aynı ayarlarla üretiliyor.
      - **Canlıya alma bekliyor:** (a) yolu, yani dosyaları ses deposuna yükleme ve `SentenceAudioClips` satırları için depo anahtarını ekrana basmadan okuyan yardımcı araç. Mehmet'in onayı gerekiyor.
 
 W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
