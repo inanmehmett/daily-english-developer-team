@@ -230,8 +230,10 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
         - Metin: ~600 karakter. Diyalog (iki konuşan), bir soru, bir sayı ve bir yer adı içersin; A1 hızı (%15 yavaş).
         - Adaylar: 3, 4, 8, 13, 9, 11, 6, 7, 12.
         - Sayfa iki sesi yan yana çalar ("hangisi daha iyi?"); her ses en az 3 eşleşmeye girer. Sonuç Elo ya da galibiyet sayısıyla sıralanır.
-        - Ardından ayrıca yalnız kazanan 4 ses, aynı ses için uzun parça (~1.500 karakter, bir metnin tamamı).
-        - Maliyet ≤6.000 karakter (~2.600 kredi).
+        - Ardından yalnız kazanan 4 ses uzun parça okur (~1.500 karakter). **Tekdüzelik sınavı (Mehmet, 3 Ara 17:02: "arka arkaya metinlerde tonlamanın tekdüze olmaması gerek"):** uzun parça tek metin değil, üç farklı havadaki metinden arka arkaya ~500'er karakter: komik (P01 Domatessiz Ketçap), ciddi (P15 Rosa Parks), bilgi veren (P10 Her Kış Donan Kurbağa). Aynı ses, aynı ayarlar, arada 2 sn sessizlik.
+        - Üretim gerçek yöntemle: cümle cümle, bağlamlı (previous/next text), A1 hızı. Böylece cümleler arası ek yeri de duyulur.
+        - **Değerlendirme formu sayfada** (rubrik `raporlar/2026-12-03_ses_rubrigi.md`): her ikili seçimde "neden?" etiketi (birden çok seçilebilir); uzun parçada her ses için kırmızı bayrak kutuları ve 1–3 tutturmalı puan.
+        - Maliyet (düzeltildi): ikili tur ~5.400 + uzun parça 4 × 1.500 = ~11.400 karakter; çarpanlarla ~7 bin kredi, Creator'ın ~%6'sı. Önceki "≤6.000 karakter" ve "%2'den az" hesabı uzun parçayı saymıyordu.
         - Çarpanlı ses (7, 12, 13) ancak en iyi çarpansız sesi ikili karşılaştırmada açıkça (≥%70) yenerse son seçime girer.
    1. **Ölçüm:** 34.0 (ilk istekten önce/sonra harcanan tutar).
    2. **Üretim:** tablodaki 8 metin, tablodaki ses ve modelle; tek parça paragraf, A1 hızı (%15 yavaş), sessizlikten bölme, hizalama betiği. Gövde parti 1 düzeltilmiş hâli (canlıdaki kapalı kayıt).
