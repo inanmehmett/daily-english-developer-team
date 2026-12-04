@@ -520,6 +520,13 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
    **10 Aralık: ölçüm** · `raporlar/2026-11-26_editor_canli_sayimlar.md` bölüm 6'daki tablo `copy_v4` için metin anahtarına göre; `copy_v2` tabanıyla yan yana. `copy_v3` yalnız 26 Kasım akşamı gitti (59 gönderim); karşılaştırmaya girmez.
 2. **Tutunmanın sürüme göre ayrımı** · Android 7. gün dönüşündeki sıçrama (16 Kasım haftası, 8/53) 1.0.4 (47) ile mi geldi.
 3. **"Hiç olay göndermemiş" 35 müşteri** (11–25 Kasım) · onboarding'i bitirmiş görünüp olay göndermeyen hesaplar: platform, sürüm, hesap açılış yolu; ölçüm kaybı mı, gerçek terk mi.
+   **Cevap (4 Ara, editör; canlı veritabanı):**
+   - Bugün 29 hesap; 6'sı sonradan olay gönderdi. 15 iOS, 14 Android; hepsi `implicit_anonymous`, yani uygulamanın sessizce açtığı hesap.
+   - 18'i onboarding'i bitirmiş, 8'i okumuş, 19'unun ödeme ekranı olayı var. Ödeme ekranı olayları kişi başı ortalama ~24 saate yayılıyor; uygulama birden çok oturum çalışmış.
+   - Bu 29 hesaptan sunucuya hiç olay paketi (`ProcessedEventBatches`) gelmemiş, ama ödeme ekranı olayları (ayrı uç) gelmiş.
+   - **Sonuç:** en az 19 hesapta ölçüm kaybı var, terk değil. Olay paketi hiç gönderilememiş. Kalan 10'unda hiç iz yok; gerçek terk ya da açılışta çökme olabilir.
+   - Sürüm bilgisi ödeme olaylarında da boş; hangi derleme olduğu bilinmiyor.
+   - **Sonraki adım (kod, istemci):** olay paketinin ilk gönderimi neden düşüyor? Örneğin oturum açılmadan gönderim, ya da 401 sonrası kuyruğun atılması. Etkisi: 11–25 Kasım tutunma ve onboarding oranlarında bu hesaplar "hiç gelmedi" sayılıyor. Veri noktası 19.
 4. **Denemeden kalanlar (koddan)** · deneme yenilenmeden bitince kullanıcının gördüğü ekran; "Aylık planla başla" teklifinin bu durumda çıkıp çıkmadığı; kayıt 34'ün hangi ekrandan satın aldığı.
    **Cevap (4 Ara, editör):**
    - Deneme bitince özel bir ekran yok. Hesap ücretsize döner; bitişten önce yalnız ≤48 saat kala tek seferlik hatırlatma var (`home_page.dart` `_checkTrialEnding`).
