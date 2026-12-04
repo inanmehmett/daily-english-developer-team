@@ -6,6 +6,17 @@
 
 ## Bekleyen
 
+> **4 Ara gece (Mehmet: "onay bekleyenler için hepsine onay veriyorum. yazma pr açma vs hepsi sende. kuyruktaki tüm işleri sabaha kadar tamamla"):**
+> - Canlıya yazıldı: 8 metne `PublishedAt` (E6 bugün duyurur); parti 2'nin 49 metni, 72 quiz açıklaması, 6 soru ve 9 cevap (yedek tablolar `_Backup_EylulParti2_*`); 5 özel ad (Wilma Rudolph, Rudolph, Rosa Parks, Parks, Olympic Games). Flutter PR #7 birleşti (`6d3ded0`).
+> - Ses (8 canlı ElevenLabs metni): kesici, iki cümle arasındaki en sessiz anı seçtiği için durak ünsüzünün kapanmasında kesiyordu. Sonuç: önceki cümlenin son sesi ("weak"in k'sı) sonraki klibin başına geçiyordu, klip başlarında da nefes ve gürültü izi kalıyordu. Düzeltme: kayan sesler geri taşındı, cümle dışı kısımlar sessizleştirildi; aralıklar doğal duraklamaya indi (en az 540, en çok 1.000 ms; paragraf 1.200 ms). Betikler `~/DailyEnglish-kapak/ses/eylul8/betikler/` (`yutulan_bul.py`, `onar.py`, `temizle.py`, `yayin_c.py`), çıktı `~/DailyEnglish-kapak/ses/eylul8_v2/`. **Gelecek üretimlerde** kesim en uzun sessiz bölümün ortasından yapılmalı (uret.py düzeltmesi).
+
+AA. **Kuyruk 42: Özel ad tanımları (Mehmet, 4 Ara gece)** · Mehmet: "özel kişi yer ve şehirler için tanım bırakıyorduk. Bu tanımla okuyucuyu hikâyenin içine çekmek için önemli. Bunları kontrol et."
+   - Tanımlar `ProperNouns` kataloğunda (Name, Type, TranslationTr, ExplanationTr); kelime balonu gösteriyor, önbellek 10 dakika.
+   - Canlıdaki 8 metinde eksik 5 ad yazıldı.
+   - Tarama: canlı 295 + Eylül 151 metin, katalogda olmayan 1.118 aday (çoğu kurgu karakter ya da sıradan sözcük). Gerçek adlar için Türkçe tanım taslağı `~/DailyEnglish-kapak/ozel/yeni_kayitlar.tsv`; editör örnekleyip doğrular, sonra betikle yazar.
+   - Sonra: yeni metin yüklenirken özel ad kontrolü yükleme adımına eklenmeli (eksik tanımı listelesin).
+
+
 ### ŞİMDİ (30 Kas gece; bu sırayla) · Mehmet, 30 Kas 22:25: "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak."
 > Bu onay üç şey için: **(a)** Eylül paketinin 36 Türkçe adı ve 159 açıklaması (dil ekibi son hâli, 63 = "Üç Kâse Su"), **(b)** canlıdaki 3 ad ve 31 açıklama, **(c)** parti 1'in 20 düzeltilmiş A1 gövdesi. Bu işler için canlıya yazma onayı verilmiştir; editör yazmadan önce yine tek satırla ne yazacağını söyler (kaç satır, geri alma), cevap beklemeden devam etmez. Para harcatan çağrı ve silme bu onayın dışında.
 
