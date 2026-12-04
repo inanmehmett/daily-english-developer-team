@@ -103,7 +103,7 @@ F. Vakit kalırsa: kuyruk 17 (ElevenLabs kodu, para harcatan deneme hariç), 18.
   - 1.899 test geçti.
   - Para harcatan deneme ücretli plandan sonra.
 - **18.1** bitti (`raporlar/2026-12-03_kapaklar.md`). Paketteki tarifler Leonardo Phoenix için; ücretli planla ticari kullanım, şartlar satın almadan önce okunmalı. 18.2 sırada.
-- **Not:** premium tur04 (21.610 cümle karşılığı) ve tur05 (81) hâlâ canlıda değil. Canlıdaki ContextGlosses 2.696 satır. 25 Kasım'da "hepsini kabul" dendi ama yazılmadı. Mehmet'e sorulacak.
+- **Not (düzeltildi 5 Ara):** premium tur04 (21.600 balon, `premium-tur04-1125`) ve tur05 (80, `journey-tur05-1122`) **30 Kas'tan beri canlıda**. Bu not eskimişti; bekleyen iş yok.
 
 
 **Durum (1 Ara 10:00, editör):**
