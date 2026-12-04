@@ -20,6 +20,20 @@ AA. **Kuyruk 42: Özel ad tanımları (Mehmet, 4 Ara gece)** · Mehmet: "özel k
    - Canlıdaki 8 metinde eksik 5 ad yazıldı.
    - Tarama: canlı 295 + Eylül 151 metin, katalogda olmayan 1.118 aday (çoğu kurgu karakter ya da sıradan sözcük). Gerçek adlar için Türkçe tanım taslağı `~/DailyEnglish-kapak/ozel/yeni_kayitlar.tsv`; editör örnekleyip doğrular, sonra betikle yazar.
    - Sonra: yeni metin yüklenirken özel ad kontrolü yükleme adımına eklenmeli (eksik tanımı listelesin).
+   - **Canlıda (4 Ara 10:20):** 567 yeni tanım (katalog 396 → 963). Betik `EylulProperNounsAll_2026_12_04.sql`, geri alma `_REVERT` (yalnız bu betiğin açtığı adları siler). Ajan 1.118 adayı ayırdı: 622 gerçek, 292 kurgu, 204 ad değil; 632 kayıt yazdı. Editör 25 kayıt örnekledi, olgu hatası yok.
+   - **Atlanan 65** (`~/DailyEnglish-kapak/ozel/atlanan_2026_12_04.tsv`):
+     - 34 tek başına genel ad (William, Richard, Petrov, Watson, Hall, White, Bell, Victoria, Hardy…). Katalog adla eşleştiği için başka metindeki başka kişiye yanlış tanım gösterirdi; tam adları (Stanislav Petrov, Grace Hopper…) yazıldı.
+     - 28 gün ve ay adı; sözlük balonu yeterli.
+     - 3 emin olunmayan kayıt (Big Bend Mountain, Old Jack, Galle).
+   - **Var olan sorun:** katalogdaki "Ford" Henry Ford diye açıklıyor; 1189'da kastedilen Kent Ford. Tek başına soyadı kayıtları için metin bazında ayrım yok (kod işi, ileride).
+   - **Canlı metinlerde olgu şüphesi (ajanın bulgusu, düzeltilmedi; canlı metin değişirse o cümlenin sesi yeniden üretilmeli):**
+     - 992: Salvi çeşmede "otuz yıl" çalışmadı, ~19 yıl çalıştı (1732–1751); otuz yıl yapımın toplam süresi.
+     - 1004: Ağlama Duvarı tapınağın kendisinden değil, Tapınak Tepesi'nin istinat duvarından kalma.
+     - 1002: Kilwa "Arabian" değil, Tanzanya kıyısında Svahili şehri.
+     - 1074: "Zimmermann" değil Zimmerman; Dylan Duluth'ta doğdu, Hibbing'de büyüdü.
+     - 1202: Cervantes ve Shakespeare aynı gün ölmedi (takvim farkı).
+     - 1009: 751 savaşı Semerkant yakınında değil, Talas'ta.
+     - Bunlar ekip kontrolünden sonra Mehmet'e gider.
 
 
 ### ŞİMDİ (30 Kas gece; bu sırayla) · Mehmet, 30 Kas 22:25: "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak."
@@ -507,6 +521,11 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 2. **Tutunmanın sürüme göre ayrımı** · Android 7. gün dönüşündeki sıçrama (16 Kasım haftası, 8/53) 1.0.4 (47) ile mi geldi.
 3. **"Hiç olay göndermemiş" 35 müşteri** (11–25 Kasım) · onboarding'i bitirmiş görünüp olay göndermeyen hesaplar: platform, sürüm, hesap açılış yolu; ölçüm kaybı mı, gerçek terk mi.
 4. **Denemeden kalanlar (koddan)** · deneme yenilenmeden bitince kullanıcının gördüğü ekran; "Aylık planla başla" teklifinin bu durumda çıkıp çıkmadığı; kayıt 34'ün hangi ekrandan satın aldığı.
+   **Cevap (4 Ara, editör):**
+   - Deneme bitince özel bir ekran yok. Hesap ücretsize döner; bitişten önce yalnız ≤48 saat kala tek seferlik hatırlatma var (`home_page.dart` `_checkTrialEnding`).
+   - "Aylık planla başla" yalnız yıllık satın alma vazgeçilince ya da düşünce aynı ödeme ekranında çıkıyor (`premium_paywall_page.dart` `_offerMonthlyAfterYearlyAttempt`). Deneme sonunda çıkmıyor.
+   - 34 "yolculukta sonraki durak" kilidinden almış (`journeyNext`): 24 Kas 16:39, ilk ödeme ekranından 8 dakika sonra.
+   - Biten 5 denemenin (23, 28, 34, 36, 37) hiçbiri bitişten sonra uygulamaya dönmemiş (olay 0). Deneme sonrası ekran bugün kimseye ulaşmazdı; geri kazanım bildirimle olmalı (veri noktası 5).
 9. **Kartta görünmeyen beş Türkçe ad: kalan tek adım görüntü** · adlar canlıda (27 Kas 15:01, Biten'de). Kalan: uygulamada beş kartın Türkçe adının göründüğünün görüntüyle doğrulanması.
 8. **Kartta görünmeyen adlar ve adsız dizi kartı (önce doğrula ve taslak; kod sonraki derleme)** · eklendi 26 Kas 21:30 · `raporlar/2026-11-26_kartta_gorunmeyen_adlar.md`.
    a) Doğrula: mağazadaki 1.0.4 (50)'de `BookTitleLines.maxTrChars = 28` kuralı ana sayfa raflarında, keşifte ve kütüphanede aynı mı; başka hangi ekran Türkçe adı uzunluğa göre gizliyor ya da kesiyor (yolculuk sayfası, bitiş kartı, kapak, bildirim)? Her yer için sınır ve davranış tablosu.
