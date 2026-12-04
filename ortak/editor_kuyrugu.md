@@ -293,23 +293,19 @@ T4. **Kuyruk 42: Instagram geçiş testi için uygulama ekran görüntüleri (In
    5. Bonus: aynı akışın 20 sn'lik ekran kaydı (ses kapalı).
    Dosyaları Instagram deposuna yükle: `icerik/2026-12-07_uygulama_gecis_testi/ekran/`. Test hesabı ya da misafir hesap; kişisel veri görünmesin.
 
-T5. **Kuyruk 43: Cümle sesi sonları erken kesiliyor, aralar eşit değil (Mehmet, 4 Ara 21:39; ÖNCELİKLİ)**
-   Mehmet: "Bazı cümleler erken bölünüyor gibi. Tonlama tamamen sonlanmadan çok küçük bir kesilme sesi geliyor. 'The Eiffel Tower They Wanted to Destroy' metninde 'A tall antenna was useful.' erken kesiliyor sanırım. Cümleler arası geçişler de farklı uzunlukta. Bu örnektekinden sonraki kısa."
-   0. **Önce kaynak:** 1037'nin klipleri hangi ses? 30 Kas'ta Google chirp3-hd-algieba ile üretilmişti (6 eski, 11 yeni). Google kliplerinin sonu ~55 ms; bu kendi başına erken kesik gibi duyulur. ElevenLabs'e geçtiyse hangi hat?
-   1. **Ölçüm, tüm ElevenLabs klipleri (8 metin, 295) ve 1037:** her klibin son 150 ms enerjisi. Klip sonunda ses −50 dBFS'in üstündeyse "kesik" işaretle. Hizalamadaki son karakter bitişinden klip sonuna kalan kuyruk (ms). Cümleler arası gerçek ara (klip sonu sessizliği + uygulamanın 0,3 sn + sonraki klip başı). Tablo, metin başına.
-   2. **Yeni kesim kuralı:** "iki cümle arasındaki en sessiz an" yerine:
-      - son kelimenin hizalama bitişinden sonra enerjinin −60 dBFS altına inip en az 80 ms orada kaldığı ilk nokta;
-      - en az 150 ms kuyruk;
-      - çıkışta 40–60 ms yumuşak kapanma (8 ms tık sesi yapabiliyor), girişte 10–15 ms.
-      - Sonraki cümle sınırdan önce başlıyorsa (sessiz bölge yok) o sınır kesilmez, paragraf orada bölünüp yeniden üretilir (bugünkü yöntem).
-   3. **Ara standardı:** "doğal ara × 1,2" yerine dar bant:
-      - cümle arası toplam (uygulamanın 0,3 sn'si dahil) **0,9 sn** (0,85–1,0);
-      - paragraf ve replik geçişi **1,2 sn**;
-      - soru ve ünlemden sonra da 0,9 sn.
-      - Mehmet "bir tık uzun" dedi; 3 Ara'daki 0,54 sn alt sınır kaldırılır.
-   4. **Üretimde ara (deneme, küçük):** v4 SSML `<break>` desteklemiyor; `[pause]` ses etiketi var. Bir metinde cümle sonlarına `[pause]` koyup üret. Sessiz bölge büyüyor mu, tonlama ve hizalama bozuluyor mu, bak. Etiket hizalama karakterlerine giriyorsa kelime zamanları kayar; kontrol et. Fayda yalnız temiz kesim için; son ara yine 3'teki standartla ayarlanır. Bozuyorsa bırak. Maliyet bir metin, ~700 kredi; Mehmet'e sor.
-   5. **Uygulama:** 8 metin ve (ElevenLabs'se) 1037 yeni kural ve ara standardıyla yeniden kesilir. Yeniden üretim yok, kredi harcanmaz. Önce/sonra dinleme sayfası Mehmet'e: önce 1037 "useful" ve sonraki geçiş, ölçümde işaretlenen her klip. Mehmet onaylarsa canlıya, bugünkü `-r2` yöntemiyle (yedek ve geri alma betiği).
-   6. Hattın kalıcı parçası: `uret.py` / `temizle.py` / `yayin_c.py` yeni kural ve standardı kullansın; teknik sınava "klip sonu enerjisi" ve "ara bandı dışı" kontrolü eklensin. Gelecek metinler bundan geçer.
+T5. **Kuyruk 43: Cümle sesi sonları (Mehmet, 4 Ara 21:39; doğrulama 4 Ara gece, `raporlar/2026-12-04_ses_dogrulama_eyfel.md`) — ÖNCELİKLİ**
+   **Doğrulanan:**
+   - 1037 Eyfel ElevenLabs değil, Google Algieba (17/17).
+   - 3 Google klibi ses sürerken bitiyor: 8, 12, 15 (son düzey −35, −16, −16 dB).
+   - "A tall antenna was useful." (10) yalnız ~10 ms kuyrukla bitiyor; sonraki geçiş ~0,36 sn.
+   - ElevenLabs 1150'nin ilk 12 klibinde kesik yok. Bir sınır (8→9) ~0,35 sn.
+   **Eski 43'teki "ElevenLabs kesim kuralını değiştir" adımı askıda;** veri desteklemiyor.
+   1. **Google klipleri taraması (salt okuma):** canlıdaki tüm Google kliplerinde son 10 ms düzeyi ve son sessizlik. "Ses sürerken bitiyor" (son düzey −40 dB'den yüksek) olanların metin ve cümle listesi; önce başlangıç paketi ve yolculuk durakları. Tablo, sayı.
+   2. **ElevenLabs 8 metin (295 klip), ölçüm:** cümle arası toplam (uygulamanın arası koddan doğrulanarak), 3 Ara standardının dışında kalan sınırlar. Kesim kuralı değiştirilmez; yalnız dışarıda kalan sınırlar `son_hal.py` ile düzeltilir. Önce/sonra dinleme sayfası Mehmet'e.
+   3. **1037 (A2'nin ilk metni) için seçenek:**
+      - (a) ElevenLabs'te 8 metnin yöntemiyle yeniden üretim: ~900 karakter, ~400 kredi; para harcar, **Mehmet'in "yap"ı ile**; ses ve model ekip tablosundaki A2 kararına göre;
+      - (b) Google kliplerinin sonuna kuyruk eklemek, kesik 3 klibi Google'da yeniden üretmek.
+      - Ekip önerisi (a): ilk metin, ilk izlenim. Yayından önce Mehmet dinler.
    Rapor: `raporlar/2026-12-05_ses_kesim_ve_aralar.md`.
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
