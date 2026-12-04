@@ -274,6 +274,15 @@ T3. **Kuyruk 41: Instagram edinme ölçümü (Mehmet, 3 Ara 23:39 rapor isteği;
       - `onboarding_completed` olayı olmayan 125 hesap neyi temsil ediyor.
       - Çıktı: gerçek bitirme oranı ve en çok bırakılan ekran. Rapor `2026-12-04_instagram_edinme_raporu.md`'nin "Düzeltme" bölümüne eklenir.
 
+T4. **Kuyruk 42: Instagram geçiş testi için uygulama ekran görüntüleri (Instagram ekibi, 4 Ara; yayın yok, salt okuma)** · ayrıntı `inanmehmett/gunluk-ingilizce-ekip` → `icerik/2026-12-07_uygulama_gecis_testi/PAKET.md`
+   iOS simülatörde (ya da test hesabıyla), canlı metinler, 1290×2796 PNG:
+   1. Kitaplıkta "İki Bardak Çay" (916) kartı.
+   2. 916'nın okuma ekranı: ilk ekran; sayfa "He has a blue bucket." satırını gösterecek kadar kaydırılmış; "Two glasses this time." satırını gösteren ekran.
+   3. "stairs" ve "bucket" kelimelerine dokununca açılan anlam kutusu (ne yazıyorsa o).
+   4. "Her Sabah Aynı Tilki" (1083), "Kapıdaki Kedi", "Yağmur ve Bir Şemsiye" okuma ekranlarının ilk ekranı.
+   5. Bonus: aynı akışın 20 sn'lik ekran kaydı (ses kapalı).
+   Dosyaları Instagram deposuna yükle: `icerik/2026-12-07_uygulama_gecis_testi/ekran/`. Test hesabı ya da misafir hesap; kişisel veri görünmesin.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
