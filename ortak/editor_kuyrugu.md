@@ -10,12 +10,17 @@
 > - Canlıya yazıldı: 8 metne `PublishedAt` (E6 bugün duyurur); parti 2'nin 49 metni, 72 quiz açıklaması, 6 soru ve 9 cevap (yedek tablolar `_Backup_EylulParti2_*`); 5 özel ad (Wilma Rudolph, Rudolph, Rosa Parks, Parks, Olympic Games). Flutter PR #7 birleşti (`6d3ded0`).
 > - Ses (8 canlı ElevenLabs metni): kesici, iki cümle arasındaki en sessiz anı seçtiği için durak ünsüzünün kapanmasında kesiyordu. Sonuç: önceki cümlenin son sesi ("weak"in k'sı) sonraki klibin başına geçiyordu, klip başlarında da nefes ve gürültü izi kalıyordu. Düzeltme: kayan sesler geri taşındı, cümle dışı kısımlar sessizleştirildi; aralıklar doğal duraklamaya indi (en az 540, en çok 1.000 ms; paragraf 1.200 ms). Betikler `~/DailyEnglish-kapak/ses/eylul8/betikler/` (`yutulan_bul.py`, `onar.py`, `temizle.py`, `yayin_c.py`), çıktı `~/DailyEnglish-kapak/ses/eylul8_v2/`. **Canlıda (4 Ara ~09:40):** 8 metnin 295 klibi yeni anahtarlarla (`…-r2.mp3`) yüklendi, 295/295 adres 200; `SentenceAudioClips`'te 295 satırın `AudioUrl`, `DurationMs`, `WordTimingsJson`'u yazıldı. Betik `EylulElevenLabs8Recut_2026_12_04.sql`, geri alma `_REVERT`, yedek `_Backup_EylulElevenLabs8Recut_2026_12_04`. Kontrol: taşınmış ünsüz 0 (önce 6: weak, walk, back, old, count, early); ASR farkları yalnız yazım (ketchup → catch up, Nina → Mina); p14'te "weak"in k'sı artık 6. klibin sonunda. Eski klipler depoda duruyor, uygulamada önbellekte olanlar yeni adresi bir sonraki yüklemede alır.
 >   - **Gelecek üretimler:** `uret.py` kesimi artık −50 dB altındaki en uzun sessiz bölümün ortasından yapıyor (`quiet_cut`; eski hâli `uret_argmin_eski.py`). Hat: `uret.py` → `temizle.py` → `yayin_c.py`.
-> - Başlıklar: 3 Ara listesinin 42 kapalı metni canlıya yazıldı (26'sı zaten aynıydı; `EylulTitles68_2026_12_04.sql`). Kalan 88 metin için öneri `raporlar/2026-12-04_baslik_listesi_91.md`: 76'sı kalıyor, 12 öneri **Mehmet'in seçimini bekliyor**.
+> - Başlıklar: 3 Ara listesinin 42 kapalı metni canlıya yazıldı (26'sı zaten aynıydı; `EylulTitles68_2026_12_04.sql`). Kalan 88 metin için öneri `raporlar/2026-12-04_baslik_listesi_91.md`: 76'sı kalıyor, 12 öneri Mehmet'in onayıyla canlıda (4 Ara akşam, `EylulTitles12_2026_12_04.sql`).
 > - **4 Ara akşam (Mehmet: "hepsini onayladım"):**
 >   - PR #45 (test saati sabit, test DB temizliği) birleşti (`49eec07`).
 >   - E6 bekleme süresi 7 → 2 gün: PR #46 birleşti (`b6cf891`), 2 yeni test.
 >   - 12 başlık önerisi canlıda (`SubtitleTR`; `EylulTitles12_2026_12_04.sql`, + `_REVERT`).
 >   - 27 Ağu klipleri (161 George, 120 Daniel; 46 klip) ücretsiz planda üretilmiş, lisanssız: Mehmet "yeniden üretiriz" dedi. Sırada.
+> - **4 Ara gece (Mehmet: "onaylandı"):**
+>   - 161 ve 120'nin ElevenLabs sesi Creator planla yeniden üretildi, aynı sesler (George, Daniel), eleven_v4_turbo; 46 klip canlıda, 46/46 adres 200, ünsüz kayması 0. Betik `LicensedAudio161_120_2026_12_04.sql` (+ `_REVERT`), ses `~/DailyEnglish-kapak/ses/lisans_161_120/`.
+>   - Quiet Trouble dizisi (1173–1176, kapalı) A2 → B1: Thursday Bus tek başına taşınsa A2 okur dizinin sonunda B1'e çarpardı (`EylulQuietTroubleB1_2026_12_04.sql`).
+>   - Önce/sonra kör ölçüm: `raporlar/2026-12-04_kor_olcum_once_sonra.md` (girişler 2/10 → 8/10 net; genel puan değişmedi).
+>   - tur07 balon partisi (parti 2–4'ün 525 yeni cümlesi) ajanda sürüyor; SQL'i editör örnekleyip yazar.
 > - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda). **Parti 3 canlıda (~16:00)**, ayrıntı Y'de.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
 > - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması. Birleşti (`9c3e905`). Eski betik PR'ları #17, #31, #32 de birleşti.
@@ -54,7 +59,8 @@ AA. **Kuyruk 42: Özel ad tanımları (Mehmet, 4 Ara gece)** · Mehmet: "özel k
      - 1074: "Zimmermann" değil Zimmerman; Dylan Duluth'ta doğdu, Hibbing'de büyüdü.
      - 1202: Cervantes ve Shakespeare aynı gün ölmedi (takvim farkı).
      - 1009: 751 savaşı Semerkant yakınında değil, Talas'ta.
-     - Bunlar ekip kontrolünden sonra Mehmet'e gider.
+     - **Düzeltildi, canlıda (4 Ara gece, Mehmet'in onayıyla):** 5 canlı metinde cümle + aynı ayarlarla yeni Google Charon klibi tek işlemde; 1202 (kapalı) takvim notu ve quiz 6883 açıklaması. Betik `LiveFactFix_2026_12_04.sql` (+ `_REVERT`). Ses `~/DailyEnglish-kapak/olgu_canli_1204/`.
+     - **Bulgu:** canlıda `GOOGLE_CLOUD_TTS_API_KEY` tanımlı değil; sunucu şu an Google sesi hiç üretemiyor (`generate-audio` yeni cümlede hata verir). Klipler yerel `.env` anahtarıyla, sunucunun ayarlarıyla üretildi. Railway'e anahtar girilmeli (Mehmet).
 
 
 ### ŞİMDİ (30 Kas gece; bu sırayla) · Mehmet, 30 Kas 22:25: "Onayladım. Kuyruğu güncelle. Editör birazdan başlayacak."
@@ -428,13 +434,13 @@ V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator al�
 
 W. **Başlangıç metinlerinde vitrin ve ad seçimi (Mehmet, 3 Ara akşam)** · sayfa "Başlangıç Metinleri": 68 A1/A2 tekil metin; şimdiki ad, editörün genel geçer ad önerisi, açıklama, vitrin/reklam seçimi.
    - **Mehmet'in seçtikleri, adları olduğu gibi kalıyor:** Hindistan'a Buz Satmak (P05), Kar Maymunları (P20), Basamaktaki Ekmek (P11).
-   - **Mehmet: "Yürüyemeyen Koşucu" adı kötü** (P14 Wilma Rudolph). Editörün önerisi "Yürüyemez Dediler"; kesin ad Mehmet'te.
+   - **Mehmet: "Yürüyemeyen Koşucu" adı kötü** (P14 Wilma Rudolph). Editörün önerisi "Yürüyemez Dediler"; Canlıda "Yürüyemez Dediler" (3 Ara).
    - **Kural (Mehmet):** Eylül adları ondan geçmedi. Vitrin ve reklam adları genel geçer, herkese çağrışım yapan adlar olsun. Ad değişikliği yalnız Mehmet'in seçtiği metinlerde, seçtiği adla.
    - Kalan seçimler sayfadan okunacak; seçilenlerden kalite okumasına girmemiş olan (parti 1 dışı) yayından önce okumadan geçer.
    - **Marka kararı (Mehmet, 3 Ara):** başlıklar sürekli "Neden / Nasıl / Nereden" olmasın; keşif duygusu. 68 metnin tamamı için tek son başlık listesi; her birinde başlık, harf sayısı ve vitrin uygunluğu.
      - **Liste hazır (editör):** `raporlar/2026-12-03_baslik_listesi.md`, veri `veri_2026-12-03_basliklar/basliklar.tsv`.
      - 2 soru, 40 keşif, 13 gizem, 13 hikâye. En çok 28 harf; canlıyla çakışma 0.
-     - Mehmet'in onayını bekliyor; canlıya yazma onaydan sonra betikle.
+     - 42'si 4 Ara gece, kalan 12 öneri 4 Ara akşam canlıya yazıldı.
 
 X. **Kuyruk 39: Zayıf 15 kapağın yeniden üretimi (ekibin işi; Mehmet, 3 Ara akşam)** · Mehmet: "bunları tekrar üretmesi için ekibe not yaz. ekip üretir görselleri. ama bunlar düzelene kadar da devam edelim. böyle yayın sorun olmaz. yenileri üretilince de değiştirilir."
    - **Karar:** zayıf kapaklar yayını engellemez. Metinler bugünkü kapaklarıyla yayına alınabilir; yeni kapak gelince değiştirilir. Başlık listesindeki "kapak düzeltilmeli" durumu bu yüzden engel değil, not.
@@ -488,6 +494,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
      - E6 ve E13 bu tarihe bakıyor.
      - 4 yeni test, takım 1.898 geçti.
    - **Mehmet'in kararı gerekiyor:**
+     - **Karar (Mehmet, 4 Ara): 2 gün, kime aynı kalıyor.** PR #46 birleşti (`b6cf891`).
      1. **Bekleme süresi:** bugün aynı kişiye 7 günde bir E6. Günde bir yeni metinle okur haftada birini duyar. Editörün önerisi 2 gün.
      2. **Kime:** E6 yalnız metni bugün açabilen (Premium ya da ücretsiz havuz/yolculuk metni) ve ilgi alanı metnin kategorisiyle eşleşen okura gidiyor. Ücretli metinler yalnız Premium ve deneme okurlarına (~15 kişi) duyurulur. Okuma yolculuğu ve ücretsiz metin stratejisiyle birlikte düşünülmeli.
    - **Birleşince:** editör betiklerle açılan metinlerde `PublishedAt = now()` yazar; 3 Ara'da açılan 8 metin için tek satırlık veri düzeltmesi.
@@ -606,7 +613,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
    - Aynı durum 8 dizide: Game Day, Signal, Wild, Passport, Why?, The Lighthouse Letters, The Lending Library, Room 214. Dizi adı yalnız üstteki küçük satırda; büyük yazı bölüm adı.
    - **Spotlight** kapağında hiç yazı yok (sahne resmi). Kartta adı görünmüyor; 8'in asıl örneği bu.
    - Dizi kapağı gibi olanlar 3: Coffee Shop Stories, New in Town, Second Chances ("Season 1").
-   - Öneri (kod, derleme 52): dizi kartı kapağın altına dizinin adını (`TitleTR` varsa o da) yazsın; kapaktaki yazıya güvenmesin. Ya da 9 kapak dizi kapağı olarak yeniden üretilsin (kapak hattı `raporlar/2026-12-01_kapak_uretimi.md`). Karar Mehmet'in.
+   - Öneri (kod, derleme 52): dizi kartı kapağın altına dizinin adını (`TitleTR` varsa o da) yazsın; kapaktaki yazıya güvenmesin. Ya da 9 kapak dizi kapağı olarak yeniden üretilsin (kapak hattı `raporlar/2026-12-01_kapak_uretimi.md`). **Karar (Mehmet, 4 Ara): kart.** Flutter PR #8 birleşti (`0aae6c4`), tam test takımı geçti; derleme 52 ile gelir.
    d) Canlıda Türkçe adı 28 karakteri aşan metinlerin güncel listesi (kimlik, ad, uzunluk, erişim).
    **d cevabı (4 Ara, editör):** 22 metin; 21'i ücretli, 1'i ücretsiz (1037 Yıkılmak İstenen Eyfel Kulesi, 29). En uzunları 34 harf: 1033 Shakespeare: Kelime İcat Eden Adam, 1009 Yıldızları Sayan Hükümdar Uluğ Bey. Kartta iki satıra sarma (Flutter PR #6) 4 Ara'da güncel main üzerinde testleri geçti ve birleşti (`cff74aa`), derleme 51 ile gelir; o derlemede bu 22 ad gizlenmez.
 
