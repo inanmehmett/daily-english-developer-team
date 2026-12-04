@@ -24,7 +24,7 @@
 >   - `GOOGLE_CLOUD_TTS_API_KEY` Railway'e girildi (Mehmet: "sen gir"); yeniden dağıtım başarılı, sağlık 200, ElevenLabs anahtarı değişmedi.
 >   - `AppStore__ProviderToken`: Campaigns ekranında yeterli veri olmadığı için bağlantı üretici görünmüyor; veri oluşunca yeniden bakılacak. Acil değil, `/indir` sayımı çalışıyor.
 >   - Yönetim panelinin ses üretme bölümü incelendi (ElevenLabs'te "Üret" sunucu ayarıyla v2 üretir, atama onaysız, tek cümle yükleme diske yazıyor). **Mehmet: "oraya dokunma, ben karıştırmam."** Kod işi açılmayacak.
->   - tur07 balon partisi (parti 2–4'ün 525 yeni cümlesi) ajanda sürüyor; SQL'i editör örnekleyip yazar.
+>   - tur07 balon partisi canlıda (Y'de; Biten'de).
 > - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda). **Parti 3 canlıda (~16:00)**, ayrıntı Y'de.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
 > - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması. Birleşti (`9c3e905`). Eski betik PR'ları #17, #31, #32 de birleşti.
@@ -482,7 +482,7 @@ Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehme
    - **Parti 2 canlıda (4 Ara gece, Mehmet'in genel onayıyla).**
    - **Parti 3 (B1–C1 tekil 56 metin) canlıda (4 Ara ~16:00):** 36 metin değişti, 16 olgu cümlesi düzeltildi, 10 quiz açıklaması ve 1 soru, 62 balon taşındı. Betik `EylulParti3Metin_2026_12_04.sql` (+ `_REVERT`). Rapor `raporlar/2026-12-04_kalite_parti3.md`.
    - **Parti 4 (4 dizi, 26 bölüm) canlıda (4 Ara ~17:30):** 25 metin değişti (117 öneriden 104'ü uygulandı); 14 quiz açıklaması, 3 soru, 3 cevap; 22 balon taşındı, 15'i düştü. Editör iki birleştirme hatasını düzeltti: ch5'te bağımsız gözün sıra değişikliği iki cümleyi tekrar ettirmişti (özgün sıra geri geldi); ch2'deki yard → pen geri alındı ("pen" A1 okura "kalem", ch3 ve ch5 hâlâ "yard" diyor). Ördek kuluçkası üç hafta → dört hafta. Betik `EylulParti4Metin_2026_12_04.sql` (+ `_REVERT`); yerel özgün metinler yazmadan önce canlıyla md5 eşleşti.
-   - **Sıradaki:** tur07 gloss partisi (parti 2–4'ün değişen cümleleri), metinler açılmadan önce.
+   - **tur07 balonları canlıda (4 Ara gece):** parti 2–4'te değişen 529 cümle, 274 öneri; kör kontrolde 195 kabul, 76 aynı, 3 ret. Editör örnekledi: ondalık yılların "s"si için 7 satır çıkarıldı (üç farklı karşılık vardı, balon gereksiz); "would be done" -irdi → -ecekti. **188 satır**, kaynak `eylul-tur07b-1204` (`eylul-tur07-1204` parti 2'den taşınan 120 satırı tutuyor). Betik `EylulTur07ContextGlosses_2026_12_04.sql` (+ `_REVERT`); yalnız kapalı metinler, canlıyla çakışma 0. Kalite hattının metin tarafı bitti.
 
 Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #38; yayın "yap" ile; 3 Ara gece)** · Mehmet: "yeni metin gelince bildirim işi vardı, onu yapalım"
    - **Bulgu:**
@@ -625,6 +625,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
+| Y Kalite hattı parti 2–4 + tur07 balonları | 4 Ara | **Canlıda, metinler kapalı.** Parti 2 (49 metin), parti 3 (56 metinden 36'sı değişti), parti 4 (26 bölümden 25'i); quiz açıklama/soru/cevapları yeni metne uyduruldu; değişen cümlelere tur07 ile 188 balon. Canlı metinlerde 6 olgu düzeltmesi (metin, klip, anahtar tek işlemde). Kör ölçüm: girişler 2/10 → 8/10, genel puan aynı. `raporlar/2026-12-04_kalite_parti3.md`, `raporlar/2026-12-04_kor_olcum_once_sonra.md` |
 | Mehmet'in "yap hepsini"i (3 Ara akşam) | 3 Ara | **PR'lar açıldı, birleştirilmedi:** sunucu #36 güvenlik ağı (kuyruk 36), sunucu #37 bildirim anahtarı tek hesapta (28.1 bulgusu), Flutter #7 yolculuk yolu (28.2 bulgusu). Ses dalı `feat/elevenlabs-path` `e9c9eb5` gönderildi (zaman damgalı üretim, sonraki cümle bağlamı kapalı). Testler: sunucu 1.904 / 1.889 (+8 yük kaynaklı, tek başına geçti), Flutter 1.331. |
 | 14 Sabah sayımı (3 Ara) | 3 Ara | Ödeyen **7** (değişmedi); 22'nin ilk aylık yenilemesi 06:42'de işlendi (3 Oca'ya); 37 Android ücrete dönmedi (Google 09:20 iptal + süresi doldu); bugün 3 yeni deneme (43–45); süren deneme 8, yenilemesi açık 6; dün 10 yeni müşteri. `raporlar/2026-12-03_sabah_sayimi.md` |
 | 35 Apple SUBSCRIBED hataları (acil) | 3 Ara | **Zarar yok.** Üç hata bugünkü denemeler 43/44/45: Apple bildirimi uygulamanın makbuzundan 3–4 sn önce geliyor, sunucu kaydı bulamayıp nedensiz `false` dönüyor. Yayından beri 17/17 ilk satın almada aynı. Kayıt 22'nin yenilemesi 06:42'de işlendi (bitiş 3 Oca). 37: Google 09:20'de iptal + süresi doldu, kayıt Cancelled. Düzeltme **canlıda**: PR #35 birleşti (`628d2fc`, Mehmet'in sözü), Railway yayını 3 Ara 15:19 başarılı, sağlık 200. `raporlar/2026-12-03_apple_bildirim_hatasi.md` |
