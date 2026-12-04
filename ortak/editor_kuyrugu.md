@@ -26,6 +26,7 @@
 >   - Yönetim panelinin ses üretme bölümü incelendi (ElevenLabs'te "Üret" sunucu ayarıyla v2 üretir, atama onaysız, tek cümle yükleme diske yazıyor). **Mehmet: "oraya dokunma, ben karıştırmam."** Kod işi açılmayacak.
 >   - tur07 balon partisi canlıda (Y'de; Biten'de).
 >   - **Başlangıç yolculuklarının 12 metni ElevenLabs'te, canlıda (5 Ara ~00:45; Mehmet: "ilk okuma yolundaki metinleri en iyi seslerimizle üret ve yükle … öncesinde kontrol et"):** A1 124, 916, 1083, 1085 · A2 1037, 1070, 1045, 1023 · B1 1032, 120, 1019, 1059. Ayrıntı Biten'de.
+>   - **Ses notu (Mehmet, 5 Ara):** "First Ramadan in London" sesi için "çok güzel ses, bunu not al." Ses **Christopher** (`G17SuINrv2H9FC6nvetn`, İngiliz, orta yaş erkek), `eleven_v4`, A1 hızı. Kör ikili testte de 3/3 almıştı. Yeni metin ve dizilerde ses seçerken ilk aday. Aksan ilkesi (İngiliz ses yalnız İngiltere'de geçen metinlerde) şimdilik duruyor; Christopher için gevşetilip gevşetilmeyeceği Mehmet'e sorulacak.
 > - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda). **Parti 3 canlıda (~16:00)**, ayrıntı Y'de.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
 > - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması. Birleşti (`9c3e905`). Eski betik PR'ları #17, #31, #32 de birleşti.
