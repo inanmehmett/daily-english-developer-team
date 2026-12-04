@@ -13,7 +13,23 @@
 > - Başlıklar: 3 Ara listesinin 42 kapalı metni canlıya yazıldı (26'sı zaten aynıydı; `EylulTitles68_2026_12_04.sql`). Kalan 88 metin için öneri `raporlar/2026-12-04_baslik_listesi_91.md`: 76'sı kalıyor, 12 öneri **Mehmet'in seçimini bekliyor**.
 > - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda) parti 3 bitince kendiliğinden başlıyor.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
-> - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması.
+> - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması. Birleşti (`9c3e905`). Eski betik PR'ları #17, #31, #32 de birleşti.
+> - **Kod PR'ları (ajanlar yazdı, editör inceledi; Mehmet'in genel onayıyla):**
+>   - **#40 Data Protection anahtarları veritabanında** (`5ce2dec`, canlıda): yeniden başlatmada antiforgery ve çerez anahtarı kaybolmuyor. Canlıda `DataProtectionKeys` 1 satır, sağlık 200.
+>   - **#41 Yönetim paneli** (`f9f3227`, canlıda):
+>     - önümüzdeki 7 günün yenilemeleri;
+>     - tek "Durum" sütunu ("Ödeme bekleniyor", "Ücretsiz" dahil);
+>     - "Ücretli" yalnız ödeme kanıtıyla;
+>     - tarih süzgeci TR günüyle;
+>     - hesap türü değişikliği onaylı;
+>     - adresteki `?token=` yerine HttpOnly oturum çerezi.
+>     - Editör notu: eski `?token=` bağlantısı 30 dakika geçerli bir çerez yazıyor. Bağlantı paylaşılırsa oturum sabitleme riski önceden de vardı, şimdi 30 dakikayla sınırlı.
+>   - **#43 Google ilk satın alma yarışı** (`a5731ca`, canlıda): tip 4 bildirimi kayıttan önce gelirse artık hata değil, "awaiting receipt" notu; Slack'e hata gitmiyor. Google güvenlik ağı (hesabı `obfuscatedExternalAccountId` ile bulma) ayrı iş.
+>   - **#44 Yenilemesi bekleyen aboneye erişim:** bitiş geçmiş, yenileme açık ve durumu Active/Trial/GracePeriod olan kayıt 3 gün erişimini korur (37'nin sorunu). Google ON_HOLD artık Expired. Editör, panelin "Ödeme bekleniyor" durumunu aynı 3 günlük pencereye bağladı ve test ekledi. CI bekleniyor.
+>   - **#42 İndirme bağlantısı sayımı:** `/indir` tıklamaları gün, kaynak, kampanya ve platforma göre sayılıyor; kimlik, IP ve tarayıcı bilgisi tutulmuyor. Yönetim panelinde son 30 gün. Kopyalanabilir bağlantılar: `https://getdailyenglish.com/indir?kaynak=instagram&ct=bio`, `…&ct=story`, `…&ct=reel-<kisa-ad>`. CI bekleniyor.
+>     - **Mehmet'in işi:** App Store Connect → Analytics → Sources → Campaigns → "Generate a campaign link" ekranından `pt=` değerini alıp Railway'e `AppStore__ProviderToken` olarak girmek. Girilene kadar Apple kampanyayı raporlamaz; bizim sayım çalışır.
+> - **Ortam:** yerel Postgres'te yarım kalan test koşularından 877 `de_test_*` veritabanı birikmişti (8,3 GB); silindi, disk 13 GB boş. Test fixture'ı öldürülen koşuda veritabanını bırakıyor; açılışta eskileri silen bir temizlik ileride eklenmeli.
+> - **Kararsız test:** `NotificationDispatchStreakEveningTests` saat başına denk gelirse düşüyor; yerel saati kurduğu an ile gönderim anı farklı saate düşünce. CI yeniden çalışınca geçti. Düzeltme: testte saati sabitlemek.
 
 AA. **Kuyruk 42: Özel ad tanımları (Mehmet, 4 Ara gece)** · Mehmet: "özel kişi yer ve şehirler için tanım bırakıyorduk. Bu tanımla okuyucuyu hikâyenin içine çekmek için önemli. Bunları kontrol et."
    - Tanımlar `ProperNouns` kataloğunda (Name, Type, TranslationTr, ExplanationTr); kelime balonu gösteriyor, önbellek 10 dakika.
