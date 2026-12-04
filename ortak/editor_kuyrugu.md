@@ -519,6 +519,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 1. **27 Kasım akşamı: `copy_v4` ikinci bakış** · sabah kontrolü yapıldı (Biten'de). Asıl hacim 20:00–21:00'de: seri bildirimleri (E1, E2) ve "son hatırlatmamız"tan sonra susma kuralının kayıtta görülmesi.
    **10 Aralık: ölçüm** · `raporlar/2026-11-26_editor_canli_sayimlar.md` bölüm 6'daki tablo `copy_v4` için metin anahtarına göre; `copy_v2` tabanıyla yan yana. `copy_v3` yalnız 26 Kasım akşamı gitti (59 gönderim); karşılaştırmaya girmez.
 2. **Tutunmanın sürüme göre ayrımı** · Android 7. gün dönüşündeki sıçrama (16 Kasım haftası, 8/53) 1.0.4 (47) ile mi geldi.
+   **Cevap (4 Ara, editör; `UserEvents`, ilk olayın sürümüne göre, Android müşteri):** Hayır. 16 Kasım haftasının 8 dönüşünün 8'i de 1.0.2 (45) ile gelenlerden (8/57). 1.0.4 (47) ile gelenlerde 0/12, ertesi hafta 1/11. Sıçrama sürümden değil; o haftanın kitlesi ya da içeriğiyle ilgili. Veri noktası küçük (12 ve 11 kişi): ders değil, hipotez.
 3. **"Hiç olay göndermemiş" 35 müşteri** (11–25 Kasım) · onboarding'i bitirmiş görünüp olay göndermeyen hesaplar: platform, sürüm, hesap açılış yolu; ölçüm kaybı mı, gerçek terk mi.
    **Cevap (4 Ara, editör; canlı veritabanı):**
    - Bugün 29 hesap; 6'sı sonradan olay gönderdi. 15 iOS, 14 Android; hepsi `implicit_anonymous`, yani uygulamanın sessizce açtığı hesap.
