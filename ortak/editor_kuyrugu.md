@@ -540,6 +540,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
    b) Game Day dizi kartı: kapak resminde ad var mı, resim yükleniyor mu? Kapağında ad olmayan başka dizi var mı (hepsinin listesi)?
    c) Taslak görüntü (kod değil, ayrı dal): Türkçe ad iki satıra kadar sarılır ve hiç gizlenmez; dizi kartında kapağın altında dizi adı. SE 3 ve büyük yazıda, en uzun gerçek adlarla (34 karakter). Dieter ve Don bakacak.
    d) Canlıda Türkçe adı 28 karakteri aşan metinlerin güncel listesi (kimlik, ad, uzunluk, erişim).
+   **d cevabı (4 Ara, editör):** 22 metin; 21'i ücretli, 1'i ücretsiz (1037 Yıkılmak İstenen Eyfel Kulesi, 29). En uzunları 34 harf: 1033 Shakespeare: Kelime İcat Eden Adam, 1009 Yıldızları Sayan Hükümdar Uluğ Bey. Kartta iki satıra sarma (Flutter PR #6) 4 Ara'da güncel main üzerinde testleri geçti ve birleşti (`cff74aa`), derleme 51 ile gelir; o derlemede bu 22 ad gizlenmez.
 
 ### Bekliyor (koşulu gelmeden yapma, atla)
 5. **Köprü denemesi için doğrulama** · reelde kullanılacak metinler belli olunca: uygulamada gerçekten ücretsiz okunabiliyor mu.
