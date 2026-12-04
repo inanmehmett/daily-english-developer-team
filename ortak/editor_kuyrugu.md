@@ -20,6 +20,10 @@
 >   - 161 ve 120'nin ElevenLabs sesi Creator planla yeniden üretildi, aynı sesler (George, Daniel), eleven_v4_turbo; 46 klip canlıda, 46/46 adres 200, ünsüz kayması 0. Betik `LicensedAudio161_120_2026_12_04.sql` (+ `_REVERT`), ses `~/DailyEnglish-kapak/ses/lisans_161_120/`.
 >   - Quiet Trouble dizisi (1173–1176, kapalı) A2 → B1: Thursday Bus tek başına taşınsa A2 okur dizinin sonunda B1'e çarpardı (`EylulQuietTroubleB1_2026_12_04.sql`).
 >   - Önce/sonra kör ölçüm: `raporlar/2026-12-04_kor_olcum_once_sonra.md` (girişler 2/10 → 8/10 net; genel puan değişmedi).
+>   - Kayıt 37 (Play API, salt okuma): kullanıcı 3 Ara 09:20'de kendisi iptal etti; 999,99 TL yenileme hiç alınmadı, süre doldu. Para/iade sorunu yok.
+>   - `GOOGLE_CLOUD_TTS_API_KEY` Railway'e girildi (Mehmet: "sen gir"); yeniden dağıtım başarılı, sağlık 200, ElevenLabs anahtarı değişmedi.
+>   - `AppStore__ProviderToken`: Campaigns ekranında yeterli veri olmadığı için bağlantı üretici görünmüyor; veri oluşunca yeniden bakılacak. Acil değil, `/indir` sayımı çalışıyor.
+>   - Yönetim panelinin ses üretme bölümü incelendi (ElevenLabs'te "Üret" sunucu ayarıyla v2 üretir, atama onaysız, tek cümle yükleme diske yazıyor). **Mehmet: "oraya dokunma, ben karıştırmam."** Kod işi açılmayacak.
 >   - tur07 balon partisi (parti 2–4'ün 525 yeni cümlesi) ajanda sürüyor; SQL'i editör örnekleyip yazar.
 > - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda). **Parti 3 canlıda (~16:00)**, ayrıntı Y'de.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
@@ -620,7 +624,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 ### Bekliyor (koşulu gelmeden yapma, atla)
 5. **Köprü denemesi için doğrulama** · reelde kullanılacak metinler belli olunca: uygulamada gerçekten ücretsiz okunabiliyor mu.
 6. **Bildirim metinleri, hikâyesiz hâller** · ekip E7, E9–E14 ve E11 için hikâyesiz metin verirse (ya da "gitmesin" derse) uygulanır; D1–D4'te dokununca Profil için derleme 51 ihtiyaç tanımı.
-7. **Panel sayaçlarının karşılaştırması** · abonelikler sayfasının üstündeki sayaçlar ile sayım raporunun 4. bölümü (panel oturumu gerekir).
+7. *Bitti (4 Ara gece): panel mantığı veritabanında çalıştırıldı; müşteri kapsamında ücretli 7, deneme 10, ödeme bekleyen 0, erişimi süren 17, editör sayımıyla aynı. "Tümü" kapsamı 23 (3 test, 2 promosyon, 1 iade). Hata yok.*
 
 ## Biten
 | İş | Tarih | Sonuç |
