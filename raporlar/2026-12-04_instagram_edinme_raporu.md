@@ -397,3 +397,31 @@ Mehmet'in sorusu üzerine koddan ve veriden yeniden bakıldı. **"Açanların %2
 - Kıyaslar:
   - Business of Apps, eğitim uygulamaları: iOS mağaza dönüşümü %18,1, Play %34,4, 30. gün %2;
   - UXCam 2026 medyanı: 1. gün %25, 7. gün %8.
+
+### Onboarding ölçümü doğrulandı (4 Ara gece, kuyruk 41.5)
+
+**Neden sayaçlar tutarsızdı:** Ekran sırası sürümden sürüme değişti. 14 Kasım'da başa 5 ekran eklendi (value_prop … name); eski sürümler sayaca 5. ya da 7. ekrandan girdi. Tüm sürümler birlikte toplanınca 14. ekran (254) 1. ekrandan (214) büyük çıkıyordu. Sayaç ayrıca kişi değil uygulama açılışı sayıyor: bir ekran her açılışta bir kez sayılıyor.
+
+**Tek sürüm, aynı akış (1.0.4+50, 22 Kas – 4 Ara):**
+
+| Ekran | iOS | Android | Toplam | İlk ekrana göre |
+|---|---|---|---|---|
+| 0 value_prop | 124 | 67 | 191 | %100 |
+| 1 tap_word | 128 | 61 | 189 | %99 |
+| 2 listen | 117 | 55 | 172 | %90 |
+| 3 progress_promise | 111 | 53 | 164 | %86 |
+| 5 level | 109 | 53 | 162 | %85 |
+| 7 learning_goal | 106 | 50 | 156 | %82 |
+| 13 commitment | 108 | 50 | 158 | %83 |
+| 15 plan_summary | 104 | 47 | 151 | **%79** |
+
+**Sonuç (ölçülmüş):**
+- Başlayanların yaklaşık %79'u planı görüyor. Kayıp yaklaşık %21; %28 değil.
+- Kaybın yarısı ilk üç ekranda: value_prop → listen arasında 19 açılış, tanıtımın %10'u. Ses dinleme ekranına (listen) geçişte belirgin bir düşüş var.
+- Soru ekranlarında (seviye, hedef, süre, ilgi) kayıp küçük, %1–2.
+
+**Sınır:** Sayaç kimliksiz. Yarıda bırakıp sonra yeniden açan kişi iki kez sayılır. Bu yüzden gerçek bitirme oranı %79 ile biraz üstü arasında. Aynı kişiyi izleyen huni yalnızca Firebase'de mümkün; GA Keşifler'de `first_open` → `onboarding_completed` dizisi ile doğrulanmalı (tarayıcı gerekiyor).
+
+**Bitirenlerin süresi:** ortanca 2 dakika (122 sn; 132 kişi). En uzun adımlar seviye seçimi ile hedef ekranı arası (33 → 50 sn) ve plan kurulumu.
+
+**Öneri:** "Tanıtımı kısalt" önerisi zayıfladı: soru ekranları kaybettirmiyor. Bakılacak yer ilk üç ekran, özellikle `listen`. Ses otomatik mi başlıyor, sessiz modda ne oluyor, düğme görünüyor mu? Yeni ekran eklenmeden yalnızca bu ekran sadeleştirilebilir.
