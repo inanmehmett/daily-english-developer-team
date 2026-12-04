@@ -8,10 +8,15 @@
 
 > **4 Ara gece (Mehmet: "onay bekleyenler için hepsine onay veriyorum. yazma pr açma vs hepsi sende. kuyruktaki tüm işleri sabaha kadar tamamla"):**
 > - Canlıya yazıldı: 8 metne `PublishedAt` (E6 bugün duyurur); parti 2'nin 49 metni, 72 quiz açıklaması, 6 soru ve 9 cevap (yedek tablolar `_Backup_EylulParti2_*`); 5 özel ad (Wilma Rudolph, Rudolph, Rosa Parks, Parks, Olympic Games). Flutter PR #7 birleşti (`6d3ded0`).
-> - Ses (8 canlı ElevenLabs metni): kesici, iki cümle arasındaki en sessiz anı seçtiği için durak ünsüzünün kapanmasında kesiyordu. Sonuç: önceki cümlenin son sesi ("weak"in k'sı) sonraki klibin başına geçiyordu, klip başlarında da nefes ve gürültü izi kalıyordu. Düzeltme: kayan sesler geri taşındı, cümle dışı kısımlar sessizleştirildi; aralıklar doğal duraklamaya indi (en az 540, en çok 1.000 ms; paragraf 1.200 ms). Betikler `~/DailyEnglish-kapak/ses/eylul8/betikler/` (`yutulan_bul.py`, `onar.py`, `temizle.py`, `yayin_c.py`), çıktı `~/DailyEnglish-kapak/ses/eylul8_v2/`. **Canlıda (4 Ara 09:55):** 8 metnin 295 klibi yeni anahtarlarla (`…-r2.mp3`) yüklendi, 295/295 adres 200; `SentenceAudioClips`'te 295 satırın `AudioUrl`, `DurationMs`, `WordTimingsJson`'u yazıldı. Betik `EylulElevenLabs8Recut_2026_12_04.sql`, geri alma `_REVERT`, yedek `_Backup_EylulElevenLabs8Recut_2026_12_04`. Kontrol: taşınmış ünsüz 0 (önce 6: weak, walk, back, old, count, early); ASR farkları yalnız yazım (ketchup → catch up, Nina → Mina); p14'te "weak"in k'sı artık 6. klibin sonunda. Eski klipler depoda duruyor, uygulamada önbellekte olanlar yeni adresi bir sonraki yüklemede alır.
+> - Ses (8 canlı ElevenLabs metni): kesici, iki cümle arasındaki en sessiz anı seçtiği için durak ünsüzünün kapanmasında kesiyordu. Sonuç: önceki cümlenin son sesi ("weak"in k'sı) sonraki klibin başına geçiyordu, klip başlarında da nefes ve gürültü izi kalıyordu. Düzeltme: kayan sesler geri taşındı, cümle dışı kısımlar sessizleştirildi; aralıklar doğal duraklamaya indi (en az 540, en çok 1.000 ms; paragraf 1.200 ms). Betikler `~/DailyEnglish-kapak/ses/eylul8/betikler/` (`yutulan_bul.py`, `onar.py`, `temizle.py`, `yayin_c.py`), çıktı `~/DailyEnglish-kapak/ses/eylul8_v2/`. **Canlıda (4 Ara ~09:40):** 8 metnin 295 klibi yeni anahtarlarla (`…-r2.mp3`) yüklendi, 295/295 adres 200; `SentenceAudioClips`'te 295 satırın `AudioUrl`, `DurationMs`, `WordTimingsJson`'u yazıldı. Betik `EylulElevenLabs8Recut_2026_12_04.sql`, geri alma `_REVERT`, yedek `_Backup_EylulElevenLabs8Recut_2026_12_04`. Kontrol: taşınmış ünsüz 0 (önce 6: weak, walk, back, old, count, early); ASR farkları yalnız yazım (ketchup → catch up, Nina → Mina); p14'te "weak"in k'sı artık 6. klibin sonunda. Eski klipler depoda duruyor, uygulamada önbellekte olanlar yeni adresi bir sonraki yüklemede alır.
 >   - **Gelecek üretimler:** `uret.py` kesimi artık −50 dB altındaki en uzun sessiz bölümün ortasından yapıyor (`quiet_cut`; eski hâli `uret_argmin_eski.py`). Hat: `uret.py` → `temizle.py` → `yayin_c.py`.
 > - Başlıklar: 3 Ara listesinin 42 kapalı metni canlıya yazıldı (26'sı zaten aynıydı; `EylulTitles68_2026_12_04.sql`). Kalan 88 metin için öneri `raporlar/2026-12-04_baslik_listesi_91.md`: 76'sı kalıyor, 12 öneri **Mehmet'in seçimini bekliyor**.
-> - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda) parti 3 bitince kendiliğinden başlıyor.
+> - **4 Ara akşam (Mehmet: "hepsini onayladım"):**
+>   - PR #45 (test saati sabit, test DB temizliği) birleşti (`49eec07`).
+>   - E6 bekleme süresi 7 → 2 gün: PR #46 birleşti (`b6cf891`), 2 yeni test.
+>   - 12 başlık önerisi canlıda (`SubtitleTR`; `EylulTitles12_2026_12_04.sql`, + `_REVERT`).
+>   - 27 Ağu klipleri (161 George, 120 Daniel; 46 klip) ücretsiz planda üretilmiş, lisanssız: Mehmet "yeniden üretiriz" dedi. Sırada.
+> - Kalite kontrolü: parti 3 (B1–C1 tekil 56 metin, hafif kontrol) 09:25'te başladı, `~/DailyEnglish-kapak/kalite/parti3/`; parti 4 (4 dizinin 26 bölümü, A1/A2 kuralları, önceki bölümler bağlamda). **Parti 3 canlıda (~16:00)**, ayrıntı Y'de.
 > - Sabah sayımı: `raporlar/2026-12-04_sabah_sayimi.md`.
 > - Sunucu PR #39: canlıda çalışmış veri betiklerinin depoya alınması. Birleşti (`9c3e905`). Eski betik PR'ları #17, #31, #32 de birleşti.
 > - **Kod PR'ları (ajanlar yazdı, editör inceledi; Mehmet'in genel onayıyla):**
@@ -36,7 +41,7 @@ AA. **Kuyruk 42: Özel ad tanımları (Mehmet, 4 Ara gece)** · Mehmet: "özel k
    - Canlıdaki 8 metinde eksik 5 ad yazıldı.
    - Tarama: canlı 295 + Eylül 151 metin, katalogda olmayan 1.118 aday (çoğu kurgu karakter ya da sıradan sözcük). Gerçek adlar için Türkçe tanım taslağı `~/DailyEnglish-kapak/ozel/yeni_kayitlar.tsv`; editör örnekleyip doğrular, sonra betikle yazar.
    - Sonra: yeni metin yüklenirken özel ad kontrolü yükleme adımına eklenmeli (eksik tanımı listelesin).
-   - **Canlıda (4 Ara 10:20):** 567 yeni tanım (katalog 396 → 963). Betik `EylulProperNounsAll_2026_12_04.sql`, geri alma `_REVERT` (yalnız bu betiğin açtığı adları siler). Ajan 1.118 adayı ayırdı: 622 gerçek, 292 kurgu, 204 ad değil; 632 kayıt yazdı. Editör 25 kayıt örnekledi, olgu hatası yok.
+   - **Canlıda (4 Ara ~09:44):** 567 yeni tanım (katalog 396 → 963). Betik `EylulProperNounsAll_2026_12_04.sql`, geri alma `_REVERT` (yalnız bu betiğin açtığı adları siler). Ajan 1.118 adayı ayırdı: 622 gerçek, 292 kurgu, 204 ad değil; 632 kayıt yazdı. Editör 25 kayıt örnekledi, olgu hatası yok.
    - **Atlanan 65** (`~/DailyEnglish-kapak/ozel/atlanan_2026_12_04.tsv`):
      - 34 tek başına genel ad (William, Richard, Petrov, Watson, Hall, White, Bell, Victoria, Hardy…). Katalog adla eşleştiği için başka metindeki başka kişiye yanlış tanım gösterirdi; tam adları (Stanislav Petrov, Grace Hopper…) yazıldı.
      - 28 gün ve ay adı; sözlük balonu yeterli.
@@ -438,9 +443,12 @@ Y. **Kuyruk 40: İçerik kalite kontrolü, parti 2 (49 başlangıç metni; Mehme
    - **Olgu kontrolü bitti (4 Ara):**
      - 132 iddia: 79 doğru, 43 yaklaşık, 6 yanlış, 4 kaynaksız; 55 cümle düzeltildi.
      - Quizde 72 açıklama, 6 soru ve 9 cevap yeni metne uyduruldu.
-     - Betik `MigrationScripts/EylulParti2Metin_2026_12_04.sql` (+ `_REVERT`, yedek tablolar) Mehmet'in onayını bekliyor.
+     - Betik `MigrationScripts/EylulParti2Metin_2026_12_04.sql` (+ `_REVERT`, yedek tablolar).
      - Ardından değişen cümleler için gloss partisi (tur07) gerekiyor; metinler açılmadan önce.
-   - **Sıradaki partiler:** B1 (31), sonra B2–C1 (29) ve diziler (26). Pilotun önerisine göre B1–C1'de daha hafif bir kontrol.
+   - **Parti 2 canlıda (4 Ara gece, Mehmet'in genel onayıyla).**
+   - **Parti 3 (B1–C1 tekil 56 metin) canlıda (4 Ara ~16:00):** 36 metin değişti, 16 olgu cümlesi düzeltildi, 10 quiz açıklaması ve 1 soru, 62 balon taşındı. Betik `EylulParti3Metin_2026_12_04.sql` (+ `_REVERT`). Rapor `raporlar/2026-12-04_kalite_parti3.md`.
+   - **Parti 4 (4 dizi, 26 bölüm) canlıda (4 Ara ~17:30):** 25 metin değişti (117 öneriden 104'ü uygulandı); 14 quiz açıklaması, 3 soru, 3 cevap; 22 balon taşındı, 15'i düştü. Editör iki birleştirme hatasını düzeltti: ch5'te bağımsız gözün sıra değişikliği iki cümleyi tekrar ettirmişti (özgün sıra geri geldi); ch2'deki yard → pen geri alındı ("pen" A1 okura "kalem", ch3 ve ch5 hâlâ "yard" diyor). Ördek kuluçkası üç hafta → dört hafta. Betik `EylulParti4Metin_2026_12_04.sql` (+ `_REVERT`); yerel özgün metinler yazmadan önce canlıyla md5 eşleşti.
+   - **Sıradaki:** tur07 gloss partisi (parti 2–4'ün değişen cümleleri), metinler açılmadan önce.
 
 Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #38; yayın "yap" ile; 3 Ara gece)** · Mehmet: "yeni metin gelince bildirim işi vardı, onu yapalım"
    - **Bulgu:**
@@ -456,7 +464,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
      2. **Kime:** E6 yalnız metni bugün açabilen (Premium ya da ücretsiz havuz/yolculuk metni) ve ilgi alanı metnin kategorisiyle eşleşen okura gidiyor. Ücretli metinler yalnız Premium ve deneme okurlarına (~15 kişi) duyurulur. Okuma yolculuğu ve ücretsiz metin stratejisiyle birlikte düşünülmeli.
    - **Birleşince:** editör betiklerle açılan metinlerde `PublishedAt = now()` yazar; 3 Ara'da açılan 8 metin için tek satırlık veri düzeltmesi.
    - **Canlıda (4 Ara 00:12; Mehmet: "onaylandı devam et"):** PR #36 (`e9829ff`), #37 (`4b85e98`) ve #38 (`455538c`) birleşti. Migration `AddReadingTextPublishedAt` uygulandı, sağlık 200.
-   - 8 metnin `PublishedAt` betiği hazır (`EylulPublishedAt8_2026_12_04.sql`), Mehmet'in açık onayını bekliyor: yazılınca E6 bugün onları duyurur.
+   - 8 metnin `PublishedAt` betiği (`EylulPublishedAt8_2026_12_04.sql`) 4 Ara gece canlıya yazıldı.
 
 ### BU HAFTA (30 Kas – 6 Ara) · Mehmet, 30 Kas 00:32: "Bu işlerin hepsi bir haftaya hallolmalı. Hemen sıraya koy ve işlemlere başla."
 > Bu söz 14–19'daki **kod işleri** için onaydır (envanterin "onayınla başlar" dediği kayıt aracı ve ElevenLabs düzeltmeleri dahil). Değişmeyen sınır: **canlıya yazma, sunucu yayını, para harcatan çağrı ve silme** öncesinde editör yine durur, Mehmet'e kısa bir "yap?" sorar (ne, kaç satır, maliyet, geri alma). Kod işleri ayrı dallarda, testli; aynı anda en çok bir ağır iş. Bu grup "Önce"den de öndedir; sıra 14 → 15 → 16 → 17 → 18 → 19.
