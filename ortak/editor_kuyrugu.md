@@ -555,6 +555,22 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
    a) Doğrula: mağazadaki 1.0.4 (50)'de `BookTitleLines.maxTrChars = 28` kuralı ana sayfa raflarında, keşifte ve kütüphanede aynı mı; başka hangi ekran Türkçe adı uzunluğa göre gizliyor ya da kesiyor (yolculuk sayfası, bitiş kartı, kapak, bildirim)? Her yer için sınır ve davranış tablosu.
    b) Game Day dizi kartı: kapak resminde ad var mı, resim yükleniyor mu? Kapağında ad olmayan başka dizi var mı (hepsinin listesi)?
    c) Taslak görüntü (kod değil, ayrı dal): Türkçe ad iki satıra kadar sarılır ve hiç gizlenmez; dizi kartında kapağın altında dizi adı. SE 3 ve büyük yazıda, en uzun gerçek adlarla (34 karakter). Dieter ve Don bakacak.
+   **a cevabı (4 Ara, editör; derleme 50 kodu, `9e7d7688`):**
+   | Yer | Türkçe ad | Uzun ad (>28) |
+   |---|---|---|
+   | Ana sayfa rafları, kütüphane (`UnifiedBookCard` → `BookTitleLines`) | tek satır | **hiç çizilmiyor** |
+   | Metin ön izleme sayfası | sınırsız, sarılıyor | tam görünüyor |
+   | Paylaşım kartı (ön izleme ve bitiş) | 2 satır | "…" ile kesiliyor |
+   | Yolculuk bitiş paneli | yalnız `DescriptionTR` boşsa yedek kanca | küçük ekranda, "yarın" durumunda kesilebilir |
+   | Ana sayfa vitrini (hero) | gösterilmiyor | — |
+   | Okuma sayfası | yalnız paylaşım kartında | yukarıdaki gibi |
+   Uzunluğa göre gizleyen tek yer raf kartı. Derleme 51'de (PR #6) iki satıra sarılıyor, gizlenmiyor.
+   **b cevabı (4 Ara, editör; canlı `Series`, 12 açık dizi, kapaklar indirildi):**
+   - Game Day kapağında dizi adı üstte küçük harfle var, resim yükleniyor; ama büyük yazı "Second Half", yani bölüm adı. Kapak dizinin değil bir bölümün kapağı.
+   - Aynı durum 8 dizide: Game Day, Signal, Wild, Passport, Why?, The Lighthouse Letters, The Lending Library, Room 214. Dizi adı yalnız üstteki küçük satırda; büyük yazı bölüm adı.
+   - **Spotlight** kapağında hiç yazı yok (sahne resmi). Kartta adı görünmüyor; 8'in asıl örneği bu.
+   - Dizi kapağı gibi olanlar 3: Coffee Shop Stories, New in Town, Second Chances ("Season 1").
+   - Öneri (kod, derleme 52): dizi kartı kapağın altına dizinin adını (`TitleTR` varsa o da) yazsın; kapaktaki yazıya güvenmesin. Ya da 9 kapak dizi kapağı olarak yeniden üretilsin (kapak hattı `raporlar/2026-12-01_kapak_uretimi.md`). Karar Mehmet'in.
    d) Canlıda Türkçe adı 28 karakteri aşan metinlerin güncel listesi (kimlik, ad, uzunluk, erişim).
    **d cevabı (4 Ara, editör):** 22 metin; 21'i ücretli, 1'i ücretsiz (1037 Yıkılmak İstenen Eyfel Kulesi, 29). En uzunları 34 harf: 1033 Shakespeare: Kelime İcat Eden Adam, 1009 Yıldızları Sayan Hükümdar Uluğ Bey. Kartta iki satıra sarma (Flutter PR #6) 4 Ara'da güncel main üzerinde testleri geçti ve birleşti (`cff74aa`), derleme 51 ile gelir; o derlemede bu 22 ad gizlenmez.
 
