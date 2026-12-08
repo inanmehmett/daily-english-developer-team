@@ -310,6 +310,11 @@ T5. **Kuyruk 43: Cümle sesi sonları (Mehmet, 4 Ara 21:39; doğrulama 4 Ara gec
       - Ekip önerisi (a): ilk metin, ilk izlenim. Yayından önce Mehmet dinler.
    Rapor: `raporlar/2026-12-05_ses_kesim_ve_aralar.md`.
 
+T6. **Kuyruk 44: Biten denemeler ve panel tutarlılığı (haftalık toplantı, 9 Ara; salt okuma; ÖNCELİKLİ, 10 Ara)** · `raporlar/2026-12-09_haftalik_toplanti.md` karar 2, 3
+   1. Kayıt 54 ve 57: "denemede yenilemeyi kapattı" olayı var (6 Ara 21:20, 8 Ara 02:05), panel "Otomatik yenileme: Açık" gösteriyor. App Store Server API'den gerçek durum; panel yanlışsa neden (olay sırası mı, durum güncellemesi mi) ve düzeltme işi.
+   2. Deneme bitiş hatırlatması: son 30 günde biten her deneme için hatırlatma bildirimi gitti mi (kod yolu ve gönderim kaydı). 9–14 Ara'da biten 12 deneme (42–49, 52, 54, 55, 57) için gönderim listesi.
+   3. 15 Ara sabahı: 12 denemenin sonucu (ücrete dönen, bitmiş, iptal), tablo.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
