@@ -148,7 +148,7 @@ Tek paket hâlinde yayına çıkar, 4 hafta kararlı ölçülerle izlenir (9 Ara
 
 ## Mehmet'in kararları (9 Ara 02:46)
 1. Dondurma hakkı: "tembellik yaratır mı?" sorusu. Ekip cevabı aşağıda; karar bekliyor.
-2. **Quizle seri koruma reddedildi:** "Quiz zaten kısa. Okuyan devam etsin, ekstra kolaylık yok. Ayrıca güveni artırır." Seri yalnız okumayla ilerler. 4.2 kalktı.
+2. ~~Quizle seri koruma reddedildi~~ → **02:49'da geri alındı:** "Quizle seri koruma devam etsin. Bazı kullanıcılar sırf kelime testi için gelecek. Orası kesin kalsın." Koddan doğrulandı: quiz XP kazandırınca sunucudaki ana seri zaten ilerliyor (`QuizController.cs:464–475`). Değişiklik yok; Nassim'in "art arda 2 gün" sınırı da yok.
 3. **Haftalık rapor ve ilerleme durumu gösterilsin, görsel destekle.** 4.3 onaylı; Dieter görsel tasarlar (şerit, haftalık çubuk, yolculuk çizgisi).
 4. **Onboarding sonrası ödeme ekranı kalıyor** (doğrudan satın alanlar var). 4.4'teki önerilerimiz bunu zaten değiştirmiyordu; ek yumuşak kartlar kalıyor.
 5. **Bildirimler ekibe bırakıldı.** Kural 2 ekip tarafından güncellendi (`ortak/uygulamanin_sesi.md`); merak cümlesi yasağı duruyor.
@@ -157,3 +157,15 @@ Tek paket hâlinde yayına çıkar, 4 hafta kararlı ölçülerle izlenir (9 Ara
 - **BJ:** tembelliği hakkın kendisi değil, bedavası yaratır. Hak okumayla kazanılır (ör. 7 gün okuyana 1), en fazla 1–2 birikir, art arda kullanılamaz.
 - **Nassim:** veri bizde yok; 684 kişiden 4'ü 4 güne ulaşıyor, yani bugün kaybedilecek uzun seri yok. Hak, uzun seriler oluşunca anlam kazanır.
 - **Öneri:** kod şu an hakkı nasıl veriyor, önce 46.1 ile bakılsın. Hak bedava veriliyorsa okumayla kazanılır hâle gelsin; ana sayfada öne çıkarılmasın, yalnız seri riskteyken görünsün.
+
+## Ek karar (9 Ara 02:49): quiz sayfası ve serisi premium görünsün
+Mehmet: "Oradaki seri sistemi ve quiz sayfasında görsel iyileştirme ihtiyacı varsa yapılsın. Premium olsun istiyorum. Aşırı klasik Claude izleri, yapıları varsa premium'a çevirelim."
+
+**Koddan bulgu (Nate):** quiz sayfasında **iki ayrı seri** var. Giriş ekranı (`daily_quiz_landing.dart:148`) cihazda tutulan "art arda quiz günü" sayısını gösteriyor (`daily_quiz_store.dart:134`, SharedPreferences). Ana sayfa ise sunucudaki okuma + quiz serisini gösteriyor. Aynı kişi iki farklı sayı görebilir; uygulama silinince quiz serisi sıfırlanır. **Öneri:** her yerde tek seri, sunucudaki.
+
+**Dieter, koddan okunan "hazır kalıp" izleri** (ekran görülmeden, editör görüntüsüyle doğrulanacak):
+- harf aralıklı küçük üst başlık (`letterSpacing: 1.8`, w800), altında büyük serif başlık: yapay zekâ arayüzlerinin en tanıdık kalıbı;
+- ateş ikonu + "N gün" satırı: her uygulamada aynı;
+- "·" ile birleştirilmiş bilgi satırları ("3/5 · yarın …");
+- sonuç ekranında kare kutu deseni (Wordle benzeri) ve paylaşım kartı.
+Premium yön (tur 1): tek güçlü sayı, az ama nitelikli hareket (seri artışında sayının dönmesi), sistem fontuyla sıkı tipografi, sahte süs yok. Karar ekran görüntülerinden sonra verilir; Mehmet önce/sonra görüntüleriyle onaylar.
