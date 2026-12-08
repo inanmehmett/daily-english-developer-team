@@ -315,6 +315,18 @@ T6. **Kuyruk 44: Biten denemeler ve panel tutarlılığı (haftalık toplantı, 
    2. Deneme bitiş hatırlatması: son 30 günde biten her deneme için hatırlatma bildirimi gitti mi (kod yolu ve gönderim kaydı). 9–14 Ara'da biten 12 deneme (42–49, 52, 54, 55, 57) için gönderim listesi.
    3. 15 Ara sabahı: 12 denemenin sonucu (ücrete dönen, bitmiş, iptal), tablo.
 
+T7. **Kuyruk 45: Tutunma teşhisi ölçümleri (teşhis toplantısı, 9 Ara; salt okuma, 45.6 hariç; ÖNCELİKLİ, 11 Ara)** · `raporlar/2026-12-09_tutunma_teshis_toplantisi.md`
+   Dönem 9 Kas – 8 Ara, müşteri hesapları, platforma göre ayrı.
+   1. **Bitirme:** ilk açılan metin başına (özellikle yolculukların 1. durakları: A1, A2 1037, B1 1032) başlayan, bitiren, oran; seviyeye göre. Bırakanın kaldığı sayfa (son `reading_active` sayfası ÷ toplam sayfa) dağılımı.
+   2. **İlk gün bitirme ve dönüş:** hesabın ilk yerel gününde en az bir metin bitiren ile bitirmeyenin 1. gün ve 7. gün dönüşü. Toplantının ana sorusu.
+   3. **Bildirim:**
+      - `UserProfiles.OsNotificationPermission` dağılımı (izin var / yok / bilinmiyor), platforma göre;
+      - 2 Ara'da bulunan paylaşılan bildirim adresi hatası (44 adres / 102 hesap; `FcmPushNotificationService.SaveTokenAsync` 59–70) düzeldi mi; açıksa etkilenen hesap sayısı.
+   4. **Ödeme ekranı → okuma:** onboarding tetiğiyle ödeme ekranını görüp kapatan kişilerin kaçı aynı oturumda okuma açtı, kaçı uygulamadan çıktı.
+   5. **Kelime bakma:** metin başına kişi başı kelime bakışı, bitiren ile bırakan ayrı, seviyeye göre.
+   6. **Kod (ayrı dal, test, yayın "yap" ile):** `retention/trial-conversion` 22/22 = %100 diyor; abonelik kayıtlarına göre biten 10 denemenin 4'ü ücrete döndü. Uç düzeltilsin.
+   7. **Tasarım notu (kod yok):** bildirim tutma grubu. Tür başına hesapların %10'una gönderim yapılmaz, 24 saatte dönüş karşılaştırılır. İş tahmini.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
