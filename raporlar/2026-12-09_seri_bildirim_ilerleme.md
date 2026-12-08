@@ -145,3 +145,15 @@ Tek paket hâlinde yayına çıkar, 4 hafta kararlı ölçülerle izlenir (9 Ara
 ## Mehmet'ten beklenen
 - Bildirim kuralı 2'nin değişmesi: evet ya da hayır.
 - Örnek metinlerden beğenmediğin satırlar.
+
+## Mehmet'in kararları (9 Ara 02:46)
+1. Dondurma hakkı: "tembellik yaratır mı?" sorusu. Ekip cevabı aşağıda; karar bekliyor.
+2. **Quizle seri koruma reddedildi:** "Quiz zaten kısa. Okuyan devam etsin, ekstra kolaylık yok. Ayrıca güveni artırır." Seri yalnız okumayla ilerler. 4.2 kalktı.
+3. **Haftalık rapor ve ilerleme durumu gösterilsin, görsel destekle.** 4.3 onaylı; Dieter görsel tasarlar (şerit, haftalık çubuk, yolculuk çizgisi).
+4. **Onboarding sonrası ödeme ekranı kalıyor** (doğrudan satın alanlar var). 4.4'teki önerilerimiz bunu zaten değiştirmiyordu; ek yumuşak kartlar kalıyor.
+5. **Bildirimler ekibe bırakıldı.** Kural 2 ekip tarafından güncellendi (`ortak/uygulamanin_sesi.md`); merak cümlesi yasağı duruyor.
+
+### Dondurma hakkı: ekibin cevabı
+- **BJ:** tembelliği hakkın kendisi değil, bedavası yaratır. Hak okumayla kazanılır (ör. 7 gün okuyana 1), en fazla 1–2 birikir, art arda kullanılamaz.
+- **Nassim:** veri bizde yok; 684 kişiden 4'ü 4 güne ulaşıyor, yani bugün kaybedilecek uzun seri yok. Hak, uzun seriler oluşunca anlam kazanır.
+- **Öneri:** kod şu an hakkı nasıl veriyor, önce 46.1 ile bakılsın. Hak bedava veriliyorsa okumayla kazanılır hâle gelsin; ana sayfada öne çıkarılmasın, yalnız seri riskteyken görünsün.

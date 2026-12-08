@@ -32,7 +32,7 @@ Rütbe adına gelen ek (Çaylak'a, Meraklı'ya, Okur'a) Türkçe ses uyumuna gö
 
 ## Bildirimler (Mehmet, 26 Kasım 2026)
 1. Bildirim bir arkadaşın kısa mesajı gibidir. Satmaz, kışkırtmaz, sır vaat etmez.
-2. Başlık iki üç kelime, sade ve sıcak: bir haber ya da bir selam ("İyi haber", "Hazır", "Tebrikler"). Hikâye adı, hikâyeden cümle, soru ve ünlem yığını başlık olmaz.
+2. Başlık iki üç kelime: önce kullanıcıya özgü doğru bir bilgi ("4. gün", "7 kelimen", "Haftan hazır"); yoksa sade bir selam ya da haber. Hikâyeden cümle, merak cümlesi, soru ve ünlem yığını başlık olmaz. (9 Ara: Mehmet bildirimleri ekibe bıraktı; veri: kişiye özgü seri bildirimi %12,6 dokunma, genel ortalama %2,9.)
 3. Gövde ne olduğunu düz söyler, sonra tek küçük davet: "Günün ücretsiz metni açıldı. Hemen oku."
 4. Hikâyenin adı gerekiyorsa yalnız gövdede ve Türkçe adıyla.
 5. Suçlama, sahte aciliyet, abartı yok.
