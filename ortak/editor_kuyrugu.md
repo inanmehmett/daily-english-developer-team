@@ -327,6 +327,26 @@ T7. **Kuyruk 45: Tutunma teşhisi ölçümleri (teşhis toplantısı, 9 Ara; sal
    6. **Kod (ayrı dal, test, yayın "yap" ile):** `retention/trial-conversion` 22/22 = %100 diyor; abonelik kayıtlarına göre biten 10 denemenin 4'ü ücrete döndü. Uç düzeltilsin.
    7. **Tasarım notu (kod yok):** bildirim tutma grubu. Tür başına hesapların %10'una gönderim yapılmaz, 24 saatte dönüş karşılaştırılır. İş tahmini.
 
+T8. **Kuyruk 46: Seri, quiz, haftalık rapor, ödeme noktaları (9 Ara gece; 46.1–46.2 salt okuma, 11 Ara; 46.3–46.5 kod, ayrı dal + test, yayın "yap" ile)** · `raporlar/2026-12-09_seri_bildirim_ilerleme.md`
+   1. **Doğrula:** günün quizini çözmek seriyi ilerletiyor mu? Dondurma hakkı nasıl veriliyor, kullanıcı nerede görüyor?
+   2. **Başlangıç değerleri (müşteri hesapları, 11 Kas – bugün):**
+      - en uzun seri (`LongestStreak`) dağılımı;
+      - 2+ gün seri yapan yeni kullanıcı payı, haftalık kohortla;
+      - `/weekly-summary` görüntüleyen kişi sayısı;
+      - quiz çözen kişi sayısı ve bunların ertesi gün dönüşü.
+   3. **Seri görünürlüğü (rapor 4.1):**
+      - bitiş ekranında `streakDays > 1` şartı kalksın; ilk okumada "1. gün" ve 7 günlük şerit görünsün (`chapter_finish_view.dart:295`);
+      - ana sayfa başlığında 7 günlük şerit;
+      - 3. ve 7. gün kutlama ekranı;
+      - dondurma hakkı satırı.
+      - Metinler `ortak/uygulamanin_sesi.md`'ye uyar; Dieter'in yerleşim notu rapordadır.
+   4. **Haftalık rapor (4.3):** pazar 19:00 yerel saatte, o hafta en az 1 aktif günü olana tek bildirim. Ana sayfada pazar ve pazartesi "Haftan hazır" kartı. Umut satırı kişinin gerçek planına göre hesaplanır (ücretsizde günde en fazla 1 metin).
+   5. **Ödeme (4.4):**
+      - haftalık rapor altında ve 3. metin bitişinde yumuşak kart; kutlama ekranında kart yok;
+      - ilk 24 saatte orta tetik 0 → 1, yalnız ilk metin bitirildikten sonra;
+      - tam ekran günde 1 aynı kalır.
+   6. Bildirim metinleri (4.5) **Mehmet kural 2'yi onaylayana kadar bekler.**
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
