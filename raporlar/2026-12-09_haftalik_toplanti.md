@@ -17,7 +17,7 @@
 - Play Console;
 - Instagram ekibinin 9 Ara raporu (Metricool).
 
-**App Store Connect'in oturumu kapalıydı; iOS mağaza sayıları bu turda yok.**
+**App Store Connect:** Mehmet giriş yaptıktan sonra eklendi (01:25). 7 Ara'da biten son 30 gün; haftalık görünüm açılmadı.
 
 ## 1. Durum: 🟢 yolda (gelirde), 🟡 tutunmada
 Bu hafta ödeyen müşteri ilk kez iki katına çıktı. Tutunma oranları yerinde sayıyor. Editör kuyruğu 6 Aralık'tan beri durmuş.
@@ -68,7 +68,17 @@ Bu hafta ödeyen müşteri ilk kez iki katına çıktı. Tutunma oranları yerin
 
 ## 3. Mağaza durumu
 - **Play:** üretimdeki son sürüm 26 Kas; yayınlanmamış değişiklik yok. Konsolda "tacir statüsü beyanını tamamlayın" uyarısı var.
-- **iOS:** okunamadı (oturum kapalı).
+- **iOS (App Store Connect, son 30 gün, 7 Ara'ya kadar):**
+
+| Ölçü | 1 Ara'da biten 30 gün | 7 Ara'da biten 30 gün |
+|---|---|---|
+| İlk indirme | 411 | **537** |
+| Sayfa görüntüleme | 1,17 bin | 1,48 bin |
+| Dönüşüm (günlük ort.) | %7,39 | %8,07 |
+| Gelir | 63 $ | **89 $** |
+| Uygulama içi satın alma | 19 | 33 |
+| Etkin / ücretli plan | 13 / 7 | 21 / 11 |
+| 35. gün indirmeden ödemeye | veri yetmedi | %5,56 |
 
 ## 4. Toplantı (iki tur)
 
