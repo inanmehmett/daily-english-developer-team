@@ -373,6 +373,18 @@ T11. **Kuyruk 49: Mağaza satış mutabakatı açıkları (Mehmet, 9 Ara 23:39; 
    3. Kayıt 28 (Android, müşteri, "paid"): Play'de bu tarihte ücretli sipariş yok, 0 TL deneme. Sipariş numarasını eşle; yanlışsa düzelt.
    4. Apple'da 8–24 Kasım arasında panelde olmayan 4 yıllık deneme başlangıcı: App Store Server API ile izini sür (silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?).
 
+T12. **Kuyruk 50: Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; mağazaya gönderim "yap" ile)**
+   **Kapsam:** `main` + `fix/reader-journey-build-51` (7 işlem) + `fix/analytics-event-loss`. Seri, haftalık rapor ve quiz yenilemesi (46, 47) bu sürümde **yok**; bir sonraki sürümde tek paket çıkar. Bu sürüm, paketten önce temiz ölçüm başlangıcı verir.
+   1. **Sunucu önce:** olay paketlerinin iki kez yazılmaması (#53, `ProcessedEventBatches`) canlıda mı? Aynı `batchId` ile iki POST at, tek kayıt olduğunu gör. Canlı değilse istemci yayına çıkmaz.
+   2. İki dal PR ile `main`'e girsin; testler (yeni `event_outbox_test.dart` dahil) yeşil.
+   3. **Gerçek cihazda, iOS ve Android:**
+      - 50'den 51'e güncelleme: oturum, "okumaya devam et", seri, defter korunuyor mu?
+      - Onboarding → plan özeti → **ödeme ekranı hâlâ çıkıyor mu** (Mehmet: kalacak). Sandbox'ta deneme başlat; bildirim izni bir kez soruluyor mu, akışı kesiyor mu?
+      - Olay kaybı: metin aç, 2 dakika oku, uygulamayı arka plana al ve kapat, uçak modunda yeniden aç, sonra ağı aç. Olaylar panele bir kez düşüyor mu?
+      - Okuyucu düzeltmeleri: tire, balon, tek altı çizili kelime, tırnak, seri bölümü açılışı.
+   4. Sürüm notu (TR), derleme numarası 51; mağazalara gönderim için Mehmet'e "hazır" yaz.
+   5. **Yayından 2 gün ve 2 hafta sonra:** Firebase karşılaştırma tablosu (rapor 2026-12-09) yeniden çıkarılsın; okuma olaylarında oran ≥ %95.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
