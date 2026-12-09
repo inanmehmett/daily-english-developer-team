@@ -30,6 +30,7 @@ Yeni gelen kullanıcı ilk gün iki hikâye bitirsin; ertesi gün dönsün ya da
 ## Tarihli işler
 | Tarih | İş | Sahibi | Durum |
 |---|---|---|---|
+| 10 Ara | **Sessiz 21 metni viral düzeye çıkar** (Mehmet: "3.6 geçer değil bizim için. Biz viral içerik arıyoruz. Ekip düzeltsin."). 21 pasif metin yeniden yazıldı: 19'u "geçer" ama yalnız 1128 önerilen çıtayı (ortalama ≥4.4, kanca/merak/son ≥4) geçiyor. Her metin için yeni ve eski metin, quiz, puanlar ve değerlendirici notları: `raporlar/2026-12-10_sessiz_21_metin/README.md`. Çıtayı Mehmet onaylar; teslim edilen metin editörün kör değerlendirmesinden geçer, sonra "yap" ile canlıya | Tomris, Paul, Nassim | **açık, öncelikli** |
 | 27 Kas | Açıklama sonu için 5 dönüşümlü tek satır | Tomris | açık |
 | 27 Kas | Öne çıkanlara "Uygulama" | Adam → Mehmet | açık |
 | 28 Kas 01:13 | Abonelik kaydı 31'in denemesi bitiyor: **yenileme açık**, kullanıcı denemede hiç hikâye bitirmedi ve 24 Kas'tan beri gelmedi. Ücret alınırsa ödeyen müşteri 5 olur; iade ya da şikâyet riski var | Nate, Sean | izleniyor; yapılacak bir şey var mı, ekip kararı |
