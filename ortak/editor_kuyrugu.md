@@ -7,13 +7,13 @@
 ## Bekleyen
 
 T0. **Kuyruk 53: 11–12 Ara'dan önce sunucu tarafı (ACİL; uygulama sürümü beklemez; her yazma ve yayın "yap" ile)** · kaynak `raporlar/2026-12-10_k44_deneme_ve_panel.md`, `raporlar/2026-12-10_tutunma_olcumleri_45.md`
-   1. **54 ve 57 veri düzeltmesi:** `AutoRenewOverwriteFix_2026_12_09.sql` (geri alma dosyasıyla). 11 Ara'dan önce çalışmazsa, yenilemeyi kapatmış bu iki kişiye "ücretlendirileceksin" hatırlatması gider. Önce #54'ün (`72e27cd`) canlıda olduğunu doğrula.
-   2. **Paylaşılan bildirim adresi:** 42 adres / 98 hesap (46 müşteri).
+   1. **[YAP verildi: Mehmet, 10 Ara 02:03]** **54 ve 57 veri düzeltmesi:** `AutoRenewOverwriteFix_2026_12_09.sql` (geri alma dosyasıyla). 11 Ara'dan önce çalışmazsa, yenilemeyi kapatmış bu iki kişiye "ücretlendirileceksin" hatırlatması gider. Önce #54'ün (`72e27cd`) canlıda olduğunu doğrula.
+   2. **[YAP verildi: Mehmet, 10 Ara 02:03; betik yazılıp geri alma dosyasıyla çalıştırılır]** **Paylaşılan bildirim adresi:** 42 adres / 98 hesap (46 müşteri).
       - `ReleaseTokenFromOtherAccountsAsync` canlıda mı?
       - Tek seferlik temizlik betiği: her adres yalnız en son kaydeden hesapta kalsın; geri alma dosyasıyla.
       - Bu hata yanlış kişiye bildirim gönderebilir. Sürüm 51'den ve seri bildirimlerinden önce kapanmalı.
    3. `feat/subscriptions-last-activity` ve sunucu PR #48 (yönetim paneli) "yap" ile canlıya.
-   4. **Bildirim izni olmayan denemeler** (47, 48: 11 Ara; 49: 12 Ara; Android'de izin yok %56):
+   4. **[KAPANDI: Mehmet, 10 Ara 02:03: "sorun yok, elimizden geleni yaptık, böyle kalsın"]** **Bildirim izni olmayan denemeler** (47, 48: 11 Ara; 49: 12 Ara; Android'de izin yok %56):
       - Bugün hatırlatma hiç gitmiyor. Sunucu tarafında yapılabilecek bir şey var mı, yaz (örn. uygulama açılınca gösterilecek kalıcı bir uyarı kaydı).
       - Yoksa sürüm 51'e "denemen {gün} bitiyor, sonra {plan} başlar, iptal: ..." ana sayfa satırı eklensin (52.3 ile aynı yer). Söz verilen hatırlatma tutulmalı.
 
