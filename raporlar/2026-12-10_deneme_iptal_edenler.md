@@ -50,3 +50,12 @@ Başlangıç değeri: bugün iptal edenlerin büyük kısmı iptalden sonra gelm
 
 ## Kuyruk 52
 Editöre gidiyor.
+
+## Mehmet'in kararı (10 Ara 01:26)
+"Geri dönüş için indirim uygulama. Bu biraz direkt alanlara haksızlık olur. Bir de taktik olabilir."
+**Madde 4 kalktı:**
+- İndirimli geri kazanım teklifi yok: mağaza win-back teklifi de yok.
+- `WinBack50` duraklatılmış kalır.
+- Geri dönüşte yalnız ücretsiz katmanda döngü (madde 2, 3) ve "neden" sorusu (madde 1).
+
+**Ekibe kural:** tam fiyatla ödeyene haksızlık olacak, iptali ödüllendiren hiçbir indirim önerilmez.

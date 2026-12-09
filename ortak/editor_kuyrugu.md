@@ -435,11 +435,7 @@ T14. **Kuyruk 52: Deneme iptal edenler ve bitenler (Mehmet, 10 Ara 01:21; ekip k
    2. **"Neden vazgeçtin?" kartı:** yenileme kapandıktan sonraki ilk açılışta, bir kez, kapatılabilir. Seçenekler: Pahalı / Yeterince kullanamadım / Aradığım bu değildi / Sadece bakmak istedim / Başka (+ isteğe bağlı yazı). Cevap `UserFeedbacks`'e, kategori `cancel_reason`.
    3. **İptal eden ama denemesi süren:** ana sayfada "Denemen {gün}'e kadar açık; o güne kadar bütün hikâyeler senin."
    4. **Deneme biten:** bitiş sonrası ilk açılışta "Denemen bitti. Serin, defterin ve yolculuğun duruyor; her gün bir hikâye ücretsiz devam." Ayrıca aynı içerikte hizmet e-postası (#50 altyapısı).
-   5. **Geri kazanım:**
-      - App Store Connect ve Play Console'da win-back teklifinin nasıl tanımlandığını çıkar, ekibe yaz;
-      - kural: denemede ≥20 dk okumuş, bittikten sonra 7–14 gün gelmemiş, kişi başı bir kez;
-      - `WinBack50` bu kurala göre güncellensin ama **duraklatılmış kalsın**; açmadan önce ekip metni ve teklifi Mehmet'e gösterir;
-      - mağazada teklif tanımlamak Mehmet'in işi (mağaza ayarı).
+   5. **Geri kazanım indirimi YOK** (Mehmet, 10 Ara 01:26: "direkt alanlara haksızlık, taktik olabilir"). `WinBack50` duraklatılmış kalır; mağazada win-back teklifi tanımlanmaz.
    6. **Geri bildirim:**
       - profil sayfasındaki geri bildirim girişinin yeri ve görünürlüğü (ekran görüntüsü);
       - 7 Ara "diziyi açamıyorum" bildirimi `17b0d4a0` ile çözüldü mü? Çözüldüyse sürüm 51'den sonra cevap taslağı Tony'den.
