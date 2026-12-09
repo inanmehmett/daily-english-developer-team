@@ -106,6 +106,7 @@ Profil resmi ve hesap teşviki · yolculuk rozetleri · "kullanıcının sesi" k
 
 ## Durdurulanlar
 Günde iki bildirim düzeni · kelime balonu A/B · rütbe adları · kariyer ve yolculuk adı üzerine yeni tartışma · anlam motorunun kalanları · kampanyalar · kullanıcıya e-posta (Mehmet, 25 Kas).
+- **İstisna (Mehmet, 9 Ara: "bırak, istisna olarak not düş"):** deneme bitiş hatırlatması e-postayla gider, yalnız bildirim gidemeyen okura (izin yok, bildirim adresi yok ya da bildirimler kapalı), doğrulanmış adrese, deneme başına bir kez, yerel 10:00–20:00. Ödeme sözü ("bitmeden 2 gün önce hatırlatırız") için; pazarlama e-postası durdurulmuş olarak kalır. Kod: sunucu PR #50.
 
 ## Mehmet'ten doğrudan (editör yazar; öncekiler arşivde)
 
