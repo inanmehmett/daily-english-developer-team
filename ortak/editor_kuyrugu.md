@@ -408,6 +408,28 @@ T12. **Kuyruk 50: Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı,
    4. Sürüm notu (TR), derleme numarası 51; mağazalara gönderim için Mehmet'e "hazır" yaz.
    5. **Yayından 2 gün ve 2 hafta sonra:** Firebase karşılaştırma tablosu (rapor 2026-12-09) yeniden çıkarılsın; okuma olaylarında oran ≥ %95.
 
+T13. **Kuyruk 51: Kayıp radarı ve döngü hamleleri (Mehmet, 10 Ara 01:10; ekip kararı; uygulama kısmı sürüm 51'e, 50'nin onaylı kapsamına ek)** · `raporlar/2026-12-10_kullanici_kayip_noktalari.md`
+   0. **Önce koda bak, yaz:** şunlar bugün var mı, nasıl çalışıyor?
+      - onboarding ve ödeme ekranından sonra nereye gidiliyor;
+      - "kaldığın yer" kartı;
+      - bitiş ekranındaki hatırlatma sorusu (`StreakReminderPrompt`) kime, ne zaman çıkıyor;
+      - bildirime "hayır" diyene sistem izni hiç sorulmuş mu.
+   1. **Sunucu:** gece işi, her hesaba basamak yazsın (`LifecycleStage` + tarih):
+      - yeni_okumadı / ilk_metin_yarıda / ilk_metin_bitti / döngüde / alışkanlık / riskte / kayıp;
+      - yalnız sunucu tablolarından (okuma ilerlemesi, aktif gün, quiz sonuçları, defter);
+      - panelde kohort hunisi ve basamak geçişleri.
+   2. **Eksik olaylar** (uygulama):
+      - `vocab_saved` (kelime, metin, kaynak);
+      - `reading_abandoned` (metin, sayfa / toplam sayfa, süre, bakılan kelime): metinden çıkışta;
+      - `notif_permission` sonucu (sistem izni).
+   3. **Sürüm 51'e, 51.0 sonucuna göre:**
+      - onboarding ve ödeme ekranından sonra doğrudan ilk metin, üstte "Ana sayfaya geç";
+      - ana sayfanın en üstünde "Kaldığın yer";
+      - ilk bitişte, bildirime "hayır" diyene bir kez "Yarın bu saatte hatırlatalım mı?", sonra sistem izni;
+      - "Neden bıraktın?" tek soru (Zor geldi / Sıkıldım / Vaktim yoktu / Başka): yarıda bırakılan metin bir sonraki açılışta, bir kez.
+      - Metinler ses kurallarına uyar.
+   4. **Yeniden okuma:** yayından 14 gün sonra rapordaki tablolar sunucu basamaklarıyla yeniden çıkarılsın.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
