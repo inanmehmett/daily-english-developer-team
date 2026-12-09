@@ -367,6 +367,12 @@ T10. **Kuyruk 48: Analitik olay kaybı (9 Ara; kod ayrı dal + test, yayın "yap
    5. Testler: arka plana alma, yeniden açılış, taşma, 429.
    6. Yayından 2 hafta sonra karşılaştırma tablosu yeniden: okuma olaylarında oran ≥ %95.
 
+T11. **Kuyruk 49: Mağaza satış mutabakatı açıkları (Mehmet, 9 Ara 23:39; kod ayrı dal + test, yayın "yap" ile)** · `raporlar/2026-12-09_magaza_satis_mutabakati.md`
+   1. `feat/subscriptions-last-activity` (22:33) testten geçsin, "yap" ile canlıya. Mehmet 3 Kasım'da başlayıp 3 Aralık'ta yenileyen aboneyi (kayıt 22) listede göremiyor: liste son 30 günde açılan kayıtla süzülüyor.
+   2. Hesap silmede `Subscriptions`, `SubscriptionHistories` ve `Receipts` silinmesin. Bağ koparılsın, mağaza kimliği ve ödeme tarihleri kalsın (`AccountDeletionService.cs:157–161`). Gizlilik metniyle çelişiyorsa önce bildir.
+   3. Kayıt 28 (Android, müşteri, "paid"): Play'de bu tarihte ücretli sipariş yok, 0 TL deneme. Sipariş numarasını eşle; yanlışsa düzelt.
+   4. Apple'da 8–24 Kasım arasında panelde olmayan 4 yıllık deneme başlangıcı: App Store Server API ile izini sür (silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?).
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
