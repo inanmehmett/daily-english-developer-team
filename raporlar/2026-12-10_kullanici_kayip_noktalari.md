@@ -1,3 +1,10 @@
+> **DÜZELTME (10 Ara 02:00, Nate):** Editörün sunucu tablolarıyla yaptığı ölçüm (`raporlar/2026-12-10_tutunma_olcumleri_45.md`) iki bulgumu düzeltiyor.
+> 1. **"Yolculuğun ilk durakları en az bitirilenler" yanlış.** Olay bazlı hesabım her açılışı saydı. Sunucu kaydına göre ilk metni bitirme %69; 1. duraklar 124 %79, 1037 %67, 1032 %74. Genelden belirgin farkları yok. 916 ve 1023'ün düşük oranı da olay sayımından geldi; doğrulanmadı.
+> 2. **"Bırakanların çoğu çok kelimeye bakıyor" yanlış.** Kişinin bütün metinlerindeki bakışlarını topladım. Metin başına bakınca bırakan ortanca **1** kelimeye bakıyor, bitiren 13'e.
+> 3. **Bırakanların ilerleme kaydı olanların %75'i 1. sayfada kalmış** (52/69). Bu bir üst sınır.
+>
+> **Doğru okuma:** Bırakma metnin zorluğundan çok ilk sayfada, ilk dakikada oluyor (ortanca 51 sn). Bölüm 3'teki metin tablosu ve 5.2'deki "<%55 duraklar içerik ekibine" maddesi geri çekildi. İlk metin konusu Mehmet'in isteğiyle metin kontrolünden sonra konuşulacak.
+
 # Kullanıcı nerede kayboluyor? Döngü ve kayıp radarı (10 Ara 2026, gece)
 
 **İsteyen:** Mehmet, 01:10. "Kitap okusun, deftere eklediği kelimeyi öğrensin, günlük quiz çözsün, düzenli gelsin. Kullanıcı hangi aşamada kayboluyor? Değer görmüyor mu, bağını mı kesiyor? Verilerden test edebilir miyiz? Uygulamaya bunu yakalayacak bir sistem koyabilir miyiz?"

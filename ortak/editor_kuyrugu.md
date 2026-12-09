@@ -6,6 +6,18 @@
 
 ## Bekleyen
 
+T0. **Kuyruk 53: 11–12 Ara'dan önce sunucu tarafı (ACİL; uygulama sürümü beklemez; her yazma ve yayın "yap" ile)** · kaynak `raporlar/2026-12-10_k44_deneme_ve_panel.md`, `raporlar/2026-12-10_tutunma_olcumleri_45.md`
+   1. **54 ve 57 veri düzeltmesi:** `AutoRenewOverwriteFix_2026_12_09.sql` (geri alma dosyasıyla). 11 Ara'dan önce çalışmazsa, yenilemeyi kapatmış bu iki kişiye "ücretlendirileceksin" hatırlatması gider. Önce #54'ün (`72e27cd`) canlıda olduğunu doğrula.
+   2. **Paylaşılan bildirim adresi:** 42 adres / 98 hesap (46 müşteri).
+      - `ReleaseTokenFromOtherAccountsAsync` canlıda mı?
+      - Tek seferlik temizlik betiği: her adres yalnız en son kaydeden hesapta kalsın; geri alma dosyasıyla.
+      - Bu hata yanlış kişiye bildirim gönderebilir. Sürüm 51'den ve seri bildirimlerinden önce kapanmalı.
+   3. `feat/subscriptions-last-activity` ve sunucu PR #48 (yönetim paneli) "yap" ile canlıya.
+   4. **Bildirim izni olmayan denemeler** (47, 48: 11 Ara; 49: 12 Ara; Android'de izin yok %56):
+      - Bugün hatırlatma hiç gitmiyor. Sunucu tarafında yapılabilecek bir şey var mı, yaz (örn. uygulama açılınca gösterilecek kalıcı bir uyarı kaydı).
+      - Yoksa sürüm 51'e "denemen {gün} bitiyor, sonra {plan} başlar, iptal: ..." ana sayfa satırı eklensin (52.3 ile aynı yer). Söz verilen hatırlatma tutulmalı.
+
+
 > **9 Ara (editör, kuyruk incelemesi):** Aşağıdaki maddeler yapılmış ama burada açık duruyordu; Biten'e eklendi: **32** (kayıt 37 sonuçlandı, 4 Ara), **33** (PR #41 canlıda), **34** (model `eleven_v4`, başlangıç yolculukları), **36** (PR #36 canlıda), **38** (8 metin canlıda, 295 klip), **40** (Biten "Y"), **41** (PR #38 canlıda), **43.3** (1037 ElevenLabs'te, 5 Ara). 45.3'ün ikinci yarısı (paylaşılan bildirim adresi) PR #37 ile kapandı (3 Ara). Açık kalan sunucu PR'ı: #48 (yönetim paneli, 5 Ara).
 > **Çelişki kapandı (Mehmet, 9 Ara: "bırak, istisna olarak not düş"):** deneme hatırlatması e-postası istisna olarak `guncel_is_listesi.md` "Durdurulanlar"a yazıldı.
 > **9 Ara gece (editör, kuyruk ilerlemesi):**
@@ -388,7 +400,7 @@ T11. **Kuyruk 49: Mağaza satış mutabakatı açıkları (Mehmet, 9 Ara 23:39; 
    3. Kayıt 28 (Android, müşteri, "paid"): Play'de bu tarihte ücretli sipariş yok, 0 TL deneme. Sipariş numarasını eşle; yanlışsa düzelt.
    4. Apple'da 8–24 Kasım arasında panelde olmayan 4 yıllık deneme başlangıcı: App Store Server API ile izini sür (silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?).
 
-T12. **Kuyruk 50: Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; Mehmet 10 Ara 00:04: "okey onaylandı". 46, 47, 48 ve bildirim kuralları dahil kapsam onaylı; kod, PR ve birleştirme serbest; mağazaya gönderim görüntülerle birlikte "yap" ile)**
+T12. **Kuyruk 50 (53 bittikten sonra): Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; Mehmet 10 Ara 00:04: "okey onaylandı". 46, 47, 48 ve bildirim kuralları dahil kapsam onaylı; kod, PR ve birleştirme serbest; mağazaya gönderim görüntülerle birlikte "yap" ile)**
    **Kapsam (Mehmet, 10 Ara 00:00: "Seri, haftalık rapor ve quiz yenilemesi bu sürümde olsun. Kullanıcı kaybedecek vakit yok."):** `main` + `fix/reader-journey-build-51` (7 işlem) + `fix/analytics-event-loss` + **kuyruk 46.3–46.6 ve 47.2–47.3**.
    **Sıra:**
    - Önce 46.2 başlangıç değerleri ve 47.1 ekran görüntüleri. Ölçüm başlangıcı yayından önce alınmazsa kaybolur.
