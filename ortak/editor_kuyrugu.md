@@ -7,7 +7,11 @@
 ## Bekleyen
 
 > **9 Ara (editör, kuyruk incelemesi):** Aşağıdaki maddeler yapılmış ama burada açık duruyordu; Biten'e eklendi: **32** (kayıt 37 sonuçlandı, 4 Ara), **33** (PR #41 canlıda), **34** (model `eleven_v4`, başlangıç yolculukları), **36** (PR #36 canlıda), **38** (8 metin canlıda, 295 klip), **40** (Biten "Y"), **41** (PR #38 canlıda), **43.3** (1037 ElevenLabs'te, 5 Ara). 45.3'ün ikinci yarısı (paylaşılan bildirim adresi) PR #37 ile kapandı (3 Ara). Açık kalan sunucu PR'ı: #48 (yönetim paneli, 5 Ara).
-> **Çelişki, Mehmet'e soruldu:** "Durdurulanlar"da "kullanıcıya e-posta (Mehmet, 25 Kas)" var; 9 Ara'da deneme bitiş hatırlatmasının e-posta yedeği Mehmet'in onayıyla canlıya alındı (PR #50). Bugüne kadar gönderim 0.
+> **Çelişki kapandı (Mehmet, 9 Ara: "bırak, istisna olarak not düş"):** deneme hatırlatması e-postası istisna olarak `guncel_is_listesi.md` "Durdurulanlar"a yazıldı.
+> **9 Ara gece (editör, kuyruk ilerlemesi):**
+> - **48:** kod yazıldı ve test edildi, PR'lar açık (yayın "yap" ile): uygulama Flutter #10 (olay kuyruğu diskte; 1352 test), sunucu #53 (aynı parti iki kez yazılmaz; önce sunucu yayına çıkar).
+> - **44.1:** 54 ve 57'de panel yanlış; sebep yeniden doğrulamanın yenilemeyi "açık" yazması. Düzeltme sunucu PR #54; 54/57 veri betiği hazır, çalıştırılmadı. **44.2:** liste `raporlar/2026-12-10_k44_deneme_ve_panel.md`. 47, 48, 49'a hiçbir yoldan hatırlatma gitmiyor.
+> - **45.6:** uç abonelik kayıtlarından sayıyor; sunucu dalı `fix/trial-conversion-from-store-records`. **45.7:** `raporlar/2026-12-10_bildirim_tutma_grubu_tasarim.md`; %10 tür başına sonuç vermiyor, öneri kişi bazında %20, 4 hafta. **45.1–45.5:** ölçüm sürüyor.
 
 
 > **4 Ara gece (Mehmet: "onay bekleyenler için hepsine onay veriyorum. yazma pr açma vs hepsi sende. kuyruktaki tüm işleri sabaha kadar tamamla"):**
