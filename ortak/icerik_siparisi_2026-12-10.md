@@ -74,6 +74,9 @@ Her teslim edilen metni okuma deneyimi açısından değerlendiriyoruz. "Geçer"
 7. **Gerçek olaylarda:** Yalnız belgelenmiş bilgiler. Uydurma kişi, alıntı, tarih ya da sayı yok. Her gerçek metin için 1–3 kaynak linki.
 8. **Efsanelerde:** Telifsiz halk anlatıları, kendi sözlerinizle yeniden anlatılmış. Katalogda olanları tekrar etmeyin (Baba Yaga, La Llorona, The Wild Hunt, The Bell Witch, Urashima Tarō, Şahmeran). Mevcut tüm adların listesi ekte.
 
+## Yazım standardı
+İngiliz ya da Amerikan yazımı: ekip katalog sayımından sonra bildirecek (12 Ara). İngiltere'de geçen metin her zaman İngiliz yazımıyla yazılır. Tek metnin içinde iki yazım karışmaz.
+
 ## Her metin için teslim edilecekler
 1. `Slug`, seviye, grup, kategori (yukarıdaki listeden), tür (kurgu/bilgi).
 2. **İngilizce ad:** En çok yaklaşık 5 kelime ve 32 karakter. İki noktalı iki parçalı ad yok. "The Man Who…", "The Girl Who…" gibi kalıplar yok.

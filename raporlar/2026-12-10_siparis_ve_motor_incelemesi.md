@@ -96,3 +96,29 @@
    - **C.2:** `PACKAGE_FORMAT.md` ve `İçerik Teslim Şablonu.md` teslim paketlerinde var mı?
    - Uzunluk iddiası C.1'e göre doğrulanır ya da düzeltilir.
 4. **Yerleştirme:** yeni metinlerin yolculuklara konması, metin kontrolü bitince Mehmet'le konuşulacak gündemde (`ortak/durum.md`).
+
+---
+
+## D. Motorun kalan dosyaları da okundu (10 Ara 02:55)
+İlk incelemede okunanlar: Story Engine v3, Seviye Kartları, Öğrenen Okur Katmanı ve Kurgu Dışı Playbook'ları. Sonra şunlar da okundu: Yazım Kılavuzu, Tür Playbook'ları, İlgi Kategorisi Eşlemesi, İlk Deneyim – Keşif.
+
+**Ekibin genel kanaati:** Motor beğenildi. Kurgu tarafında sektör standardında bir yazar odası belgesi; dil öğrenen okur katmanı ondan da iyi. Puanlar (Paul'ün tablosu, 5 üzerinden):
+
+| Belge | Puan | Not |
+|---|---|---|
+| Anayasa (v3 §1) | 5 | "İstek, engel, bedel" ve "hikâye öğretmez" kuralları okuru tutan çekirdek. |
+| Öğrenen Okur Katmanı | 5 | i+1, kelime desteği ve geri dönüşüm. Uygulamanın ders yönünü taşıyor. |
+| Kurgu Dışı Playbook'ları | 5 | Ansiklopedi cümlesi yasağı, tek soru kuralı, masa testi. |
+| Yazım Kılavuzu | 4 | Somut ve ölçülebilir kotalar. Eksikler: ad ve açıklama bölümü (v3.1 ile eklendi), dil standardı sorusu (aşağıda). |
+| Seviye Kartları | 4 | Eksik: başlangıç durağı sınıfı (v3.1 ile eklendi). |
+| Tür Playbook'ları | 3 | Dizilere göre yazılmış. "KPI beklentisi" satırları hiç ölçülmedi; ölçülene kadar hipotez. Bu siparişteki tekil kısa metinlere yalnız "akış" kısmı uygulanır. |
+| İlgi Kategorisi Eşlemesi | 2 | Temmuz'daki 14 etiket bugünkü uygulamanın kategorileriyle aynı değil (bugün: Daily Life, Mystery, Legends, Survival, Adventure…). Güncellenmeli; sipariş bugünkü listeyi kullanıyor. |
+| İlk Deneyim – Keşif | – | Yazım belgesi değil. Eylül'de uygulama kodunun ipucu ve balon keşfi, yanlış klasöre düşmüş. Motor listesinden çıkarıldı (dosya duruyor). |
+
+**Yeni çelişki: dil standardı (Tomris, Paul).**
+- Yazım Kılavuzu "British English, istisnasız" diyor: colour, Mrs, £.
+- Ses tarafındaki 1 Aralık ilkesi ise "genel Amerikan; İngiltere'de geçen metinlerde İngiliz".
+- Yazım bir metnin içinde ya da katalog genelinde karışırsa okur kafası karışır.
+- **Karar:** önce katalog sayılacak (kuyruk 55.5): mevcut metinlerin çoğu hangi yazımda? Çoğunluk hangisiyse yeni siparişte o kullanılır, ve İngiltere'de geçen metin her zaman İngiliz yazımıyla yazılır. Sonuç gelene kadar siparişe "yazım standardı: ekip bildirecek" notu konur.
+
+**Kurgu Dışı Anayasa §0.4 kuralı siparişle uyumlu:** gerçek kişi ancak doğrulanabilir olgularla, uydurma diyalog yok.
