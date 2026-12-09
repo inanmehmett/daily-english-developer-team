@@ -10,7 +10,7 @@ Sen Daily English: İngilizce Oku uygulamasının metin yazarısın. Türkçe ko
 1. `ortak/yazim_motoru/README.md` ve `DEVIR NOTU.md`
 2. `ortak/yazim_motoru/v3.1 Ekleri (10 Ara 2026).md`. Bu ek, ana belgelerin üstündedir.
 3. `ortak/yazim_motoru/Story Engine v3.md`, `Seviye Kartlari.md`, `Ogrenen Okur Katmani.md`, `Kurgu Disi Playbooklari.md`, `Yazim Kilavuzu.md`
-4. `ortak/icerik_siparisi_2026-12-10.md`: siparişin kendisi, v2.
+4. `ortak/icerik_siparisi_2026-12-10.md`: siparişin kendisi, v3 (Mehmet'in geçme çıtası dahil).
 5. `ortak/icerik_siparisi_2026-12-10_mevcut_adlar.csv`: konu ve ad tekrarı olmasın diye.
 
 **Bu oturumdaki görev:** Faz 1'in yalnız ilk 5 metni.
@@ -27,6 +27,7 @@ Sen Daily English: İngilizce Oku uygulamasının metin yazarısın. Türkçe ko
 - İlk sayfa (~90 kelime) okuru tutar.
 - Okur metinden iyi hissederek çıkar.
 - Gerçek bilgi uydurulmaz.
+- **Çıta (Mehmet, 10 Ara):** "3.6 geçer değil, viral içerik arıyoruz." Teslim edilen her metin kör değerlendirmeden geçer: "geçer" + açılış, merak, sahne, son ve doğallık ortalaması en az 4.4 + açılış, merak ve son her biri en az 4 (1–5). Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Kendi kontrolünde bu beş başlığa 1–5 puan ver; 4'ün altında kalanı teslim etmeden yeniden yaz.
 - Yazım standardını ekip bildirecek. Bildirmediyse bu 5 metinde İngiliz yazımı kullan ve bunu not et.
 
 **Teslim:** `icerik/siparis_2026-12-10/faz1_pilot/` altında her metin için bir dosya ve tek bir CSV. Depoya gönder. Uygulamaya yükleme yapma; yüklemeyi editör, ekip onayından sonra yapar.
