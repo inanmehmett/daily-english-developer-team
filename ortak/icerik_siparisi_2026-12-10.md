@@ -1,10 +1,18 @@
 # İçerik siparişi: kısa metinler (başlangıç ve köprü yolculukları)
 
+> **v2, ekip incelemesi sonrası (10 Ara 02:50):** ayrıntı `raporlar/2026-12-10_siparis_ve_motor_incelemesi.md`.
+> - Gerekçe cümlesi veriye göre düzeltildi.
+> - Ölçütlere "ilk sayfa", "istek-engel-kazanç" ve dil edinimi destekleri eklendi.
+> - A1 köprü aralığı 200–300'e çekildi.
+> - 22 karakteri aşan örnek ad değiştirildi.
+> - Duygu havuzu belirlendi.
+
+
 **Kimden:** Daily English uygulama ekibi · **Tarih:** 10 Aralık 2026
 **Konu:** 72 yeni kısa okuma metni, iki fazda. Önce 25 metinlik Faz 1, sonra 47 metinlik Faz 2.
 
 ## Neden istiyoruz
-Okurlar uygulamaya kısa bir "başlangıç yolculuğu" ile giriyor: 4 durak, her gün bir metin. Bu metinler kısa olduğunda bitirme oranı yüksek; başlangıçtan sonraki yolculuklara geçince metinler 400–700 kelimeye çıkıyor ve okur o noktada bırakıyor.
+Okurlar uygulamaya kısa bir "başlangıç yolculuğu" ile giriyor: 4 durak, her gün bir metin. Ölçümümüz şunu gösteriyor: metni yarıda bırakan okurların çoğu **ilk sayfada**, ilk dakika içinde bırakıyor. Bu yüzden en çok ihtiyacımız olan şey ilk sayfadan itibaren okuru tutan, kısa ve güçlü açılan metinler. Başlangıçtan sonra metinler 400–700 kelimeye çıkıyor; uzunluğun bitirmeye etkisini ayrıca ölçüyoruz.
 
 Bu yüzden iki şey kuruyoruz:
 1. **İlgi alanına göre başlangıç yolculukları** (4 durak). Okurun ilk günlerinde bitirme duygusu yaşaması için en kısa ve en güçlü metinler.
@@ -38,10 +46,10 @@ Bu yüzden iki şey kuruyoruz:
 
 | Seviye | Grup | Adet | Kelime |
 |---|---|---|---|
-| A1 | Günlük hayat | 6 | 180–280 |
-| A1 | Kültür ve seyahat | 2 | 180–280 |
-| A1 | Gizem ve efsane | 6 | 180–280 |
-| A1 | Spor ve macera | 5 | 180–280 |
+| A1 | Günlük hayat | 6 | 200–300 |
+| A1 | Kültür ve seyahat | 2 | 200–300 |
+| A1 | Gizem ve efsane | 6 | 200–300 |
+| A1 | Spor ve macera | 5 | 200–300 |
 | A2 | Gizem ve efsane | 6 | 220–320 |
 | A2 | Spor ve macera | 6 | 220–320 |
 | B1 | Günlük hayat | 4 | 300–400 |
@@ -52,11 +60,16 @@ Kelime aralığı üst sınırdır, hedef değil. Aralığın alt yarısındaki 
 
 ## Kalite ölçütü
 Her teslim edilen metni okuma deneyimi açısından değerlendiriyoruz. "Geçer" almayan metni gerekçesiyle geri göndeririz. Bakılanlar:
-1. **Açılış:** İlk iki cümlede somut bir an, görüntü ya da soru.
-2. **Merak:** Okuru ileri çeken bir soru, istek ya da gerilim. Hoş olayları sıralayan ama sorusu olmayan metin geçmez.
+1. **İlk sayfa (en önemli ölçüt):** İlk üç cümlede somut bir an, görüntü ya da soru. Uygulamanın ilk ekranına sığan ilk ~90 kelimede kahramanın isteği ya da metnin sorusu belli olur. Tanım ya da arka plan cümlesiyle açılmaz.
+2. **İstek, engel, kazanç:** Kurguda biri bir şey ister, bir şey (tercihen bir insan) onu engeller, sonunda küçük bir şey kazanılır ya da kaybedilir. Üçü de anlatılmaz, sahnede görülür. Bilgi metninde karşılığı: tek bir soru, tek net cevap; okur bitirince bir arkadaşına anlatabileceği tek şeyi kazanır. Hoş olayları sıralayan ama sorusu olmayan metin geçmez.
 3. **Sahne:** Genel anlatım yerine somut anlar, ayrıntı, diyalog. Gerçek olaylarda belirli örnekler, yerler, sayılar.
 4. **Son:** Açılışta kurulanı karşılayan küçük bir keşif ya da görüntü. Ders ya da ahlak cümlesi yok.
-5. **Seviye:** A1'de kısa cümleler, şimdiki ve geçmiş zaman, en sık 1000 kelime, deyim yok. Metni ilginç kılan şey sıralama, ayrıntı ve sürpriz olmalı; seviyeyi yükseltmek değil.
+4b. **Duygu:** Okur metinden iyi hissederek çıkar: merak, muziplik, küçük zafer, sıcaklık. Yas, ölüm ve ayrılık bu siparişin metinlerinde yok.
+5. **Seviye ve öğrenen okur:** A1'de kısa cümleler (en çok ~10 kelime), şimdiki, geniş ve geçmiş zaman, en sık 1000 kelime, deyim yok. Metni ilginç kılan şey sıralama, ayrıntı ve sürpriz olmalı; seviyeyi yükseltmek değil. Ayrıca:
+   - Seviye üstü kelime en çok 3. Bunlar açılış, dönüm noktası ve son cümlede hiç yer almaz; okur o kelimeleri bilmese de hikâyeyi eksiksiz alır.
+   - Yeni kelimenin ilk geçişinde bir destek olur: eylemle gösterim, aynı paragrafta yakın eşanlam ya da karşıtlık.
+   - Kelime tablosundaki her kelime metinde en az 2 kez geçer.
+   - Yeni özel ad: A1–A2'de en çok 3, kolay okunan adlar.
 6. **Sesli okuma:** Metinler seslendiriliyor. Dil sürçtüren diziler ve uzun listeler olmasın.
 7. **Gerçek olaylarda:** Yalnız belgelenmiş bilgiler. Uydurma kişi, alıntı, tarih ya da sayı yok. Her gerçek metin için 1–3 kaynak linki.
 8. **Efsanelerde:** Telifsiz halk anlatıları, kendi sözlerinizle yeniden anlatılmış. Katalogda olanları tekrar etmeyin (Baba Yaga, La Llorona, The Wild Hunt, The Bell Witch, Urashima Tarō, Şahmeran). Mevcut tüm adların listesi ekte.
@@ -65,7 +78,7 @@ Her teslim edilen metni okuma deneyimi açısından değerlendiriyoruz. "Geçer"
 1. `Slug`, seviye, grup, kategori (yukarıdaki listeden), tür (kurgu/bilgi).
 2. **İngilizce ad:** En çok yaklaşık 5 kelime ve 32 karakter. İki noktalı iki parçalı ad yok. "The Man Who…", "The Girl Who…" gibi kalıplar yok.
 3. **İngilizce alt satır:** En çok 30 karakter. Adı tekrar etmeyen, merak uyandıran tek bir somut bilgi.
-4. **Türkçe ad:** **En çok 22 karakter** (boşluk dahil). Türk bir editörün koyacağı gibi bir kitap ya da dergi başlığı olsun; çeviri ya da açıklama olmasın. Sonu ya da sırrı söylemesin. İyi örnekler: "İki Bardak Çay", "Finalde Yedek", "Çöp Kamyonu Gelmeyen Köy".
+4. **Türkçe ad:** **En çok 22 karakter** (boşluk dahil). Türk bir editörün koyacağı gibi bir kitap ya da dergi başlığı olsun; çeviri ya da açıklama olmasın. Sonu ya da sırrı söylemesin. İyi örnekler: "İki Bardak Çay", "Finalde Yedek", "Son Otobüs". Zekice kurulmuş, yapay duran adlar (örn. "Yanılan Eller") geri döner.
 5. **Türkçe açıklama:** A1–A2'de en çok 140, B1 ve üstünde 200 karakter. Metni açtıran soruyu sorsun, sonu söylemesin, övgü sözcüğü kullanmasın. Gerçek olaysa gerçek olduğu anlaşılsın.
 6. **Merak cümlesi (`NextHook`):** Türkçe, en çok 90 karakter.
 7. **Metin:** Düz paragraflar. Ara başlık yalnız bilgi metinlerinde ve `### ` ile. Düz tırnak (") kullanılsın.

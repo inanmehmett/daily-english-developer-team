@@ -471,6 +471,12 @@ T14. **Kuyruk 52: Deneme iptal edenler ve bitenler (Mehmet, 10 Ara 01:21; ekip k
       - 7 Ara "diziyi açamıyorum" bildirimi `17b0d4a0` ile çözüldü mü? Çözüldüyse sürüm 51'den sonra cevap taslağı Tony'den.
    7. **Teklif e-postası yok:** izin altyapısı ve İYS netleşene kadar. Yalnız hizmet e-postası.
 
+T15. **Kuyruk 55: Sipariş ve motor için ölçüm (10 Ara 02:50; salt okuma; 12 Ara)** · `raporlar/2026-12-10_siparis_ve_motor_incelemesi.md` C.3
+   1. Müşteri hesaplarında metin uzunluğu (kelime) ile bitirme ve 1. sayfayı geçme oranı, seviye bazında. Kaynak `ReadingProgresses`; en az 20 başlatanlı metinler. Sayfa başına kelime ortalaması da çıkarılsın.
+   2. Onboarding'de seçilen ilgi alanlarının dağılımı (`onboarding_completed.interests`, müşteri).
+   3. `PACKAGE_FORMAT.md` ve `İçerik Teslim Şablonu.md` teslim paketlerinde (`Downloads/Teslim Paketleri*`) var mı? Varsa `ortak/yazim_motoru/`'na kopyala.
+   4. Siparişin v2'si gönderilmeye hazır. Gönderimi Mehmet yapar.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"

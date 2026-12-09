@@ -95,3 +95,5 @@
 - **Gündem (metin kalite kontrolü bitince):** ilk metinleri ve başlangıç yolculuklarını kolaylaştırma, ilk metinde "öğrendim, başardım" hissi (Mehmet, 10 Ara 01:21). Girdi: `raporlar/2026-12-10_kullanici_kayip_noktalari.md` §3 (ilk durakların bitirme oranı %54–59, en iyiler %72–84) ve kuyruk 45.1 sayfa bazlı bırakma.
 
 - **Kural (Mehmet, 10 Ara 2026):** iptal eden ya da bırakan kullanıcıya indirimli geri dönüş teklifi yok; tam fiyatla alana haksızlık olur, iptali taktiğe çevirir.
+
+- **Gündem (metin kontrolü bitince):** 10 Ara içerik siparişinin (v2) yeni metinlerinin başlangıç ve köprü yolculuklarına yerleştirilmesi.
