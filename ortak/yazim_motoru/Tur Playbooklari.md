@@ -2,6 +2,8 @@
 
 **Cevap niteliğinde:** Evet — her türün ayrı planı olur; ama katmanlar karışmaz. Anayasa (v3 §1) hiçbir türde değişmez. Değişen şey: **bölüm akışı · ödeme takvimi · bölüm sonu tipi · okurun geri dönme sebebi.** Bu dosya her tür için bu dördünü sabitler. Okur testi yapılamadığı sürece §6'daki vekil protokol uygulanır.
 
+> **v3.1 (10 Ara 2026):** Her türdeki "KPI" satırı **ölçülmemiş beklentidir (hipotez)**. Gerçek ölçüm §6.4'e göre uygulama verisinden yapılır ve sonuç her türün altına "Ölçülen" satırı olarak yazılır. Tekil kısa metinler (başlangıç ve köprü durakları) için §8 geçerlidir; §1–5 dizi içindir.
+
 ---
 
 ## 1. CON / GERİLİM (Room 214)
@@ -76,19 +78,38 @@
 
 **KPI:** elde tutma (retention) en yüksek tür; E1→E2 düşük olabilir, zararı yok — dönüş oranı haftalıktır.
 
-## 6. Okur Vekili Protokolü (test yapılamadığı sürece)
+## 6. Okur Vekili Protokolü (v3.1: uygulama verisi birincil)
 
-Gerçek okura ulaşılamıyorsa sırayla:
+1. **24 saat kuralı:** Taslak yazıldıktan sonra yazan değil, başka bir göz okur: ekip (Paul içerik, Tomris Türkçe, Max ad). Sıcak okuma güvenilmez.
+2. **Skor kartı (5 dakika):** İlk iki cümle tuttu mu (E/H) · ilk sayfa sonunda devam etmek ister miydim (E/H) · sıkıldığım ilk cümlenin numarası · aklımda kalan tek cümle · metni bir arkadaşa tek cümleyle nasıl anlatırdım.
+3. **Nesnel vekiller:** v3 §7 10 madde · kota uyumu (Yazım Kılavuzu §3–4, §9–10) · ödeme var mı · saat görünür mü (tür gerektiriyorsa).
+4. **Gerçek test, uygulama verisi:** v3 §8 eşikleri. En az 50 başlatan sonrası ilk sayfayı geçme, bitirme, quiz'e geçme ve dizide sonraki bölümü açma oranlarına bakılır. Kaynak: sunucudaki okuma ilerlemesi (olay kaybından etkilenmez) ve `reading_exit` olayı (sayfa bilgisiyle, sürüm 51). Tür KPI satırları bu sonuçla güncellenir.
 
-1. **24 saat kuralı:** Taslak yazıldıktan bir gün sonra, yazan kişi değil başka bir göz (editör/sen) okur. Sıcak okuma güvenilmez.
-2. **Skor kartı (5 dakika, editör doldurur):** İlk iki cümle tuttu mu (E/H) · E2'yi ister miydim (E/H) · sıkıldığım ilk cümlenin numarası · aklımda kalan tek cümle · bölümü bir arkadaşa tek cümleyle nasıl anlatırdım.
-3. **Nesnel vekiller (ben ölçerim):** v3 §7 10 madde · kota uyumu (Yazım Kılavuzu §3-4) · ödeme var mı · saat görünür mü.
-4. **Yayın = gerçek test.** Starter pack ücretsiz olduğu için E1→E2 ve tamamlama oranı yayından itibaren ölçülür; ilk 100 okurda tür KPI'ları bu dosyadaki beklentilerle karşılaştırılır ve playbook güncellenir.
+## 7. Tür seçim haritası (v3.1)
 
-## 7. Tür seçim haritası (hangi seviyeye hangi tür)
-
-- **A1:** slice-of-life, rekabet (kısa, somut, fiziksel)
-- **A2:** slice-of-life, rekabet, sıcak-mizah
-- **B1:** con/gerilim, romantik, cozy gizem — **vitrinin merkezi**
-- **B2:** thriller, romantik, gizem
+- **A1:** slice-of-life, rekabet, kısa efsane, küçük gizem (ima 0), yemek, doğa
+- **A2:** slice-of-life, rekabet, sıcak mizah, kısa efsane, gizem, gerçek spor anı
+- **B1:** con/gerilim, romantik, cozy gizem, efsane, gerçek olay. **Vitrinin merkezi.**
+- **B2:** thriller, romantik, gizem, gerçek olay
 - **C1:** dram/edebi seçki (playbook dışı; v3 §2 istisnası)
+
+## 8. TEKİL KISA METİN: başlangıç ve köprü durakları (v3.1)
+
+**Okur neden bitirir:** İlk sayfada bir istek ya da soru kurulur; metin kısa olduğu için cevap görünür mesafededir. Hedef "bir oturumda bitirdim" duygusu: başarma hissi.
+
+**Akış (kurgu):** somut an (ilk 3 cümle) → istek → tek engel → tek deneme → küçük sürpriz ya da kazanç (son 50 kelime). Arka plan yok; karakter tanıtımı eylemle.
+
+**Akış (kısa efsane):** "Bir zamanlar" yerine somut bir an → efsanenin tek kuralı (yasak ya da şart) → biri kuralı çiğner ya da sınar → sonuç → bugüne tek görüntü. Telifsiz halk anlatısı, kendi sözlerle.
+
+**Akış (küçük gizem):** tuhaf bir ayrıntı → iki olası açıklama → küçük bir iz → çözüm. Tehlike yok, korunan bir sır var (cozy kuralı).
+
+**Akış (gerçek olay, spor anı):** maçın ya da anın içinden açılış → öncesi (en çok 2 cümle) → karar anı → sonuç → tek sayı ya da görüntüyle kapanış. Kurgu Dışı §0.4 gerçek kişi kuralı tam uygulanır, kaynak 1–3 link.
+
+**Bitiş:** ödeme bölüm içinde tamdır, merak bir sonraki metne değil bu metne bağlanır. Sessiz kapanış yok: küçük ama görünür bir değişim olur.
+
+**Duygu:** merak, muziplik, küçük zafer, sıcaklık. Yas, ölüm, ayrılık yok.
+
+**Yasaklar:** ders ya da ahlak cümlesi; "Bir gün…" ile açılış; tanım cümlesiyle açılış; ilk sayfada üçten çok karakter.
+
+**Ölçülen (taban, 10 Ara 2026, sunucu kaydı):** ilk metni bitirme %69; en iyi başlangıç metni 124 First Ramadan in London %79–80. Bırakanların kaydı olanlarının %75'i 1. sayfada kalıyor.
+**Hedef (v3 §8):** başlangıç durağı bitirme ≥ %80, ilk sayfayı geçme ≥ %90.

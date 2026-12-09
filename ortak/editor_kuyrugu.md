@@ -476,6 +476,7 @@ T15. **Kuyruk 55: Sipariş ve motor için ölçüm (10 Ara 02:50; salt okuma; 12
    2. Onboarding'de seçilen ilgi alanlarının dağılımı (`onboarding_completed.interests`, müşteri).
    3. `PACKAGE_FORMAT.md` ve `İçerik Teslim Şablonu.md` teslim paketlerinde (`Downloads/Teslim Paketleri*`) var mı? Varsa `ortak/yazim_motoru/`'na kopyala.
    4. Siparişin v2'si hazır. Yazarı ayrı bir yazar sohbeti olacak (Mehmet onayı, 10 Ara 02:45).
+   6. **Etiketsiz kategoriler** (`ortak/yazim_motoru/Ilgi Kategorisi Eslemesi.md` §3.1): Science 15, Romance 12, Thriller 10 ve Adventure 2 metin onboarding'de seçilemiyor. Öneri motoru bu metinleri nasıl kullanıyor, koddan yaz. Music etiketi boş rafa mı düşüyor? Değişiklik yapma; ekip karar verecek.
    5. **Yazım standardı:** canlı katalogdaki metinlerde İngiliz ya da Amerikan yazım sayımı (colour/color, realise/realize, Mr/Mr., centre/center). Sayıları rapora yaz.
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.

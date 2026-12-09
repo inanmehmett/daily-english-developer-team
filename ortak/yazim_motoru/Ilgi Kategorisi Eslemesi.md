@@ -1,72 +1,67 @@
-# İlgi Kategorisi Eşlemesi — Uygulama Etiketleri ↔ Kütüphane
+# İlgi Kategorisi Eşlemesi, v2 (10 Ara 2026)
 
-**Uygulamadaki etiketler (14 — `food` eklendi):** culture · sport · daily life · entertainment · family · famous people · fantasy · **food** · literature · inspiration · music · nature · technology · travel
+Temmuz 2026 sürümünün yerini alır; eski hâli `arsiv/Ilgi Kategorisi Eslemesi (Temmuz 2026).md` içinde.
+**Kaynaklar:**
+- Uygulama kodu: `v2_category_labels.dart` (kategori adları), `book_list_page.dart` (Türkçe raf adları).
+- Katalog listesi: `ortak/icerik_siparisi_2026-12-10_mevcut_adlar.csv`, 446 metin.
+- Onboarding'deki ilgi seçimi dağılımı henüz ölçülmedi (kuyruk 55.2). Sonuç gelince §4 güncellenir.
 
-**Gizli tür alanı (karar verildi — kullanıcıya görünmez, öneri motoru kullanır):** romantic · mystery · thriller · competition · slice-of-life · true-story · fantasy · drama
+## 1. Uygulamanın tanıdığı kategoriler (19)
+Daily Life · Travel · Culture · Inspiration · Famous People · Literature · Family · Nature · Technology · Entertainment · Sports · Fantasy · Music · Survival · Legends · Drama · Mystery · Work · History
 
----
+Kodda Türkçe karşılığı olup listede olmayan: **Curiosity** (Merak).
 
-## 1. Mevcut koleksiyonların eşlemesi
+## 2. Katalog: kategori × seviye (metin sayısı)
+Seviye kodu: 1 = A1, 2 = A2, 3 = B1, 4 = B2, 5 = C1, 6 = C2.
 
-| Koleksiyon | Birincil etiket | İkincil | Gizli tür |
-|---|---|---|---|
-| Coffee Shop Stories | daily life | family | slice-of-life |
-| New in Town | daily life | family | slice-of-life |
-| Second Chances | family | daily life | romantic |
-| The Lighthouse Letters | literature | culture | mystery |
-| Room 214 | entertainment | daily life | thriller |
-| Signal (tekil) | technology | daily life | slice-of-life / mystery |
-| Game Day (tekil) | sport | family | competition |
-| Spotlight (tekil) | famous people | entertainment | drama |
-| Passport (tekil) | travel | culture | slice-of-life |
-| Wild (tekil) | nature | — | slice-of-life |
-| Why? (kurgu dışı) | technology | nature | true-story |
+| Kategori | Toplam | A1 | A2 | B1 | B2 | C1+ | Uygulamada etiketi var mı |
+|---|---|---|---|---|---|---|---|
+| Culture | 78 | 13 | 15 | 33 | 16 | 1 | evet |
+| Literature | 49 | 10 | 1 | 16 | 6 | 16 | evet |
+| Daily Life | 46 | 13 | 27 | 5 | 1 | – | evet |
+| Nature | 38 | 21 | 10 | 5 | 1 | 1 | evet |
+| Mystery | 25 | 3 | 1 | 12 | 8 | 1 | evet |
+| History | 24 | 1 | 5 | 8 | 7 | 3 | evet |
+| Sports | 21 | 5 | 10 | 4 | 2 | – | evet |
+| Travel | 19 | 2 | 9 | 5 | 2 | 1 | evet |
+| Famous People | 18 | 2 | – | 7 | 6 | 3 | evet |
+| Science | 15 | 3 | 2 | 8 | 2 | – | **hayır** |
+| Curiosity | 14 | – | 1 | 3 | 3 | 7 | yalnız raf adı |
+| Drama | 14 | – | – | 2 | 4 | 8 | evet |
+| Romance | 12 | – | – | – | 12 | – | **hayır** |
+| Legends | 10 | – | 2 | 6 | 2 | – | evet |
+| Survival | 10 | – | – | 7 | 3 | – | evet |
+| Fantasy | 10 | – | – | 10 | – | – | evet |
+| Thriller | 10 | – | – | 10 | – | – | **hayır** |
+| Technology | 8 | – | 4 | 1 | 2 | 1 | evet |
+| Work | 8 | – | 2 | 5 | 1 | – | evet |
+| Family | 7 | 1 | 2 | 3 | 1 | – | evet |
+| Entertainment | 6 | – | 1 | 2 | 2 | 1 | evet |
+| Inspiration | 2 | – | 2 | – | – | – | evet |
+| Adventure | 2 | – | – | 1 | 1 | – | **hayır** |
+| Music | 0 | – | – | – | – | – | evet (içerik yok) |
 
-**Not:** Tür ekseni artık gizli alanda tutuluyor — böylece Room 214 (thriller) ile Second Chances (romantic) aynı kutuda ezilmiyor. Her yeni pakette META'ya `HiddenGenre` satırı yazılır.
+## 3. Bulgular
+1. **Etiket ile katalog uyuşmuyor.** Science, Romance, Thriller ve Adventure kategorilerinde 39 metin var, ama onboarding'de seçilemiyorlar. Seçilen ilgiye göre öneri yapılırken bu metinler hiçbir ilgiye bağlanmıyor. **Karar:** ya etiket olarak açılırlar, ya en yakın etikete bağlanırlar: Science → Technology/Nature, Romance → Drama, Thriller → Mystery, Adventure → Survival. Kod ve veri işi; kuyrukta.
+2. **Music etiketi boş.** Seçen okur boş rafa düşüyor. Ya içerik gelir ya etiket kalkar.
+3. **A1 ve A2'de ilgi açığı büyük.** Mystery A1'de 3, Legends A1'de 0, Fantasy ve Thriller yalnız B1'de, Survival A2 altında hiç yok. Onboarding'de gizem ya da efsane seçen A1 okura verecek kısa metin neredeyse yok. **10 Ara siparişinin en önemli gerekçesi bu.**
+4. **Literature'un 16 metni C1+.** Bu rafın ön sayfaya taşınmaması gerekir (v3 §6, Edebi Seçki).
 
-**`food` etiketi açıldı** — ilk koleksiyon: **"Bir Masa, Bir Şehir"** (Kurgu Dışı Playbook §7) · A1-B1 · 8 tekil. Yemek, A1 rafının en somut türü.
+## 4. Sipariş grupları ↔ kategoriler (10 Ara siparişi)
+| Sipariş grubu | Kategoriler | Gizli tür |
+|---|---|---|
+| Günlük hayat | Daily Life, Family, Work | slice-of-life |
+| Kültür ve seyahat | Culture, Travel, Famous People, History, Science* | true-story |
+| Gizem ve efsane | Mystery, Legends, Literature, Drama | mystery, legend |
+| Spor ve macera | Sports, Survival, Adventure*, Nature | competition, true-story |
 
-## 2. Karşılığı boş kalan etiketler — koleksiyon önerileri
+\* Etiketi olmayan kategori, §3.1 kararına göre bağlanır.
 
-Beş etiketin hiç içeriği yok. Öncelik sırasıyla:
+## 5. Gizli tür alanı (değişmedi)
+romantic · mystery · thriller · competition · slice-of-life · true-story · fantasy · drama. **Eklendi:** legend. Her yeni pakette META'ya `HiddenGenre` yazılır.
 
-**fantasy** (hiç içerik yok · genç kitlede en yüksek çekim)
-→ **"The Lending Library"** · B1 · 10 bölüm. Bir kütüphanede bazı kitaplar ödünç alındığında geri gelmiyor — okuyan kişinin *bir gününü* alıyor. Kahraman: kaybolan günleri geri isteyen stajyer. Motor: sayılabilir kaynak (11 kitap) + insan engel (kütüphaneci, kuralı biliyor).
-→ Alternatif A2: **"The Door in the Hill"** · 8 bölüm, düşük fantezi, sıcak ton.
-
-**music** (hiç içerik yok · Spotlight'ın "The Piano Upstairs" parçası buraya taşınabilir)
-→ **"Track 07"** · B1 · 10 bölüm. Bir plakçıda bulunan isimsiz kayıt; sesi kime ait? Motor: gizem + sayılabilir kaynak (albümdeki 12 parça).
-→ Kurgu dışı seri: **"Bir Şarkının Doğuşu"** (8 parça, B1-B2) — telifsiz, olgu temelli; şarkı sözü **kullanılmaz**, yalnızca hikaye.
-
-**inspiration** (hiç içerik yok · biyografi playbook'u hazır)
-→ **"Vazgeçmeyenler"** · B1-B2 · 10 tekil, kurgu dışı biyografi. Her parça tek dönüm anı (Kurgu Dışı Playbook §3). Gerçek kişi kuralı uygulanır.
-
-**culture** (yalnızca ikincil etiket olarak var)
-→ **"Dünyada Kahvaltı"** · A2-B1 · 10 tekil (Kurgu Dışı §2). Tema sabit, ülke değişir; sayaçlı koleksiyon. *(Not: `food` etiketi açıldığı için bu koleksiyon artık birincil `food`, ikincil `culture` olarak etiketlenir.)*
-
-**literature** (yalnızca Lighthouse)
-→ **"Kitabın Arkası"** · B2 · 8 tekil. Ünlü kitapların yazılma hikayeleri — deneme değil, sahne.
-
-## 3. Zayıf kalan etiketler
-
-- **sport:** 4 tekil var, dizi yok → **"The Fourth Bake"** yerine sporda bir sezon düşünülebilir (rekabet playbook'u hazır, A2 rafını da doldurur).
-- **famous people:** 5 tekil (Spotlight) → biyografi serisiyle (`inspiration`) çakışmadan büyütülebilir: Spotlight = kurgu, Vazgeçmeyenler = gerçek.
-- **travel:** 5 tekil (Passport) → Kurgu Dışı §1 ile "Gece Yarısı Şehirleri" (8 parça) eklenebilir.
-- **nature:** 5 tekil (Wild) → Kurgu Dışı §8 "Kışı Nasıl Geçirirler?" (A1-B1, en somut tür).
-
-## 4. Karara bağlanan iki değişiklik (25 Tem 2026)
-
-1. **`food` etiketi eklendi.** İlk koleksiyon: "Bir Masa, Bir Şehir" (A1-B1, 8 tekil, Kurgu Dışı §7). Mevcut içerikten taşınacak parça yok — sıfırdan üretilecek.
-2. **Gizli tür alanı açıldı.** Kullanıcıya gösterilmez; öneri motoru kullanır. Değerler: `romantic · mystery · thriller · competition · slice-of-life · true-story · fantasy · drama`.
-
-**Pipeline etkisi:** her teslim paketinin META bloğuna `HiddenGenre` satırı eklenir. Mevcut 84 pakete geriye dönük yazılacak; değerler §1 tablosunun "Gizli tür" kolonundan alınır. Tekil koleksiyonlarda paket bazında değişebilir (örn. Signal → The Group Chat = mystery, Followers = slice-of-life).
-
-**İleride değerlendirilecek:** `history` etiketi — şu an `culture` altında; ayrı playbook'u (Kurgu Dışı §4) ve ayrı okur iştahı var.
-
-## 5. Üretim önceliği (bu eşlemeye göre)
-
-1. **fantasy** — boş, yüksek talep, motoru hazır (The Lending Library)
-2. **inspiration** — boş, kurgu dışı playbook hazır, üretimi hızlı (Vazgeçmeyenler)
-3. **music** — boş (Track 07)
-4. **food** — yeni etiket, A1 rafını doldurur (Bir Masa, Bir Şehir)
-5. **sport** dizisi — A2 rafında aksiyon boşluğu
+## 6. Üretim önceliği (10 Ara)
+1. A1–A2'de gizem, efsane, spor ve macera (açık en büyük; siparişin Faz 1–2'si).
+2. B2 günlük hayat (1 metin var; siparişte 4).
+3. Music: karar gelene kadar üretim yok.
+4. Onboarding seçim dağılımı (55.2) gelince bu sıra yeniden sıralanır.

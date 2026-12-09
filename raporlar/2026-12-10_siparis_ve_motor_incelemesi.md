@@ -122,3 +122,18 @@
 - **Karar:** önce katalog sayılacak (kuyruk 55.5): mevcut metinlerin çoğu hangi yazımda? Çoğunluk hangisiyse yeni siparişte o kullanılır, ve İngiltere'de geçen metin her zaman İngiliz yazımıyla yazılır. Sonuç gelene kadar siparişe "yazım standardı: ekip bildirecek" notu konur.
 
 **Kurgu Dışı Anayasa §0.4 kuralı siparişle uyumlu:** gerçek kişi ancak doğrulanabilir olgularla, uydurma diyalog yok.
+
+---
+
+## E. Eksiklerin giderilmesi (Mehmet, 02:46: "Düşük puanları yükseltelim, her puanı mümkünse yükselt.")
+
+| Belge | Önce | Sonra | Ne yapıldı |
+|---|---|---|---|
+| İlgi Kategorisi Eşlemesi | 2 | 4 | v2: bugünkü 19 etiket, 446 metnin kategori × seviye tablosu, etiketsiz 39 metin, boş Music rafı, A1–A2 ilgi açığı, sipariş gruplarıyla eşleme. 5 olması için onboarding seçim dağılımı (55.2) ve etiket kararı (55.6) gerekiyor. |
+| Tür Playbook'ları | 3 | 4 | KPI satırları "hipotez" diye işaretlendi; vekil protokol uygulama verisine bağlandı; tür haritası güncellendi; §8 tekil kısa metin playbook'u yazıldı (kurgu, kısa efsane, küçük gizem, gerçek spor anı). 5 olması için ilk ölçülen sonuçların türlerin altına yazılması gerekiyor (pilot sonrası). |
+| Yazım Kılavuzu | 4 | 5 | §9 ad ve açıklama (Mehmet'in Kasım kuralları ve reddettiği örnekler); §10 sesli okuma (cümle uzunluğu, sayılar, simge, parantez, dil sürçtüren diziler); yazım standardı kuralı (çoğunluk sayımı beklemede); mekanik kontrole iki madde. |
+| Seviye Kartları | 4 | 5 | Başlangıç ve köprü durağı sınıfları tabloya girdi; quiz 5; A1–A2 türlerine kısa efsane ve küçük gizem; uzunluk ölçümüne bağlantı. |
+| Anayasa (Story Engine) | 5 | 5 | §1.11 ilk sayfa ve §8 veriyle pilot kapısı ana belgeye işlendi. |
+| Öğrenen Okur / Kurgu Dışı | 5 | 5 | Değişiklik gerekmedi. |
+
+**Dürüst not (Nassim):** 4'ten 5'e geçmeyen iki belgenin eksiği yazıyla kapanmıyor, ölçümle kapanıyor. Puan veri gelince verilecek.

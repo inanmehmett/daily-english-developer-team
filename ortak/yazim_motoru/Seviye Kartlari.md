@@ -11,8 +11,8 @@
 - **Seviye-üstü kelime:** ≤3, hepsi somut ve bağlamdan anlaşılır
 - **Sayısal ayrıntı:** 200 kelimede ≤2 · **Kültürel terim:** 0
 - **Kurgu dışı ek:** yeni kavram 1; tanım cümlesi 0 (kavram sahneyle gösterilir)
-- **Quiz:** 4 soru; alt-metin sorusu basit ("neden üzgün?" düzeyi)
-- **Uygun türler:** slice-of-life, rekabet, yemek, doğa
+- **Quiz:** 5 soru (v3.1; uygulama yapısı); alt-metin sorusu basit ("neden üzgün?" düzeyi)
+- **Uygun türler:** slice-of-life, rekabet, yemek, doğa, **kısa efsane ve küçük gizem (ima 0; v3.1)**
 
 ## A2
 - **Kelime:** kurgu 400-600 · kurgu dışı 300-450 · **Cümle:** ≤12 · **Diyalog:** %45-55
@@ -20,7 +20,7 @@
 - **İma kotası:** 1 · **Seviye-üstü kelime:** ≤3
 - **Sayısal ayrıntı:** 200 kelimede ≤3 · **Kültürel terim:** ≤1 ve açıklamasız anlaşılır
 - **Kurgu dışı ek:** yeni kavram 2; tanım 1 (bağlam içinde, "yani" düzeyinde)
-- **Quiz:** 4 soru · **Türler:** slice-of-life, rekabet, seyahat, kültür, bilim-merak (basit), spor
+- **Quiz:** 5 soru (v3.1) · **Türler:** slice-of-life, rekabet, seyahat, kültür, bilim-merak (basit), spor, kısa efsane, küçük gizem
 
 ## B1
 - **Kelime:** kurgu 600-800 · kurgu dışı 450-650 · **Cümle:** ≤15 · **Diyalog:** %40-50
@@ -53,3 +53,18 @@ Seviye üç eksende ölçülür — **kelime · sözdizimi · ima** — ve etike
 
 ## Seviye geçiş içeriği (köprü)
 Her seviyenin son %10'u "köprü" etiketi alabilir: kelime hazinesi mevcut seviyede, cümle yapısı bir üst seviyenin alt sınırında. Koleksiyon içinde sezon ilerledikçe köprü oranı artabilir (Coffee Shop S2 = A2→B1 köprüsü). Köprü parçaları uygulamada "seviyeni zorla" rafına gider.
+
+---
+
+## Yolculuk sınıfları (v3.1, 10 Ara 2026)
+Seviye kartının kotaları geçerlidir. Yalnız uzunluk ve yapı değişir.
+
+| Sınıf | A1 | A2 | B1 | B2 | Yapı |
+|---|---|---|---|---|---|
+| **Başlangıç durağı** (yolculuğun ilk 4 metni) | 120–200 (ilk durak <150) | 150–250 | 220–350 | 300–420 | Tekil; tek dönüş; son 50 kelimede değişim; ilk sayfada kanca + istek |
+| **Köprü durağı** (başlangıçla diziler arası) | 200–300 | 220–320 | 300–400 | 400–600 | Tekil; seviye kartının alt sınırına doğru büyür |
+| **Dizi bölümü** | kart aralığı | kart aralığı | kart aralığı | kart aralığı | Serial Craft v2 |
+
+**Başlangıç ve köprü duraklarında duygu:** merak, muziplik, küçük zafer, sıcaklık. Yas, ölüm, ayrılık yok.
+**Kelime üst sınırdır, hedef değil:** aralığın alt yarısındaki güçlü metin, üst sınıra uzatılmış metinden iyidir.
+**Uzunluğun bitirmeye etkisi ölçülüyor** (kuyruk 55.1). Sonuca göre bu tablo güncellenir.

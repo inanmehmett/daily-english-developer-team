@@ -18,6 +18,7 @@
 8. Bölüm başına en fazla 3 konuşan karakter.
 9. **Yeni:** Her bölümde biri bir şey **ister**; biri onu **engeller**; bir şey **kaybedilir ya da kazanılır**. Üçü de sahnede görülür, anlatıcı söylemez.
 10. **Yeni:** Koleksiyon başına en fazla 1 "bilgi saklayan nesne" motoru.
+11. **v3.1, ilk sayfa:** Uygulamanın ilk ekranına sığan ilk ~90 kelime kendi başına bir kanca ve bir istek taşır (bilgi metninde: soru). Veri (10 Ara 2026): yarıda bırakan okurların çoğu 1. sayfada, ilk dakikada bırakıyor.
 
 ## §2 — KATMAN 2: Tür ayarları
 
@@ -105,11 +106,21 @@ Her taslak yayından önce sırayla E/H + tek satır gerekçe:
 
 **Karar:** 0–2 H → düzeltmeyle geçer. 3+ H → taslak çöpe, yeniden yazılır.
 
-## §8 — Pilot kapısı (hacim üretimi durdurulmuştur)
+## §8 — Pilot kapısı (v3.1, 10 Ara 2026)
 
-Yeni sezon üretimi, bir pilot **soğuk okur testini** geçmeden başlamaz.
-Test: 5 okur, 3 soru — (a) bitirdin mi, (b) 2. bölümü ister miydin, (c) aklında kalan bir cümle.
-**Geçme eşiği:** 5'te 4 "isterim". Üç pilot da geçmezse özgün dizi hattı durdurulur; strateji gerçek olay / merak temelli içeriğe döner.
+Eski 5 kişilik soğuk okur testinin yerini uygulama verisi aldı.
+- **Ölçü:** yeni metin ya da sezonun ilk bölümü **en az 50 başlatana** ulaşınca okunur. Bakılanlar: (a) ilk sayfayı geçme oranı, (b) bitirme oranı, (c) quiz'e geçme oranı, (d) dizide sonraki bölümü açma oranı.
+- **Eşikler** (taban: 10 Ara ölçümü, ilk metni bitirme %69; en iyi başlangıç metinleri %79–84):
+
+| Sınıf | Bitirme | İlk sayfayı geçme | Dizide sonraki bölüm |
+|---|---|---|---|
+| Başlangıç durağı | ≥ %80 | ≥ %90 | – |
+| Köprü durağı | ≥ %75 | ≥ %85 | – |
+| Dizi 1. bölüm | ≥ %70 | ≥ %85 | ≥ %50 |
+| Diğer tekil | ≥ %65 | ≥ %80 | – |
+
+- **Eşiğin altında kalan:** ilk sayfası yeniden yazılır, ya da metin yolculuktan çıkar (rafta kalır). İki revizyonda da geçmeyen motor ya da tür bir sonraki siparişe alınmaz.
+- **Sipariş akışı:** her yeni siparişte önce 5 pilot metin yazılır, ekip kontrolünden geçer, yayına girer, eşik okunur; kalan adet sonra yazılır.
 
 ## §9 — Süreklilik (dizi bütünlüğü)
 
