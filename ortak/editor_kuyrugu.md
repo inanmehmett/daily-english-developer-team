@@ -430,6 +430,21 @@ T13. **Kuyruk 51: Kayıp radarı ve döngü hamleleri (Mehmet, 10 Ara 01:10; eki
       - Metinler ses kurallarına uyar.
    4. **Yeniden okuma:** yayından 14 gün sonra rapordaki tablolar sunucu basamaklarıyla yeniden çıkarılsın.
 
+T14. **Kuyruk 52: Deneme iptal edenler ve bitenler (Mehmet, 10 Ara 01:21; ekip kararı; uygulama kısmı sürüm 51'e eklenebiliyorsa eklenir, yoksa 52 sürümüne)** · `raporlar/2026-12-10_deneme_iptal_edenler.md`
+   1. **Ölçüm:** iptal eden ve denemesi biten müşteriler için iptal tarihi (mağaza bildirimi), iptalden sonraki aktif gün ve okuma dakikası. Başlangıç değeri.
+   2. **"Neden vazgeçtin?" kartı:** yenileme kapandıktan sonraki ilk açılışta, bir kez, kapatılabilir. Seçenekler: Pahalı / Yeterince kullanamadım / Aradığım bu değildi / Sadece bakmak istedim / Başka (+ isteğe bağlı yazı). Cevap `UserFeedbacks`'e, kategori `cancel_reason`.
+   3. **İptal eden ama denemesi süren:** ana sayfada "Denemen {gün}'e kadar açık; o güne kadar bütün hikâyeler senin."
+   4. **Deneme biten:** bitiş sonrası ilk açılışta "Denemen bitti. Serin, defterin ve yolculuğun duruyor; her gün bir hikâye ücretsiz devam." Ayrıca aynı içerikte hizmet e-postası (#50 altyapısı).
+   5. **Geri kazanım:**
+      - App Store Connect ve Play Console'da win-back teklifinin nasıl tanımlandığını çıkar, ekibe yaz;
+      - kural: denemede ≥20 dk okumuş, bittikten sonra 7–14 gün gelmemiş, kişi başı bir kez;
+      - `WinBack50` bu kurala göre güncellensin ama **duraklatılmış kalsın**; açmadan önce ekip metni ve teklifi Mehmet'e gösterir;
+      - mağazada teklif tanımlamak Mehmet'in işi (mağaza ayarı).
+   6. **Geri bildirim:**
+      - profil sayfasındaki geri bildirim girişinin yeri ve görünürlüğü (ekran görüntüsü);
+      - 7 Ara "diziyi açamıyorum" bildirimi `17b0d4a0` ile çözüldü mü? Çözüldüyse sürüm 51'den sonra cevap taslağı Tony'den.
+   7. **Teklif e-postası yok:** izin altyapısı ve İYS netleşene kadar. Yalnız hizmet e-postası.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
