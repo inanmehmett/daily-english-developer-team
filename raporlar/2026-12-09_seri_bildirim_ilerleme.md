@@ -198,3 +198,23 @@ Bütün başlıklar en fazla 22 karakter. Gün başına en fazla bir bildirim; s
 - "{kalan dk}" yoksa cümlenin ikinci kısmı düşer.
 - WinBack yalnız 3. ve 7. günde gider, sonra susar.
 - Deneme biten bildirimleri (D1–D4) değişmez.
+
+## Günde tek bildirimde sıra ve birleştirme (Mehmet, 10 Ara 00:02: "Günde en fazla bir bildirim giderse kitap serisi, quiz serisi ve günü gelen kelimeler nasıl olacak?")
+**Bugün kodda olan** (`NotificationDispatchService`, `NotificationCandidate.cs`):
+- Günde 1 tavan ve türlere göre öncelik zaten var. Sıra şöyle: Streak > StreakStart > StreakRepair > Activation > TrialEnding > VocabReview > DailyQuiz > NewContent > WinBack > DailyReminder.
+- "Geri dön"ün 3., 7. ve 14. günleri öne geçiyor.
+- Kelime tekrarı türüne bekleme süresi konmuş, günlük hakkı tek başına doldurmasın diye.
+- Kaldığı hikâye bildirimi ("Yerini tuttuk") var. Dizinin sıradaki bölümü için ayrı bir tür yok.
+
+**Ekibin kararı (Paul, BJ, Nate; şerh Nassim):**
+1. **Tek bildirim, iki bilgi.** Kazanan tür başlığı alır. Gövdeye, o gün bekleyen ikinci en önemli iş tek kısa cümleyle eklenir.
+   - "4. gün" / "Serin bugün de sürsün. {Dizi}'nin 3. bölümü seni bekliyor."
+   - "4. gün" / "Serin bugün de sürsün. 7 kelimen de tekrar bekliyor."
+2. **Dizi devamı yeni tür olarak** (ContinueSeries): seri yoksa ya da seri bildirimi zaten bugün okunmuşsa, yarım kalan dizinin sıradaki bölümü. VocabReview'un üstünde: hikâyenin devamı, kişinin kendi seçtiği en somut şey.
+   - Başlık "{n}. bölüm" · Gövde "{Dizi} kaldığın yerden devam ediyor. {dk} dakika."
+3. **Quiz serisi ayrı bildirim almaz.** Quiz ana seriyi taşıdığı için seri bildirimi onu da kapsar: "Kısa bir hikâye ya da günün quizi yeter." Sırf quiz için gelen kullanıcıda seri bildiriminin gövdesi "Günün quizi hazır, 5 soru." olur.
+4. **Aynı tür art arda en fazla 2 gün.** Seri hariç. Instagram'ın 2025 çeşitlilik ilkesi: tekrar eden tür körleştirir.
+5. **Kalanlar uygulamanın içinde.** Ana sayfada "Bugün" satırı: dizi bölümü, günün quizi, vadesi gelen kelimeler. Bildirim yalnız kapıyı açar, gerisini uygulama gösterir.
+6. **Ödemeyle ilgili bildirimler tavanın dışında kalmaz ama ertelenmez.** Deneme biten bildirimi (TrialEnding) o gün başka türü geçer. Seri riski varsa seri cümlesi gövdeye ikinci bilgi olarak eklenmez; ödeme bildirimi sade kalır (ses kuralı 6).
+
+**Nassim'in şerhi:** "İki bilgi" gövdeyi uzatır; kilit ekranı yaklaşık 2 satır gösteriyor. **Kabul edildi:** ikinci cümle en fazla 45 karakter olur, sığmıyorsa düşer.

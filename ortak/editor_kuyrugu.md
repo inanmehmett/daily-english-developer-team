@@ -346,6 +346,13 @@ T8. **Kuyruk 46: Seri, quiz, haftalık rapor, ödeme noktaları (9 Ara gece; 46.
       - ilk 24 saatte orta tetik 0 → 1, yalnız ilk metin bitirildikten sonra;
       - tam ekran günde 1 aynı kalır.
    6. Bildirim metinleri (4.5): son liste raporun "Bildirim metinleri, son liste" bölümünde (10 Ara). Sürüm 51'le birlikte sunucuya.
+   7. **Günde tek bildirim, sıra ve birleştirme** (raporun aynı adlı bölümü, 10 Ara 00:02):
+      - kazanan türün gövdesine ikinci iş tek cümleyle eklenir, en fazla 45 karakter;
+      - yeni `ContinueSeries` türü VocabReview'un üstünde;
+      - aynı tür (seri hariç) art arda en fazla 2 gün;
+      - ana sayfada "Bugün" satırı: dizi bölümü, quiz, kelimeler;
+      - TrialEnding gövdesine ek yapılmaz.
+      - Testler: birleştirme, sınır, tür tekrarı.
 
 T9. **Kuyruk 47: Quiz sayfası ve serisi premium görünüm (Mehmet, 9 Ara 02:49; kod ayrı dal, yayın "yap" ile)** · `raporlar/2026-12-09_seri_bildirim_ilerleme.md` "Ek karar"
    1. **Önce görüntü (salt okuma, 11 Ara):** simülatörde, açık ve koyu temada:
