@@ -358,6 +358,15 @@ T9. **Kuyruk 47: Quiz sayfası ve serisi premium görünüm (Mehmet, 9 Ara 02:49
    3. **Görsel yenileme:** Dieter'in listesi (raporda) görüntülerle sınanır. Harf aralıklı üst başlık + serif başlık kalıbı, ateş ikonu satırı ve "·" bilgi satırları premium bir dile çevrilir. Seri artışında kısa sayı animasyonu.
    4. **Onay:** önce/sonra görüntüleri Mehmet'e; "yap" demeden yayın yok.
 
+T10. **Kuyruk 48: Analitik olay kaybı (9 Ara; kod ayrı dal + test, yayın "yap" ile; ÖNCELİKLİ, ölçümlerin hepsi buna bağlı)** · `raporlar/2026-12-09_analitik_firebase_karsilastirma.md`
+   Bizim sistem okuma olaylarının ~%20–25'ini kaybediyor (Firebase 1.864 / biz 1.453 `reading_started`).
+   1. `AnalyticsService` ve `EventService` kuyruğu diske yazılsın; açılışta kalanlar gönderilsin.
+   2. `AppLifecycleState.paused` / `hidden` geldiğinde hemen gönderilsin (bugün yalnız 5 dakikalık zamanlayıcı ve `dispose`).
+   3. Taşmada (150+) okuma, quiz, ödeme, satın alma, yolculuk ve `app_open` olayları atılmasın; önce `sentence_listened`, `reading_active`.
+   4. 429 ve ağ hatasında paket kaybolmasın, diskteki kuyruğa dönsün; sunucu tarafında aynı olayın iki kez yazılmasını önleyen bir olay kimliği varsa kullanılsın, yoksa eklensin.
+   5. Testler: arka plana alma, yeniden açılış, taşma, 429.
+   6. Yayından 2 hafta sonra karşılaştırma tablosu yeniden: okuma olaylarında oran ≥ %95.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
