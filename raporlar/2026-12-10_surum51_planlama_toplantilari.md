@@ -34,7 +34,7 @@
 
 ---
 
-## T2. Seri görünürlüğü (kuyruk 46.3)
+## T2. Seri görünürlüğü (kuyruk 46.3; önce kuyruk 54: seri sayacı anında güncellenmeli, o olmadan şerit de yanlış gösterir)
 **Ekip:** Don (akış), Dieter (arayüz), BJ (davranış), Nassim (itiraz).
 
 **Koddan:**
@@ -55,7 +55,13 @@
 3. **Kutlama yalnız 3. ve 7. günde:** tam ekran değil, bitiş ekranının üstünde 1,5 sn'lik sayı dönüşü ve kısa bir cümle.
    - 3. gün: "3 gün oldu. Alışkanlık böyle başlar."
    - 7. gün: "Bir hafta. Haftanı görmek ister misin?" → haftalık rapor.
-4. **Dondurma hakkı:** bu sürümde yeni bir yerde gösterilmez (Mehmet'in kararı bekleniyor). Kod olduğu gibi kalır.
+4. **Dondurma hakkı (Mehmet kararı ekibe bıraktı, 10 Ara 02:14; karar: BJ, Don, Nassim):**
+   - **Kazanma kuralı değişmez:** okumayla kazanılır, tavan 2 (Premium'da 5). Bedava hak yok.
+   - **Görünür olur, ama sakin:** ana sayfa şeridinin sağında küçük 🧊 ve sayı, yalnız hak varsa.
+   - **Kullanıldığı gün** bitiş ekranında ya da ilk açılışta tek satır: "Dün okuyamadın, serin korundu. 🧊"
+   - **Gerekçe:** dondurma hakkı tembelliği değil, tek kaçırılan günde "artık kaybedecek bir şeyim yok" diye bırakmayı önler. Duolingo da hakkı aynı anda ikiye çıkardı. Okuyarak kazanılınca ödül olur, bahane olmaz.
+   - **Nassim'in şerhi, kabul:** art arda en fazla 2 gün korur. 3. gün seri sıfırlanır, ve bu kod zaten öyle mi diye doğrulanacak.
+   - **Ölçü:** hak kullananların ertesi hafta okumaya devam etme payı, kullanmadan seri kıranlarla karşılaştırılır (hipotez düzeyi).
 
 **Tur 2, itirazlar:**
 - **Nassim:** "3 gün oldu. Alışkanlık böyle başlar." bir vaat. **Kabul:** "3 gün üst üste okudun." oldu. Yalnız gerçek bilgi (ses kuralı 7).
@@ -202,5 +208,5 @@
 
 ---
 
-## Mehmet'e bildirilecek tek nokta
-Dondurma hakkı kararı hâlâ onda: bu sürümde yeni bir yerde gösterilmiyor. Diğer bütün kararlar ekipte.
+## Mehmet'e bildirilecek
+Dondurma hakkı kararı ekipte (T2 madde 4).

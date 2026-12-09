@@ -6,6 +6,24 @@
 
 ## Bekleyen
 
+T00. **Kuyruk 54: Seri sayacı anında güncellenmiyor (Mehmet, 10 Ara 02:14; ÖNCELİKLİ, sürüm 51'in çekirdeği; kod ayrı dal + test)**
+   **Mehmet:** "Profildeki seri sayacının güncellenmesi için uygulamadan çıkıp tekrar girmek gerekiyor. Kullanıcı kitap bitirse de 'acaba bitirmedim mi' diyor. Ödül gelmezse problem. Anında güncellensin."
+   **İstenen davranış:** okuma ya da quiz bittiği an seri; bitiş ekranında, ana sayfa başlığında, profilde ve quiz sayfasında aynı anda ve aynı sayıyla görünür. Uygulamayı kapatıp açmak hiçbir zaman gerekmez.
+   **Ekibin koddan okuduğu olası sebepler** (doğrula, varsayma):
+   1. Seri yalnız SignalR `streakUpdated` olayıyla güncelleniyor (`main.dart:1081` → `XPStateService.updateStreak`). Telefon arka plandan dönünce ya da bağlantı koptuysa olay gelmiyor; `fetchFromAPI` yalnız açılışta ve profilin `initState`'inde çalışıyor.
+   2. Profil sekmesi alt menüde canlı tutuluyorsa `initState` bir kez çalışır (`profile_page.dart:112`). Sekmeye dönüşte tazeleme yok.
+   3. Okuma bitirme (`/complete`) ve quiz (`/api/quiz/complete`) cevapları güncel seriyi taşıyorsa bu değer `XPStateService`'e yazılmıyor olabilir.
+   **İş:**
+   - (a) Okuma ve quiz bitiş cevabındaki seri ve XP doğrudan `XPStateService`'e yazılsın. SignalR yalnız ek yol olsun, tek yol olmasın.
+   - (b) Uygulama ön plana dönünce ve profil, ana sayfa ya da quiz sekmesi görünür olunca `fetchFromAPI`, kısa bir aralıkla sınırlı.
+   - (c) Bitiş ekranı seriyi istemci tahminiyle değil, (a)'daki sunucu değeriyle göstersin. Ağ yoksa "bugün okundu" işareti yine dolsun, sayı bağlantı gelince düzelsin.
+   **Test:**
+   - SignalR kapalıyken metin bitir → 4 yerde de anında doğru sayı;
+   - arka plana al, gece yarısını geçir, geri dön;
+   - uçak modunda bitir, sonra bağlan.
+   Cihazda ekran kaydı.
+   **Taban ölçü:** tazeleme sonrası, bitirdiği hâlde serisi aynı gün artmamış görünen kullanıcı vakası 0.
+
 T0. **Kuyruk 53: 11–12 Ara'dan önce sunucu tarafı (ACİL; uygulama sürümü beklemez; her yazma ve yayın "yap" ile)** · kaynak `raporlar/2026-12-10_k44_deneme_ve_panel.md`, `raporlar/2026-12-10_tutunma_olcumleri_45.md`
    1. **[YAP verildi: Mehmet, 10 Ara 02:03]** **54 ve 57 veri düzeltmesi:** `AutoRenewOverwriteFix_2026_12_09.sql` (geri alma dosyasıyla). 11 Ara'dan önce çalışmazsa, yenilemeyi kapatmış bu iki kişiye "ücretlendirileceksin" hatırlatması gider. Önce #54'ün (`72e27cd`) canlıda olduğunu doğrula.
    2. **[YAP verildi: Mehmet, 10 Ara 02:03; betik yazılıp geri alma dosyasıyla çalıştırılır]** **Paylaşılan bildirim adresi:** 42 adres / 98 hesap (46 müşteri).
