@@ -169,3 +169,32 @@ Mehmet: "Oradaki seri sistemi ve quiz sayfasında görsel iyileştirme ihtiyacı
 - "·" ile birleştirilmiş bilgi satırları ("3/5 · yarın …");
 - sonuç ekranında kare kutu deseni (Wordle benzeri) ve paylaşım kartı.
 Premium yön (tur 1): tek güçlü sayı, az ama nitelikli hareket (seri artışında sayının dönmesi), sistem fontuyla sıkı tipografi, sahte süs yok. Karar ekran görüntülerinden sonra verilir; Mehmet önce/sonra görüntüleriyle onaylar.
+
+## Sürüm kararı (10 Ara 00:00)
+Mehmet: "Seri, haftalık rapor ve quiz yenilemesi bu sürümde olsun. Kullanıcı kaybedecek vakit yok." Paket 1.0.4+51'e alındı (kuyruk 50).
+Nassim'in şerhi: olay kaybı düzeltmesi aynı sürümde olduğu için yayın öncesi ve sonrası olay sayıları birebir karşılaştırılamaz. Bu yüzden karar ölçüsü sunucu tarafı:
+- hesap kohortu, D1/D7;
+- `CurrentStreak` / `LongestStreak` dağılımı;
+- abonelik kayıtları.
+Olay bazlı oranlar yalnız yayın sonrası kendi içinde izlenir.
+
+## Bildirim metinleri, son liste (Paul, 10 Ara; Mehmet ekibe bıraktı)
+Bütün başlıklar en fazla 22 karakter. Gün başına en fazla bir bildirim; seri bildirimi varsa günün bildirimi odur.
+
+| Tür | Başlık | Gövde |
+|---|---|---|
+| Seri, akşam (bugün okumadı) | "{n}. gün" | "Serin bugün de sürsün. Kısa bir hikâye ya da günün quizi yeter." |
+| Seri 1. gün sonrası (yeni) | "Dün başladın" | "Bugün de okursan 2. gün. {Hikâye}, {dk} dakika." |
+| Kaldığı yer | "Yarısındasın" | "{Hikâye}'de kaldığın yer hazır. {kalan dk} dakikada biter." |
+| Defter | "{n} kelimen" | "Deftere eklediklerin seni bekliyor. Bugün bir bakarsan akılda kalır." |
+| Haftalık (yeni, pazar 19:00) | "Haftan hazır" | "Bu hafta {h} hikâye, {k} kelime. Neler yaptığına bak." |
+| Günlük hikâye | "Bugünün hikâyesi" | "{Hikâye}, {dk} dakika. Seviyene göre seçtik." |
+| WinBack 3. gün | "Yerin hazır" | "{n} hikâye okudun, sıradaki {Hikâye}. Kaldığın yerden devam." |
+| WinBack 7. gün (son) | "Son hatırlatmamız" | "Bundan sonra yazmayacağız. {Hikâye} hazır; canın isteyince buradayız." |
+
+**Notlar:**
+- "Çayın yanına iyi gider" çıkarıldı (ses kuralı 7).
+- Ek kuralları (Çaylak'a/Meraklı'ya) `PushText` içindeki mevcut yardımcıyla yazılır.
+- "{kalan dk}" yoksa cümlenin ikinci kısmı düşer.
+- WinBack yalnız 3. ve 7. günde gider, sonra susar.
+- Deneme biten bildirimleri (D1–D4) değişmez.

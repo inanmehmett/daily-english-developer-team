@@ -337,15 +337,15 @@ T8. **Kuyruk 46: Seri, quiz, haftalık rapor, ödeme noktaları (9 Ara gece; 46.
    3. **Seri görünürlüğü (rapor 4.1):**
       - bitiş ekranında `streakDays > 1` şartı kalksın; ilk okumada "1. gün" ve 7 günlük şerit görünsün (`chapter_finish_view.dart:295`);
       - ana sayfa başlığında 7 günlük şerit;
-      - 3. ve 7. gün kutlama ekranı;
-      - dondurma hakkı satırı ancak 46.1 sonucu ve Mehmet'in kararından sonra (hak bedava değil, okumayla kazanılır).
+      - 3. ve 7. gün kutlama ekranı.
+      - Dondurma hakkı satırı bu sürümde yok.
       - Metinler `ortak/uygulamanin_sesi.md`'ye uyar; Dieter'in yerleşim notu rapordadır.
    4. **Haftalık rapor ve ilerleme görseli (4.3; Mehmet: "görsel destek çok iyi olur"):** 7 günlük şerit, hafta hafta okunan hikâye çubukları, yolculuk durak çizgisi; Dieter'in yerleşimiyle. pazar 19:00 yerel saatte, o hafta en az 1 aktif günü olana tek bildirim. Ana sayfada pazar ve pazartesi "Haftan hazır" kartı. Umut satırı kişinin gerçek planına göre hesaplanır (ücretsizde günde en fazla 1 metin).
    5. **Ödeme (4.4):**
       - haftalık rapor altında ve 3. metin bitişinde yumuşak kart; kutlama ekranında kart yok;
       - ilk 24 saatte orta tetik 0 → 1, yalnız ilk metin bitirildikten sonra;
       - tam ekran günde 1 aynı kalır.
-   6. Bildirim metinleri (4.5): Mehmet 9 Ara 02:46'da ekibe bıraktı; Paul'ün son listesi rapora eklenince uygulanır.
+   6. Bildirim metinleri (4.5): son liste raporun "Bildirim metinleri, son liste" bölümünde (10 Ara). Sürüm 51'le birlikte sunucuya.
 
 T9. **Kuyruk 47: Quiz sayfası ve serisi premium görünüm (Mehmet, 9 Ara 02:49; kod ayrı dal, yayın "yap" ile)** · `raporlar/2026-12-09_seri_bildirim_ilerleme.md` "Ek karar"
    1. **Önce görüntü (salt okuma, 11 Ara):** simülatörde, açık ve koyu temada:
@@ -374,10 +374,18 @@ T11. **Kuyruk 49: Mağaza satış mutabakatı açıkları (Mehmet, 9 Ara 23:39; 
    4. Apple'da 8–24 Kasım arasında panelde olmayan 4 yıllık deneme başlangıcı: App Store Server API ile izini sür (silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?).
 
 T12. **Kuyruk 50: Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; mağazaya gönderim "yap" ile)**
-   **Kapsam:** `main` + `fix/reader-journey-build-51` (7 işlem) + `fix/analytics-event-loss`. Seri, haftalık rapor ve quiz yenilemesi (46, 47) bu sürümde **yok**; bir sonraki sürümde tek paket çıkar. Bu sürüm, paketten önce temiz ölçüm başlangıcı verir.
+   **Kapsam (Mehmet, 10 Ara 00:00: "Seri, haftalık rapor ve quiz yenilemesi bu sürümde olsun. Kullanıcı kaybedecek vakit yok."):** `main` + `fix/reader-journey-build-51` (7 işlem) + `fix/analytics-event-loss` + **kuyruk 46.3–46.6 ve 47.2–47.3**.
+   **Sıra:**
+   - Önce 46.2 başlangıç değerleri ve 47.1 ekran görüntüleri. Ölçüm başlangıcı yayından önce alınmazsa kaybolur.
+   - Sonra kod.
+   - En son, aşağıdaki cihaz denemesi.
+   **Görsel onay:** quiz ve seri ekranlarının önce/sonra görüntüleri, mağazaya gönderim "yap"ıyla birlikte tek seferde Mehmet'e gider. Ayrı bir onay turu yok.
+   **Dondurma hakkı:** bu sürümde yeni bir yerde gösterilmez; Mehmet'in kararı bekleniyor. 46.1 sonucu yine raporlanır.
    1. **Sunucu önce:** olay paketlerinin iki kez yazılmaması (#53, `ProcessedEventBatches`) canlıda mı? Aynı `batchId` ile iki POST at, tek kayıt olduğunu gör. Canlı değilse istemci yayına çıkmaz.
    2. İki dal PR ile `main`'e girsin; testler (yeni `event_outbox_test.dart` dahil) yeşil.
    3. **Gerçek cihazda, iOS ve Android:**
+      - Seri: ilk okumada "1. gün" ve şerit; quiz çözünce de seri artıyor, quiz sayfasında ve ana sayfada **aynı sayı**; 3. gün kutlaması (cihaz saatiyle).
+      - Haftalık rapor: pazar kartı ve bildirimi; umut satırı ücretsiz kullanıcıda günde 1 metinle hesaplanıyor.
       - 50'den 51'e güncelleme: oturum, "okumaya devam et", seri, defter korunuyor mu?
       - Onboarding → plan özeti → **ödeme ekranı hâlâ çıkıyor mu** (Mehmet: kalacak). Sandbox'ta deneme başlat; bildirim izni bir kez soruluyor mu, akışı kesiyor mu?
       - Olay kaybı: metin aç, 2 dakika oku, uygulamayı arka plana al ve kapat, uçak modunda yeniden aç, sonra ağı aç. Olaylar panele bir kez düşüyor mu?
