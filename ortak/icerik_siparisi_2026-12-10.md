@@ -7,9 +7,11 @@
 > - 22 karakteri aşan örnek ad değiştirildi.
 > - Duygu havuzu belirlendi.
 
+> **v3, Mehmet'in çıtası (10 Ara):** "3.6 geçer değil bizim için, viral içerik arıyoruz." Geçme çıtası yükseldi (aşağıda "Kalite ölçütü"). Mevcut katalogdan bu çıtayı geçen kısa metin çok az olduğu için adetler yeniden hesaplandı: 72 → 120 metin; 19'u ekibin 21 metinlik yeniden yazım sonucuna kadar beklemede (`raporlar/2026-12-10_sessiz_21_metin/`).
+
 
 **Kimden:** Daily English uygulama ekibi · **Tarih:** 10 Aralık 2026
-**Konu:** 72 yeni kısa okuma metni, iki fazda. Önce 25 metinlik Faz 1, sonra 47 metinlik Faz 2.
+**Konu:** 120 yeni kısa okuma metni, iki fazda: Faz 1 başlangıç durakları (48), Faz 2 köprü durakları (72). Kültür ve seyahat grubunun A1 ve A2 hücreleri (19 metin) beklemede; ekibin yeniden yazdığı 15 kültür metni çıtayı geçerse bu adetler düşer. Şimdi yazılacak: 101.
 
 ## Neden istiyoruz
 Okurlar uygulamaya kısa bir "başlangıç yolculuğu" ile giriyor: 4 durak, her gün bir metin. Ölçümümüz şunu gösteriyor: metni yarıda bırakan okurların çoğu **ilk sayfada**, ilk dakika içinde bırakıyor. Bu yüzden en çok ihtiyacımız olan şey ilk sayfadan itibaren okuru tutan, kısa ve güçlü açılan metinler. Başlangıçtan sonra metinler 400–700 kelimeye çıkıyor; uzunluğun bitirmeye etkisini ayrıca ölçüyoruz.
@@ -29,37 +31,51 @@ Bu yüzden iki şey kuruyoruz:
 
 ## Sipariş tablosu
 
-**Faz 1: başlangıç durakları (25 metin, öncelikli)**
+**Faz 1: başlangıç durakları (48 metin, öncelikli; 41'i şimdi)**
+
+Her seviye ve grup için 4 durak. Katalogda çıtayı geçen metin varsa adetten düşüldü.
 
 | Seviye | Grup | Adet | Kelime | Not |
 |---|---|---|---|---|
-| A1 | Günlük hayat | 3 | 120–200 | Biri 150 kelimenin altında olsun (ilk durak) |
+| A1 | Günlük hayat | 4 | 120–200 | Biri 150 kelimenin altında olsun (ilk durak) |
+| A1 | Kültür ve seyahat | 3 | 120–200 | **Beklemede** |
 | A1 | Gizem ve efsane | 4 | 120–200 | 2 küçük gizem öyküsü + 2 kısa efsane |
+| A1 | Spor ve macera | 3 | 120–200 | |
+| A2 | Günlük hayat | 1 | 150–250 | |
+| A2 | Kültür ve seyahat | 4 | 150–250 | **Beklemede** |
 | A2 | Gizem ve efsane | 4 | 150–250 | |
-| A2 | Spor ve macera | 1 | 150–250 | Gerçek bir spor anı |
-| B1 | Gizem ve efsane | 3 | 220–350 | |
+| A2 | Spor ve macera | 3 | 150–250 | En az 1'i gerçek bir spor anı |
+| B1 | Kültür ve seyahat | 4 | 220–350 | |
+| B1 | Gizem ve efsane | 4 | 220–350 | |
+| B1 | Spor ve macera | 2 | 220–350 | |
 | B2 | Günlük hayat | 4 | 300–420 | |
+| B2 | Kültür ve seyahat | 1 | 300–420 | |
 | B2 | Spor ve macera | 4 | 300–420 | En az 2'si gerçek olay |
-| B2 | Gizem ve efsane | 2 | 300–420 | |
+| B2 | Gizem ve efsane | 3 | 300–420 | |
 
-**Faz 2: köprü durakları (47 metin)**
+**Faz 2: köprü durakları (72 metin; 60'ı şimdi)**
 
-| Seviye | Grup | Adet | Kelime |
-|---|---|---|---|
-| A1 | Günlük hayat | 6 | 200–300 |
-| A1 | Kültür ve seyahat | 2 | 200–300 |
-| A1 | Gizem ve efsane | 6 | 200–300 |
-| A1 | Spor ve macera | 5 | 200–300 |
-| A2 | Gizem ve efsane | 6 | 220–320 |
-| A2 | Spor ve macera | 6 | 220–320 |
-| B1 | Günlük hayat | 4 | 300–400 |
-| B1 | Gizem ve efsane | 6 | 300–400 |
-| B1 | Spor ve macera | 6 | 300–400 |
+Her seviye ve grup için 6 durak.
+
+| Seviye | Grup | Adet | Kelime | Not |
+|---|---|---|---|---|
+| A1 | Günlük hayat | 6 | 200–300 |  |
+| A1 | Kültür ve seyahat | 6 | 200–300 | **Beklemede** |
+| A1 | Gizem ve efsane | 6 | 200–300 |  |
+| A1 | Spor ve macera | 6 | 200–300 |  |
+| A2 | Günlük hayat | 6 | 220–320 |  |
+| A2 | Kültür ve seyahat | 6 | 220–320 | **Beklemede** |
+| A2 | Gizem ve efsane | 6 | 220–320 |  |
+| A2 | Spor ve macera | 6 | 220–320 |  |
+| B1 | Günlük hayat | 6 | 300–400 |  |
+| B1 | Kültür ve seyahat | 6 | 300–400 |  |
+| B1 | Gizem ve efsane | 6 | 300–400 |  |
+| B1 | Spor ve macera | 6 | 300–400 |  |
 
 Kelime aralığı üst sınırdır, hedef değil. Aralığın alt yarısındaki güçlü bir metin üst sınıra uzatılmış bir metinden iyidir.
 
 ## Kalite ölçütü
-Her teslim edilen metni okuma deneyimi açısından değerlendiriyoruz. "Geçer" almayan metni gerekçesiyle geri göndeririz. Bakılanlar:
+Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçiriyoruz (1–5 puan). **Geçme çıtası: "geçer" kararı + açılış, merak, sahne, son ve doğallık ortalaması en az 4.4 + açılış, merak ve son puanlarının her biri en az 4.** Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Çıtanın altında kalan metni gerekçesiyle geri göndeririz. Bakılanlar:
 1. **İlk sayfa (en önemli ölçüt):** İlk üç cümlede somut bir an, görüntü ya da soru. Uygulamanın ilk ekranına sığan ilk ~90 kelimede kahramanın isteği ya da metnin sorusu belli olur. Tanım ya da arka plan cümlesiyle açılmaz.
 2. **İstek, engel, kazanç:** Kurguda biri bir şey ister, bir şey (tercihen bir insan) onu engeller, sonunda küçük bir şey kazanılır ya da kaybedilir. Üçü de anlatılmaz, sahnede görülür. Bilgi metninde karşılığı: tek bir soru, tek net cevap; okur bitirince bir arkadaşına anlatabileceği tek şeyi kazanır. Hoş olayları sıralayan ama sorusu olmayan metin geçmez.
 3. **Sahne:** Genel anlatım yerine somut anlar, ayrıntı, diyalog. Gerçek olaylarda belirli örnekler, yerler, sayılar.
