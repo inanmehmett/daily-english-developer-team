@@ -400,7 +400,7 @@ T11. **Kuyruk 49: Mağaza satış mutabakatı açıkları (Mehmet, 9 Ara 23:39; 
    3. Kayıt 28 (Android, müşteri, "paid"): Play'de bu tarihte ücretli sipariş yok, 0 TL deneme. Sipariş numarasını eşle; yanlışsa düzelt.
    4. Apple'da 8–24 Kasım arasında panelde olmayan 4 yıllık deneme başlangıcı: App Store Server API ile izini sür (silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?).
 
-T12. **Kuyruk 50 (53 bittikten sonra): Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; Mehmet 10 Ara 00:04: "okey onaylandı". 46, 47, 48 ve bildirim kuralları dahil kapsam onaylı; kod, PR ve birleştirme serbest; mağazaya gönderim görüntülerle birlikte "yap" ile)**
+T12. **Kuyruk 50 (53 bittikten sonra; iş tanımları ve sıra: `raporlar/2026-12-10_surum51_planlama_toplantilari.md` T1–T7, takvim 10–15 Ara, kesme kuralı 13 Ara akşamı; o dosya 46, 47, 51 ve 52'deki uygulama maddelerinin önündedir): Sürüm 1.0.4+51 yayın öncesi kontrol listesi (ekip kararı, 9 Ara 23:57; Mehmet 10 Ara 00:04: "okey onaylandı". 46, 47, 48 ve bildirim kuralları dahil kapsam onaylı; kod, PR ve birleştirme serbest; mağazaya gönderim görüntülerle birlikte "yap" ile)**
    **Kapsam (Mehmet, 10 Ara 00:00: "Seri, haftalık rapor ve quiz yenilemesi bu sürümde olsun. Kullanıcı kaybedecek vakit yok."):** `main` + `fix/reader-journey-build-51` (7 işlem) + `fix/analytics-event-loss` + **kuyruk 46.3–46.6 ve 47.2–47.3**.
    **Sıra:**
    - Önce 46.2 başlangıç değerleri ve 47.1 ekran görüntüleri. Ölçüm başlangıcı yayından önce alınmazsa kaybolur.
@@ -435,8 +435,8 @@ T13. **Kuyruk 51: Kayıp radarı ve döngü hamleleri (Mehmet, 10 Ara 01:10; eki
       - `reading_abandoned` (metin, sayfa / toplam sayfa, süre, bakılan kelime): metinden çıkışta;
       - `notif_permission` sonucu (sistem izni).
    3. **Sürüm 51'e, 51.0 sonucuna göre:**
-      - onboarding ve ödeme ekranından sonra doğrudan ilk metin, üstte "Ana sayfaya geç";
-      - ana sayfanın en üstünde "Kaldığın yer";
+      - ~~onboarding ve ödeme ekranından sonra doğrudan ilk metin~~ (GERİ ÇEKİLDİ, 10 Ara: Mehmet'in 20 Kas kararıyla yolculuk sayfası açılıyor; ödeme ekranını kapatanların %81,7'si okumaya geçiyor);
+      - ~~"Kaldığın yer" kartı~~ (zaten var: `ContinueReadingCard`);
       - ilk bitişte, bildirime "hayır" diyene bir kez "Yarın bu saatte hatırlatalım mı?", sonra sistem izni;
       - "Neden bıraktın?" tek soru (Zor geldi / Sıkıldım / Vaktim yoktu / Başka): yarıda bırakılan metin bir sonraki açılışta, bir kez.
       - Metinler ses kurallarına uyar.
