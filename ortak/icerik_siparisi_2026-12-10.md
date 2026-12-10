@@ -77,11 +77,16 @@ Kelime aralığı üst sınırdır, hedef değil. Aralığın alt yarısındaki 
 ## Plan kartı (zorunlu, Mehmet 10 Ara)
 Hiçbir metin plan kartı onaylanmadan yazılmaz. Gerekçe: pilotlarda cümle düzeltmeleri puanı oynatmadı; tavanı plan koyuyordu (`raporlar/2026-12-10_plan_denetimi_pilot.md`).
 
-1. Yazar her metin için önce kart yazar: seviye, kelime aralığı, grup, kategori, tür; **mekân** (somut yer, zaman, nesneler; hikâyede ne işe yarıyor), **karakter** (ad, istek, eylemde görülen tek özellik; yan karakterin işlevi), **istek**, **engel**, **risk** (kaybedilecek şey), **olay sırası** (kurulum, yükseliş, dönüş, kapanış), **ekilen ipuçları** (dönüşün dayandığı her bilgi ve ilk göründüğü yer), **dönüş**, **son**, **fikir tek cümlede** (okurun arkadaşına anlatacağı şey).
+1. Yazar her metin için önce kart yazar: seviye, kelime aralığı, grup, kategori, tür; **mekân** (somut yer, zaman, nesneler; hikâyede ne işe yarıyor), **karakter** (ad, istek, eylemde görülen tek özellik; yan karakterin işlevi), **istek**, **engel**, **risk** (kaybedilecek şey), **olay sırası** (kurulum, yükseliş, dönüş, kapanış), **ekilen ipuçları** (dönüşün dayandığı her bilgi ve ilk göründüğü yer), **dönüş**, **son**, **fikir tek cümlede** (okurun arkadaşına anlatacağı şey), **Türk okur bunu biliyor mu?** (okulda okunan, çok bilinen hikâye ya da bilgi fikri tazeliğini yitirir; "Gerdanlık" fikirde 3 aldı).
 2. Editör kartı iki değerlendiriciden kör geçirir (Sonnet ve Opus), plan ölçütüyle: mekân, karakter, çatışma, kurgu, dönüş, fikir (1–5) ve tavan.
-3. **Kart çıtası:** ikisi de "plan sağlam" der; altı boyut iki değerlendiricinin ortalamasında her biri en az 4; fikir ortalaması en az 4.5; tavan ortalaması en az 4.5.
+3. **Kart çıtası (Mehmet onayı, 10 Ara):** altı boyut iki değerlendiricinin ortalamasında her biri en az 4; fikir ortalaması en az 4.5; tavan ortalaması en az 4.5. Değerlendiricinin "sağlam/düzelt" kararı şart değil. Kalibrasyon: beş klasikle denendi; okur çıtasını geçen üçü (Open Window, Gift of the Magi, Happy Prince) kartı da geçiyor, geçemeyen ikisi (Silk Stockings, The Necklace) kartta da kalıyor; beş pilotun hiçbiri geçmiyor.
 4. Kart geçince tam metin yazılır ve aşağıdaki kalite ölçütüyle değerlendirilir.
 5. Bilgi metinlerinde de kart var: mekân ve karakter yerine okuru içine alan sahne ve kişi (1251 ve 1137 sahneye dönünce yükseldi). A1–A2 bilgi metni bu çıtayı nadiren geçer; başlangıç durakları için kurgu tercih edilir.
+
+## İki çıta (Mehmet onayı, 10 Ara)
+Okur puanı kaliteyi değil çekim gücünü ölçüyor: Kate Chopin'in "A Pair of Silk Stockings" öyküsü 4.3 aldı. Bu yüzden iki ayrı çıta var:
+- **Vitrin çıtası:** başlangıç ve köprü durakları, ilgi alanı yolculukları, sosyal medyaya gidecek metinler. Plan kartı çıtası ve aşağıdaki okur çıtası (4.4). Bu siparişin metinleri vitrin içindir.
+- **Raf çıtası:** katalogda kalan metinler. Gerçek bilgisi doğru, seviyesine uygun, iki değerlendirici de "geçer" der. Sakin, sıcak, sürprizsiz metin burada yer alır.
 
 ## Kalite ölçütü
 Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçiriyoruz (1–5 puan). **Geçme çıtası (Mehmet, 10 Ara): metin iki ayrı değerlendiriciden geçer (Sonnet ve Opus). İkisi de "geçer" der; ikisinin açılış, merak, sahne, son ve doğallık puanlarının ortalaması en az 4.4 olur; açılış, merak ve son, iki değerlendiricinin ortalamasında her biri en az 4 olur.** Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Çıtanın altında kalan metni gerekçesiyle geri göndeririz. Bakılanlar:
@@ -114,6 +119,11 @@ Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçi
 9. **Kelime tablosu:** Kelime, Türkçesi, metinden örnek, `WordLevel` (A1–C2).
 10. **Türkçe çeviri:** A1 ve A2 metinlerde, aynı paragraf yapısıyla.
 11. **Kapak tarifi:** Dikey (3:4).
+12. **Yapay zekâ izi kontrolü (Mehmet onayı, 10 Ara):** Aynı planı yapay zekâ ustalardan 0.1–0.3 puan düşük yazıyor (dört klasikle kör deney). Kaybettiren dört iz, teslimden önce metnin tamamında aranır ve temizlenir:
+    - **Alt metni açıklama:** Diyalogda ya da eylemde zaten görülen şeyi anlatıcı bir de söylemesin ("It was clear that…", "She realised that…", sonu özetleyen son cümle).
+    - **Dönem ve dünya uyumu:** Kelime, ölçü, nesne ve deyim hikâyenin yerine ve zamanına uysun (19. yüzyıl Amerika'sında "centimeters" olmaz).
+    - **Doğal deyim:** Ana dili İngilizce olan bir yazarın kurmayacağı kalıp yok ("sold and gone as well", "a waterfall of brown water"); anlatıcının sesine birden giren konuşma dili yok ("No, wait.").
+    - **İroni ve ses:** Esprili ya da ironik bir anlatıcı sesi düz açıklamaya çevrilmesin.
 
 ## Teslim biçimi ve takvim
 - Tek tablo dosyası (CSV), her satır bir metin, ilk sütun `Slug`. Metin, quiz ve kelime tablosu ayrı sütunlarda ya da ayrı dosyalarda; `Slug` ile eşleşsin.
