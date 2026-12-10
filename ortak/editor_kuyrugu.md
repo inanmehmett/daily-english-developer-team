@@ -526,7 +526,7 @@ T21. **Kuyruk 61: Tek yol planı, hazırlık (yazar sohbeti, 11 Ara 02:05; edit�
    2. A1 sırası plan dosyasındaki tabloda. Editörün önerisinden tek fark 2. durak: Very Short yerine Don't Go Into the Kitchen (gerekçe dosyada). İtirazın varsa dosyaya yaz.
    3. **Hazırlık (canlıya yazmadan):** A1 başlangıç ve köprü ile A2 köprü için yolculuk kayıtlarının taslağı (durak sırası, `NextJourneySlug`, ücretsiz sınırın yeni köprüde nasıl işleyeceği). new-in-town ve coffee-shop-stories dizi olarak katalogda kalır, yalnız "sonraki yolculuk" olmaktan çıkar.
    4. **Taban ölçü dosyaya yazıldı;** değişiklik günü tarihiyle kaydet, 14 gün sonra aynı tabloyu yeniden çıkar.
-   5. **Ses ve canlıya yazma Mehmet'in açık "yap"ıyla;** bu madde onun sözü değildir. Ses listesi: Kuyruk 60 madde 2 (13 metin).
+   5. **Ses ve canlıya yazma Mehmet'in açık "yap"ıyla;** bu madde onun sözü değildir. Ses listesi: yol için 11 metin (ilk partinin 8'i + pilot 1, 2, 3; editörün sayımı ~10.200 karakter, 11–12 bin kredi). Kuyruk 60'taki 13'lük listenin fazla ikisi pilot değil, 1129 Mexico Drank Its Chocolate ve 1251 The Ferry Simit (canlı kültür metinlerinin yazar sürümü); bu yolda yoklar, sesleri bu işe dahil değil.
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
