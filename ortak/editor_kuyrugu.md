@@ -479,6 +479,14 @@ T15. **Kuyruk 55: Sipariş ve motor için ölçüm (10 Ara 02:50; salt okuma; 12
    6. **Etiketsiz kategoriler** (`ortak/yazim_motoru/Ilgi Kategorisi Eslemesi.md` §3.1): Science 15, Romance 12, Thriller 10 ve Adventure 2 metin onboarding'de seçilemiyor. Öneri motoru bu metinleri nasıl kullanıyor, koddan yaz. Music etiketi boş rafa mı düşüyor? Değişiklik yapma; ekip karar verecek.
    5. **Yazım standardı:** canlı katalogdaki metinlerde İngiliz ya da Amerikan yazım sayımı (colour/color, realise/realize, Mr/Mr., centre/center). Sayıları rapora yaz.
 
+T16. **Kuyruk 56: Sessiz 21 metin, 1. parti: yazar sürümlerinin kör değerlendirmesi (Mehmet, 10 Ara 10:44: "editöre gönder, bir testten geçirsin"; salt okuma, canlıya yazma yok)** · metinler `raporlar/2026-12-10_sessiz_21_metin/yazar_v2/` (README'de tablo ve notlar)
+   1. **Kör değerlendirme:** 10 A1 metnin (`1128, 1137, 1199, 1228, 1248, 1229, 1125, 1127, 1129, 1251` · dosya `<no>_v2.md`, yalnız "## Metin" bölümü) her biri iki ayrı değerlendiriciden geçsin (Sonnet ve Opus), pilotla aynı ölçüt ve aynı kör koşul: değerlendirici yazarı, önceki puanı, "Ne değişti" ve risk notlarını görmez.
+   2. **Çıta (Mehmet, 10 Ara):** ikisi de "geçer"; kanca, merak, sahne, son ve doğallık ortalaması en az 4.4; kanca, merak ve son iki değerlendiricinin ortalamasında her biri en az 4.
+   3. **Doğruluk kontrolü:** editör sürümlerindeki gibi (Opus). Yazar şu metinlerde kaynak açmadı, öncelik bunlarda: **1199, 1248, 1125** ve 1129'daki "1847, İngiltere, ilk çikolata barı". Bakılacak iddialar her dosyanın "Doğruluk ve risk notu" bölümünde.
+   4. **Çıktı:** `raporlar/2026-12-10_sessiz_21_metin/yazar_v2/geri_bildirim.md`, pilot geri bildirimiyle aynı biçimde: metin başına Sonnet, Opus, ortalama, durum (geçti / düzelt), bırakma noktası, sorunlar ve doğruluk bulguları. Yazar "düzelt" çıkanları aynı klasöre `_v3` olarak yazar.
+   5. **Karar gerekenler (ekip):** 1251 bilgi metninden kurgu sahneye döndü; 1229 çıtanın altında kalırsa yazar köprü havuzundan çıkarılmasını öneriyor; 1228'de şarap, 1125'te kebap geçiyor.
+   6. Çıtayı geçen metin için Türkçe çeviri yazara geri sipariş edilir. Canlıya yazma ayrı adım, yalnız Mehmet'in "yap"ıyla.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
