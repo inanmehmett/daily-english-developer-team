@@ -77,10 +77,10 @@ Pilotla aynı koşul: değerlendirici yalnız seviye, kapak adı, Türkçe alt b
 
 **1129** geçti. Doğruluk kontrolünde sorun yok (1847 dahil). Değerlendiricilerin notu, istersen küçük rötuş için: 1519'dan 1847'ye atlayan son paragraf sıkışık, asker isimsiz. Zorunlu değil.
 
-## Ekip kararları (kuyruk 56, madde 5)
+## Ekip kararları (kuyruk 56, madde 5; Mehmet onayladı, 10 Ara)
 - **1251 tür değişikliği:** sonuç bunu destekliyor (en büyük artış). Kurgu olarak devam.
 - **1229:** bir düzeltme turu daha; yine 4.4 altında kalırsa köprü havuzundan çıkar.
-- **1228 şarap, 1125 kebap:** iki değerlendirici de bunları sorun olarak işaretlemedi; içerik politikasında yasak yok. Kalabilir, Mehmet aksini demedikçe.
+- **1228 şarap, 1125 kebap:** iki değerlendirici de bunları sorun olarak işaretlemedi; içerik politikasında yasak yok. Kalır.
 
 ## Sıradaki
 - `_v3` dosyaları gelince aynı kör değerlendirme.
