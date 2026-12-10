@@ -8,8 +8,8 @@
 
 Yeniden yazım ortalamayı yükseltti (21 metnin 19'u "geçer"), ama çoğu metin "sorunsuz ama sıradan" düzeyinde kaldı. Ekibin işi: bu metinleri arkadaşa gönderilecek, paylaşılacak düzeye çıkarmak ya da çıkmayacaksa söylemek.
 
-## Ölçüt önerisi (Mehmet onaylamalı)
-Kör değerlendirmede **"geçer" + ortalama en az 4.4 + kanca, merak ve son her biri en az 4.** Bugün bu çıtayı yalnız 1128 geçiyor.
+## Çıta
+**Onaylandı (Mehmet, 10 Ara), iki değerlendiricinin ortalamasıyla:** Sonnet ve Opus ikisi de "geçer" der, ortalama en az 4.4, kanca, merak ve son ortalamada her biri en az 4. Bugünkü (yalnız Sonnet) puanla bu çıtayı yalnız 1128 geçiyor.
 
 ## Tablo (yeni puana göre sıralı)
 Ortalama: kanca, merak, sahne, son, doğallık (1–5). Kanca, merak ve son sütunları yeni metnin puanı.

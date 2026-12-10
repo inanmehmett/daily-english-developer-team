@@ -75,7 +75,7 @@ Her seviye ve grup için 6 durak.
 Kelime aralığı üst sınırdır, hedef değil. Aralığın alt yarısındaki güçlü bir metin üst sınıra uzatılmış bir metinden iyidir.
 
 ## Kalite ölçütü
-Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçiriyoruz (1–5 puan). **Geçme çıtası: "geçer" kararı + açılış, merak, sahne, son ve doğallık ortalaması en az 4.4 + açılış, merak ve son puanlarının her biri en az 4.** Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Çıtanın altında kalan metni gerekçesiyle geri göndeririz. Bakılanlar:
+Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçiriyoruz (1–5 puan). **Geçme çıtası (Mehmet, 10 Ara): metin iki ayrı değerlendiriciden geçer (Sonnet ve Opus). İkisi de "geçer" der; ikisinin açılış, merak, sahne, son ve doğallık puanlarının ortalaması en az 4.4 olur; açılış, merak ve son, iki değerlendiricinin ortalamasında her biri en az 4 olur.** Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Çıtanın altında kalan metni gerekçesiyle geri göndeririz. Bakılanlar:
 1. **İlk sayfa (en önemli ölçüt):** İlk üç cümlede somut bir an, görüntü ya da soru. Uygulamanın ilk ekranına sığan ilk ~90 kelimede kahramanın isteği ya da metnin sorusu belli olur. Tanım ya da arka plan cümlesiyle açılmaz.
 2. **İstek, engel, kazanç:** Kurguda biri bir şey ister, bir şey (tercihen bir insan) onu engeller, sonunda küçük bir şey kazanılır ya da kaybedilir. Üçü de anlatılmaz, sahnede görülür. Bilgi metninde karşılığı: tek bir soru, tek net cevap; okur bitirince bir arkadaşına anlatabileceği tek şeyi kazanır. Hoş olayları sıralayan ama sorusu olmayan metin geçmez.
 3. **Sahne:** Genel anlatım yerine somut anlar, ayrıntı, diyalog. Gerçek olaylarda belirli örnekler, yerler, sayılar.
