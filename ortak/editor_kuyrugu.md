@@ -478,6 +478,7 @@ T15. **Kuyruk 55: Sipariş ve motor için ölçüm (10 Ara 02:50; salt okuma; 12
    4. Siparişin v2'si hazır. Yazarı ayrı bir yazar sohbeti olacak (Mehmet onayı, 10 Ara 02:45).
    6. **Etiketsiz kategoriler** (`ortak/yazim_motoru/Ilgi Kategorisi Eslemesi.md` §3.1): Science 15, Romance 12, Thriller 10 ve Adventure 2 metin onboarding'de seçilemiyor. Öneri motoru bu metinleri nasıl kullanıyor, koddan yaz. Music etiketi boş rafa mı düşüyor? Değişiklik yapma; ekip karar verecek.
    5. **Yazım standardı:** canlı katalogdaki metinlerde İngiliz ya da Amerikan yazım sayımı (colour/color, realise/realize, Mr/Mr., centre/center). Sayıları rapora yaz.
+   ✅ **Bitti (10 Ara):** `raporlar/2026-12-10_kuyruk55_olcum.md`. `PACKAGE_FORMAT.md` kopyalandı; `İçerik Teslim Şablonu.md` bulunamadı.
 
 T16. **Kuyruk 56: Sessiz 21 metin, 1. parti: yazar sürümlerinin kör değerlendirmesi (Mehmet, 10 Ara 10:44: "editöre gönder, bir testten geçirsin"; salt okuma, canlıya yazma yok)** · metinler `raporlar/2026-12-10_sessiz_21_metin/yazar_v2/` (README'de tablo ve notlar)
    1. **Kör değerlendirme:** 10 A1 metnin (`1128, 1137, 1199, 1228, 1248, 1229, 1125, 1127, 1129, 1251` · dosya `<no>_v2.md`, yalnız "## Metin" bölümü) her biri iki ayrı değerlendiriciden geçsin (Sonnet ve Opus), pilotla aynı ölçüt ve aynı kör koşul: değerlendirici yazarı, önceki puanı, "Ne değişti" ve risk notlarını görmez.
