@@ -44,3 +44,26 @@ Editöre gidiyor. Kod işleri ayrı dalda yapılır, yayın için "yap" beklenir
 2. Hesap silmede abonelik, geçmiş ve makbuz satırları silinmesin. Kullanıcıyla bağı koparılsın (`UserId` boşaltılsın, `DeletedAccount` işareti konsun); mağaza kimliği ve ödeme tarihleri kalsın. Gizlilik metniyle çelişiyorsa önce bildir.
 3. Kayıt 28'in Play sipariş numarasını ve gerçek durumunu kontrol et; yanlışsa düzelt.
 4. Apple'ın 8–24 Kasım arasındaki 4 yıllık deneme başlangıcının izini bul (App Store Server API, `originalTransactionId`): silinmiş hesap mı, sunucuya hiç ulaşmamış satın alma mı?
+
+## Kuyruk 49.3–49.4 sonuçları (10 Ara, editör; salt okuma)
+
+### 49.3 Kayıt 28: yanlış "ödendi", kök sebep bulundu
+- Kayıt 28 = Play'deki 19 Kasım 16:08 deneme siparişi; 16:35 siparişi de aynı kayda yazılmış. İki sipariş de 0 TL deneme, yenileme yok, durum `Expired` (26 Kas).
+- **Sebep:** 19 Kasım'da sunucu Android denemesini henüz `TrialStarted/Trial` diye değil `Purchased/Active` diye yazıyordu (25 Kasım'dan itibaren 37, 46, 47, 48 doğru yazılmış). Panelin "ücretli" tanımı (`SubscriptionMetrics.IsPaid`) `Active` geçmiş satırını ödeme kanıtı sayıyor.
+- Panelde ücretli sayılan 16 üretim kaydı tek tek kontrol edildi; bu kalıba uyan **yalnız 28**. Kod düzeltmesi gerekmiyor (bugünkü sunucu doğru yazıyor), veri düzeltmesi yeterli.
+- **Hazır betik (canlıya yazma, Mehmet'in "yap"ıyla):** `MigrationScripts/Sub28TrialFix_2026_12_10.sql` ve `_REVERT.sql`. Geçmiş satırları 203 ve 206 `TrialStarted/Trial` olur; yedek tablo `_Backup_Sub28History_2026_12_10`. Sonrasında panel ücretli müşteri sayısı 1 düşer, deneme sayısı 1 artar.
+- Not: kaydın hesabı `customer`; 19 Kasım açılış testi günü olduğu için Mehmet'in hesabı olabilir, doğrulanmadı. Hesap türüne dokunulmadı.
+
+### 49.4 Apple'ın "eksik" 4 denemesi: eksik yok
+Apple Units ile panel kayıtları dönem dönem eşleşiyor. Önceki tablo 31 ve 32'yi ücrete döndükleri döneme yazmış, promosyon kaydı 19'u da saymamıştı.
+
+| Dönem | Apple | Bizdeki kayıt |
+|---|---|---|
+| 10 Eyl – 16 Kas, yıllık | 4 adet, 20,06 $ | 19 (promosyon kodu denemesi, 31 Eki) · 21 deneme (2 Kas) · 23 deneme (7 Kas) · 21 ilk ücret (9 Kas, 20,06 $) |
+| 10 Eyl – 16 Kas, aylık | 2 adet, 8,03 $ | 22 (3 Kas) · 24 (13 Kas) |
+| 17–24 Kas, yıllık | 4 adet, 0 $ | 31 (20 Kas) · 32 (22 Kas) · 34, 35 (24 Kas) |
+| 17–24 Kas, aylık | 1 adet, 4,01 $ | 33 (23 Kas) |
+
+- Abonelik kimliklerinde 17'den sonra boşluk yok (silinen kayıtlar yalnız 2, 4, 9, 16, hepsi Ekim öncesi). Bu dönemde hesap silmeyle kaybolan abonelik yok.
+- Eşleşme adet ve tarihle yapıldı; Apple Trends işlem kimliği göstermediği için kimlik düzeyinde doğrulanmadı. App Store Server API anahtarı sunucuda tanımlı değil, gerek de kalmadı.
+- Yan bulgu: `WebhookEventLogs` tablosu boş; mağaza bildirimleri kaydedilmiyor. Hesap silme düzeltmesi (49.2) sonrası mağaza izinin tek kaynağı abonelik satırları olacak. Ayrı iş olarak önerilir, şimdi açılmadı.
