@@ -74,6 +74,15 @@ Her seviye ve grup için 6 durak.
 
 Kelime aralığı üst sınırdır, hedef değil. Aralığın alt yarısındaki güçlü bir metin üst sınıra uzatılmış bir metinden iyidir.
 
+## Plan kartı (zorunlu, Mehmet 10 Ara)
+Hiçbir metin plan kartı onaylanmadan yazılmaz. Gerekçe: pilotlarda cümle düzeltmeleri puanı oynatmadı; tavanı plan koyuyordu (`raporlar/2026-12-10_plan_denetimi_pilot.md`).
+
+1. Yazar her metin için önce kart yazar: seviye, kelime aralığı, grup, kategori, tür; **mekân** (somut yer, zaman, nesneler; hikâyede ne işe yarıyor), **karakter** (ad, istek, eylemde görülen tek özellik; yan karakterin işlevi), **istek**, **engel**, **risk** (kaybedilecek şey), **olay sırası** (kurulum, yükseliş, dönüş, kapanış), **ekilen ipuçları** (dönüşün dayandığı her bilgi ve ilk göründüğü yer), **dönüş**, **son**, **fikir tek cümlede** (okurun arkadaşına anlatacağı şey).
+2. Editör kartı iki değerlendiriciden kör geçirir (Sonnet ve Opus), plan ölçütüyle: mekân, karakter, çatışma, kurgu, dönüş, fikir (1–5) ve tavan.
+3. **Kart çıtası:** ikisi de "plan sağlam" der; altı boyut iki değerlendiricinin ortalamasında her biri en az 4; fikir ortalaması en az 4.5; tavan ortalaması en az 4.5.
+4. Kart geçince tam metin yazılır ve aşağıdaki kalite ölçütüyle değerlendirilir.
+5. Bilgi metinlerinde de kart var: mekân ve karakter yerine okuru içine alan sahne ve kişi (1251 ve 1137 sahneye dönünce yükseldi). A1–A2 bilgi metni bu çıtayı nadiren geçer; başlangıç durakları için kurgu tercih edilir.
+
 ## Kalite ölçütü
 Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçiriyoruz (1–5 puan). **Geçme çıtası (Mehmet, 10 Ara): metin iki ayrı değerlendiriciden geçer (Sonnet ve Opus). İkisi de "geçer" der; ikisinin açılış, merak, sahne, son ve doğallık puanlarının ortalaması en az 4.4 olur; açılış, merak ve son, iki değerlendiricinin ortalamasında her biri en az 4 olur.** Hedef "sorunsuz" değil, okurun bir arkadaşına göndereceği metin. Çıtanın altında kalan metni gerekçesiyle geri göndeririz. Bakılanlar:
 1. **İlk sayfa (en önemli ölçüt):** İlk üç cümlede somut bir an, görüntü ya da soru. Uygulamanın ilk ekranına sığan ilk ~90 kelimede kahramanın isteği ya da metnin sorusu belli olur. Tanım ya da arka plan cümlesiyle açılmaz.
