@@ -22,3 +22,28 @@ Dört tarifte de insan ve yüz var (uyuyan baba ve kız, masa altındaki kadın,
 
 ## Yükleme
 Kapaklar sunucu deposunun `wwwroot/images/readingtexts/` klasöründen yayına gider (sunucu yayını). Ekip dosyaları klasöre koyunca editör sunucu PR'ını ve `ImageUrl/IconUrl` betiğini hazırlar; PR birleştirme ve canlıya yazma Mehmet'in "yap"ıyla. Ekip bitirince bu dosyanın sonuna "Bitti" satırı ve seçilen varyantların kısa gerekçesini yazsın.
+
+## Bitti (11 Ara, ekip: Dieter + Nassim)
+**Karar: insan yüzü yok; Eylül paketinin "Sessiz Sahne" ailesi, "bir kişinin az önce bulunduğu yerde tek nesne".**
+- **Gerekçe:** Bağ, yüzden değil, okurun kendi hayatından tanıdığı andan geliyor: dik duran telefon ve tabak, yüzüstü bırakılmış masal kitabı ve kumanda, boş bisküvi kutusu, mum ışığında iki kupa. Kişi sahnede yok ama izi var.
+- Yapay zekâ yüzlerindeki bozulma riski (el, göz) sıfır.
+- Eylül'deki 146 kapakla aynı dil.
+- **Nassim:** canlı A1 kapaklarından One Hundred'da insan figürü var, yani kural canlıda zaten esnemiş. Rafta karışık durmuyor (kontak sayfası); kabul.
+
+| Durak | Slug | Seçilen | Neden |
+|---|---|---|---|
+| 1 | family-show-me-your-dinner | 5. üretimin 4. varyantı | İlk üretimdeki ketçap şişeleri bilinen bir markanın etiketine benziyordu (motor: gerçek marka yok). Etiketsiz cam kavanozla yeniden üretildi. Seçilende dik duran telefon görüntülü konuşmayı hissettiriyor; tavuk, pilav, ekmek, lamba var. |
+| 2 | family-one-more-story | 2. varyant | Yıldızlı battaniye, yüzüstü masal kitabı, kumanda, sarı gece lambası, aralık kapıdan mavi ışık. Üst üçte bir sakin. |
+| 3 | mystery-who-ate-my-biscuits | 2. varyant | Açık mavi kutu, içinde birkaç bisküvi, masada kırıntı, boş sandalye. Gizem var, yüz yok. |
+| 4 | daily-life-lights-out | 1. varyant | Mum ışığında iki kupa, kanepe, kapalı karanlık televizyon. En sade ve en sıcak varyant. |
+
+**Teknik:**
+- Phoenix 1.0 · Illustration · Medium · Quality · 2:3 · 4 varyant · istem güçlendirme kapalı.
+- Alttan %9 kırpıldı, JPEG kalite 0.92, 1248×1704.
+- **Jeton:** 18.171 → 18.011 (5 üretim × 32 = 160).
+
+**Dosyalar:**
+- Kapaklar: `~/DailyEnglish-kapak/a1_baslangic/secilen/cover-<slug>-1112.jpg`.
+- Kontak sayfası: aynı klasörde ve depoda `faz1_ilk_parti/kapaklar/kontak_raf.jpg`.
+
+**Sıradaki (editör):** sunucu PR'ı ve `ImageUrl/IconUrl` betiği. Birleştirme ve canlıya yazma Mehmet'in "yap"ıyla.
