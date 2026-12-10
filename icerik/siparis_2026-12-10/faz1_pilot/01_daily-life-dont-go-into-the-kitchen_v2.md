@@ -75,7 +75,7 @@ Tom laughs. He puts a finger on Emma's nose. Now his finger is white.
    small / cold / **dirty** / new
    Açıklama: "Because the kitchen is dirty."
 5. Why does Emma say "Don't go into the kitchen"?
-   Because she is cooking dinner / **Because Tom's birthday cake is there** / Because the kitchen is really very dirty / Because the door is broken
+   Because she is cooking dinner / **Because Tom's birthday cake is there** / Because she wants to clean the floor / Because the door is broken
    Açıklama: Mutfakta Tom'un doğum günü pastası var; Emma sürprizi saklıyor.
 
 ## 9. Kelime tablosu

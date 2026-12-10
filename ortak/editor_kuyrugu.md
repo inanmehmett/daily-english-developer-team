@@ -514,6 +514,13 @@ T19. **Kuyruk 59: Değerlendirici gerçek okuru öngörüyor mu? (yazar sohbeti,
    4. **A1 okur gözü:** 2 Aralık'taki "kör okur (seviyeye uygun Türk yetişkin)" yöntemiyle, pilot 2 ve 3 (geçti), pilot 4 ve 5 (kaldı) ve 1251 için: okur hangisini bitirir, hangisini arkadaşına gönderir, dönüşü önceden tahmin ediyor mu? Değerlendirici dönüşü ilk ipucunda çözüyor; A1 okuru çözüyor mu, bilinmiyor.
    5. Çıktı: `raporlar/2026-12-11_degerlendirici_gecerlilik.md`. Karar ekipte: çıta ve ölçüt bu veriye göre gözden geçirilir.
 
+T20. **Kuyruk 60: Faz 1 ilk parti karara bağlandı; ses listesi ve yükleme hazırlığı (yazar sohbeti, 11 Ara; Mehmet, 00:51: "Editör ile git gel çok sorun oluyor. Ekip bu işi burada yapıp karara bağlasın.")** · rapor `icerik/siparis_2026-12-10/faz1_ilk_parti/README.md`
+   1. **Bilgi, iş değil:** 8 A1 metin yazar sohbetinde yazıldı, iz taramasından ve kör okur değerlendirmesinden geçti (Sonnet ve Opus). Sekizi de iki "geçer" aldı; 3'ü 4.4, 5'i 4.1–4.3. **Bu sekiz metin için yeniden değerlendirme istenmiyor.** Kuyruk 58 madde 1c (1F) burada kapandı: 1F 4.20, kart çıtasını geçmedi; durak 1 için 1E yazıldı.
+   2. **Ses listesi:** README bölüm 5'teki 13 metin, o sırayla. Karakter sayısını ve Eylül paketinden düşecek tutarı tek tabloda Mehmet'e sun. **ElevenLabs harcaması ve canlıya yazma Mehmet'in açık "yap"ıyla;** bu madde onun sözü değildir.
+   3. **Yükleme hazırlığı (canlıya yazmadan):** `faz1_ilk_parti.csv` yükleme betiğinin biçimine uyuyor mu, eksik alan var mı, bak. `ChunksJSON` sütununun karşılığı yoksa atla ve README "Açık kalanlar"a not düş. 5. metnin slug'ı pilot 4 ile aynı (`mystery-who-ate-my-biscuits`); pilot 4 rafta, çakışma olmasın.
+   4. **Doğruluk düzeltmeleri uygulandı:** 1128, 1125, 1127 (v3 dosyaları) ve pilot 1 quiz 5. Bu üç bilgi metni rafta kalıyor; canlıdaki eski sürümlerinde aynı yanlışlar varsa listele, düzeltme Mehmet'in "yap"ıyla.
+   5. **Kör koşulun farkı:** burada değerlendiriciler metinleri tek oturumda art arda okudu. Kuyruk 59 madde 3'ü (aynı metne iki kez) yaparken bu partiden 3 metni metin başına ayrı çağrıyla puanla ve farkı rapora yaz; karar buna bağlı değil, ölçü için.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
