@@ -90,12 +90,12 @@ Her metin bu yedi adımdan sırayla geçer. Bir adımı geçmeyen metin bir sonr
 
 | Adım | Kim | Ne | Geçme koşulu |
 |---|---|---|---|
-| 1. Plan kartı | Yazar | Yukarıdaki "Plan kartı" alanları. Kartlar hücre hücre, en çok 8'lik partiler halinde gelir | – |
-| 2. Kart değerlendirmesi | Editör | Sonnet ve Opus, kör, plan ölçütüyle | Kart çıtası (yukarıda). Geçmeyen kart gerekçesiyle döner; iki turda geçmeyen fikir bırakılır, yerine yeni fikir gelir |
-| 3. Tam metin | Yazar | Yalnız geçen karttan; kartın olay sırası, ipuçları ve sonu korunur | Yazarın kendi kontrolü (teslim listesi 1–12) |
+| 1. Plan kartı | Yazar | Yukarıdaki "Plan kartı" alanları. **Her durak için birbirinden farklı 3 fikir.** Partiler en çok 8 durak (24 kart) | – |
+| 2. Kart seçimi | Editör | Sonnet ve Opus, kör, plan ölçütüyle | Kart çıtası (yukarıda). Çıtayı geçenlerden en yüksek puanlı kart seçilir. **Geçmeyen kart düzeltilmez, bırakılır** (Mehmet, 10 Ara: "düzeltme ile uğraşmayalım"). Üçü de geçmezse durak için 3 yeni fikir |
+| 3. Tam metin | Yazar | Yalnız seçilen karttan, bir kerede; kartın olay sırası, ipuçları ve sonu korunur | Yazarın kendi kontrolü (teslim listesi 1–12) |
 | 4. Bağımsız iz taraması | Editör | Metni **yazmayan** bir model metnin tamamında dört yapay zekâ izini arar ve her biri için alıntı, tür ve önerilen düzeltme listeler. Yazar Fable ise tarayan Opus, yazar Opus ise tarayan Fable | Yazar listeyi uygular ya da gerekçeyle reddeder |
 | 5. Doğruluk | Editör | Bilgi metinlerinde ve gerçek olaylarda ayrı bir kontrol: her ad, sayı, tarih ve iddia | Bulgu kalmaz |
-| 6. Okur değerlendirmesi | Editör | Sonnet ve Opus, kör, okur ölçütüyle | Okur çıtası (4.4; aşağıda "Kalite ölçütü") |
+| 6. Okur değerlendirmesi | Editör | Sonnet ve Opus, kör, okur ölçütüyle | Okur çıtası (4.4; aşağıda "Kalite ölçütü"). Geçmeyen metin yamanmaz: raf çıtasını geçiyorsa rafa gider, durak sıradaki kartla yeniden açılır |
 | 7. Ses ve yayın | Editör | İki çıtayı da geçen metin seslendirilir ve yolculuğa yerleşir | Mehmet'in "yap"ı |
 
 **İz taramasının kuralları (4. adım):**
@@ -104,7 +104,7 @@ Her metin bu yedi adımdan sırayla geçer. Bir adımı geçmeyen metin bir sonr
 - **Düzeltme yalnız bulunan ifadeyi değiştirir.** Metne tanım, sözlük açıklaması ya da yeni cümle eklenmez. Open Window deneyinde "snipe, small wild birds that live on wet ground" eki iki değerlendiricinin de puanını düşürdü.
 - Olay, sıra ve son değişmez; tarama yalnız cümle düzeyindedir.
 
-**Öncelik sırası:** Faz 1 önce; Faz 1 içinde A1 → A2 → B1 → B2. Faz 2'nin kartları, Faz 1'in ilk 8 kartı çıtayı geçtikten sonra başlar. Böylece ölçüt ilk partide oturur, kalan partiler daha az geri döner.
+**Öncelik sırası:** Faz 1 önce; Faz 1 içinde A1 → A2 → B1 → B2. Faz 2'nin kartları, Faz 1'in ilk partisinde kartlar seçildikten sonra başlar. Böylece ölçüt ilk partide oturur, kalan partiler daha az geri döner.
 
 **Mevcut katalogdan düşülecekler:** Editör, yolculuğa uygun 74 canlı metni (bağımsız, kısa, Sonnet ≥4.0) Opus'la ikinci kez değerlendiriyor. Okur çıtasını iki değerlendiricide geçenler ilgili hücrenin adedinden düşülür; editör güncel adetleri bu dosyaya yazar.
 

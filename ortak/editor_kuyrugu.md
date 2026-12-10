@@ -496,7 +496,7 @@ T17. **Kuyruk 57: Yazarın düzeltmeleri, ikinci kör değerlendirme (Mehmet, 10
    6. **Seslendirme notu (şimdi iş değil):** 1125'te "şalgam", 1228'de "Cádiz" geçiyor; okunuşlar dosyalarda.
 
 T18. **Kuyruk 58: Sipariş son sistemle üretilecek (Mehmet, 10 Ara 22:30: "siparişte metinler vardı. Son sistemimiz ile yazımını sağlamak için ekibe bilgi ver ve en kaliteli şekilde önce planlasın sonra üretsin. Ardından kalite testinden geçmiş olan ve bize acil gerekli olan metinlerin seslerini üreteceğiz")** · sipariş v4 "Üretim akışı"
-   1. **Yazar:** ilk parti yalnız 8 plan kartı: beş pilotun yeni kartları ve A1 Günlük hayat ile A1 Gizem ve efsane hücrelerini tamamlayan 3 kart. Başlangıç mesajı güncellendi: `ortak/yazar_sohbeti_baslangic.md`.
+   1. **Yazar:** ilk parti yalnız plan kartları: 8 durak (beş pilot + A1 Günlük hayat ile A1 Gizem ve efsane hücrelerini tamamlayan 3 durak), her durak için 3 farklı fikir. Geçmeyen kart düzeltilmez, en iyi geçen seçilir (Mehmet: "düzeltme ile uğraşmayalım"). Başlangıç mesajı güncellendi: `ortak/yazar_sohbeti_baslangic.md`.
    2. **Editör:** kartları kör değerlendirir (Sonnet ve Opus, `rubrik_plan.md`, kart çıtası). Tam metinde sırayla bağımsız iz taraması (yazar Fable → tarayan Opus), doğruluk kontrolü ve okur değerlendirmesi.
    3. **Mevcut katalog:** yolculuğa uygun 74 canlı metin Opus'la ikinci kez değerlendiriliyor (10 Ara gece). İki değerlendiricide okur çıtasını geçenler sipariş adedinden düşülür.
    4. **Ses:** iki çıtayı geçen ve yolculukta boş hücreyi dolduran metinler önce. Liste Mehmet'e gider; ElevenLabs harcaması ve canlıya yazma onun "yap"ıyla.
