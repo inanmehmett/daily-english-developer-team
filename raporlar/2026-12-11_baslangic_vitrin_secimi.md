@@ -19,10 +19,11 @@ Okur verisi (müşteri, başlayan → bitiren): First Ramadan in London 120 → 
 | Seviye | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
 | A1 | One More Story | Lights Out | Show Me Your Dinner | One Hundred |
-| A2 | **sipariş** (150–200) | Three Stops Too Far | The Photo Nobody Took | The Cat Knows the Time |
+| A2 | Three Stops Too Far → **sipariş** (150–200) gelince | The Cat Knows the Time | Baba Yaga | Rabbit Island |
 | B1 | **sipariş** (220–300) | The Good Plates | The Tin Teapot | The Frame |
 
 - A1 ilk durak 175 kelime; "150 altı" kuralı güçlü metin yokluğunda esnetildi. Sipariş edilen ilk durak metni çıtayı geçerse 1. durağa girer, One More Story köprüye kayar.
+- **Mehmet, 11 Ara:** "Baba Yaga ve Rabbit Island kalsın, yolculuklarda bulunsunlar." A2 başlangıcında 3. ve 4. durak olarak kalıyorlar (vitrin kuralının bilinçli istisnası). The Photo Nobody Took A2 köprüye gider.
 - First Ramadan in London, Two Cups, Thirty-One Mornings, The Bench, Don't Go Into the Kitchen başlangıçtan çıkar: köprü ya da günlük havuz.
 - A1 köprü başı: Very Short · Who Ate My Biscuits? · The Tiger and the Persimmon · Mexico Drank Its Chocolate.
 - B1 2–4 havuz sınırını 15–40 kelime aşıyor; sipariş metinleri gelince kısalar öne alınır.
@@ -43,4 +44,4 @@ Toplam 8 metin. Sipariş v4'teki grup hücreleri (Gizem, Spor, Kültür) bu sipa
 Bugünkü değerler `raporlar/2026-12-11_yolculuk_plani.md` ölçü bölümünde: duraktan durağa geçiş %75 / %60 / %49, köprü ilk durak 0/18, bitirme korkuluğu %77. Değişiklik günü kaydedilir; 14 gün sonra aynı tablo.
 
 ## Mehmet'ten beklenen
-- Seslendirme: One More Story, Lights Out, Show Me Your Dinner (≈2.800 karakter, ≈3 bin kredi). One Hundred zaten sesli (Christopher).
+- Seslendirme: One More Story, Lights Out, Show Me Your Dinner — **onaylandı (11 Ara, "Seslendirmeleri yap")**, editörde. Ses: Christopher. One Hundred zaten sesli.
