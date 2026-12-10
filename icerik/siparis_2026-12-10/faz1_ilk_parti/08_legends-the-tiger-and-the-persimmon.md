@@ -1,6 +1,6 @@
 # 8 · The Tiger and the Persimmon / Kaplanın Korkusu
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
+**Durum:** son sürüm (11 Aralık 01:50). Editörün bağımsız ölçümü: v2 4.40, vitrin. Ölçümden sonra: sırta atlayan adam açık yazıldı, ilk geçişte "Eat it" eklendi; bu son hâl yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `legends-the-tiger-and-the-persimmon`
@@ -9,147 +9,146 @@
 - **Kategori:** Legends
 - **Tür:** kurgu
 - **Sınıf:** Durak 8 (halk masalı)
-- **Kelime:** 198
+- **Kelime:** 193
 - **Plan kartı:** 8A
-- **Kaynak:** Kore halk masalı uyarlaması ("Kaplan ve kurutulmuş Trabzon hurması", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.
+- **Ses:** Jerome (Küçük Felaket); anlatıcı kaplan
+- **Kaynak:** Kore halk masalı uyarlaması ("Kaplan ve kurutulmuş Trabzon hurması", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi; uyarlamada anlatıcı kaplanın kendisi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.
 - **Yazım:** British
 
 ## 2. İngilizce ad
 The Tiger and the Persimmon
 
 ## 3. İngilizce alt satır
-An old story from Korea
+A tiger tells his story
 
 ## 4. Türkçe ad
 Kaplanın Korkusu
 
 ## 5. Türkçe açıklama
-Karlı bir gecede bir kaplan bir evin penceresini dinliyor. İçeride bir bebek ağlıyor. Annesi sırayla tilkiyi, ayıyı, kaplanı sayıyor.
+Soğuk bir gecede bir kaplan bir evin penceresini dinliyor. İçeride bir bebek ağlıyor. Annesi sırayla tilkiyi, ayıyı, kaplanı sayıyor.
 
 ## 6. Merak cümlesi
 Bebek tilkiden, ayıdan, kaplandan korkmuyor. Annesi tek kelime söylüyor ve susuyor.
 
 ## 7. Metin
-It is a cold night in a village in Korea. Small orange fruits hang on a string under a roof. A tiger walks under them. He wants a cow.
+I am a tiger. Everybody is afraid of me.
 
-Inside the house, a baby is crying.
+Tonight it is cold, and I want a cow. I walk into a village.
 
-"Stop!" the mother says. "A fox is coming!"
+I stop under a window. Inside, a baby is crying.
 
-The baby cries.
-
-"A bear is coming!"
+"Stop," the mother says. "A fox is coming."
 
 The baby cries.
 
-"A tiger is at the window!"
+"A bear is coming."
 
-The baby cries. The tiger comes near the window. Is this baby not afraid of tigers?
+The baby cries.
 
-"Here," the mother says. "A persimmon."
+"A tiger is at the window."
+
+I wait. The baby cries. This is not right.
+
+"Here," the mother says. "A sweet persimmon. Eat it."
 
 The baby stops.
 
-The tiger cannot move. What is a persimmon? Is it bigger than a tiger?
+I do not know this word. But the baby knows it. So a persimmon is bigger than a tiger.
 
-He runs into the cow house. But a thief is there. The thief wants a cow too. He finds something big and soft.
+I go to the cow house. I do not run. I only walk very fast.
 
-"A fat cow!" the thief thinks. He jumps on it.
+It is dark there. A man is in the cow house too. He wants a cow. He jumps on my back.
 
-"The persimmon!" the tiger thinks. "It is on my back!"
+"A fat cow!" he says.
 
-He runs all night. The thief holds on. In the morning, the thief looks down. He sees yellow and black.
+No. It is not a man. It is the persimmon. Of course it is.
 
-"This is not a cow!"
+I run all night. The persimmon holds on. In the morning it looks at me.
 
-The thief jumps into a tree. The tiger runs to the mountains and never comes back.
+"A tiger!" it says. Then it jumps into a tree.
 
-The mother takes one orange fruit from the string. The baby eats it and smiles.
+I live in the mountains now. It is a good place. There are no persimmons here.
 
 ## 8. Quiz
 1. What does the tiger want at the start?
    A baby / **A cow** / A fruit / A house
-   Açıklama: "A tiger walks under them. He wants a cow."
+   Açıklama: "Tonight it is cold, and I want a cow."
 2. When does the baby stop crying?
-   When the mother says "A fox is coming!" / When the mother says "A tiger is at the window!" / **When the mother gives it a persimmon** / When the thief comes
-   Açıklama: "Here," the mother says. "A persimmon." The baby stops.
+   When the mother says "A fox is coming." / When the mother says "A tiger is at the window." / **When the mother gives it a persimmon** / When the man comes
+   Açıklama: "Here," the mother says. "A sweet persimmon. Eat it." The baby stops.
 3. (Doğru/Yanlış) The tiger knows what a persimmon is.
    True / **False**
-   Açıklama: "What is a persimmon? Is it bigger than a tiger?"
-4. (Boşluk doldurma) "A bear is ______!"
+   Açıklama: "I do not know this word."
+4. (Boşluk doldurma) "A bear is ______."
    come / comes / **coming** / came
-   Açıklama: "A bear is coming!"
-5. What is on the tiger's back?
-   A persimmon / A cow / The baby / **The thief**
-   Açıklama: Hırsız kaplanı inek sanıp üstüne atlıyor; kaplan onu Trabzon hurması sanıyor.
+   Açıklama: "A bear is coming."
+5. What jumps on the tiger's back?
+   A persimmon / A cow / The baby / **A man**
+   Açıklama: Ahırdaki adam kaplanı inek sanıp sırtına atlıyor; kaplan onu Trabzon hurması sanıyor.
 
 ## 9. Kelime tablosu
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
 |---|---|---|---|
-| tiger | kaplan | A tiger walks under them. | A1 |
-| baby | bebek | Inside the house, a baby is crying. | A1 |
-| cow | inek | He wants a cow. | A1 |
-| fruit | meyve | Small orange fruits hang on a string under a roof. | A1 |
-| string | ip | Small orange fruits hang on a string under a roof. | A2 |
-| thief | hırsız | But a thief is there. | A2 |
-| persimmon | Trabzon hurması | "A persimmon." The baby stops. | seviye üstü, metnin anahtarı |
+| tiger | kaplan | I am a tiger. | A1 |
+| baby | bebek | Inside, a baby is crying. | A1 |
+| cow | inek | Tonight it is cold, and I want a cow. | A1 |
+| man | adam | A man is in the cow house too. | A1 |
+| window | pencere | I stop under a window. | A1 |
+| persimmon | Trabzon hurması | "A sweet persimmon. | seviye üstü, metnin anahtarı |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
 |---|---|---|
-| A fox / A bear is coming! | Tilki / Ayı geliyor! | 2 |
+| A fox / A bear is coming. | Tilki / Ayı geliyor. | 2 |
 | The baby cries. | Bebek ağlıyor. | 3 |
-| wants a cow | bir inek istiyor | 2 |
-| What is a ...? / This is not a ... | ... da ne? / Bu ... değil | 2 |
+| I do not ... | ...mıyorum | 2 |
 | jumps on / jumps into | üstüne atlıyor / içine atlıyor | 2 |
-| on a string / from the string | ipte / ipten | 2 |
+| under a window / at the window | pencerenin altında / pencerede | 2 |
+| It is not ... It is ... | Bu ... değil. Bu ... | 2 |
 
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-Kore'de bir köyde soğuk bir gece. Bir saçağın altında, ipe dizili küçük turuncu meyveler asılı. Altlarından bir kaplan geçiyor. Bir inek istiyor.
+Ben bir kaplanım. Herkes benden korkar.
 
-Evin içinde bir bebek ağlıyor.
+Bu gece hava soğuk ve bir inek istiyorum. Bir köye giriyorum.
 
-"Sus!" diyor annesi. "Tilki geliyor!"
+Bir pencerenin altında duruyorum. İçeride bir bebek ağlıyor.
 
-Bebek ağlıyor.
-
-"Ayı geliyor!"
+"Sus," diyor annesi. "Tilki geliyor."
 
 Bebek ağlıyor.
 
-"Pencerede kaplan var!"
+"Ayı geliyor."
 
-Bebek ağlıyor. Kaplan pencereye yaklaşıyor. Bu bebek kaplanlardan korkmuyor mu?
+Bebek ağlıyor.
 
-"Al," diyor annesi. "Trabzon hurması."
+"Pencerede kaplan var."
+
+Bekliyorum. Bebek ağlıyor. Bu doğru değil.
+
+"Al," diyor annesi. "Tatlı bir Trabzon hurması. Ye."
 
 Bebek susuyor.
 
-Kaplan kıpırdayamıyor. Trabzon hurması da ne? Kaplandan büyük mü?
+Bu kelimeyi bilmiyorum. Ama bebek biliyor. Demek Trabzon hurması kaplandan büyük.
 
-Ahıra koşuyor. Ama orada bir hırsız var. Hırsız da bir inek istiyor. Büyük ve yumuşak bir şey buluyor.
+Ahıra gidiyorum. Koşmuyorum. Yalnızca çok hızlı yürüyorum.
 
-"Şişman bir inek!" diye düşünüyor hırsız. Üstüne atlıyor.
+Orası karanlık. Ahırda bir adam da var. O da bir inek istiyor. Sırtıma atlıyor.
 
-"Trabzon hurması!" diye düşünüyor kaplan. "Sırtımda!"
+"Şişman bir inek!" diyor.
 
-Bütün gece koşuyor. Hırsız sıkı tutunuyor. Sabah olunca hırsız aşağı bakıyor. Sarı ve siyah görüyor.
+Hayır. Bu bir adam değil. Bu Trabzon hurması. Tabii ki o.
 
-"Bu inek değil!"
+Bütün gece koşuyorum. Trabzon hurması sıkı tutunuyor. Sabah bana bakıyor.
 
-Hırsız bir ağaca atlıyor. Kaplan dağlara kaçıyor ve bir daha gelmiyor.
+"Kaplan!" diyor. Sonra bir ağaca atlıyor.
 
-Anne ipten bir turuncu meyve alıyor. Bebek onu yiyip gülümsüyor.
+Artık dağlarda yaşıyorum. Güzel bir yer. Burada Trabzon hurması yok.
 
 ## 12. Kapak tarifi
-Dikey 3:4. Karlı bir gece, saz çatılı eski bir Kore köy evi. Saçağın altında ipe dizilmiş turuncu meyveler. Işıklı kâğıt pencerenin altında, kulak kabartmış ve gözleri kocaman açılmış bir kaplan. Pencerede bebeğini tutan bir annenin gölgesi. Yazı yok.
+Dikey 3:4. Soğuk bir gece, saz çatılı eski bir Kore köy evi. Işıklı kâğıt pencerenin altında, kulak kabartmış ve gözleri kocaman açılmış bir kaplan. Pencerede bebeğini tutan bir annenin gölgesi; annenin elinde turuncu bir meyve. Yazı yok.
 
-## 13. Değerlendirme (burada, kör, okur rubriği)
-| | doğallık | kanca | merak | sahne | son | karar |
-|---|---|---|---|---|---|---|
-| Sonnet | 4 | 5 | 4 | 5 | 4 | geçer |
-| Opus | 4 | 4 | 4 | 4 | 4 | geçer |
-
-**Ortalama 4.2** · 3. turun sonucu. Bağımsız yapay zekâ izi taraması (Opus) uygulandı.
+## 13. Değerlendirme
+Editörün bağımsız ölçümü: v2 4.40, vitrin. Ölçümden sonra: sırta atlayan adam açık yazıldı, ilk geçişte "Eat it" eklendi; bu son hâl yeniden puanlanmadı. Ayrıntı: `editor_bagimsiz_degerlendirme.md`.

@@ -1,6 +1,6 @@
 # 3 · Very Short / Çok Kısa
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). Editörün bağımsız ölçümünde vitrin çıtasını geçti (4.4). 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
+**Durum:** son sürüm (11 Aralık 01:50). Editörün bağımsız ölçümü: v2 4.50, vitrin. Ölçümden sonra: yalnız kapak açıklaması değişti; bu son hâl yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `family-very-short`
@@ -9,8 +9,9 @@
 - **Kategori:** Family
 - **Tür:** kurgu
 - **Sınıf:** Durak 3
-- **Kelime:** 174
+- **Kelime:** 194
 - **Plan kartı:** 3C
+- **Ses:** Jerome (Küçük Felaket); anlatıcı baba
 - **Kaynak:** Özgün kurgu. Plan kartı 3C.
 - **Yazım:** British
 
@@ -18,121 +19,125 @@
 Very Short
 
 ## 3. İngilizce alt satır
-Dad always answers first
+I know my son
 
 ## 4. Türkçe ad
 Çok Kısa
 
 ## 5. Türkçe açıklama
-Berber "Ne kadar kısa?" diye soruyor. Max ağzını açıyor, ama cevabı babası veriyor. Sıra babaya gelecek.
+Berber soruyu Max'e soruyor, cevabı babası veriyor. Baba oğlunu çok iyi tanıdığından emin.
 
 ## 6. Merak cümlesi
-Berber soruyu Max'e soruyor. Cevabı babası veriyor. Sonra baba koltuğa oturuyor.
+Baba oğlunu tanıdığından emin. Berberde soruyu Max'ten önce o cevaplıyor.
 
 ## 7. Metin
-"How short?" the barber asks.
+I know my son. I know what he likes.
 
-Max opens his mouth. But Dad is faster.
+"How short?" the barber asks him.
 
-"Very short," Dad says. "He likes it."
+Max opens his mouth. But I am faster.
 
-Max does not like it. He holds his hat with two hands. In the big mirror, Dad takes a small comb from his pocket. He combs his own hair, slowly.
+"Very short," I say. "He likes it."
 
-The barber cuts. Max's hair falls on the floor. Then it is finished. Max puts his hand on his head. It is very, very short.
+Max looks at me in the mirror. He says nothing. He is a quiet boy.
+
+I take a comb from my pocket. I have very good hair. Everybody says so.
+
+The barber cuts. Then it is finished. Max puts his hand on his head. He puts on his hat. He likes that hat.
 
 "And now you, sir," the barber says.
 
-Dad sits in the red chair. "I always sleep at the barber's," he says. He closes his eyes. One minute later, he is sleeping.
+I sit in the red chair. It is a warm chair. I close my eyes. I do not sleep at the barber's. I only close my eyes.
 
 "How short, sir?" the barber asks.
 
-Dad does not answer. The barber looks at Max.
-
-Max looks at the mirror. He looks at the comb in Dad's pocket.
+I do not answer. My eyes are closed, and the chair is very warm.
 
 "Very short," Max says. "He likes it."
 
 The machine starts.
 
-Dad opens his eyes. He looks in the mirror for a long time. He puts his hand on his head. Then he looks at Max.
+I open my eyes. There is a man in the mirror. He has no hair. He has my comb in his pocket.
 
-Max gives him the hat.
+Max gives me his hat.
+
+It is a good hat. I will wear it for a few weeks. Of course, this is the barber's mistake.
 
 ## 8. Quiz
 1. Who answers the barber's first question?
-   Max / **Dad** / The barber / Nobody
-   Açıklama: "Very short," Dad says. "He likes it."
-2. What does Dad do in the red chair?
-   He reads / He talks to Max / **He sleeps** / He combs his hair
-   Açıklama: "One minute later, he is sleeping."
-3. (Doğru/Yanlış) Max likes very short hair.
+   Max / **His father** / The barber / Nobody
+   Açıklama: "Very short," I say. "He likes it."
+2. What does the father do in the red chair?
+   He reads / He talks to Max / **He closes his eyes** / He combs his hair
+   Açıklama: "I sit in the red chair. It is a warm chair. I close my eyes."
+3. (Doğru/Yanlış) The father has very good hair at the end.
    True / **False**
-   Açıklama: "Max does not like it."
-4. (Boşluk doldurma) "______ short?" the barber asks.
+   Açıklama: "There is a man in the mirror. He has no hair."
+4. (Boşluk doldurma) "______ short?" the barber asks him.
    What / **How** / Who / Where
-   Açıklama: "How short?" the barber asks.
-5. What does Max give Dad at the end?
-   The comb / **The hat** / The mirror / The machine
-   Açıklama: "Max gives him the hat."
+   Açıklama: "How short?" the barber asks him.
+5. What does Max give his father at the end?
+   The comb / **His hat** / The mirror / The machine
+   Açıklama: "Max gives me his hat."
 
 ## 9. Kelime tablosu
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
 |---|---|---|---|
-| short | kısa | "How short?" the barber asks. | A1 |
-| barber | berber | "How short?" the barber asks. | A1 |
-| mirror | ayna | In the big mirror, Dad takes a small comb from his pocket. | A1 |
-| hair | saç | He combs his own hair, slowly. | A1 |
-| hat | şapka | He holds his hat with two hands. | A1 |
-| pocket | cep | In the big mirror, Dad takes a small comb from his pocket. | A1 |
-| comb | tarak; taramak | In the big mirror, Dad takes a small comb from his pocket. | A2 |
+| short | kısa | "How short?" the barber asks him. | A1 |
+| barber | berber | "How short?" the barber asks him. | A1 |
+| mirror | ayna | "He likes it." Max looks at me in the mirror. | A1 |
+| hair | saç | I have very good hair. | A1 |
+| hat | şapka | He puts on his hat. | A1 |
+| eyes | gözler | I close my eyes. | A1 |
+| comb | tarak | I take a comb from my pocket. | A2 |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
 |---|---|---|
 | How short? | Ne kadar kısa? | 2 |
-| Very short. | Çok kısa. | 3 |
+| Very short. | Çok kısa. | 2 |
 | He likes it. | Böyle seviyor. | 2 |
-| puts his hand on his head | elini başına koyuyor | 2 |
-| looks at ... | ...e bakıyor | 4 |
+| I close my eyes | gözlerimi kapatıyorum | 2 |
+| in the mirror | aynada | 2 |
+| I know ... | ... bilirim, tanırım | 2 |
 
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-"Ne kadar kısa?" diye soruyor berber.
+Ben oğlumu tanırım. Neyi sevdiğini bilirim.
 
-Max ağzını açıyor. Ama babası daha hızlı.
+"Ne kadar kısa?" diye soruyor berber ona.
 
-"Çok kısa," diyor babası. "Böyle seviyor."
+Max ağzını açıyor. Ama ben daha hızlıyım.
 
-Max böyle sevmiyor. Şapkasını iki eliyle tutuyor. Büyük aynada babası cebinden küçük bir tarak çıkarıyor. Kendi saçını yavaş yavaş tarıyor.
+"Çok kısa," diyorum. "Böyle seviyor."
 
-Berber kesiyor. Max'in saçları yere düşüyor. Sonra iş bitiyor. Max elini başına koyuyor. Saçı çok, çok kısa.
+Max aynadan bana bakıyor. Hiçbir şey söylemiyor. Sessiz bir çocuktur.
+
+Cebimden bir tarak çıkarıyorum. Saçlarım çok güzeldir. Herkes öyle söyler.
+
+Berber kesiyor. Sonra iş bitiyor. Max elini başına koyuyor. Şapkasını takıyor. O şapkayı seviyor.
 
 "Şimdi sıra sizde, beyefendi," diyor berber.
 
-Babası kırmızı koltuğa oturuyor. "Ben berberde hep uyurum," diyor. Gözlerini kapatıyor. Bir dakika sonra uyuyor.
+Kırmızı koltuğa oturuyorum. Sıcak bir koltuk. Gözlerimi kapatıyorum. Ben berberde uyumam. Yalnızca gözlerimi kapatırım.
 
 "Ne kadar kısa, beyefendi?" diye soruyor berber.
 
-Babası cevap vermiyor. Berber Max'e bakıyor.
-
-Max aynaya bakıyor. Babasının cebindeki tarağa bakıyor.
+Cevap vermiyorum. Gözlerim kapalı, koltuk da çok sıcak.
 
 "Çok kısa," diyor Max. "Böyle seviyor."
 
 Makine çalışmaya başlıyor.
 
-Babası gözlerini açıyor. Aynaya uzun uzun bakıyor. Elini başına koyuyor. Sonra Max'e bakıyor.
+Gözlerimi açıyorum. Aynada bir adam var. Saçı yok. Cebinde benim tarağım var.
 
-Max ona şapkayı veriyor.
+Max bana şapkasını veriyor.
+
+Güzel bir şapka. Birkaç hafta takacağım. Tabii ki bu berberin hatası.
 
 ## 12. Kapak tarifi
-Dikey 3:4. Eski usul bir berber dükkânı. Kırmızı berber koltuğunda gözleri kapalı uyuyan, gür saçlı bir baba. Yanında, şapkasını iki eliyle tutan, saçı yeni kesilmiş küçük bir çocuk berbere bakıyor. Berberin elinde makine. Büyük ayna. Yazı yok.
+Dikey 3:4. Eski usul bir berber dükkânı. Kırmızı berber koltuğunda gözleri kapalı, gür saçlı, kendinden emin bir baba. Yanında şapkalı küçük bir çocuk berbere bakıyor. Berberin elinde makine. Büyük ayna. Yazı yok.
 
-## 13. Değerlendirme (burada, kör, okur rubriği)
-| | doğallık | kanca | merak | sahne | son | karar |
-|---|---|---|---|---|---|---|
-| Sonnet | 4 | 4 | 4 | 5 | 5 | geçer |
-| Opus | 4 | 4 | 4 | 5 | 5 | geçer |
-
-**Ortalama 4.4** · 1. turun sonucu. Bağımsız yapay zekâ izi taraması (Opus) uygulandı.
+## 13. Değerlendirme
+Editörün bağımsız ölçümü: v2 4.50, vitrin. Ölçümden sonra: yalnız kapak açıklaması değişti; bu son hâl yeniden puanlanmadı. Ayrıntı: `editor_bagimsiz_degerlendirme.md`.

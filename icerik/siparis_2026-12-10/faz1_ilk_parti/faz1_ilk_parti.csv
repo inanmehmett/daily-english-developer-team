@@ -1,68 +1,70 @@
 Slug,Level,Group,Category,Type,JourneyClass,TitleEN,SubtitleEN,TitleTR,DescriptionTR,IntroHookTR,WordCount,Spelling,TextEN,TextTR,QuizJSON,VocabularyJSON,ChunksJSON,CoverBrief,Source,File
-family-the-coat-on-the-wall,A1,Günlük hayat,Family,kurgu,"Başlangıç durağı (ilk durak, 150 kelimenin altında)",The Coat on the Wall,A red coat and a low wall,Duvardaki Mont,Tim yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce onu bir duvara bırakıyor. Otuz yıl sonra o duvara geri dönecek.,Tim her sabah montunu bir duvara bırakıyor. Okul çıkışı mont hep yerinde ve ılık.,149,British,"Tim is seven. Every morning, he leaves his coat on a wall.
+family-the-coat-on-the-wall,A1,Günlük hayat,Family,kurgu,"Başlangıç durağı (ilk durak, 150 kelimenin altında)",The Coat on the Wall,A red coat and a low wall,Duvardaki Mont,Tim yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce onu bir duvara bırakıyor. Otuz yıl sonra o duvara geri dönecek.,Tim her sabah montunu bir duvara bırakıyor. Okul çıkışı mont hep yerinde ve ılık.,145,British,"Tim is seven. Every morning, he leaves his red coat on a wall.
 
-""Take your coat!"" his mother says at the door.
+""Take your coat,"" his mother says at the door.
 
-""I am not cold!""
+""I am not cold.""
 
-She puts the red coat on him. Tim walks to the corner. The baker is at his window. Tim takes off the coat. He puts it on the low wall by the bakery and runs to school.
+She puts the coat on him. Tim walks to the corner. The baker is at his window. Tim takes off the coat. He puts it on the low wall and runs to school.
 
 At three, the coat is still there. It is warm. He puts it on and goes home.
 
 He does this every day for four winters. His mother never says a word.
 
-Tim is thirty-seven. It is snowing. He is going to his mother's house. At the corner, he stops at the bakery.
+Now Tim is thirty-seven. It is snowing. He stops at the corner. The baker is old, but he is at his window.
 
-""The coat boy!"" the baker says. ""Your mother came every morning. She took the coat home. At three, she put it back.""
+""The coat boy,"" the baker says. ""Every morning your mother took that coat home. At three she put it back, warm.""
 
-Tim puts his hand on the low wall. It is very cold.","Tim yedi yaşında. Her sabah montunu bir duvara bırakıyor.
+Tim puts his hand on the low wall. It is cold.","Tim yedi yaşında. Her sabah kırmızı montunu bir duvara bırakıyor.
 
-""Montunu al!"" diyor annesi kapıda.
+""Montunu al,"" diyor annesi kapıda.
 
-""Üşümüyorum!""
+""Üşümüyorum.""
 
-Annesi kırmızı montu ona giydiriyor. Tim köşeye kadar yürüyor. Fırıncı penceresinde. Tim montu çıkarıyor. Onu fırının yanındaki alçak duvara koyup okula koşuyor.
+Annesi montu ona giydiriyor. Tim köşeye kadar yürüyor. Fırıncı penceresinde. Tim montu çıkarıyor. Onu alçak duvara koyup okula koşuyor.
 
 Saat üçte mont hâlâ orada. Ilık. Tim onu giyip eve gidiyor.
 
 Dört kış boyunca her gün böyle yapıyor. Annesi tek kelime etmiyor.
 
-Tim otuz yedi yaşında. Kar yağıyor. Annesinin evine gidiyor. Köşede, fırının önünde duruyor.
+Tim artık otuz yedi yaşında. Kar yağıyor. Köşede duruyor. Fırıncı yaşlanmış, ama yine penceresinde.
 
-""Montlu çocuk!"" diyor fırıncı. ""Annen her sabah gelirdi. Montu eve götürürdü. Saat üçte geri koyardı.""
+""Montlu çocuk,"" diyor fırıncı. ""Annen her sabah o montu eve götürürdü. Saat üçte geri koyardı, ılık ılık.""
 
-Tim elini alçak duvara koyuyor. Duvar çok soğuk.","[{""type"": ""MultipleChoice"", ""question"": ""Where does Tim put his coat every morning?"", ""options"": [""On the low wall"", ""In his school bag"", ""In the bakery"", ""At home""], ""correct"": ""On the low wall"", ""explanation"": ""\""He puts it on the low wall by the bakery and runs to school.\""""}, {""type"": ""MultipleChoice"", ""question"": ""How is the coat at three?"", ""options"": [""It is wet"", ""It is warm"", ""It is dirty"", ""It is not there""], ""correct"": ""It is warm"", ""explanation"": ""\""At three, the coat is still there. It is warm.\""""}, {""type"": ""TrueFalse"", ""question"": ""Tim's mother talks to him about the coat on the wall."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""His mother never says a word.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Tim walks to the ______.\"""", ""options"": [""school"", ""corner"", ""door"", ""window""], ""correct"": ""corner"", ""explanation"": ""\""Tim walks to the corner.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why was the coat warm every day?"", ""options"": [""The bakery is hot inside"", ""The sun was on the wall"", ""His mother took it home and put it back"", ""The baker took it into the bakery""], ""correct"": ""His mother took it home and put it back"", ""explanation"": ""Fırıncı söylüyor: \""She took the coat home. At three, she put it back.\""""}]","[{""word"": ""coat"", ""tr"": ""mont"", ""example"": ""Every morning, he leaves his coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""wall"", ""tr"": ""duvar"", ""example"": ""Every morning, he leaves his coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""corner"", ""tr"": ""köşe"", ""example"": ""Tim walks to the corner."", ""WordLevel"": ""A1""}, {""word"": ""cold"", ""tr"": ""soğuk; üşümüş"", ""example"": ""\""I am not cold!\"" She puts the red coat on him."", ""WordLevel"": ""A1""}, {""word"": ""morning"", ""tr"": ""sabah"", ""example"": ""Every morning, he leaves his coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""bakery"", ""tr"": ""fırın"", ""example"": ""He puts it on the low wall by the bakery and runs to school."", ""WordLevel"": ""A1""}]","[{""chunk"": ""every morning"", ""tr"": ""her sabah"", ""count"": 2}, {""chunk"": ""at three"", ""tr"": ""saat üçte"", ""count"": 2}, {""chunk"": ""the low wall"", ""tr"": ""alçak duvar"", ""count"": 2}, {""chunk"": ""puts it on"", ""tr"": ""(onu) koyuyor; giyiyor"", ""count"": 2}, {""chunk"": ""to the corner / at the corner"", ""tr"": ""köşeye / köşede"", ""count"": 2}]","Dikey 3:4. Karlı bir sokak köşesi, sabah ışığı. Fırın vitrininin yanında alçak bir taş duvar; duvarın üstünde katlanmış kırmızı bir çocuk montu. Uzakta okula doğru koşan küçük bir çocuğun sırtı. Fırın penceresinden sarı ışık. Yazı yok.",Özgün kurgu. Plan kartı 1E (planda Maupassant merceği: tek vuruş; ses düz A1).,01_family-the-coat-on-the-wall.md
-daily-life-lights-out,A1,Günlük hayat,Daily Life,kurgu,Durak 2,Lights Out,"One minute, Nina",Işıklar Söndü,"Nina'nın anlatacak bir şeyi var. Paul'ün cevabı hep aynı: ""Bir dakika."" Sonra evde bütün ışıklar sönüyor.",Nina bir şey anlatmak istiyor. Paul maçta. Sonra bütün ışıklar sönüyor.,189,British,"""Paul?""
+Tim elini alçak duvara koyuyor. Duvar soğuk.","[{""type"": ""MultipleChoice"", ""question"": ""Where does Tim put his coat every morning?"", ""options"": [""On the low wall"", ""In his school bag"", ""In the bakery"", ""At home""], ""correct"": ""On the low wall"", ""explanation"": ""\""He puts it on the low wall and runs to school.\""""}, {""type"": ""MultipleChoice"", ""question"": ""How is the coat at three?"", ""options"": [""It is wet"", ""It is warm"", ""It is dirty"", ""It is not there""], ""correct"": ""It is warm"", ""explanation"": ""\""At three, the coat is still there. It is warm.\""""}, {""type"": ""TrueFalse"", ""question"": ""Tim's mother talks to him about the coat on the wall."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""His mother never says a word.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Tim walks to the ______.\"""", ""options"": [""school"", ""corner"", ""door"", ""window""], ""correct"": ""corner"", ""explanation"": ""\""Tim walks to the corner.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why was the coat warm every day?"", ""options"": [""The baker put it in the bakery"", ""The sun was on the wall"", ""His mother took it home and put it back"", ""Tim took it to school""], ""correct"": ""His mother took it home and put it back"", ""explanation"": ""Fırıncı söylüyor: \""Every morning your mother took that coat home. At three she put it back, warm.\""""}]","[{""word"": ""coat"", ""tr"": ""mont"", ""example"": ""Every morning, he leaves his red coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""wall"", ""tr"": ""duvar"", ""example"": ""Every morning, he leaves his red coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""corner"", ""tr"": ""köşe"", ""example"": ""Tim walks to the corner."", ""WordLevel"": ""A1""}, {""word"": ""cold"", ""tr"": ""soğuk; üşümüş"", ""example"": ""\""I am not cold.\"" She puts the coat on him."", ""WordLevel"": ""A1""}, {""word"": ""morning"", ""tr"": ""sabah"", ""example"": ""Every morning, he leaves his red coat on a wall."", ""WordLevel"": ""A1""}, {""word"": ""baker"", ""tr"": ""fırıncı"", ""example"": ""The baker is at his window."", ""WordLevel"": ""A1""}, {""word"": ""window"", ""tr"": ""pencere"", ""example"": ""The baker is at his window."", ""WordLevel"": ""A1""}]","[{""chunk"": ""every morning"", ""tr"": ""her sabah"", ""count"": 2}, {""chunk"": ""at three"", ""tr"": ""saat üçte"", ""count"": 2}, {""chunk"": ""the low wall"", ""tr"": ""alçak duvar"", ""count"": 2}, {""chunk"": ""puts it on"", ""tr"": ""(onu) koyuyor; giyiyor"", ""count"": 2}, {""chunk"": ""to the corner / at the corner"", ""tr"": ""köşeye / köşede"", ""count"": 2}, {""chunk"": ""at his window"", ""tr"": ""penceresinde"", ""count"": 2}]","Dikey 3:4. Karlı bir sokak köşesi, sabah ışığı. Fırın vitrininin yanında alçak bir taş duvar; duvarın üstünde katlanmış kırmızı bir çocuk montu. Uzakta okula doğru koşan küçük bir çocuğun sırtı. Fırın penceresinden sarı ışık. Yazı yok.",Özgün kurgu. Plan kartı 1E (planda Maupassant merceği: tek vuruş; ses düz A1).,01_family-the-coat-on-the-wall.md
+daily-life-lights-out,A1,Günlük hayat,Daily Life,kurgu,Durak 2,Lights Out,"One minute, Nina",Işıklar Söndü,"Nina'nın anlatacak bir şeyi var. Paul'ün cevabı hep aynı: ""Bir dakika."" Sonra evde bütün ışıklar sönüyor.",Nina bir şey anlatmak istiyor. Paul maçta. Sonra bütün ışıklar sönüyor.,192,British,"""Paul?""
 
-""One minute."" Paul's eyes are on the match. His phone is in his hand.
+""One minute,"" Paul says. He looks at the match on TV.
 
 ""Paul, today at work—""
 
 ""One minute, Nina.""
 
-Nina gets up. ""I will get some water,"" she says. She goes into the hall.
+Nina does not say it again. She gets up and goes into the hall.
 
-Click. The TV stops. All the lights go out.
+Click. The TV stops. The lights go out.
 
-""Oh no,"" Paul says. ""The lights!""
+""The lights,"" Paul says.
 
-Nina comes back with two candles. She finds them very fast.
+Nina comes back with two candles. The room is dark and quiet. It is raining.
 
-""Is it the grey box in the hall?"" Paul asks.
+""Is it the grey box in the hall?"" Paul says.
 
 ""No. I looked. It is the whole street.""
 
-In the candlelight, Nina tells him.
+They sit down. The rain is loud on the window.
 
-""They want my drawings. For a children's book.""
+""They want my drawings,"" Nina says. ""For a children's book.""
 
-""Your drawings? The dog with the umbrella?""
+""The dog with the umbrella?""
 
 ""The dog with the umbrella.""
 
-Paul asks a hundred questions. They talk for two hours.
+""That is good,"" Paul says. ""That is very good.""
 
-Before bed, Paul looks out of the hall window. Every house in the street has light. He opens the grey box. The black switch is down. Paul looks at it. He does not touch it.
+They talk for two hours, and the candles get small.
+
+Before bed, Paul looks out of the hall window. Every house in the street has light. He opens the grey box. The black switch is down. He does not touch it.
 
 The next evening, Nina is on the sofa with her phone.
 
@@ -70,41 +72,43 @@ The next evening, Nina is on the sofa with her phone.
 
 ""One minute.""
 
-Paul gets up. ""I will get some water,"" he says.
+Paul gets up and goes into the hall.
 
 Click.
 
-""Oh no,"" Nina says in the dark. ""The lights.""","""Paul?""
+In the dark, Nina puts down her phone.","""Paul?""
 
-""Bir dakika."" Paul'ün gözleri maçta. Telefonu elinde.
+""Bir dakika,"" diyor Paul. Televizyondaki maça bakıyor.
 
 ""Paul, bugün işte—""
 
 ""Bir dakika, Nina.""
 
-Nina kalkıyor. ""Biraz su alacağım,"" diyor. Koridora çıkıyor.
+Nina bir daha söylemiyor. Kalkıp koridora çıkıyor.
 
-Çıt. Televizyon kapanıyor. Bütün ışıklar sönüyor.
+Çıt. Televizyon kapanıyor. Işıklar sönüyor.
 
-""Olamaz,"" diyor Paul. ""Işıklar!""
+""Işıklar,"" diyor Paul.
 
-Nina iki mumla geri geliyor. Mumları çok çabuk buluyor.
+Nina iki mumla geri geliyor. Oda karanlık ve sessiz. Yağmur yağıyor.
 
-""Koridordaki gri kutudan mı?"" diye soruyor Paul.
+""Koridordaki gri kutudan mı?"" diyor Paul.
 
 ""Hayır. Baktım. Bütün sokak böyle.""
 
-Mum ışığında Nina anlatıyor.
+Oturuyorlar. Yağmur camda gürültüyle yağıyor.
 
-""Çizimlerimi istiyorlar. Bir çocuk kitabı için.""
+""Çizimlerimi istiyorlar,"" diyor Nina. ""Bir çocuk kitabı için.""
 
-""Çizimlerini mi? Şemsiyeli köpeği mi?""
+""Şemsiyeli köpeği mi?""
 
 ""Şemsiyeli köpeği.""
 
-Paul yüz tane soru soruyor. İki saat konuşuyorlar.
+""Bu güzel,"" diyor Paul. ""Bu çok güzel.""
 
-Yatmadan önce Paul koridor penceresinden dışarı bakıyor. Sokaktaki her evde ışık var. Gri kutuyu açıyor. Siyah şalter aşağıda. Paul ona bakıyor. Dokunmuyor.
+İki saat konuşuyorlar, mumlar da küçülüyor.
+
+Yatmadan önce Paul koridor penceresinden dışarı bakıyor. Sokaktaki her evde ışık var. Gri kutuyu açıyor. Siyah şalter aşağıda. Ona dokunmuyor.
 
 Ertesi akşam Nina koltukta, elinde telefonu.
 
@@ -112,236 +116,248 @@ Ertesi akşam Nina koltukta, elinde telefonu.
 
 ""Bir dakika.""
 
-Paul kalkıyor. ""Biraz su alacağım,"" diyor.
+Paul kalkıp koridora çıkıyor.
 
 Çıt.
 
-""Olamaz,"" diyor Nina karanlıkta. ""Işıklar.""","[{""type"": ""MultipleChoice"", ""question"": ""What does Paul say when Nina wants to talk?"", ""options"": [""\""Tell me.\"""", ""\""One minute.\"""", ""\""Good night.\"""", ""\""Not today.\""""], ""correct"": ""\""One minute.\"""", ""explanation"": ""\""One minute.\"" Paul's eyes are on the match.""}, {""type"": ""MultipleChoice"", ""question"": ""What does Nina bring from the hall?"", ""options"": [""A glass of water"", ""Her phone"", ""Two candles"", ""A book""], ""correct"": ""Two candles"", ""explanation"": ""\""Nina comes back with two candles.\""""}, {""type"": ""TrueFalse"", ""question"": ""The lights are out in the whole street."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Every house in the street has light.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""I will get some ______,\"" she says."", ""options"": [""tea"", ""water"", ""candles"", ""light""], ""correct"": ""water"", ""explanation"": ""\""I will get some water,\"" she says.""}, {""type"": ""MultipleChoice"", ""question"": ""Why do the lights go out?"", ""options"": [""There is a problem in the street"", ""The TV is old"", ""Nina puts the switch down"", ""Paul puts the switch down""], ""correct"": ""Nina puts the switch down"", ""explanation"": ""Şalter aşağıda ve sokakta ışık var. Nina \""su almaya\"" koridora gitmişti.""}]","[{""word"": ""minute"", ""tr"": ""dakika"", ""example"": ""\""Paul?\"" \""One minute.\"" Paul's eyes are on the match."", ""WordLevel"": ""A1""}, {""word"": ""lights"", ""tr"": ""ışıklar"", ""example"": ""All the lights go out."", ""WordLevel"": ""A1""}, {""word"": ""box"", ""tr"": ""kutu"", ""example"": ""\""Is it the grey box in the hall?\"" Paul asks."", ""WordLevel"": ""A1""}, {""word"": ""street"", ""tr"": ""sokak"", ""example"": ""It is the whole street.\"" In the candlelight, Nina tells him."", ""WordLevel"": ""A1""}, {""word"": ""drawings"", ""tr"": ""çizimler"", ""example"": ""\""They want my drawings."", ""WordLevel"": ""A1""}, {""word"": ""umbrella"", ""tr"": ""şemsiye"", ""example"": ""The dog with the umbrella?\"" \""The dog with the umbrella.\"" Paul asks a hundred questions."", ""WordLevel"": ""A1""}]","[{""chunk"": ""One minute."", ""tr"": ""Bir dakika."", ""count"": 3}, {""chunk"": ""Today at work..."", ""tr"": ""Bugün işte..."", ""count"": 2}, {""chunk"": ""I will get some water."", ""tr"": ""Biraz su alacağım."", ""count"": 2}, {""chunk"": ""Oh no."", ""tr"": ""Olamaz."", ""count"": 2}, {""chunk"": ""gets up"", ""tr"": ""kalkıyor"", ""count"": 2}, {""chunk"": ""the lights"", ""tr"": ""ışıklar"", ""count"": 3}]","Dikey 3:4. Karanlık bir oturma odası. Kanepede yan yana oturan bir kadın ve bir adam, aralarındaki sehpada iki mum. Mum ışığı yüzlerini aydınlatıyor, ikisi de gülüyor. Arkada kapalı, karanlık televizyon. Yazı yok.",Özgün kurgu. Plan kartı 2C.,02_daily-life-lights-out.md
-family-very-short,A1,Günlük hayat,Family,kurgu,Durak 3,Very Short,Dad always answers first,Çok Kısa,"Berber ""Ne kadar kısa?"" diye soruyor. Max ağzını açıyor, ama cevabı babası veriyor. Sıra babaya gelecek.",Berber soruyu Max'e soruyor. Cevabı babası veriyor. Sonra baba koltuğa oturuyor.,174,British,"""How short?"" the barber asks.
+Karanlıkta Nina telefonunu bırakıyor.","[{""type"": ""MultipleChoice"", ""question"": ""What does Paul say when Nina wants to talk?"", ""options"": [""\""Tell me.\"""", ""\""One minute.\"""", ""\""Good night.\"""", ""\""Not today.\""""], ""correct"": ""\""One minute.\"""", ""explanation"": ""\""One minute,\"" Paul says. He looks at the match on TV.""}, {""type"": ""MultipleChoice"", ""question"": ""What does Nina bring from the hall?"", ""options"": [""A glass of water"", ""Her phone"", ""Two candles"", ""A book""], ""correct"": ""Two candles"", ""explanation"": ""\""Nina comes back with two candles.\""""}, {""type"": ""TrueFalse"", ""question"": ""The lights are out in the whole street."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Every house in the street has light.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""They want my ______,\"" Nina says."", ""options"": [""candles"", ""drawings"", ""books"", ""lights""], ""correct"": ""drawings"", ""explanation"": ""\""They want my drawings,\"" Nina says.""}, {""type"": ""MultipleChoice"", ""question"": ""Why do the lights go out?"", ""options"": [""There is a problem in the street"", ""The TV is old"", ""Nina puts the switch down"", ""Paul puts the switch down""], ""correct"": ""Nina puts the switch down"", ""explanation"": ""Şalter aşağıda ve sokakta ışık var. Işıklar, Nina koridora çıkınca sönüyor.""}]","[{""word"": ""minute"", ""tr"": ""dakika"", ""example"": ""\""Paul?\"" \""One minute,\"" Paul says."", ""WordLevel"": ""A1""}, {""word"": ""lights"", ""tr"": ""ışıklar"", ""example"": ""The lights go out."", ""WordLevel"": ""A1""}, {""word"": ""hall"", ""tr"": ""koridor, hol"", ""example"": ""She gets up and goes into the hall."", ""WordLevel"": ""A1""}, {""word"": ""box"", ""tr"": ""kutu"", ""example"": ""\""Is it the grey box in the hall?\"" Paul says."", ""WordLevel"": ""A1""}, {""word"": ""street"", ""tr"": ""sokak"", ""example"": ""It is the whole street.\"" They sit down."", ""WordLevel"": ""A1""}, {""word"": ""candles"", ""tr"": ""mumlar"", ""example"": ""Nina comes back with two candles."", ""WordLevel"": ""A1""}, {""word"": ""umbrella"", ""tr"": ""şemsiye"", ""example"": ""\""For a children's book.\"" \""The dog with the umbrella?\"" \""The dog with the umbrella.\"" \""That is good,\"" Paul says."", ""WordLevel"": ""A1""}]","[{""chunk"": ""One minute."", ""tr"": ""Bir dakika."", ""count"": 3}, {""chunk"": ""Today at work..."", ""tr"": ""Bugün işte..."", ""count"": 2}, {""chunk"": ""gets up and goes into the hall"", ""tr"": ""kalkıp koridora çıkıyor"", ""count"": 2}, {""chunk"": ""the dog with the umbrella"", ""tr"": ""şemsiyeli köpek"", ""count"": 2}, {""chunk"": ""does not ..."", ""tr"": ""...mıyor"", ""count"": 2}, {""chunk"": ""That is good. / That is very good."", ""tr"": ""Bu güzel. / Bu çok güzel."", ""count"": 2}]","Dikey 3:4. Karanlık bir oturma odası. Kanepede yan yana oturan bir kadın ve bir adam, aralarındaki sehpada iki mum. Mum ışığı yüzlerini aydınlatıyor, ikisi de gülüyor. Arkada kapalı, karanlık televizyon. Yazı yok.",Özgün kurgu. Plan kartı 2C.,02_daily-life-lights-out.md
+family-very-short,A1,Günlük hayat,Family,kurgu,Durak 3,Very Short,I know my son,Çok Kısa,"Berber soruyu Max'e soruyor, cevabı babası veriyor. Baba oğlunu çok iyi tanıdığından emin.",Baba oğlunu tanıdığından emin. Berberde soruyu Max'ten önce o cevaplıyor.,194,British,"I know my son. I know what he likes.
 
-Max opens his mouth. But Dad is faster.
+""How short?"" the barber asks him.
 
-""Very short,"" Dad says. ""He likes it.""
+Max opens his mouth. But I am faster.
 
-Max does not like it. He holds his hat with two hands. In the big mirror, Dad takes a small comb from his pocket. He combs his own hair, slowly.
+""Very short,"" I say. ""He likes it.""
 
-The barber cuts. Max's hair falls on the floor. Then it is finished. Max puts his hand on his head. It is very, very short.
+Max looks at me in the mirror. He says nothing. He is a quiet boy.
+
+I take a comb from my pocket. I have very good hair. Everybody says so.
+
+The barber cuts. Then it is finished. Max puts his hand on his head. He puts on his hat. He likes that hat.
 
 ""And now you, sir,"" the barber says.
 
-Dad sits in the red chair. ""I always sleep at the barber's,"" he says. He closes his eyes. One minute later, he is sleeping.
+I sit in the red chair. It is a warm chair. I close my eyes. I do not sleep at the barber's. I only close my eyes.
 
 ""How short, sir?"" the barber asks.
 
-Dad does not answer. The barber looks at Max.
-
-Max looks at the mirror. He looks at the comb in Dad's pocket.
+I do not answer. My eyes are closed, and the chair is very warm.
 
 ""Very short,"" Max says. ""He likes it.""
 
 The machine starts.
 
-Dad opens his eyes. He looks in the mirror for a long time. He puts his hand on his head. Then he looks at Max.
+I open my eyes. There is a man in the mirror. He has no hair. He has my comb in his pocket.
 
-Max gives him the hat.","""Ne kadar kısa?"" diye soruyor berber.
+Max gives me his hat.
 
-Max ağzını açıyor. Ama babası daha hızlı.
+It is a good hat. I will wear it for a few weeks. Of course, this is the barber's mistake.","Ben oğlumu tanırım. Neyi sevdiğini bilirim.
 
-""Çok kısa,"" diyor babası. ""Böyle seviyor.""
+""Ne kadar kısa?"" diye soruyor berber ona.
 
-Max böyle sevmiyor. Şapkasını iki eliyle tutuyor. Büyük aynada babası cebinden küçük bir tarak çıkarıyor. Kendi saçını yavaş yavaş tarıyor.
+Max ağzını açıyor. Ama ben daha hızlıyım.
 
-Berber kesiyor. Max'in saçları yere düşüyor. Sonra iş bitiyor. Max elini başına koyuyor. Saçı çok, çok kısa.
+""Çok kısa,"" diyorum. ""Böyle seviyor.""
+
+Max aynadan bana bakıyor. Hiçbir şey söylemiyor. Sessiz bir çocuktur.
+
+Cebimden bir tarak çıkarıyorum. Saçlarım çok güzeldir. Herkes öyle söyler.
+
+Berber kesiyor. Sonra iş bitiyor. Max elini başına koyuyor. Şapkasını takıyor. O şapkayı seviyor.
 
 ""Şimdi sıra sizde, beyefendi,"" diyor berber.
 
-Babası kırmızı koltuğa oturuyor. ""Ben berberde hep uyurum,"" diyor. Gözlerini kapatıyor. Bir dakika sonra uyuyor.
+Kırmızı koltuğa oturuyorum. Sıcak bir koltuk. Gözlerimi kapatıyorum. Ben berberde uyumam. Yalnızca gözlerimi kapatırım.
 
 ""Ne kadar kısa, beyefendi?"" diye soruyor berber.
 
-Babası cevap vermiyor. Berber Max'e bakıyor.
-
-Max aynaya bakıyor. Babasının cebindeki tarağa bakıyor.
+Cevap vermiyorum. Gözlerim kapalı, koltuk da çok sıcak.
 
 ""Çok kısa,"" diyor Max. ""Böyle seviyor.""
 
 Makine çalışmaya başlıyor.
 
-Babası gözlerini açıyor. Aynaya uzun uzun bakıyor. Elini başına koyuyor. Sonra Max'e bakıyor.
+Gözlerimi açıyorum. Aynada bir adam var. Saçı yok. Cebinde benim tarağım var.
 
-Max ona şapkayı veriyor.","[{""type"": ""MultipleChoice"", ""question"": ""Who answers the barber's first question?"", ""options"": [""Max"", ""Dad"", ""The barber"", ""Nobody""], ""correct"": ""Dad"", ""explanation"": ""\""Very short,\"" Dad says. \""He likes it.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What does Dad do in the red chair?"", ""options"": [""He reads"", ""He talks to Max"", ""He sleeps"", ""He combs his hair""], ""correct"": ""He sleeps"", ""explanation"": ""\""One minute later, he is sleeping.\""""}, {""type"": ""TrueFalse"", ""question"": ""Max likes very short hair."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Max does not like it.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""______ short?\"" the barber asks."", ""options"": [""What"", ""How"", ""Who"", ""Where""], ""correct"": ""How"", ""explanation"": ""\""How short?\"" the barber asks.""}, {""type"": ""MultipleChoice"", ""question"": ""What does Max give Dad at the end?"", ""options"": [""The comb"", ""The hat"", ""The mirror"", ""The machine""], ""correct"": ""The hat"", ""explanation"": ""\""Max gives him the hat.\""""}]","[{""word"": ""short"", ""tr"": ""kısa"", ""example"": ""\""How short?\"" the barber asks."", ""WordLevel"": ""A1""}, {""word"": ""barber"", ""tr"": ""berber"", ""example"": ""\""How short?\"" the barber asks."", ""WordLevel"": ""A1""}, {""word"": ""mirror"", ""tr"": ""ayna"", ""example"": ""In the big mirror, Dad takes a small comb from his pocket."", ""WordLevel"": ""A1""}, {""word"": ""hair"", ""tr"": ""saç"", ""example"": ""He combs his own hair, slowly."", ""WordLevel"": ""A1""}, {""word"": ""hat"", ""tr"": ""şapka"", ""example"": ""He holds his hat with two hands."", ""WordLevel"": ""A1""}, {""word"": ""pocket"", ""tr"": ""cep"", ""example"": ""In the big mirror, Dad takes a small comb from his pocket."", ""WordLevel"": ""A1""}, {""word"": ""comb"", ""tr"": ""tarak; taramak"", ""example"": ""In the big mirror, Dad takes a small comb from his pocket."", ""WordLevel"": ""A2""}]","[{""chunk"": ""How short?"", ""tr"": ""Ne kadar kısa?"", ""count"": 2}, {""chunk"": ""Very short."", ""tr"": ""Çok kısa."", ""count"": 3}, {""chunk"": ""He likes it."", ""tr"": ""Böyle seviyor."", ""count"": 2}, {""chunk"": ""puts his hand on his head"", ""tr"": ""elini başına koyuyor"", ""count"": 2}, {""chunk"": ""looks at ..."", ""tr"": ""...e bakıyor"", ""count"": 4}]","Dikey 3:4. Eski usul bir berber dükkânı. Kırmızı berber koltuğunda gözleri kapalı uyuyan, gür saçlı bir baba. Yanında, şapkasını iki eliyle tutan, saçı yeni kesilmiş küçük bir çocuk berbere bakıyor. Berberin elinde makine. Büyük ayna. Yazı yok.",Özgün kurgu. Plan kartı 3C.,03_family-very-short.md
-daily-life-good-morning-nice-day,A1,Günlük hayat,Daily Life,kurgu,Durak 4,"Good Morning, Nice Day",Two sentences every morning,Karşı Komşu,Emre'nin komşusu her sabah aynı iki cümleyi söylüyor ve kapısını kapatıyor. Yağmurda bile. Bu sabah Emre o kapıyı çalacak.,"Komşusu her sabah iki cümle söyleyip kapıyı kapatıyor. Yağmurda bile: ""Nice day.""",199,British,"It is raining. Emre opens his door. His neighbour opens his door too.
+Max bana şapkasını veriyor.
 
-""Good morning!"" Emre says.
+Güzel bir şapka. Birkaç hafta takacağım. Tabii ki bu berberin hatası.","[{""type"": ""MultipleChoice"", ""question"": ""Who answers the barber's first question?"", ""options"": [""Max"", ""His father"", ""The barber"", ""Nobody""], ""correct"": ""His father"", ""explanation"": ""\""Very short,\"" I say. \""He likes it.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What does the father do in the red chair?"", ""options"": [""He reads"", ""He talks to Max"", ""He closes his eyes"", ""He combs his hair""], ""correct"": ""He closes his eyes"", ""explanation"": ""\""I sit in the red chair. It is a warm chair. I close my eyes.\""""}, {""type"": ""TrueFalse"", ""question"": ""The father has very good hair at the end."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""There is a man in the mirror. He has no hair.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""______ short?\"" the barber asks him."", ""options"": [""What"", ""How"", ""Who"", ""Where""], ""correct"": ""How"", ""explanation"": ""\""How short?\"" the barber asks him.""}, {""type"": ""MultipleChoice"", ""question"": ""What does Max give his father at the end?"", ""options"": [""The comb"", ""His hat"", ""The mirror"", ""The machine""], ""correct"": ""His hat"", ""explanation"": ""\""Max gives me his hat.\""""}]","[{""word"": ""short"", ""tr"": ""kısa"", ""example"": ""\""How short?\"" the barber asks him."", ""WordLevel"": ""A1""}, {""word"": ""barber"", ""tr"": ""berber"", ""example"": ""\""How short?\"" the barber asks him."", ""WordLevel"": ""A1""}, {""word"": ""mirror"", ""tr"": ""ayna"", ""example"": ""\""He likes it.\"" Max looks at me in the mirror."", ""WordLevel"": ""A1""}, {""word"": ""hair"", ""tr"": ""saç"", ""example"": ""I have very good hair."", ""WordLevel"": ""A1""}, {""word"": ""hat"", ""tr"": ""şapka"", ""example"": ""He puts on his hat."", ""WordLevel"": ""A1""}, {""word"": ""eyes"", ""tr"": ""gözler"", ""example"": ""I close my eyes."", ""WordLevel"": ""A1""}, {""word"": ""comb"", ""tr"": ""tarak"", ""example"": ""I take a comb from my pocket."", ""WordLevel"": ""A2""}]","[{""chunk"": ""How short?"", ""tr"": ""Ne kadar kısa?"", ""count"": 2}, {""chunk"": ""Very short."", ""tr"": ""Çok kısa."", ""count"": 2}, {""chunk"": ""He likes it."", ""tr"": ""Böyle seviyor."", ""count"": 2}, {""chunk"": ""I close my eyes"", ""tr"": ""gözlerimi kapatıyorum"", ""count"": 2}, {""chunk"": ""in the mirror"", ""tr"": ""aynada"", ""count"": 2}, {""chunk"": ""I know ..."", ""tr"": ""... bilirim, tanırım"", ""count"": 2}]","Dikey 3:4. Eski usul bir berber dükkânı. Kırmızı berber koltuğunda gözleri kapalı, gür saçlı, kendinden emin bir baba. Yanında şapkalı küçük bir çocuk berbere bakıyor. Berberin elinde makine. Büyük ayna. Yazı yok.",Özgün kurgu. Plan kartı 3C.,03_family-very-short.md
+daily-life-good-morning-nice-day,A1,Günlük hayat,Daily Life,kurgu,Durak 4,"Good Morning, Nice Day",Two sentences every morning,Karşı Komşu,Marco'nun komşusu her sabah aynı iki cümleyi söylüyor ve kapısını kapatıyor. Yağmurda bile. Bu sabah Marco o kapıyı çalacak.,"Komşusu her sabah iki cümle söyleyip kapıyı kapatıyor. Yağmurda bile: ""Nice day.""",196,British,"It is raining. Marco opens his door. His neighbour opens his door too.
+
+""Good morning!"" Marco says.
 
 ""Good morning. Nice day,"" the man says. Then he closes his door.
 
-Nice day? Emre looks at the rain.
+Nice day? Marco looks at the rain.
 
 The man says it every morning. Two sentences. Then he closes the door. His left hand is always in his pocket.
 
-Emre is new in this city. Every evening, he learns one English sentence. Every morning, he writes it on his hand. Today the sentence is long. He knocks on the man's door.
+Marco is new in this city. Every evening, he learns one English sentence. Every morning, he writes it on his hand. Today the sentence is long. He knocks on the man's door.
 
 ""Would you like some tea? At my home. This evening.""
 
-The man does not answer. His face is red. ""One minute,"" he says, and he goes inside. Emre waits. Then the man comes back. He takes his left hand from his pocket and reads it slowly.
+The man does not answer. His face is red. ""One minute,"" he says, and he goes inside. Then he comes back. He takes his left hand from his pocket and reads it slowly.
 
 ""Yes. Thank you. I like tea.""
 
-Emre sees blue words on the man's hand. The man sees blue words on Emre's hand.
+Marco sees blue words on the man's hand. The man sees blue words on Marco's hand.
 
-That evening, the man sees the small tea glasses on the table. He laughs.
+That evening they drink tea. The man looks at the rain on the window.
 
-""Çay!"" he says.
+""Nice day,"" he says, and Marco laughs.
 
-Now they talk every evening, and it is easy. But every morning at the door, they still say it.
+Now they talk every evening. But every morning at the door, they still say it.
 
 ""Good morning!""
 
-""Good morning. Nice day.""","Yağmur yağıyor. Emre kapısını açıyor. Komşusu da kapısını açıyor.
+""Good morning. Nice day.""","Yağmur yağıyor. Marco kapısını açıyor. Komşusu da kapısını açıyor.
 
-""Günaydın!"" diyor Emre.
+""Günaydın!"" diyor Marco.
 
 ""Günaydın. Güzel bir gün,"" diyor adam. Sonra kapısını kapatıyor.
 
-Güzel bir gün mü? Emre yağmura bakıyor.
+Güzel bir gün mü? Marco yağmura bakıyor.
 
 Adam bunu her sabah söylüyor. İki cümle. Sonra kapıyı kapatıyor. Sol eli hep cebinde.
 
-Emre bu şehirde yeni. Her akşam bir İngilizce cümle öğreniyor. Her sabah onu eline yazıyor. Bugünkü cümle uzun. Adamın kapısını çalıyor.
+Marco bu şehirde yeni. Her akşam bir İngilizce cümle öğreniyor. Her sabah onu eline yazıyor. Bugünkü cümle uzun. Adamın kapısını çalıyor.
 
 ""Çay ister misiniz? Benim evimde. Bu akşam.""
 
-Adam cevap vermiyor. Yüzü kıpkırmızı. ""Bir dakika,"" diyor ve içeri giriyor. Emre bekliyor. Sonra adam geri geliyor. Sol elini cebinden çıkarıp yavaş yavaş okuyor.
+Adam cevap vermiyor. Yüzü kıpkırmızı. ""Bir dakika,"" diyor ve içeri giriyor. Sonra geri geliyor. Sol elini cebinden çıkarıp yavaş yavaş okuyor.
 
 ""Evet. Teşekkür ederim. Çayı severim.""
 
-Emre adamın elinde mavi yazılar görüyor. Adam da Emre'nin elinde mavi yazılar görüyor.
+Marco adamın elinde mavi yazılar görüyor. Adam da Marco'nin elinde mavi yazılar görüyor.
 
-O akşam adam masadaki küçük çay bardaklarını görüyor. Gülüyor.
+O akşam çay içiyorlar. Adam penceredeki yağmura bakıyor.
 
-""Çay!"" diyor.
+""Güzel bir gün,"" diyor ve Marco gülüyor.
 
-Artık her akşam konuşuyorlar, hem de kolayca. Ama her sabah kapıda yine aynısını söylüyorlar.
+Artık her akşam konuşuyorlar. Ama her sabah kapıda yine aynısını söylüyorlar.
 
 ""Günaydın!""
 
-""Günaydın. Güzel bir gün.""","[{""type"": ""MultipleChoice"", ""question"": ""What does the neighbour say every morning?"", ""options"": [""\""Good morning. Nice day.\"""", ""\""Hello. How are you?\"""", ""\""Good evening.\"""", ""\""See you later.\""""], ""correct"": ""\""Good morning. Nice day.\"""", ""explanation"": ""\""Good morning. Nice day,\"" the man says.""}, {""type"": ""MultipleChoice"", ""question"": ""Where does Emre write his English sentence?"", ""options"": [""In a book"", ""On his door"", ""On his hand"", ""On his phone""], ""correct"": ""On his hand"", ""explanation"": ""\""Every morning, he writes it on his hand.\""""}, {""type"": ""TrueFalse"", ""question"": ""The neighbour answers Emre's question at once."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""One minute,\"" he says, and he goes inside.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""______ you like some tea?\"""", ""options"": [""Do"", ""Would"", ""Are"", ""Can""], ""correct"": ""Would"", ""explanation"": ""\""Would you like some tea?\""""}, {""type"": ""MultipleChoice"", ""question"": ""What do the two men see that morning?"", ""options"": [""Blue words on the hands"", ""Tea glasses on the hands"", ""Rain on the hands"", ""Nothing""], ""correct"": ""Blue words on the hands"", ""explanation"": ""\""Emre sees blue words on the man's hand. The man sees blue words on Emre's hand.\""""}]","[{""word"": ""morning"", ""tr"": ""sabah"", ""example"": ""\""Good morning!\"" Emre says."", ""WordLevel"": ""A1""}, {""word"": ""evening"", ""tr"": ""akşam"", ""example"": ""Every evening, he learns one English sentence."", ""WordLevel"": ""A1""}, {""word"": ""door"", ""tr"": ""kapı"", ""example"": ""Emre opens his door."", ""WordLevel"": ""A1""}, {""word"": ""hand"", ""tr"": ""el"", ""example"": ""His left hand is always in his pocket."", ""WordLevel"": ""A1""}, {""word"": ""sentence"", ""tr"": ""cümle"", ""example"": ""Two sentences."", ""WordLevel"": ""A1""}, {""word"": ""tea"", ""tr"": ""çay"", ""example"": ""\""Would you like some tea?"", ""WordLevel"": ""A1""}, {""word"": ""pocket"", ""tr"": ""cep"", ""example"": ""His left hand is always in his pocket."", ""WordLevel"": ""A1""}]","[{""chunk"": ""Good morning!"", ""tr"": ""Günaydın!"", ""count"": 4}, {""chunk"": ""Nice day."", ""tr"": ""Güzel bir gün."", ""count"": 3}, {""chunk"": ""every morning / every evening"", ""tr"": ""her sabah / her akşam"", ""count"": 3}, {""chunk"": ""Would you like some tea?"", ""tr"": ""Çay ister misiniz?"", ""count"": 2}, {""chunk"": ""opens his door"", ""tr"": ""kapısını açıyor"", ""count"": 2}, {""chunk"": ""his left hand"", ""tr"": ""sol eli"", ""count"": 2}]","Dikey 3:4. Bir apartman katı, karşılıklı iki kapı. Pencerede yağmur. Kapı eşiklerinde duran iki adam birbirine avuçlarını gösteriyor; iki avuçta da mavi tükenmez kalemle yazılmış, okunmayan küçük satırlar. İkisi de şaşkın ve gülümsüyor. Yazı okunmuyor.",Özgün kurgu. Plan kartı 4A.,04_daily-life-good-morning-nice-day.md
-mystery-who-ate-my-biscuits,A1,Gizem ve efsane,Mystery,kurgu,Durak 5 (küçük gizem),Who Ate My Biscuits?,"A box, a desk, two shoes",Bisküvileri Kim Yedi?,Nora işe yeni başladı. Annesinin bisküvileri gece çekmecesinden kayboluyor. Bu akşam eve gitmeyecek.,Nora'nın bisküvileri gece kayboluyor. Bu akşam masasının altında bekleyecek.,199,British,"On Monday, Nora puts her mother's biscuits on the big table. It is her first week in the office.
+""Günaydın. Güzel bir gün.""","[{""type"": ""MultipleChoice"", ""question"": ""What does the neighbour say every morning?"", ""options"": [""\""Good morning. Nice day.\"""", ""\""Hello. How are you?\"""", ""\""Good evening.\"""", ""\""See you later.\""""], ""correct"": ""\""Good morning. Nice day.\"""", ""explanation"": ""\""Good morning. Nice day,\"" the man says.""}, {""type"": ""MultipleChoice"", ""question"": ""Where does Marco write his English sentence?"", ""options"": [""In a book"", ""On his door"", ""On his hand"", ""On his phone""], ""correct"": ""On his hand"", ""explanation"": ""\""Every morning, he writes it on his hand.\""""}, {""type"": ""TrueFalse"", ""question"": ""The neighbour answers Marco's question at once."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""One minute,\"" he says, and he goes inside.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""______ you like some tea?\"""", ""options"": [""Do"", ""Would"", ""Are"", ""Can""], ""correct"": ""Would"", ""explanation"": ""\""Would you like some tea?\""""}, {""type"": ""MultipleChoice"", ""question"": ""What do the two men see that morning?"", ""options"": [""Blue words on the hands"", ""Tea glasses on the hands"", ""Rain on the hands"", ""Nothing""], ""correct"": ""Blue words on the hands"", ""explanation"": ""\""Marco sees blue words on the man's hand. The man sees blue words on Marco's hand.\""""}]","[{""word"": ""morning"", ""tr"": ""sabah"", ""example"": ""\""Good morning!\"" Marco says."", ""WordLevel"": ""A1""}, {""word"": ""evening"", ""tr"": ""akşam"", ""example"": ""Every evening, he learns one English sentence."", ""WordLevel"": ""A1""}, {""word"": ""door"", ""tr"": ""kapı"", ""example"": ""Marco opens his door."", ""WordLevel"": ""A1""}, {""word"": ""hand"", ""tr"": ""el"", ""example"": ""His left hand is always in his pocket."", ""WordLevel"": ""A1""}, {""word"": ""sentence"", ""tr"": ""cümle"", ""example"": ""Two sentences."", ""WordLevel"": ""A1""}, {""word"": ""tea"", ""tr"": ""çay"", ""example"": ""\""Would you like some tea?"", ""WordLevel"": ""A1""}, {""word"": ""pocket"", ""tr"": ""cep"", ""example"": ""His left hand is always in his pocket."", ""WordLevel"": ""A1""}]","[{""chunk"": ""Good morning!"", ""tr"": ""Günaydın!"", ""count"": 4}, {""chunk"": ""Nice day."", ""tr"": ""Güzel bir gün."", ""count"": 4}, {""chunk"": ""every morning / every evening"", ""tr"": ""her sabah / her akşam"", ""count"": 3}, {""chunk"": ""Would you like some tea?"", ""tr"": ""Çay ister misiniz?"", ""count"": 2}, {""chunk"": ""opens his door"", ""tr"": ""kapısını açıyor"", ""count"": 2}, {""chunk"": ""his left hand"", ""tr"": ""sol eli"", ""count"": 2}]","Dikey 3:4. Bir apartman katı, karşılıklı iki kapı. Pencerede yağmur. Kapı eşiklerinde duran iki adam birbirine avuçlarını gösteriyor; iki avuçta da mavi tükenmez kalemle yazılmış, okunmayan küçük satırlar. İkisi de şaşkın ve gülümsüyor. Yazı okunmuyor.",Özgün kurgu. Plan kartı 4A.,04_daily-life-good-morning-nice-day.md
+mystery-who-ate-my-biscuits,A1,Gizem ve efsane,Mystery,kurgu,Durak 5 (küçük gizem),Who Ate My Biscuits?,"A box, a desk, two shoes",Bisküvileri Kim Yedi?,Nora işe yeni başladı. Annesinin bisküvileri gece çekmecesinden kayboluyor. Bu akşam eve gitmeyecek.,Nora'nın bisküvileri gece kayboluyor. Bu akşam masasının altında bekleyecek.,190,British,"On Monday, Nora puts her mother's biscuits on the big table.
 
-Ben takes three. ""Very good!"" he says.
+Ben takes three. ""Very good,"" he says.
 
-""Not for me,"" says Mr Ross, the boss. He does not look at the biscuits.
+""Not for me,"" says Mr Ross, the boss. He looks at his big black shoes.
 
-In the evening, Nora puts the blue biscuit box in her desk.
+In the evening, Nora puts the blue box in her desk.
 
-On Tuesday morning, Nora opens the box. There is nothing in it.
+On Tuesday morning, the box is empty.
 
-She looks at Ben. There are crumbs on his shirt.
+Nora looks. There are crumbs on her chair. So somebody sat here.
 
-""Not me!"" Ben says. ""Maybe it was a mouse.""
+She looks at Ben. There are crumbs on his shirt too.
+
+""Not me,"" Ben says. ""Maybe it was a mouse.""
 
 ""A mouse can't open a box, Ben.""
 
 That evening, everybody goes home. Nora does not. She puts new biscuits in the box. Then she sits under her desk and waits.
 
-At seven, the light comes on. Somebody sits in her chair. Nora sees two big black shoes. The box opens.
+At seven, the light comes on. Nora sees two big black shoes.
 
-A phone rings.
+The box opens. A phone rings.
 
 ""Yes, dear,"" a man says. ""Only salad today.""
 
-Nora knows that voice. She laughs. She can't stop.
+Nora knows those shoes. She knows the voice too. It is Mr Ross.
 
-A face looks under the desk. It is Mr Ross, with a biscuit in his mouth.
+She does not come out.
 
 On Wednesday morning, there are expensive chocolates in the blue box. There is a note too.
 
 ""Please don't tell my wife.""
 
-Nora takes a pen.
+Nora takes a pen. She writes two words under it.
 
-""Then more chocolate, please.""","Pazartesi günü Nora annesinin bisküvilerini büyük masaya koyuyor. Ofisteki ilk haftası.
+""More chocolate.""","Pazartesi günü Nora annesinin bisküvilerini büyük masaya koyuyor.
 
-Ben üç tane alıyor. ""Çok güzel!"" diyor.
+Ben üç tane alıyor. ""Çok güzel,"" diyor.
 
-""Ben almayayım,"" diyor patron Bay Ross. Bisküvilere bakmıyor.
+""Ben almayayım,"" diyor patron Bay Ross. Büyük siyah ayakkabılarına bakıyor.
 
-Akşam Nora mavi bisküvi kutusunu çekmecesine koyuyor.
+Akşam Nora mavi kutuyu çekmecesine koyuyor.
 
-Salı sabahı Nora kutuyu açıyor. İçinde hiçbir şey yok.
+Salı sabahı kutu boş.
 
-Ben'e bakıyor. Gömleğinde kırıntılar var.
+Nora bakıyor. Sandalyesinde kırıntılar var. Demek biri buraya oturmuş.
 
-""Ben değilim!"" diyor Ben. ""Belki fareydi.""
+Ben'e bakıyor. Onun gömleğinde de kırıntılar var.
+
+""Ben değilim,"" diyor Ben. ""Belki fareydi.""
 
 ""Fare kutu açamaz, Ben.""
 
 O akşam herkes eve gidiyor. Nora gitmiyor. Kutuya yeni bisküviler koyuyor. Sonra masasının altına oturup bekliyor.
 
-Saat yedide ışık yanıyor. Biri onun sandalyesine oturuyor. Nora iki büyük siyah ayakkabı görüyor. Kutu açılıyor.
+Saat yedide ışık yanıyor. Nora iki büyük siyah ayakkabı görüyor.
 
-Bir telefon çalıyor.
+Kutu açılıyor. Bir telefon çalıyor.
 
 ""Evet canım,"" diyor bir adam. ""Bugün yalnızca salata.""
 
-Nora bu sesi tanıyor. Gülüyor. Kendini tutamıyor.
+Nora o ayakkabıları tanıyor. Sesi de tanıyor. Bu Bay Ross.
 
-Masanın altına bir yüz bakıyor. Bay Ross, ağzında bir bisküviyle.
+Dışarı çıkmıyor.
 
 Çarşamba sabahı mavi kutuda pahalı çikolatalar var. Bir de not var.
 
 ""Lütfen eşime söyleme.""
 
-Nora bir kalem alıyor.
+Nora bir kalem alıyor. Altına iki kelime yazıyor.
 
-""O zaman biraz daha çikolata, lütfen.""","[{""type"": ""MultipleChoice"", ""question"": ""Who says \""Not for me\"" on Monday?"", ""options"": [""Ben"", ""Nora"", ""Mr Ross"", ""Nora's mother""], ""correct"": ""Mr Ross"", ""explanation"": ""\""Not for me,\"" says Mr Ross, the boss.""}, {""type"": ""MultipleChoice"", ""question"": ""Where does Nora wait in the evening?"", ""options"": [""Behind the door"", ""Under her desk"", ""In the kitchen"", ""At home""], ""correct"": ""Under her desk"", ""explanation"": ""\""Then she sits under her desk and waits.\""""}, {""type"": ""TrueFalse"", ""question"": ""Ben ate the biscuits from the box."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Kutuyu açan Bay Ross: \""It is Mr Ross, with a biscuit in his mouth.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""A mouse ______ open a box, Ben.\"""", ""options"": [""can"", ""can't"", ""is"", ""don't""], ""correct"": ""can't"", ""explanation"": ""\""A mouse can't open a box, Ben.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What is in the blue box on Wednesday?"", ""options"": [""Biscuits"", ""Nothing"", ""A salad"", ""Expensive chocolates""], ""correct"": ""Expensive chocolates"", ""explanation"": ""\""On Wednesday morning, there are expensive chocolates in the blue box.\""""}]","[{""word"": ""biscuits"", ""tr"": ""bisküviler"", ""example"": ""On Monday, Nora puts her mother's biscuits on the big table."", ""WordLevel"": ""A1""}, {""word"": ""box"", ""tr"": ""kutu"", ""example"": ""In the evening, Nora puts the blue biscuit box in her desk."", ""WordLevel"": ""A1""}, {""word"": ""desk"", ""tr"": ""çalışma masası"", ""example"": ""In the evening, Nora puts the blue biscuit box in her desk."", ""WordLevel"": ""A1""}, {""word"": ""mouse"", ""tr"": ""fare"", ""example"": ""\""Maybe it was a mouse.\"" \""A mouse can't open a box, Ben.\"" That evening, everybody goes home."", ""WordLevel"": ""A1""}, {""word"": ""evening"", ""tr"": ""akşam"", ""example"": ""In the evening, Nora puts the blue biscuit box in her desk."", ""WordLevel"": ""A1""}, {""word"": ""chocolate"", ""tr"": ""çikolata"", ""example"": ""On Wednesday morning, there are expensive chocolates in the blue box."", ""WordLevel"": ""A1""}]","[{""chunk"": ""On Monday / On Tuesday morning / On Wednesday morning"", ""tr"": ""Pazartesi / Salı sabahı / Çarşamba sabahı"", ""count"": 3}, {""chunk"": ""Not for me. / Not me!"", ""tr"": ""Ben almayayım. / Ben değilim!"", ""count"": 2}, {""chunk"": ""There is ... / There are ..."", ""tr"": ""... var"", ""count"": 4}, {""chunk"": ""can't"", ""tr"": ""-emez, -amaz"", ""count"": 2}, {""chunk"": ""Please ..."", ""tr"": ""Lütfen ..."", ""count"": 2}, {""chunk"": ""under her desk / under the desk"", ""tr"": ""masasının altında"", ""count"": 2}]","Dikey 3:4. Akşam, boş bir ofis. Bir çalışma masasının altında dizlerini kendine çekmiş, eliyle ağzını kapatan genç bir kadın. Masanın önünde yalnızca iki büyük siyah erkek ayakkabısı ve pantolon paçaları görünüyor. Masanın üstünde açık mavi bir kutu. Yazı yok.","Özgün kurgu. Plan kartı 5A (pilot 4'ün yerine geçer; ""diet"" ve kırmızı çorap ipuçları kaldırıldı).",05_mystery-who-ate-my-biscuits.md
-mystery-the-plant-on-the-stairs,A1,Gizem ve efsane,Mystery,kurgu,Durak 6 (küçük gizem),The Plant on the Stairs,Who waters it at night?,Merdivendeki Çiçek,Anna merdivendeki çiçeği her sabah suluyor. Bu sabah toprak o gelmeden ıslak. Gece merdivene kim iniyor?,Anna çiçeği sulamadan toprak ıslak. Bu akşam karanlık merdivende bekleyecek.,200,British,"Every morning, Anna waters the plant on the stairs. She uses her blue cup. In this building, nobody says good morning. So Anna says it to the plant.
+""Daha çok çikolata.""","[{""type"": ""MultipleChoice"", ""question"": ""Who says \""Not for me\"" on Monday?"", ""options"": [""Ben"", ""Nora"", ""Mr Ross"", ""Nora's mother""], ""correct"": ""Mr Ross"", ""explanation"": ""\""Not for me,\"" says Mr Ross, the boss.""}, {""type"": ""MultipleChoice"", ""question"": ""Where does Nora wait in the evening?"", ""options"": [""Behind the door"", ""Under her desk"", ""In the kitchen"", ""At home""], ""correct"": ""Under her desk"", ""explanation"": ""\""Then she sits under her desk and waits.\""""}, {""type"": ""TrueFalse"", ""question"": ""Ben ate the biscuits from the box."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Kutuyu açan Bay Ross: \""Nora knows those shoes. She knows the voice too. It is Mr Ross.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""A mouse ______ open a box, Ben.\"""", ""options"": [""can"", ""can't"", ""is"", ""don't""], ""correct"": ""can't"", ""explanation"": ""\""A mouse can't open a box, Ben.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What is in the blue box on Wednesday?"", ""options"": [""Biscuits"", ""Nothing"", ""A salad"", ""Expensive chocolates""], ""correct"": ""Expensive chocolates"", ""explanation"": ""\""On Wednesday morning, there are expensive chocolates in the blue box.\""""}]","[{""word"": ""biscuits"", ""tr"": ""bisküviler"", ""example"": ""On Monday, Nora puts her mother's biscuits on the big table."", ""WordLevel"": ""A1""}, {""word"": ""box"", ""tr"": ""kutu"", ""example"": ""In the evening, Nora puts the blue box in her desk."", ""WordLevel"": ""A1""}, {""word"": ""desk"", ""tr"": ""çalışma masası"", ""example"": ""In the evening, Nora puts the blue box in her desk."", ""WordLevel"": ""A1""}, {""word"": ""mouse"", ""tr"": ""fare"", ""example"": ""\""Maybe it was a mouse.\"" \""A mouse can't open a box, Ben.\"" That evening, everybody goes home."", ""WordLevel"": ""A1""}, {""word"": ""shoes"", ""tr"": ""ayakkabılar"", ""example"": ""He looks at his big black shoes."", ""WordLevel"": ""A1""}, {""word"": ""chocolate"", ""tr"": ""çikolata"", ""example"": ""On Wednesday morning, there are expensive chocolates in the blue box."", ""WordLevel"": ""A1""}, {""word"": ""evening"", ""tr"": ""akşam"", ""example"": ""In the evening, Nora puts the blue box in her desk."", ""WordLevel"": ""A1""}]","[{""chunk"": ""On Monday / On Tuesday morning / On Wednesday morning"", ""tr"": ""Pazartesi / Salı sabahı / Çarşamba sabahı"", ""count"": 3}, {""chunk"": ""Not for me. / Not me."", ""tr"": ""Ben almayayım. / Ben değilim."", ""count"": 2}, {""chunk"": ""There is ... / There are ..."", ""tr"": ""... var"", ""count"": 4}, {""chunk"": ""Nora knows ... / She knows ..."", ""tr"": ""... tanıyor"", ""count"": 2}, {""chunk"": ""looks at ..."", ""tr"": ""...e bakıyor"", ""count"": 2}, {""chunk"": ""the blue box"", ""tr"": ""mavi kutu"", ""count"": 2}]","Dikey 3:4. Akşam, boş bir ofis. Bir çalışma masasının altında dizlerini kendine çekmiş, sessizce bekleyen genç bir kadın. Masanın önünde yalnızca iki büyük siyah erkek ayakkabısı ve pantolon paçaları görünüyor. Masanın üstünde açık mavi bir kutu. Yazı yok.","Özgün kurgu. Plan kartı 5A (pilot 4'ün yerine geçer; ""diet"" ve kırmızı çorap ipuçları kaldırıldı).",05_mystery-who-ate-my-biscuits.md
+mystery-the-plant-on-the-stairs,A1,Gizem ve efsane,Mystery,kurgu,Durak 6 (küçük gizem),The Plant on the Stairs,Who waters it at night?,Merdivendeki Çiçek,Anna merdivendeki çiçeği her sabah suluyor. Bu sabah toprak o gelmeden ıslak. Gece merdivene kim iniyor?,Anna çiçeği sulamadan toprak ıslak. Bu akşam karanlık merdivende bekleyecek.,190,British,"Every morning, Anna waters the plant on the stairs. She uses her blue cup. In this building, nobody says good morning. So Anna says it to the plant.
 
-This morning the plant is not well. Two leaves are yellow. And the earth in the pot is wet. But Anna's blue cup is still full.
-
-Is it rain? No. The window is closed.
+This morning the plant is not well. Two leaves are yellow. The earth is wet, but Anna's cup is still full.
 
 On the next step, there is a small wet circle. A cup was here.
 
 That evening, Anna sits on the dark stairs and waits.
 
-At nine, a door opens. The old man from flat two comes out with a teapot. He looks left and right. He waters the plant. ""Good girl,"" he says quietly.
+At nine, a door opens. The old man from flat two comes out with a teapot. He waters the plant. ""Good girl,"" he says to it.
 
-Then the student from flat five comes with a bottle. Then the woman from flat one comes with a big cup.
+The student from flat five comes with a bottle. Then the woman from flat one comes with a big cup.
 
 Anna looks at the blue cup in her hand.
 
-That night she writes a note and puts it on the plant.
+That night she puts a note on the plant.
 
 ""Thank you, all of you. But I only drink on Mondays. The Plant.""
 
 On Monday morning, four people stand on the stairs with four cups. They look at each other. Then the old man laughs.
 
-""Good morning,"" he says. ""I am Sam.""","Anna her sabah merdivendeki çiçeği suluyor. Mavi kupasını kullanıyor. Bu apartmanda kimse günaydın demiyor. Anna da çiçeğe diyor.
+""Good morning,"" he says. ""I am Sam.""
 
-Bu sabah çiçek iyi değil. İki yaprağı sarı. Saksıdaki toprak da ıslak. Ama Anna'nın mavi kupası hâlâ dolu.
+That evening Anna washes two cups. Sam is coming for tea.","Anna her sabah merdivendeki çiçeği suluyor. Mavi kupasını kullanıyor. Bu apartmanda kimse günaydın demiyor. Anna da çiçeğe diyor.
 
-Yağmur mu? Hayır. Pencere kapalı.
+Bu sabah çiçek iyi değil. İki yaprağı sarı. Toprak ıslak, ama Anna'nın kupası hâlâ dolu.
 
 Bir sonraki basamakta küçük, ıslak bir halka var. Burada bir kupa durmuş.
 
 O akşam Anna karanlık merdivene oturup bekliyor.
 
-Saat dokuzda bir kapı açılıyor. İki numaradaki yaşlı adam elinde demlikle çıkıyor. Sağa sola bakıyor. Çiçeği suluyor. ""Aferin kızıma,"" diyor usulca.
+Saat dokuzda bir kapı açılıyor. İki numaradaki yaşlı adam elinde demlikle çıkıyor. Çiçeği suluyor. ""Aferin kızıma,"" diyor ona.
 
-Sonra beş numaradaki öğrenci elinde bir şişeyle geliyor. Sonra bir numaradaki kadın büyük bir kupayla geliyor.
+Beş numaradaki öğrenci elinde bir şişeyle geliyor. Sonra bir numaradaki kadın büyük bir kupayla geliyor.
 
 Anna elindeki mavi kupaya bakıyor.
 
-O gece bir not yazıp çiçeğin üstüne koyuyor.
+O gece çiçeğin üstüne bir not koyuyor.
 
 ""Hepinize teşekkürler. Ama ben yalnızca pazartesileri içiyorum. Çiçek.""
 
 Pazartesi sabahı dört kişi, dört kupayla merdivende duruyor. Birbirlerine bakıyorlar. Sonra yaşlı adam gülüyor.
 
-""Günaydın,"" diyor. ""Ben Sam.""","[{""type"": ""MultipleChoice"", ""question"": ""What does Anna do every morning?"", ""options"": [""She waters the plant"", ""She cleans the stairs"", ""She drinks tea"", ""She writes a note""], ""correct"": ""She waters the plant"", ""explanation"": ""\""Every morning, Anna waters the plant on the stairs.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What is on the next step?"", ""options"": [""A blue cup"", ""A yellow leaf"", ""A small wet circle"", ""A note""], ""correct"": ""A small wet circle"", ""explanation"": ""\""On the next step, there is a small wet circle.\""""}, {""type"": ""TrueFalse"", ""question"": ""Only the old man waters the plant at night."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Öğrenci şişeyle, bir numaradaki kadın büyük bir kupayla geliyor.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Then the student from flat five comes ______ a bottle.\"""", ""options"": [""on"", ""with"", ""at"", ""from""], ""correct"": ""with"", ""explanation"": ""\""Then the student from flat five comes with a bottle.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why is the plant not well?"", ""options"": [""It has no water"", ""It has too much water"", ""The window is closed"", ""It is too cold on the stairs""], ""correct"": ""It has too much water"", ""explanation"": ""Dört kişi suluyor. Not da bunu söylüyor: \""I only drink on Mondays.\""""}]","[{""word"": ""plant"", ""tr"": ""bitki, çiçek"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}, {""word"": ""stairs"", ""tr"": ""merdiven"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}, {""word"": ""cup"", ""tr"": ""kupa, fincan"", ""example"": ""She uses her blue cup."", ""WordLevel"": ""A1""}, {""word"": ""wet"", ""tr"": ""ıslak"", ""example"": ""And the earth in the pot is wet."", ""WordLevel"": ""A1""}, {""word"": ""flat"", ""tr"": ""daire"", ""example"": ""The old man from flat two comes out with a teapot."", ""WordLevel"": ""A1""}, {""word"": ""water"", ""tr"": ""su; sulamak"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}]","[{""chunk"": ""on the stairs"", ""tr"": ""merdivende"", ""count"": 2}, {""chunk"": ""Good morning."", ""tr"": ""Günaydın."", ""count"": 2}, {""chunk"": ""waters the plant"", ""tr"": ""çiçeği suluyor"", ""count"": 2}, {""chunk"": ""comes with a ..."", ""tr"": ""elinde ... ile geliyor"", ""count"": 2}, {""chunk"": ""from flat two / five / one"", ""tr"": ""iki / beş / bir numaradan"", ""count"": 3}, {""chunk"": ""on Mondays / On Monday morning"", ""tr"": ""pazartesileri / Pazartesi sabahı"", ""count"": 2}]","Dikey 3:4. Eski bir apartmanın merdiven sahanlığı, gece, loş sarı ışık. Basamakta büyük yapraklı bir saksı bitkisi; iki yaprağı sarı. Üst basamaklarda, karanlıkta oturan ve elinde mavi bir kupa tutan bir kadının silueti. Aşağıda aralanan bir kapıdan ışık sızıyor. Yazı yok.",Özgün kurgu. Plan kartı 6A.,06_mystery-the-plant-on-the-stairs.md
-legends-the-red-scarf,A1,Gizem ve efsane,Legends,kurgu,Durak 7 (halk masalı),The Red Scarf,An old story from Ireland,Kırmızı Atkı,Tom küçük adamı yakaladı ve altının yerini öğrendi. Tek sorun: küreği evde. Ama parlak bir fikri var.,Tom küçük adamı yakaladı. Altın bin ağaçtan birinin altında. Küreği ise evde.,197,British,"Tom has the little man by his green coat.
+""Günaydın,"" diyor. ""Ben Sam.""
+
+O akşam Anna iki kupa yıkıyor. Sam çaya geliyor.","[{""type"": ""MultipleChoice"", ""question"": ""What does Anna do every morning?"", ""options"": [""She waters the plant"", ""She cleans the stairs"", ""She drinks tea"", ""She writes a note""], ""correct"": ""She waters the plant"", ""explanation"": ""\""Every morning, Anna waters the plant on the stairs.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What is on the next step?"", ""options"": [""A blue cup"", ""A yellow leaf"", ""A small wet circle"", ""A note""], ""correct"": ""A small wet circle"", ""explanation"": ""\""On the next step, there is a small wet circle.\""""}, {""type"": ""TrueFalse"", ""question"": ""Only the old man waters the plant at night."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Öğrenci şişeyle, bir numaradaki kadın büyük bir kupayla geliyor.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""The student from flat five comes ______ a bottle.\"""", ""options"": [""on"", ""with"", ""at"", ""from""], ""correct"": ""with"", ""explanation"": ""\""The student from flat five comes with a bottle.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why is the plant not well?"", ""options"": [""It has no water"", ""It has too much water"", ""The window is closed"", ""It is too cold on the stairs""], ""correct"": ""It has too much water"", ""explanation"": ""Dört kişi suluyor. Not da bunu söylüyor: \""I only drink on Mondays.\""""}]","[{""word"": ""plant"", ""tr"": ""bitki, çiçek"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}, {""word"": ""stairs"", ""tr"": ""merdiven"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}, {""word"": ""cup"", ""tr"": ""kupa, fincan"", ""example"": ""She uses her blue cup."", ""WordLevel"": ""A1""}, {""word"": ""wet"", ""tr"": ""ıslak"", ""example"": ""The earth is wet, but Anna's cup is still full."", ""WordLevel"": ""A1""}, {""word"": ""flat"", ""tr"": ""daire"", ""example"": ""The old man from flat two comes out with a teapot."", ""WordLevel"": ""A1""}, {""word"": ""water"", ""tr"": ""su; sulamak"", ""example"": ""Every morning, Anna waters the plant on the stairs."", ""WordLevel"": ""A1""}]","[{""chunk"": ""on the stairs"", ""tr"": ""merdivende"", ""count"": 2}, {""chunk"": ""Good morning."", ""tr"": ""Günaydın."", ""count"": 2}, {""chunk"": ""waters the plant"", ""tr"": ""çiçeği suluyor"", ""count"": 2}, {""chunk"": ""comes with a ..."", ""tr"": ""elinde ... ile geliyor"", ""count"": 2}, {""chunk"": ""from flat two / five / one"", ""tr"": ""iki / beş / bir numaradan"", ""count"": 3}, {""chunk"": ""on Mondays / On Monday morning"", ""tr"": ""pazartesileri / Pazartesi sabahı"", ""count"": 2}, {""chunk"": ""That evening ..."", ""tr"": ""O akşam ..."", ""count"": 2}]","Dikey 3:4. Eski bir apartmanın merdiven sahanlığı, gece, loş sarı ışık. Basamakta büyük yapraklı bir saksı bitkisi; iki yaprağı sarı. Üst basamaklarda, karanlıkta oturan ve elinde mavi bir kupa tutan bir kadının silueti. Aşağıda aralanan bir kapıdan ışık sızıyor. Yazı yok.",Özgün kurgu. Plan kartı 6A.,06_mystery-the-plant-on-the-stairs.md
+legends-the-red-scarf,A1,Gizem ve efsane,Legends,kurgu,Durak 7 (halk masalı),The Red Scarf,An old story from Ireland,Kırmızı Atkı,Tom küçük adamı yakaladı ve altının yerini öğrendi. Tek sorun: küreği evde. Ama parlak bir fikri var.,Tom küçük adamı yakaladı. Altın bin ağaçtan birinin altında. Küreği ise evde.,196,British,"Tom catches a little man. He holds him by his green coat.
 
 ""Show me your gold,"" Tom says.
 
@@ -353,21 +369,21 @@ He takes Tom to a big field in Ireland. There are a thousand small trees in it. 
 
 But Tom needs a spade to dig. His spade is at home.
 
-Tom smiles. ""I am a clever man,"" he says. He takes off his red scarf and puts it on the tree. ""Now promise me. You will not touch this scarf.""
+""I am a clever man,"" Tom says. He takes off his red scarf and puts it on the tree. ""Now promise me. You will not touch this scarf.""
 
 ""I promise,"" the little man says. ""I will not touch it.""
 
-""Good. You can go now,"" Tom says. ""I don't need you.""
+""You can go now,"" Tom says. ""I don't need you.""
 
 Tom runs home. He wants a big house.
 
 He comes back with the spade. He stops.
 
-There is a red scarf on every tree in the field. A thousand trees, a thousand scarves. And the little man is not there.
+There is a red scarf on every tree in the field. A thousand trees, a thousand scarves. The little man is not there.
 
 Tom digs until dark. One tree. Five trees. Ten trees.
 
-People say the gold is still there. It is easy to find. It is under the tree with the red scarf.","Tom küçük adamı yeşil ceketinden tutuyor.
+People say the gold is still there. It is easy to find. It is under the tree with the red scarf.","Tom küçük bir adam yakalıyor. Onu yeşil ceketinden tutuyor.
 
 ""Bana altınını göster,"" diyor Tom.
 
@@ -379,11 +395,11 @@ Tom'u İrlanda'da büyük bir tarlaya götürüyor. Tarlada bin tane küçük a�
 
 Ama Tom'a kazmak için bir kürek lazım. Küreği evde.
 
-Tom gülümsüyor. ""Ben akıllı adamım,"" diyor. Kırmızı atkısını çıkarıp ağaca bağlıyor. ""Şimdi bana söz ver. Bu atkıya dokunmayacaksın.""
+""Ben akıllı adamım,"" diyor Tom. Kırmızı atkısını çıkarıp ağaca bağlıyor. ""Şimdi bana söz ver. Bu atkıya dokunmayacaksın.""
 
 ""Söz veriyorum,"" diyor küçük adam. ""Ona dokunmayacağım.""
 
-""Güzel. Artık gidebilirsin,"" diyor Tom. ""Sana ihtiyacım yok.""
+""Artık gidebilirsin,"" diyor Tom. ""Sana ihtiyacım yok.""
 
 Tom eve koşuyor. Büyük bir ev istiyor.
 
@@ -393,73 +409,77 @@ Tarladaki her ağaçta kırmızı bir atkı var. Bin ağaç, bin atkı. Küçük
 
 Tom karanlığa kadar kazıyor. Bir ağaç. Beş ağaç. On ağaç.
 
-Altın hâlâ orada, diyorlar. Bulması kolay. Kırmızı atkılı ağacın altında.","[{""type"": ""MultipleChoice"", ""question"": ""What does Tom want from the little man?"", ""options"": [""His green coat"", ""His gold"", ""His spade"", ""His scarf""], ""correct"": ""His gold"", ""explanation"": ""\""Show me your gold,\"" Tom says.""}, {""type"": ""MultipleChoice"", ""question"": ""Why does Tom go home?"", ""options"": [""He is tired"", ""He is hungry"", ""He needs a spade"", ""He needs a scarf""], ""correct"": ""He needs a spade"", ""explanation"": ""\""But Tom needs a spade to dig. His spade is at home.\""""}, {""type"": ""TrueFalse"", ""question"": ""The little man touches Tom's scarf."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Söz veriyor: \""I will not touch it.\"" Atkıya dokunmuyor; öteki ağaçlara atkı koyuyor.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Now ______ me. You will not touch this scarf.\"""", ""options"": [""show"", ""promise"", ""take"", ""tell""], ""correct"": ""promise"", ""explanation"": ""\""Now promise me. You will not touch this scarf.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What does Tom see when he comes back?"", ""options"": [""The gold"", ""The little man"", ""A red scarf on every tree"", ""No trees""], ""correct"": ""A red scarf on every tree"", ""explanation"": ""\""There is a red scarf on every tree in the field.\""""}]","[{""word"": ""gold"", ""tr"": ""altın"", ""example"": ""\""Show me your gold,\"" Tom says."", ""WordLevel"": ""A1""}, {""word"": ""scarf"", ""tr"": ""atkı"", ""example"": ""He takes off his red scarf and puts it on the tree."", ""WordLevel"": ""A1""}, {""word"": ""tree"", ""tr"": ""ağaç"", ""example"": ""There are a thousand small trees in it."", ""WordLevel"": ""A1""}, {""word"": ""field"", ""tr"": ""tarla"", ""example"": ""That is the rule.\"" He takes Tom to a big field in Ireland."", ""WordLevel"": ""A1""}, {""word"": ""touch"", ""tr"": ""dokunmak"", ""example"": ""You will not touch this scarf.\"" \""I promise,\"" the little man says."", ""WordLevel"": ""A1""}, {""word"": ""promise"", ""tr"": ""söz vermek"", ""example"": ""\""Now promise me."", ""WordLevel"": ""A2""}, {""word"": ""spade"", ""tr"": ""kürek"", ""example"": ""But Tom needs a spade to dig."", ""WordLevel"": ""A2""}]","[{""chunk"": ""Show me ... / I must show you"", ""tr"": ""Bana ... göster / Göstermek zorundayım"", ""count"": 2}, {""chunk"": ""Promise me. / I promise."", ""tr"": ""Bana söz ver. / Söz veriyorum."", ""count"": 2}, {""chunk"": ""will not touch"", ""tr"": ""dokunmayacak"", ""count"": 2}, {""chunk"": ""a thousand"", ""tr"": ""bin"", ""count"": 3}, {""chunk"": ""the little man"", ""tr"": ""küçük adam"", ""count"": 5}, {""chunk"": ""is still there / is not there"", ""tr"": ""hâlâ orada / orada değil"", ""count"": 2}]","Dikey 3:4. İrlanda'da yeşil, sisli bir tarla; sıra sıra aynı boyda küçük ağaçlar. Her ağacın dalında kırmızı bir atkı. Önde, elinde kürekle donup kalmış bir adamın sırtı. Uzakta, bir ağacın arkasından bakan yeşil ceketli minik bir adam. Yazı yok.","İrlanda halk masalı uyarlaması (""The Field of Boliauns"", Thomas Crofton Croker derlemesi, 1825; kamu malı). Uyarlamada kanarya otu küçük ağaç, kırmızı jartiyer kırmızı atkı oldu; ""altın hâlâ orada"" kapanışı uyarlamaya ait. Plan kartı 7B.",07_legends-the-red-scarf.md
-legends-the-tiger-and-the-persimmon,A1,Gizem ve efsane,Legends,kurgu,Durak 8 (halk masalı),The Tiger and the Persimmon,An old story from Korea,Kaplanın Korkusu,"Karlı bir gecede bir kaplan bir evin penceresini dinliyor. İçeride bir bebek ağlıyor. Annesi sırayla tilkiyi, ayıyı, kaplanı sayıyor.","Bebek tilkiden, ayıdan, kaplandan korkmuyor. Annesi tek kelime söylüyor ve susuyor.",198,British,"It is a cold night in a village in Korea. Small orange fruits hang on a string under a roof. A tiger walks under them. He wants a cow.
+Altın hâlâ orada, diyorlar. Bulması kolay. Kırmızı atkılı ağacın altında.","[{""type"": ""MultipleChoice"", ""question"": ""What does Tom want from the little man?"", ""options"": [""His green coat"", ""His gold"", ""His spade"", ""His scarf""], ""correct"": ""His gold"", ""explanation"": ""\""Show me your gold,\"" Tom says.""}, {""type"": ""MultipleChoice"", ""question"": ""Why does Tom go home?"", ""options"": [""He is tired"", ""He is hungry"", ""He needs a spade"", ""He needs a scarf""], ""correct"": ""He needs a spade"", ""explanation"": ""\""But Tom needs a spade to dig. His spade is at home.\""""}, {""type"": ""TrueFalse"", ""question"": ""The little man touches Tom's scarf."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""Söz veriyor: \""I will not touch it.\"" Atkıya dokunmuyor; öteki ağaçlara atkı koyuyor.""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Now ______ me. You will not touch this scarf.\"""", ""options"": [""show"", ""promise"", ""take"", ""tell""], ""correct"": ""promise"", ""explanation"": ""\""Now promise me. You will not touch this scarf.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What does Tom see when he comes back?"", ""options"": [""The gold"", ""The little man"", ""A red scarf on every tree"", ""No trees""], ""correct"": ""A red scarf on every tree"", ""explanation"": ""\""There is a red scarf on every tree in the field.\""""}]","[{""word"": ""gold"", ""tr"": ""altın"", ""example"": ""\""Show me your gold,\"" Tom says."", ""WordLevel"": ""A1""}, {""word"": ""scarf"", ""tr"": ""atkı"", ""example"": ""He takes off his red scarf and puts it on the tree."", ""WordLevel"": ""A1""}, {""word"": ""tree"", ""tr"": ""ağaç"", ""example"": ""There are a thousand small trees in it."", ""WordLevel"": ""A1""}, {""word"": ""field"", ""tr"": ""tarla"", ""example"": ""That is the rule.\"" He takes Tom to a big field in Ireland."", ""WordLevel"": ""A1""}, {""word"": ""touch"", ""tr"": ""dokunmak"", ""example"": ""You will not touch this scarf.\"" \""I promise,\"" the little man says."", ""WordLevel"": ""A1""}, {""word"": ""promise"", ""tr"": ""söz vermek"", ""example"": ""\""Now promise me."", ""WordLevel"": ""A2""}, {""word"": ""spade"", ""tr"": ""kürek"", ""example"": ""But Tom needs a spade to dig."", ""WordLevel"": ""A2""}]","[{""chunk"": ""Show me ... / I must show you"", ""tr"": ""Bana ... göster / Göstermek zorundayım"", ""count"": 2}, {""chunk"": ""Promise me. / I promise."", ""tr"": ""Bana söz ver. / Söz veriyorum."", ""count"": 2}, {""chunk"": ""will not touch"", ""tr"": ""dokunmayacak"", ""count"": 2}, {""chunk"": ""a thousand"", ""tr"": ""bin"", ""count"": 3}, {""chunk"": ""the little man"", ""tr"": ""küçük adam"", ""count"": 4}, {""chunk"": ""is still there / is not there"", ""tr"": ""hâlâ orada / orada değil"", ""count"": 2}]","Dikey 3:4. İrlanda'da yeşil, sisli bir tarla; sıra sıra aynı boyda küçük ağaçlar. Her ağacın dalında kırmızı bir atkı. Önde, elinde kürekle donup kalmış bir adamın sırtı. Uzakta, bir ağacın arkasından bakan yeşil ceketli minik bir adam. Yazı yok.","İrlanda halk masalı uyarlaması (""The Field of Boliauns"", Thomas Crofton Croker derlemesi, 1825; kamu malı). Uyarlamada kanarya otu küçük ağaç, kırmızı jartiyer kırmızı atkı oldu; ""altın hâlâ orada"" kapanışı uyarlamaya ait. Plan kartı 7B.",07_legends-the-red-scarf.md
+legends-the-tiger-and-the-persimmon,A1,Gizem ve efsane,Legends,kurgu,Durak 8 (halk masalı),The Tiger and the Persimmon,A tiger tells his story,Kaplanın Korkusu,"Soğuk bir gecede bir kaplan bir evin penceresini dinliyor. İçeride bir bebek ağlıyor. Annesi sırayla tilkiyi, ayıyı, kaplanı sayıyor.","Bebek tilkiden, ayıdan, kaplandan korkmuyor. Annesi tek kelime söylüyor ve susuyor.",193,British,"I am a tiger. Everybody is afraid of me.
 
-Inside the house, a baby is crying.
+Tonight it is cold, and I want a cow. I walk into a village.
 
-""Stop!"" the mother says. ""A fox is coming!""
+I stop under a window. Inside, a baby is crying.
 
-The baby cries.
-
-""A bear is coming!""
+""Stop,"" the mother says. ""A fox is coming.""
 
 The baby cries.
 
-""A tiger is at the window!""
+""A bear is coming.""
 
-The baby cries. The tiger comes near the window. Is this baby not afraid of tigers?
+The baby cries.
 
-""Here,"" the mother says. ""A persimmon.""
+""A tiger is at the window.""
+
+I wait. The baby cries. This is not right.
+
+""Here,"" the mother says. ""A sweet persimmon. Eat it.""
 
 The baby stops.
 
-The tiger cannot move. What is a persimmon? Is it bigger than a tiger?
+I do not know this word. But the baby knows it. So a persimmon is bigger than a tiger.
 
-He runs into the cow house. But a thief is there. The thief wants a cow too. He finds something big and soft.
+I go to the cow house. I do not run. I only walk very fast.
 
-""A fat cow!"" the thief thinks. He jumps on it.
+It is dark there. A man is in the cow house too. He wants a cow. He jumps on my back.
 
-""The persimmon!"" the tiger thinks. ""It is on my back!""
+""A fat cow!"" he says.
 
-He runs all night. The thief holds on. In the morning, the thief looks down. He sees yellow and black.
+No. It is not a man. It is the persimmon. Of course it is.
 
-""This is not a cow!""
+I run all night. The persimmon holds on. In the morning it looks at me.
 
-The thief jumps into a tree. The tiger runs to the mountains and never comes back.
+""A tiger!"" it says. Then it jumps into a tree.
 
-The mother takes one orange fruit from the string. The baby eats it and smiles.","Kore'de bir köyde soğuk bir gece. Bir saçağın altında, ipe dizili küçük turuncu meyveler asılı. Altlarından bir kaplan geçiyor. Bir inek istiyor.
+I live in the mountains now. It is a good place. There are no persimmons here.","Ben bir kaplanım. Herkes benden korkar.
 
-Evin içinde bir bebek ağlıyor.
+Bu gece hava soğuk ve bir inek istiyorum. Bir köye giriyorum.
 
-""Sus!"" diyor annesi. ""Tilki geliyor!""
+Bir pencerenin altında duruyorum. İçeride bir bebek ağlıyor.
 
-Bebek ağlıyor.
-
-""Ayı geliyor!""
+""Sus,"" diyor annesi. ""Tilki geliyor.""
 
 Bebek ağlıyor.
 
-""Pencerede kaplan var!""
+""Ayı geliyor.""
 
-Bebek ağlıyor. Kaplan pencereye yaklaşıyor. Bu bebek kaplanlardan korkmuyor mu?
+Bebek ağlıyor.
 
-""Al,"" diyor annesi. ""Trabzon hurması.""
+""Pencerede kaplan var.""
+
+Bekliyorum. Bebek ağlıyor. Bu doğru değil.
+
+""Al,"" diyor annesi. ""Tatlı bir Trabzon hurması. Ye.""
 
 Bebek susuyor.
 
-Kaplan kıpırdayamıyor. Trabzon hurması da ne? Kaplandan büyük mü?
+Bu kelimeyi bilmiyorum. Ama bebek biliyor. Demek Trabzon hurması kaplandan büyük.
 
-Ahıra koşuyor. Ama orada bir hırsız var. Hırsız da bir inek istiyor. Büyük ve yumuşak bir şey buluyor.
+Ahıra gidiyorum. Koşmuyorum. Yalnızca çok hızlı yürüyorum.
 
-""Şişman bir inek!"" diye düşünüyor hırsız. Üstüne atlıyor.
+Orası karanlık. Ahırda bir adam da var. O da bir inek istiyor. Sırtıma atlıyor.
 
-""Trabzon hurması!"" diye düşünüyor kaplan. ""Sırtımda!""
+""Şişman bir inek!"" diyor.
 
-Bütün gece koşuyor. Hırsız sıkı tutunuyor. Sabah olunca hırsız aşağı bakıyor. Sarı ve siyah görüyor.
+Hayır. Bu bir adam değil. Bu Trabzon hurması. Tabii ki o.
 
-""Bu inek değil!""
+Bütün gece koşuyorum. Trabzon hurması sıkı tutunuyor. Sabah bana bakıyor.
 
-Hırsız bir ağaca atlıyor. Kaplan dağlara kaçıyor ve bir daha gelmiyor.
+""Kaplan!"" diyor. Sonra bir ağaca atlıyor.
 
-Anne ipten bir turuncu meyve alıyor. Bebek onu yiyip gülümsüyor.","[{""type"": ""MultipleChoice"", ""question"": ""What does the tiger want at the start?"", ""options"": [""A baby"", ""A cow"", ""A fruit"", ""A house""], ""correct"": ""A cow"", ""explanation"": ""\""A tiger walks under them. He wants a cow.\""""}, {""type"": ""MultipleChoice"", ""question"": ""When does the baby stop crying?"", ""options"": [""When the mother says \""A fox is coming!\"""", ""When the mother says \""A tiger is at the window!\"""", ""When the mother gives it a persimmon"", ""When the thief comes""], ""correct"": ""When the mother gives it a persimmon"", ""explanation"": ""\""Here,\"" the mother says. \""A persimmon.\"" The baby stops.""}, {""type"": ""TrueFalse"", ""question"": ""The tiger knows what a persimmon is."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""What is a persimmon? Is it bigger than a tiger?\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""A bear is ______!\"""", ""options"": [""come"", ""comes"", ""coming"", ""came""], ""correct"": ""coming"", ""explanation"": ""\""A bear is coming!\""""}, {""type"": ""MultipleChoice"", ""question"": ""What is on the tiger's back?"", ""options"": [""A persimmon"", ""A cow"", ""The baby"", ""The thief""], ""correct"": ""The thief"", ""explanation"": ""Hırsız kaplanı inek sanıp üstüne atlıyor; kaplan onu Trabzon hurması sanıyor.""}]","[{""word"": ""tiger"", ""tr"": ""kaplan"", ""example"": ""A tiger walks under them."", ""WordLevel"": ""A1""}, {""word"": ""baby"", ""tr"": ""bebek"", ""example"": ""Inside the house, a baby is crying."", ""WordLevel"": ""A1""}, {""word"": ""cow"", ""tr"": ""inek"", ""example"": ""He wants a cow."", ""WordLevel"": ""A1""}, {""word"": ""fruit"", ""tr"": ""meyve"", ""example"": ""Small orange fruits hang on a string under a roof."", ""WordLevel"": ""A1""}, {""word"": ""string"", ""tr"": ""ip"", ""example"": ""Small orange fruits hang on a string under a roof."", ""WordLevel"": ""A2""}, {""word"": ""thief"", ""tr"": ""hırsız"", ""example"": ""But a thief is there."", ""WordLevel"": ""A2""}, {""word"": ""persimmon"", ""tr"": ""Trabzon hurması"", ""example"": ""\""A persimmon.\"" The baby stops."", ""WordLevel"": ""seviye üstü, metnin anahtarı""}]","[{""chunk"": ""A fox / A bear is coming!"", ""tr"": ""Tilki / Ayı geliyor!"", ""count"": 2}, {""chunk"": ""The baby cries."", ""tr"": ""Bebek ağlıyor."", ""count"": 3}, {""chunk"": ""wants a cow"", ""tr"": ""bir inek istiyor"", ""count"": 2}, {""chunk"": ""What is a ...? / This is not a ..."", ""tr"": ""... da ne? / Bu ... değil"", ""count"": 2}, {""chunk"": ""jumps on / jumps into"", ""tr"": ""üstüne atlıyor / içine atlıyor"", ""count"": 2}, {""chunk"": ""on a string / from the string"", ""tr"": ""ipte / ipten"", ""count"": 2}]","Dikey 3:4. Karlı bir gece, saz çatılı eski bir Kore köy evi. Saçağın altında ipe dizilmiş turuncu meyveler. Işıklı kâğıt pencerenin altında, kulak kabartmış ve gözleri kocaman açılmış bir kaplan. Pencerede bebeğini tutan bir annenin gölgesi. Yazı yok.","Kore halk masalı uyarlaması (""Kaplan ve kurutulmuş Trabzon hurması"", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.",08_legends-the-tiger-and-the-persimmon.md
+Artık dağlarda yaşıyorum. Güzel bir yer. Burada Trabzon hurması yok.","[{""type"": ""MultipleChoice"", ""question"": ""What does the tiger want at the start?"", ""options"": [""A baby"", ""A cow"", ""A fruit"", ""A house""], ""correct"": ""A cow"", ""explanation"": ""\""Tonight it is cold, and I want a cow.\""""}, {""type"": ""MultipleChoice"", ""question"": ""When does the baby stop crying?"", ""options"": [""When the mother says \""A fox is coming.\"""", ""When the mother says \""A tiger is at the window.\"""", ""When the mother gives it a persimmon"", ""When the man comes""], ""correct"": ""When the mother gives it a persimmon"", ""explanation"": ""\""Here,\"" the mother says. \""A sweet persimmon. Eat it.\"" The baby stops.""}, {""type"": ""TrueFalse"", ""question"": ""The tiger knows what a persimmon is."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""I do not know this word.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""A bear is ______.\"""", ""options"": [""come"", ""comes"", ""coming"", ""came""], ""correct"": ""coming"", ""explanation"": ""\""A bear is coming.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What jumps on the tiger's back?"", ""options"": [""A persimmon"", ""A cow"", ""The baby"", ""A man""], ""correct"": ""A man"", ""explanation"": ""Ahırdaki adam kaplanı inek sanıp sırtına atlıyor; kaplan onu Trabzon hurması sanıyor.""}]","[{""word"": ""tiger"", ""tr"": ""kaplan"", ""example"": ""I am a tiger."", ""WordLevel"": ""A1""}, {""word"": ""baby"", ""tr"": ""bebek"", ""example"": ""Inside, a baby is crying."", ""WordLevel"": ""A1""}, {""word"": ""cow"", ""tr"": ""inek"", ""example"": ""Tonight it is cold, and I want a cow."", ""WordLevel"": ""A1""}, {""word"": ""man"", ""tr"": ""adam"", ""example"": ""A man is in the cow house too."", ""WordLevel"": ""A1""}, {""word"": ""window"", ""tr"": ""pencere"", ""example"": ""I stop under a window."", ""WordLevel"": ""A1""}, {""word"": ""persimmon"", ""tr"": ""Trabzon hurması"", ""example"": ""\""A sweet persimmon."", ""WordLevel"": ""seviye üstü, metnin anahtarı""}]","[{""chunk"": ""A fox / A bear is coming."", ""tr"": ""Tilki / Ayı geliyor."", ""count"": 2}, {""chunk"": ""The baby cries."", ""tr"": ""Bebek ağlıyor."", ""count"": 3}, {""chunk"": ""I do not ..."", ""tr"": ""...mıyorum"", ""count"": 2}, {""chunk"": ""jumps on / jumps into"", ""tr"": ""üstüne atlıyor / içine atlıyor"", ""count"": 2}, {""chunk"": ""under a window / at the window"", ""tr"": ""pencerenin altında / pencerede"", ""count"": 2}, {""chunk"": ""It is not ... It is ..."", ""tr"": ""Bu ... değil. Bu ..."", ""count"": 2}]","Dikey 3:4. Soğuk bir gece, saz çatılı eski bir Kore köy evi. Işıklı kâğıt pencerenin altında, kulak kabartmış ve gözleri kocaman açılmış bir kaplan. Pencerede bebeğini tutan bir annenin gölgesi; annenin elinde turuncu bir meyve. Yazı yok.","Kore halk masalı uyarlaması (""Kaplan ve kurutulmuş Trabzon hurması"", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi; uyarlamada anlatıcı kaplanın kendisi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.",08_legends-the-tiger-and-the-persimmon.md

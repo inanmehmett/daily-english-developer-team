@@ -1,6 +1,6 @@
 # 5 · Who Ate My Biscuits? / Bisküvileri Kim Yedi?
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.2, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
+**Durum:** son sürüm (11 Aralık 01:50). Editörün bağımsız ölçümü: v2 4.40, vitrin. Ölçümden sonra: ayakkabı ipucu öne alındı, "Both are" cümlesi sadeleşti; bu son hâl yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `mystery-who-ate-my-biscuits`
@@ -9,8 +9,9 @@
 - **Kategori:** Mystery
 - **Tür:** kurgu
 - **Sınıf:** Durak 5 (küçük gizem)
-- **Kelime:** 199
+- **Kelime:** 190
 - **Plan kartı:** 5A
+- **Ses:** Doyle (Okunabilir Dünya)
 - **Kaynak:** Özgün kurgu. Plan kartı 5A (pilot 4'ün yerine geçer; "diet" ve kırmızı çorap ipuçları kaldırıldı).
 - **Yazım:** British
 
@@ -30,41 +31,43 @@ Nora işe yeni başladı. Annesinin bisküvileri gece çekmecesinden kayboluyor.
 Nora'nın bisküvileri gece kayboluyor. Bu akşam masasının altında bekleyecek.
 
 ## 7. Metin
-On Monday, Nora puts her mother's biscuits on the big table. It is her first week in the office.
+On Monday, Nora puts her mother's biscuits on the big table.
 
-Ben takes three. "Very good!" he says.
+Ben takes three. "Very good," he says.
 
-"Not for me," says Mr Ross, the boss. He does not look at the biscuits.
+"Not for me," says Mr Ross, the boss. He looks at his big black shoes.
 
-In the evening, Nora puts the blue biscuit box in her desk.
+In the evening, Nora puts the blue box in her desk.
 
-On Tuesday morning, Nora opens the box. There is nothing in it.
+On Tuesday morning, the box is empty.
 
-She looks at Ben. There are crumbs on his shirt.
+Nora looks. There are crumbs on her chair. So somebody sat here.
 
-"Not me!" Ben says. "Maybe it was a mouse."
+She looks at Ben. There are crumbs on his shirt too.
+
+"Not me," Ben says. "Maybe it was a mouse."
 
 "A mouse can't open a box, Ben."
 
 That evening, everybody goes home. Nora does not. She puts new biscuits in the box. Then she sits under her desk and waits.
 
-At seven, the light comes on. Somebody sits in her chair. Nora sees two big black shoes. The box opens.
+At seven, the light comes on. Nora sees two big black shoes.
 
-A phone rings.
+The box opens. A phone rings.
 
 "Yes, dear," a man says. "Only salad today."
 
-Nora knows that voice. She laughs. She can't stop.
+Nora knows those shoes. She knows the voice too. It is Mr Ross.
 
-A face looks under the desk. It is Mr Ross, with a biscuit in his mouth.
+She does not come out.
 
 On Wednesday morning, there are expensive chocolates in the blue box. There is a note too.
 
 "Please don't tell my wife."
 
-Nora takes a pen.
+Nora takes a pen. She writes two words under it.
 
-"Then more chocolate, please."
+"More chocolate."
 
 ## 8. Quiz
 1. Who says "Not for me" on Monday?
@@ -75,7 +78,7 @@ Nora takes a pen.
    Açıklama: "Then she sits under her desk and waits."
 3. (Doğru/Yanlış) Ben ate the biscuits from the box.
    True / **False**
-   Açıklama: Kutuyu açan Bay Ross: "It is Mr Ross, with a biscuit in his mouth."
+   Açıklama: Kutuyu açan Bay Ross: "Nora knows those shoes. She knows the voice too. It is Mr Ross."
 4. (Boşluk doldurma) "A mouse ______ open a box, Ben."
    can / **can't** / is / don't
    Açıklama: "A mouse can't open a box, Ben."
@@ -87,68 +90,66 @@ Nora takes a pen.
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
 |---|---|---|---|
 | biscuits | bisküviler | On Monday, Nora puts her mother's biscuits on the big table. | A1 |
-| box | kutu | In the evening, Nora puts the blue biscuit box in her desk. | A1 |
-| desk | çalışma masası | In the evening, Nora puts the blue biscuit box in her desk. | A1 |
+| box | kutu | In the evening, Nora puts the blue box in her desk. | A1 |
+| desk | çalışma masası | In the evening, Nora puts the blue box in her desk. | A1 |
 | mouse | fare | "Maybe it was a mouse." "A mouse can't open a box, Ben." That evening, everybody goes home. | A1 |
-| evening | akşam | In the evening, Nora puts the blue biscuit box in her desk. | A1 |
+| shoes | ayakkabılar | He looks at his big black shoes. | A1 |
 | chocolate | çikolata | On Wednesday morning, there are expensive chocolates in the blue box. | A1 |
+| evening | akşam | In the evening, Nora puts the blue box in her desk. | A1 |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
 |---|---|---|
 | On Monday / On Tuesday morning / On Wednesday morning | Pazartesi / Salı sabahı / Çarşamba sabahı | 3 |
-| Not for me. / Not me! | Ben almayayım. / Ben değilim! | 2 |
+| Not for me. / Not me. | Ben almayayım. / Ben değilim. | 2 |
 | There is ... / There are ... | ... var | 4 |
-| can't | -emez, -amaz | 2 |
-| Please ... | Lütfen ... | 2 |
-| under her desk / under the desk | masasının altında | 2 |
+| Nora knows ... / She knows ... | ... tanıyor | 2 |
+| looks at ... | ...e bakıyor | 2 |
+| the blue box | mavi kutu | 2 |
 
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-Pazartesi günü Nora annesinin bisküvilerini büyük masaya koyuyor. Ofisteki ilk haftası.
+Pazartesi günü Nora annesinin bisküvilerini büyük masaya koyuyor.
 
-Ben üç tane alıyor. "Çok güzel!" diyor.
+Ben üç tane alıyor. "Çok güzel," diyor.
 
-"Ben almayayım," diyor patron Bay Ross. Bisküvilere bakmıyor.
+"Ben almayayım," diyor patron Bay Ross. Büyük siyah ayakkabılarına bakıyor.
 
-Akşam Nora mavi bisküvi kutusunu çekmecesine koyuyor.
+Akşam Nora mavi kutuyu çekmecesine koyuyor.
 
-Salı sabahı Nora kutuyu açıyor. İçinde hiçbir şey yok.
+Salı sabahı kutu boş.
 
-Ben'e bakıyor. Gömleğinde kırıntılar var.
+Nora bakıyor. Sandalyesinde kırıntılar var. Demek biri buraya oturmuş.
 
-"Ben değilim!" diyor Ben. "Belki fareydi."
+Ben'e bakıyor. Onun gömleğinde de kırıntılar var.
+
+"Ben değilim," diyor Ben. "Belki fareydi."
 
 "Fare kutu açamaz, Ben."
 
 O akşam herkes eve gidiyor. Nora gitmiyor. Kutuya yeni bisküviler koyuyor. Sonra masasının altına oturup bekliyor.
 
-Saat yedide ışık yanıyor. Biri onun sandalyesine oturuyor. Nora iki büyük siyah ayakkabı görüyor. Kutu açılıyor.
+Saat yedide ışık yanıyor. Nora iki büyük siyah ayakkabı görüyor.
 
-Bir telefon çalıyor.
+Kutu açılıyor. Bir telefon çalıyor.
 
 "Evet canım," diyor bir adam. "Bugün yalnızca salata."
 
-Nora bu sesi tanıyor. Gülüyor. Kendini tutamıyor.
+Nora o ayakkabıları tanıyor. Sesi de tanıyor. Bu Bay Ross.
 
-Masanın altına bir yüz bakıyor. Bay Ross, ağzında bir bisküviyle.
+Dışarı çıkmıyor.
 
 Çarşamba sabahı mavi kutuda pahalı çikolatalar var. Bir de not var.
 
 "Lütfen eşime söyleme."
 
-Nora bir kalem alıyor.
+Nora bir kalem alıyor. Altına iki kelime yazıyor.
 
-"O zaman biraz daha çikolata, lütfen."
+"Daha çok çikolata."
 
 ## 12. Kapak tarifi
-Dikey 3:4. Akşam, boş bir ofis. Bir çalışma masasının altında dizlerini kendine çekmiş, eliyle ağzını kapatan genç bir kadın. Masanın önünde yalnızca iki büyük siyah erkek ayakkabısı ve pantolon paçaları görünüyor. Masanın üstünde açık mavi bir kutu. Yazı yok.
+Dikey 3:4. Akşam, boş bir ofis. Bir çalışma masasının altında dizlerini kendine çekmiş, sessizce bekleyen genç bir kadın. Masanın önünde yalnızca iki büyük siyah erkek ayakkabısı ve pantolon paçaları görünüyor. Masanın üstünde açık mavi bir kutu. Yazı yok.
 
-## 13. Değerlendirme (burada, kör, okur rubriği)
-| | doğallık | kanca | merak | sahne | son | karar |
-|---|---|---|---|---|---|---|
-| Sonnet | 4 | 4 | 4 | 5 | 5 | geçer |
-| Opus | 4 | 4 | 4 | 5 | 5 | geçer |
-
-**Ortalama 4.4** · 1. turun sonucu. Bağımsız yapay zekâ izi taraması (Opus) uygulandı.
+## 13. Değerlendirme
+Editörün bağımsız ölçümü: v2 4.40, vitrin. Ölçümden sonra: ayakkabı ipucu öne alındı, "Both are" cümlesi sadeleşti; bu son hâl yeniden puanlanmadı. Ayrıntı: `editor_bagimsiz_degerlendirme.md`.

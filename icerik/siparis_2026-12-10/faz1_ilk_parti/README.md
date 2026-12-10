@@ -70,6 +70,28 @@ Mehmet sekiz metni okudu: "Metinler fazla ilgimi çekmedi. Türkçe isim istemiy
 - Bu değişiklikler yeniden puanlanmadı.
 - **Asıl bulgu:** metinler iki yapay zekâ okurundan "geçer" aldı ama ilk gerçek okurun ilgisini çekmedi. Ses ve yayın, Mehmet'in geri bildiriminin devamı gelene kadar bekliyor.
 
+## 3c. Yazar sesli sürüm ve son hâl (11 Ara 01:50)
+
+Mehmet, 01:24: "Birkaç yazar sesi seçip onlara yazdırabiliriz. Bunu yap." Sekiz metin yazdaki tam motorla (Ses Motoru v2, Yazar Mercekleri) yeniden yazıldı: `v2_yazar_sesli.md`. Editör ikisini de kör ölçtü (`editor_bagimsiz_degerlendirme.md`): vitrin çıtasını geçen metin 1'den 4'e çıktı.
+
+**Bu klasördeki `01`–`08` dosyaları ve CSV artık son hâl.** Sürüm seçimi editörün önerisine göre:
+
+| No | Metin | Seçilen | Editör ölçümü | Ölçümden sonra yapılan |
+|---|---|---|---|---|
+| 1 | The Coat on the Wall | v2 (Maupassant) | 4.40, kanca 3 | açılış v1'in kancasıyla değişti |
+| 2 | Lights Out | v2 (Hemingway) | 4.40, vitrin | değişmedi |
+| 3 | Very Short | v2 (Jerome) | 4.50, vitrin | kapak açıklaması dönüşü haber vermiyor |
+| 4 | Good Morning, Nice Day | v1 | 4.30 | ad Marco; "Çay!" sahnesi çıktı (Türkçe ad kuralı), yerine çay ve "Nice day" sahnesi |
+| 5 | Who Ate My Biscuits? | v2 (Doyle) | 4.40, vitrin | siyah ayakkabı ilk sahnede; "Both are Mr Ross's" → "It is Mr Ross." |
+| 6 | The Plant on the Stairs | v2 (Çehov) | 4.20 | son açık: "Anna washes two cups. Sam is coming for tea." |
+| 7 | The Red Scarf | v1 | 4.30 | "Tom catches a little man. He holds him by his green coat." |
+| 8 | The Tiger and the Persimmon | v2 (Jerome) | 4.40, vitrin | sırta atlayan adam açık yazıldı; "A sweet persimmon. Eat it." |
+
+- Kelime sayıları editörün sayımına göre de sınırın altında tutuldu (en uzun metin 196).
+- Quiz, kelime tablosu, kalıp tablosu ve çeviri son hâle göre yeniden yazıldı; Türkçe tarafta "Trabzon hurması".
+- **Ölçümden sonraki düzeltmeler yeniden puanlanmadı.** 4'te "Çay!" sahnesinin çıkması v1 puanını değiştirebilir.
+- Ses ve yayın Mehmet'in "yap"ını bekliyor.
+
 ## 4. Bu turda yapılan düzeltmeler (editörün doğruluk bulguları)
 
 - **1128:** "for twenty years" → "for many years"; "still freeze every winter" → "still freeze in cold winters".

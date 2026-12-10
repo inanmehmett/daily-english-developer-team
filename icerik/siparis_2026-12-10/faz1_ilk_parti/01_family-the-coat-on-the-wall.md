@@ -1,6 +1,6 @@
 # 1 · The Coat on the Wall / Duvardaki Mont
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
+**Durum:** son sürüm (11 Aralık 01:50). Editörün bağımsız ölçümü: v2 4.40 (kanca 3). Ölçümden sonra: açılış v1 kancasıyla değiştirildi; bu son hâl yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `family-the-coat-on-the-wall`
@@ -9,8 +9,9 @@
 - **Kategori:** Family
 - **Tür:** kurgu
 - **Sınıf:** Başlangıç durağı (ilk durak, 150 kelimenin altında)
-- **Kelime:** 149
+- **Kelime:** 145
 - **Plan kartı:** 1E
+- **Ses:** Maupassant (Tek Vuruş); açılış v1 kancası
 - **Kaynak:** Özgün kurgu. Plan kartı 1E (planda Maupassant merceği: tek vuruş; ses düz A1).
 - **Yazım:** British
 
@@ -30,28 +31,28 @@ Tim yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce 
 Tim her sabah montunu bir duvara bırakıyor. Okul çıkışı mont hep yerinde ve ılık.
 
 ## 7. Metin
-Tim is seven. Every morning, he leaves his coat on a wall.
+Tim is seven. Every morning, he leaves his red coat on a wall.
 
-"Take your coat!" his mother says at the door.
+"Take your coat," his mother says at the door.
 
-"I am not cold!"
+"I am not cold."
 
-She puts the red coat on him. Tim walks to the corner. The baker is at his window. Tim takes off the coat. He puts it on the low wall by the bakery and runs to school.
+She puts the coat on him. Tim walks to the corner. The baker is at his window. Tim takes off the coat. He puts it on the low wall and runs to school.
 
 At three, the coat is still there. It is warm. He puts it on and goes home.
 
 He does this every day for four winters. His mother never says a word.
 
-Tim is thirty-seven. It is snowing. He is going to his mother's house. At the corner, he stops at the bakery.
+Now Tim is thirty-seven. It is snowing. He stops at the corner. The baker is old, but he is at his window.
 
-"The coat boy!" the baker says. "Your mother came every morning. She took the coat home. At three, she put it back."
+"The coat boy," the baker says. "Every morning your mother took that coat home. At three she put it back, warm."
 
-Tim puts his hand on the low wall. It is very cold.
+Tim puts his hand on the low wall. It is cold.
 
 ## 8. Quiz
 1. Where does Tim put his coat every morning?
    **On the low wall** / In his school bag / In the bakery / At home
-   Açıklama: "He puts it on the low wall by the bakery and runs to school."
+   Açıklama: "He puts it on the low wall and runs to school."
 2. How is the coat at three?
    It is wet / **It is warm** / It is dirty / It is not there
    Açıklama: "At three, the coat is still there. It is warm."
@@ -62,18 +63,19 @@ Tim puts his hand on the low wall. It is very cold.
    school / **corner** / door / window
    Açıklama: "Tim walks to the corner."
 5. Why was the coat warm every day?
-   The bakery is hot inside / The sun was on the wall / **His mother took it home and put it back** / The baker took it into the bakery
-   Açıklama: Fırıncı söylüyor: "She took the coat home. At three, she put it back."
+   The baker put it in the bakery / The sun was on the wall / **His mother took it home and put it back** / Tim took it to school
+   Açıklama: Fırıncı söylüyor: "Every morning your mother took that coat home. At three she put it back, warm."
 
 ## 9. Kelime tablosu
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
 |---|---|---|---|
-| coat | mont | Every morning, he leaves his coat on a wall. | A1 |
-| wall | duvar | Every morning, he leaves his coat on a wall. | A1 |
+| coat | mont | Every morning, he leaves his red coat on a wall. | A1 |
+| wall | duvar | Every morning, he leaves his red coat on a wall. | A1 |
 | corner | köşe | Tim walks to the corner. | A1 |
-| cold | soğuk; üşümüş | "I am not cold!" She puts the red coat on him. | A1 |
-| morning | sabah | Every morning, he leaves his coat on a wall. | A1 |
-| bakery | fırın | He puts it on the low wall by the bakery and runs to school. | A1 |
+| cold | soğuk; üşümüş | "I am not cold." She puts the coat on him. | A1 |
+| morning | sabah | Every morning, he leaves his red coat on a wall. | A1 |
+| baker | fırıncı | The baker is at his window. | A1 |
+| window | pencere | The baker is at his window. | A1 |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
@@ -83,35 +85,31 @@ Tim puts his hand on the low wall. It is very cold.
 | the low wall | alçak duvar | 2 |
 | puts it on | (onu) koyuyor; giyiyor | 2 |
 | to the corner / at the corner | köşeye / köşede | 2 |
+| at his window | penceresinde | 2 |
 
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-Tim yedi yaşında. Her sabah montunu bir duvara bırakıyor.
+Tim yedi yaşında. Her sabah kırmızı montunu bir duvara bırakıyor.
 
-"Montunu al!" diyor annesi kapıda.
+"Montunu al," diyor annesi kapıda.
 
-"Üşümüyorum!"
+"Üşümüyorum."
 
-Annesi kırmızı montu ona giydiriyor. Tim köşeye kadar yürüyor. Fırıncı penceresinde. Tim montu çıkarıyor. Onu fırının yanındaki alçak duvara koyup okula koşuyor.
+Annesi montu ona giydiriyor. Tim köşeye kadar yürüyor. Fırıncı penceresinde. Tim montu çıkarıyor. Onu alçak duvara koyup okula koşuyor.
 
 Saat üçte mont hâlâ orada. Ilık. Tim onu giyip eve gidiyor.
 
 Dört kış boyunca her gün böyle yapıyor. Annesi tek kelime etmiyor.
 
-Tim otuz yedi yaşında. Kar yağıyor. Annesinin evine gidiyor. Köşede, fırının önünde duruyor.
+Tim artık otuz yedi yaşında. Kar yağıyor. Köşede duruyor. Fırıncı yaşlanmış, ama yine penceresinde.
 
-"Montlu çocuk!" diyor fırıncı. "Annen her sabah gelirdi. Montu eve götürürdü. Saat üçte geri koyardı."
+"Montlu çocuk," diyor fırıncı. "Annen her sabah o montu eve götürürdü. Saat üçte geri koyardı, ılık ılık."
 
-Tim elini alçak duvara koyuyor. Duvar çok soğuk.
+Tim elini alçak duvara koyuyor. Duvar soğuk.
 
 ## 12. Kapak tarifi
 Dikey 3:4. Karlı bir sokak köşesi, sabah ışığı. Fırın vitrininin yanında alçak bir taş duvar; duvarın üstünde katlanmış kırmızı bir çocuk montu. Uzakta okula doğru koşan küçük bir çocuğun sırtı. Fırın penceresinden sarı ışık. Yazı yok.
 
-## 13. Değerlendirme (burada, kör, okur rubriği)
-| | doğallık | kanca | merak | sahne | son | karar |
-|---|---|---|---|---|---|---|
-| Sonnet | 4 | 4 | 4 | 5 | 5 | geçer |
-| Opus | 4 | 4 | 4 | 4 | 5 | geçer |
-
-**Ortalama 4.3** · 2. turun sonucu. Bağımsız yapay zekâ izi taraması (Opus) uygulandı.
+## 13. Değerlendirme
+Editörün bağımsız ölçümü: v2 4.40 (kanca 3). Ölçümden sonra: açılış v1 kancasıyla değiştirildi; bu son hâl yeniden puanlanmadı. Ayrıntı: `editor_bagimsiz_degerlendirme.md`.
