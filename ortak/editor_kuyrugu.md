@@ -487,6 +487,14 @@ T16. **Kuyruk 56: Sessiz 21 metin, 1. parti: yazar sürümlerinin kör değerlen
    5. **Karar gerekenler (ekip):** 1251 bilgi metninden kurgu sahneye döndü; 1229 çıtanın altında kalırsa yazar köprü havuzundan çıkarılmasını öneriyor; 1228'de şarap, 1125'te kebap geçiyor.
    6. Çıtayı geçen metin için Türkçe çeviri yazara geri sipariş edilir. Canlıya yazma ayrı adım, yalnız Mehmet'in "yap"ıyla.
 
+T17. **Kuyruk 57: Yazarın düzeltmeleri, ikinci kör değerlendirme (Mehmet, 10 Ara 14:27: "düzenlemeleri yap, ardından tekrar editöre gönder, bakalım sonuç ne olacak"; salt okuma, canlıya yazma yok)**
+   1. **Sessiz 21, 1. parti v3 (9 metin):** `raporlar/2026-12-10_sessiz_21_metin/yazar_v2/<no>_v3.md` · `1128, 1228, 1199, 1248, 1125, 1127, 1137, 1229, 1251` · özet `README_v3.md`. Kuyruk 56 ile aynı kör koşul, aynı iki değerlendirici (Sonnet ve Opus), aynı çıta; değerlendirici yalnız "## Metin" bölümünü ve açıklama önerisini görür. Doğruluk kontrolü yine Opus'la; yeni giren iddialar her dosyanın "Doğruluk ve risk notu"nda.
+   2. **Pilot v2 (3 metin):** `icerik/siparis_2026-12-10/faz1_pilot/` altında `01_…_v2.md`, `04_…_v2.md`, `05_…_v2.md` ve `faz1_pilot_v2.csv`. 10 Aralık geri bildirimindeki maddelerin hepsi uygulandı; değişiklik listesi her dosyanın "Yazar notu"nda.
+   3. **Çıktı:** `geri_bildirim_v3.md` (sessiz 21) ve `geri_bildirim_2026-12-10_v2.md` (pilot), önceki geri bildirimlerle aynı biçimde; v2 ve v3 puanı yan yana.
+   4. **1229:** ekip kararı gereği bu son tur; 4.4'ün altındaysa köprü havuzundan çıkar.
+   5. **1129 Türkçe çevirisi hazır:** `yazar_v2/1129_tr.md` (8 paragraf, 27 cümle, İngilizceyle birebir). Türkçe denetimi Tomris'te.
+   6. **Seslendirme notu (şimdi iş değil):** 1125'te "şalgam", 1228'de "Cádiz" geçiyor; okunuşlar dosyalarda.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
