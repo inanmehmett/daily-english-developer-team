@@ -17,7 +17,7 @@ Bu partide 21 metnin A1 olan 10'u var. Kalan 11 metin (9 A2, 2 B1) sıradaki par
 | [1129](1129_v2.md) | Mexico Drank Its Chocolate | 3.0 | 223 | 4.6 |
 | [1251](1251_v2.md) | The Ferry Simit | 2.6 | 257 | 4.8 |
 
-Kendi puanım yalnız yön gösterir; pilotta kendi puanım değerlendiricilerin ortalamasından 0.1–0.4 yüksek çıkmıştı.
+Kendi puanım yalnız yön gösterir; pilotta beş metnin dördünde kendi puanım değerlendiricilerin ortalamasından 0.3–0.4 yüksek çıkmıştı.
 
 ## Her dosyada
 - Ne değişti (değerlendiricinin her sorununa karşılık)
