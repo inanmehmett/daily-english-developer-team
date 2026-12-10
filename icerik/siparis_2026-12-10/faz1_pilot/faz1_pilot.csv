@@ -1,0 +1,322 @@
+Slug,Level,Group,Category,Type,JourneyClass,TitleEN,SubtitleEN,TitleTR,DescriptionTR,IntroHookTR,WordCount,Spelling,TextEN,TextTR,QuizJSON,VocabularyJSON,CoverBrief,Source,File
+daily-life-dont-go-into-the-kitchen,A1,Günlük hayat,Daily Life,kurgu,"Başlangıç durağı (ilk durak, 150 kelimenin altında)",Don't Go Into the Kitchen,Tom only wants water,Mutfağa Girme,Tom yalnızca bir bardak su istiyor. Emma mutfak kapısının önünden çekilmiyor. Mutfakta ne var?,Tom su içmek istiyor. Emma mutfak kapısının önünde duruyor ve çekilmiyor.,148,British,"""Don't go into the kitchen!"" Emma says.
+
+Tom stops. His hand is on the kitchen door.
+
+""Why not?"" he asks.
+
+""Because the kitchen is dirty.""
+
+""It is always dirty.""
+
+""Today it is very dirty.""
+
+""Emma, I only want a glass of water.""
+
+Emma stands in front of the door. ""Drink in the bathroom,"" she says.
+
+""There is no glass in the bathroom.""
+
+""You have hands.""
+
+Tom goes to the bathroom. He drinks water from his hands. He comes back. Emma is still at the door.
+
+At eight, six friends come. Now Emma opens the kitchen door. On the table, there is a big cream cake.
+
+""Happy birthday, Tom!"" they all say.
+
+Tom laughs. ""I knew about the cake,"" he says.
+
+""How did you know?"" Emma asks.
+
+Tom puts a finger on her nose. His finger is white now.
+
+""You had cream on your nose all evening,"" he says.","""Mutfağa girme!"" diyor Emma.
+
+Tom duruyor. Eli mutfak kapısında.
+
+""Neden?"" diye soruyor.
+
+""Çünkü mutfak kirli.""
+
+""Orası hep kirli.""
+
+""Bugün çok kirli.""
+
+""Emma, yalnızca bir bardak su istiyorum.""
+
+Emma kapının önünde duruyor. ""Banyoda iç,"" diyor.
+
+""Banyoda bardak yok.""
+
+""Ellerin var.""
+
+Tom banyoya gidiyor. Suyu avuçlarından içiyor. Geri geliyor. Emma hâlâ kapıda.
+
+Saat sekizde altı arkadaş geliyor. Emma şimdi mutfak kapısını açıyor. Masada büyük, kremalı bir pasta var.
+
+""İyi ki doğdun Tom!"" diyorlar hep birlikte.
+
+Tom gülüyor. ""Pastayı biliyordum,"" diyor.
+
+""Nereden bildin?"" diye soruyor Emma.
+
+Tom parmağını onun burnuna koyuyor. Parmağı artık beyaz.
+
+""Bütün akşam burnunda krema vardı,"" diyor.","[{""type"": ""MultipleChoice"", ""question"": ""What does Tom want from the kitchen?"", ""options"": [""A glass of water"", ""A piece of cake"", ""His phone"", ""A clean cup""], ""correct"": ""A glass of water"", ""explanation"": ""\""Emma, I only want a glass of water.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Where does Tom drink water?"", ""options"": [""In the kitchen"", ""In the bathroom"", ""In the garden"", ""At a friend's house""], ""correct"": ""In the bathroom"", ""explanation"": ""\""Tom goes to the bathroom. He drinks water from his hands.\""""}, {""type"": ""TrueFalse"", ""question"": ""Emma opens the kitchen door before the friends come."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""At eight, six friends come. Now Emma opens the kitchen door.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Because the kitchen is ______.\"""", ""options"": [""small"", ""cold"", ""dirty"", ""new""], ""correct"": ""dirty"", ""explanation"": ""\""Because the kitchen is dirty.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why does Emma say \""Don't go into the kitchen\""?"", ""options"": [""Because she is cooking dinner"", ""Because Tom's birthday cake is there"", ""Because the kitchen is really very dirty"", ""Because the door is broken""], ""correct"": ""Because Tom's birthday cake is there"", ""explanation"": ""Mutfakta Tom'un doğum günü pastası var; Emma sürprizi saklıyor.""}]","[{""word"": ""kitchen"", ""tr"": ""mutfak"", ""example"": ""\""Don't go into the kitchen!\"" Emma says."", ""WordLevel"": ""A1""}, {""word"": ""dirty"", ""tr"": ""kirli"", ""example"": ""\""Because the kitchen is dirty.\"""", ""WordLevel"": ""A1""}, {""word"": ""glass"", ""tr"": ""bardak"", ""example"": ""\""Emma, I only want a glass of water.\"""", ""WordLevel"": ""A1""}, {""word"": ""bathroom"", ""tr"": ""banyo"", ""example"": ""Tom goes to the bathroom."", ""WordLevel"": ""A1""}, {""word"": ""cake"", ""tr"": ""pasta"", ""example"": ""On the table, there is a big cream cake."", ""WordLevel"": ""A1""}, {""word"": ""nose"", ""tr"": ""burun"", ""example"": ""Tom puts a finger on her nose."", ""WordLevel"": ""A1""}]","Dikey 3:4. Sıcak renkli bir ev koridoru. Kapalı mutfak kapısının önünde kollarını iki yana açmış, gülümseyen bir kadın; burnunun ucunda küçük beyaz bir krema lekesi. Önde, elinde boş bardakla bekleyen bir adamın omzu ve eli. Kapının altından sarı ışık sızıyor. Yazı yok.",,01_daily-life-dont-go-into-the-kitchen.md
+family-show-me-your-dinner,A1,Günlük hayat,Family,kurgu,Başlangıç durağı,Show Me Your Dinner,"Bread, ketchup and Mum",Akşam Ne Yedin?,Annesi telefonda Ali'nin akşam yemeğini görmek istiyor. Ali'nin yemeği ekmek ve ketçap. Yan komşunun yemeği ise sıcak.,"Annesi ekranda: ""Yemeğini göster."" Ali'nin yatağında yalnız ketçaplı ekmek var.",176,British,"""Show me your dinner,"" Mum says.
+
+Ali looks at his phone. Mum's face is very big on it. She is far away, but she sees everything.
+
+His dinner is on the bed. It is bread with ketchup. Mum must not see it.
+
+""One minute, Mum,"" he says. ""The internet is bad.""
+
+He puts the phone down and runs next door. Mrs Hill opens her door.
+
+""Mrs Hill, can I have your dinner?""
+
+""My dinner?""
+
+""Only for two minutes. Please!""
+
+Ali runs back with her dinner. It is still hot.
+
+""Look, Mum. Chicken and rice.""
+
+Mum looks at it for a long time. ""Very good,"" she says. ""Did you cook it?""
+
+""Yes, Mum.""
+
+Then Mrs Hill walks into the room. ""Ali, I am hungry,"" she says. ""Give me my dinner.""
+
+""Ali,"" Mum says. ""Who is that? Give her the phone.""
+
+Ali gives Mrs Hill the phone.
+
+Now Mum calls every evening. But she does not call Ali. She calls Mrs Hill.
+
+""What did he eat today?"" she asks.
+
+Mrs Hill always knows. She cooks for two now.","""Yemeğini göster,"" diyor annesi.
+
+Ali telefonuna bakıyor. Annesinin yüzü ekranda kocaman. Annesi çok uzakta ama her şeyi görüyor.
+
+Ali'nin akşam yemeği yatağın üstünde. Ketçaplı ekmek. Annesi bunu görmemeli.
+
+""Bir dakika anne,"" diyor. ""İnternet kötü.""
+
+Telefonu bırakıp yan kapıya koşuyor. Mrs Hill kapısını açıyor.
+
+""Mrs Hill, akşam yemeğinizi alabilir miyim?""
+
+""Benim yemeğimi mi?""
+
+""Yalnızca iki dakikalığına. Lütfen!""
+
+Ali onun yemeğiyle koşarak dönüyor. Yemek hâlâ sıcak.
+
+""Bak anne. Tavuk ve pilav.""
+
+Annesi yemeğe uzun uzun bakıyor. ""Çok güzel,"" diyor. ""Sen mi pişirdin?""
+
+""Evet anne.""
+
+O sırada Mrs Hill odaya giriyor. ""Ali, ben açım,"" diyor. ""Yemeğimi ver.""
+
+""Ali,"" diyor annesi. ""O kim? Telefonu ona ver.""
+
+Ali telefonu Mrs Hill'e veriyor.
+
+Annesi artık her akşam arıyor. Ama Ali'yi aramıyor. Mrs Hill'i arıyor.
+
+""Bugün ne yedi?"" diye soruyor.
+
+Mrs Hill her zaman biliyor. Artık iki kişilik yemek yapıyor.","[{""type"": ""MultipleChoice"", ""question"": ""What is Ali's dinner?"", ""options"": [""Chicken and rice"", ""Fish and salad"", ""Bread with ketchup"", ""Soup""], ""correct"": ""Bread with ketchup"", ""explanation"": ""\""It is bread with ketchup.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Whose dinner does Ali show to Mum?"", ""options"": [""Mrs Hill's dinner"", ""His own dinner"", ""A friend's dinner"", ""Mum's dinner""], ""correct"": ""Mrs Hill's dinner"", ""explanation"": ""\""Ali runs back with her dinner.\""""}, {""type"": ""TrueFalse"", ""question"": ""Ali cooked the chicken and rice."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Mrs Hill, can I have your dinner?\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""Ali, I am hungry,\"" she says. \""Give me my ______.\"""", ""options"": [""phone"", ""dinner"", ""money"", ""book""], ""correct"": ""dinner"", ""explanation"": ""\""Give me my dinner.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why does Mum call Mrs Hill every evening now?"", ""options"": [""Because Ali has no phone"", ""Because Mrs Hill knows what Ali eats"", ""Because Mrs Hill is her sister"", ""Because the internet is bad""], ""correct"": ""Because Mrs Hill knows what Ali eats"", ""explanation"": ""Ali'nin yemeğini artık Mrs Hill pişiriyor; ne yediğini en iyi o biliyor.""}]","[{""word"": ""dinner"", ""tr"": ""akşam yemeği"", ""example"": ""\""Show me your dinner,\"" Mum says."", ""WordLevel"": ""A1""}, {""word"": ""call"", ""tr"": ""aramak (telefonla)"", ""example"": ""Now Mum calls every evening."", ""WordLevel"": ""A1""}, {""word"": ""cook"", ""tr"": ""yemek pişirmek"", ""example"": ""She cooks for two now."", ""WordLevel"": ""A1""}, {""word"": ""run"", ""tr"": ""koşmak"", ""example"": ""Ali runs back with her dinner."", ""WordLevel"": ""A1""}, {""word"": ""give"", ""tr"": ""vermek"", ""example"": ""Ali gives Mrs Hill the phone."", ""WordLevel"": ""A1""}, {""word"": ""minute"", ""tr"": ""dakika"", ""example"": ""\""Only for two minutes. Please!\"""", ""WordLevel"": ""A1""}]","Dikey 3:4. Küçük, dağınık bir öğrenci odası. Genç bir adam bir elinde telefonu kendine doğru tutuyor, öbür elinde buharı tüten bir tabak tavuklu pilav. Telefon ekranında gözlüklü, dikkatle bakan bir anne yüzü. Arkadaki kapı aralığında kollarını kavuşturmuş, gülümseyen yaşlıca bir komşu kadın. Yatağın üstünde ketçap şişesi ve bir dilim ekmek. Yazı yok.",,02_family-show-me-your-dinner.md
+family-one-more-story,A1,Günlük hayat,Family,kurgu,Başlangıç durağı,One More Story,Dad has ten minutes,Bir Masal Daha,"Maç on dakika sonra başlıyor. Mia bir masal daha istiyor, sonra bir tane daha. Baba maça yetişebilecek mi?","Maç on dakika sonra başlıyor. Mia yatağında, elinde kitap: ""Bir masal daha.""",175,British,"""One more story,"" Mia said.
+
+Dad looked at the clock. The match started in ten minutes.
+
+""It is late, Mia. Close your eyes.""
+
+""One more. A short one. Please, Dad.""
+
+Dad opened the book again. He read very fast.
+
+""That was too fast,"" Mia said. ""Read it again. Slowly.""
+
+Dad read it again. Outside, people shouted. The match was on.
+
+""Was that a goal?"" Mia asked.
+
+""I don't know,"" Dad said. ""I am here with you.""
+
+""Good. Now the story about the bear.""
+
+""Mia, no.""
+
+""It is very short.""
+
+It was not short. Dad read and read. The bed was warm. The room was quiet. Slowly, his eyes closed.
+
+Mia looked at him. Dad was sleeping. She put her blanket on him. She turned off the light. Then she went to the TV.
+
+In the morning, Dad opened his eyes. He was in Mia's bed. Mia sat next to him.
+
+""Good morning, Dad. We won, two to one.""
+
+""You watched the match?""
+
+""All of it. Now close your eyes. I will tell you the story.""","""Bir masal daha,"" dedi Mia.
+
+Babası saate baktı. Maç on dakika sonra başlıyordu.
+
+""Geç oldu Mia. Gözlerini kapat.""
+
+""Bir tane daha. Kısa bir tane. Lütfen baba.""
+
+Babası kitabı yeniden açtı. Çok hızlı okudu.
+
+""Bu çok hızlıydı,"" dedi Mia. ""Bir daha oku. Yavaş yavaş.""
+
+Babası bir daha okudu. Dışarıda insanlar bağırdı. Maç başlamıştı.
+
+""Gol mü oldu?"" diye sordu Mia.
+
+""Bilmiyorum,"" dedi babası. ""Ben burada, seninleyim.""
+
+""Güzel. Şimdi ayı masalı.""
+
+""Mia, hayır.""
+
+""Çok kısa.""
+
+Kısa değildi. Babası okudu, okudu. Yatak sıcaktı. Oda sessizdi. Gözleri yavaş yavaş kapandı.
+
+Mia ona baktı. Babası uyuyordu. Battaniyesini onun üstüne örttü. Işığı kapattı. Sonra televizyonun başına gitti.
+
+Sabah babası gözlerini açtı. Mia'nın yatağındaydı. Mia yanında oturuyordu.
+
+""Günaydın baba. Kazandık, iki bir.""
+
+""Maçı sen mi izledin?""
+
+""Hepsini. Şimdi gözlerini kapat. Sana masalını anlatacağım.""","[{""type"": ""MultipleChoice"", ""question"": ""What does Dad want to do?"", ""options"": [""Read a new book"", ""Watch the match"", ""Go to bed early"", ""Cook dinner""], ""correct"": ""Watch the match"", ""explanation"": ""\""Dad looked at the clock. The match started in ten minutes.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Which story does Mia ask for last?"", ""options"": [""The story about the bear"", ""The story about the match"", ""The story about Dad"", ""The story about the clock""], ""correct"": ""The story about the bear"", ""explanation"": ""\""Good. Now the story about the bear.\""""}, {""type"": ""TrueFalse"", ""question"": ""Mia fell asleep before Dad."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Mia looked at him. Dad was sleeping.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""It was not ______. Dad read and read.\"""", ""options"": [""late"", ""warm"", ""short"", ""fast""], ""correct"": ""short"", ""explanation"": ""\""It was not short. Dad read and read.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why did Dad not see the match?"", ""options"": [""Because he fell asleep in Mia's bed"", ""Because Mia turned off the TV"", ""Because the match was in the morning"", ""Because the TV was broken""], ""correct"": ""Because he fell asleep in Mia's bed"", ""explanation"": ""Babası masal okurken Mia'nın yatağında uyuyakaldı; maçı Mia izledi.""}]","[{""word"": ""story"", ""tr"": ""masal, hikâye"", ""example"": ""\""One more story,\"" Mia said."", ""WordLevel"": ""A1""}, {""word"": ""match"", ""tr"": ""maç"", ""example"": ""The match started in ten minutes."", ""WordLevel"": ""A1""}, {""word"": ""short"", ""tr"": ""kısa"", ""example"": ""It was not short."", ""WordLevel"": ""A1""}, {""word"": ""fast"", ""tr"": ""hızlı"", ""example"": ""He read very fast."", ""WordLevel"": ""A1""}, {""word"": ""again"", ""tr"": ""yeniden, bir daha"", ""example"": ""Dad opened the book again."", ""WordLevel"": ""A1""}, {""word"": ""eyes"", ""tr"": ""gözler"", ""example"": ""Slowly, his eyes closed."", ""WordLevel"": ""A1""}]","Dikey 3:4. Gece lambasının sarı ışığında bir çocuk odası. Küçük yatakta, elinde açık bir masal kitabıyla uyuyakalmış bir baba; üstüne yıldızlı bir battaniye örtülmüş. Kapı aralığında pijamalı küçük bir kız, parmak uçlarında odadan çıkıyor; koridordan televizyonun mavi ışığı geliyor. Yazı yok.",,03_family-one-more-story.md
+mystery-who-ate-my-biscuits,A1,Gizem ve efsane,Mystery,kurgu (küçük gizem),Başlangıç durağı,Who Ate My Biscuits?,Not a mouse. Not the cleaner.,Bisküvileri Kim Yedi?,"Nora'nın masasındaki bisküvi kutusu her sabah boş. Fare kutu açamaz, temizlikçi yalnız cuma geliyor. Peki kim?",Akşam dolu olan kutu sabah bomboş. Yerdeki kırıntılar büyük bir kapıya gidiyor.,192,British,"The box was full in the evening. In the morning, there was nothing in it.
+
+Nora looked at the box on her desk. ""Who ate my biscuits?"" she asked.
+
+""Not me,"" Ben said. ""Maybe it was a mouse.""
+
+""A mouse can't open a box, Ben.""
+
+""Then maybe it was the cleaner.""
+
+""She only comes on Fridays.""
+
+Nora put new biscuits in the box. The next morning, there was nothing in it again. But this time, there was something on the floor. Small pieces of biscuit. Crumbs.
+
+The crumbs made a line. The line went out of the room. It stopped at a big door. This was the office of Mr Ross. Everybody in the building worked for him.
+
+Nora said nothing to Ben. That evening, she put new biscuits in the box. She put a note in it too.
+
+""Please take only two.""
+
+In the morning, the box was full. But these were not her biscuits. They were big, expensive chocolates. And there was a new note from Mr Ross.
+
+""Sorry. I work late, and I get hungry.""
+
+Nora ate one chocolate. Then she wrote a new note.
+
+""More of these, please.""","Kutu akşam doluydu. Sabah içinde hiçbir şey yoktu.
+
+Nora masasındaki kutuya baktı. ""Bisküvilerimi kim yedi?"" diye sordu.
+
+""Ben değil,"" dedi Ben. ""Belki fare yemiştir.""
+
+""Fare kutu açamaz, Ben.""
+
+""O zaman belki temizlikçidir.""
+
+""O yalnızca cuma günleri geliyor.""
+
+Nora kutuya yeni bisküviler koydu. Ertesi sabah kutuda yine hiçbir şey yoktu. Ama bu kez yerde bir şey vardı. Küçük bisküvi parçaları. Kırıntılar.
+
+Kırıntılar bir çizgi oluşturuyordu. Çizgi odadan dışarı çıkıyordu. Büyük bir kapının önünde bitiyordu. Burası Mr Ross'un odasıydı. Binadaki herkes onun için çalışıyordu.
+
+Nora, Ben'e hiçbir şey söylemedi. O akşam kutuya yeni bisküviler koydu. İçine bir de not koydu.
+
+""Lütfen yalnızca iki tane alın.""
+
+Sabah kutu doluydu. Ama bunlar onun bisküvileri değildi. Büyük, pahalı çikolatalardı. Bir de Mr Ross'tan yeni bir not vardı.
+
+""Özür dilerim. Geç saate kadar çalışıyorum ve acıkıyorum.""
+
+Nora bir çikolata yedi. Sonra yeni bir not yazdı.
+
+""Bunlardan biraz daha lütfen.""","[{""type"": ""MultipleChoice"", ""question"": ""Where was the box?"", ""options"": [""In the kitchen"", ""On Nora's desk"", ""In Mr Ross's office"", ""On the floor""], ""correct"": ""On Nora's desk"", ""explanation"": ""\""Nora looked at the box on her desk.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What did Nora see on the floor?"", ""options"": [""A small mouse"", ""A new note"", ""Small pieces of biscuit"", ""Big chocolates""], ""correct"": ""Small pieces of biscuit"", ""explanation"": ""\""Small pieces of biscuit. Crumbs.\""""}, {""type"": ""TrueFalse"", ""question"": ""Nora told Ben about Mr Ross."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""Nora said nothing to Ben.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""A mouse can't open a ______, Ben.\"""", ""options"": [""box"", ""door"", ""book"", ""bag""], ""correct"": ""box"", ""explanation"": ""\""A mouse can't open a box, Ben.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why did Mr Ross eat the biscuits?"", ""options"": [""Because he had no money"", ""Because he did not like Nora"", ""Because he worked late and got hungry"", ""Because it was a game with Ben""], ""correct"": ""Because he worked late and got hungry"", ""explanation"": ""Mr Ross geç saate kadar çalışıyor ve acıkıyor; notunda bunu kendisi yazıyor.""}]","[{""word"": ""box"", ""tr"": ""kutu"", ""example"": ""The box was full in the evening."", ""WordLevel"": ""A1""}, {""word"": ""biscuit"", ""tr"": ""bisküvi"", ""example"": ""Small pieces of biscuit."", ""WordLevel"": ""A1""}, {""word"": ""full"", ""tr"": ""dolu"", ""example"": ""In the morning, the box was full."", ""WordLevel"": ""A1""}, {""word"": ""morning"", ""tr"": ""sabah"", ""example"": ""In the morning, there was nothing in it."", ""WordLevel"": ""A1""}, {""word"": ""evening"", ""tr"": ""akşam"", ""example"": ""The box was full in the evening."", ""WordLevel"": ""A1""}, {""word"": ""line"", ""tr"": ""çizgi"", ""example"": ""The crumbs made a line."", ""WordLevel"": ""A2""}]","Dikey 3:4. Akşam, boş bir ofis. Önde bir masanın üstünde kapağı açık, boş bir teneke bisküvi kutusu. Yerde kutudan başlayıp koridorun sonundaki büyük, aralık bir kapıya uzanan ince bir kırıntı çizgisi. Kapı aralığından sıcak bir masa lambası ışığı sızıyor. İnsan yüzü yok. Yazı yok.",,04_mystery-who-ate-my-biscuits.md
+legends-the-captains-salt,A1,Gizem ve efsane,Legends,"kurgu (kısa efsane, yeniden anlatım)",Başlangıç durağı,The Captain's Salt,One word he did not learn,Denizin Dibinde,"Küçük makine ne istersen yapıyor: ekmek, balık, tuz. Kaptan onu alıp gemisine koşuyor. Ama durdurma sözünü öğrenmeden.","Yaşlı adam ""Tuz!"" diyor ve küçük makine dönmeye başlıyor. Kaptan onu istiyor.",194,British,"""Salt!"" the old man said.
+
+The little machine on the table began to turn. White salt came out of it.
+
+The captain's eyes got big. In those days, salt was very expensive.
+
+""Does it make anything?"" he asked.
+
+""Anything. Bread, fish, salt. You only say the word.""
+
+""I want it. Here is my money.""
+
+""Wait,"" the old man said. ""First learn the stop word.""
+
+But the captain did not wait. He took the machine and ran to his ship.
+
+Far out at sea, he put it down. ""Salt!"" he said.
+
+Salt came out, more and more. Soon there was a small hill of salt.
+
+""Good. Stop now,"" the captain said.
+
+The machine did not stop.
+
+""Stop! Please! No more!""
+
+The salt was at his feet, then at his legs. The ship was full of salt. It was too heavy. It went down under the water.
+
+The captain swam home. He had no ship and no salt.
+
+And the little machine? It is still down there, under the sea. Nobody said the stop word. It is still making salt today.
+
+This summer, put a little sea water in your mouth. That is the captain's salt.","""Tuz!"" dedi yaşlı adam.
+
+Masadaki küçük makine dönmeye başladı. İçinden beyaz tuz çıktı.
+
+Kaptanın gözleri kocaman oldu. O günlerde tuz çok pahalıydı.
+
+""Her şeyi yapıyor mu?"" diye sordu.
+
+""Her şeyi. Ekmek, balık, tuz. Yalnızca sözü söylüyorsun.""
+
+""Onu istiyorum. İşte param.""
+
+""Bekle,"" dedi yaşlı adam. ""Önce durdurma sözünü öğren.""
+
+Ama kaptan beklemedi. Makineyi aldı ve gemisine koştu.
+
+Denizin ortasında onu yere koydu. ""Tuz!"" dedi.
+
+Tuz çıktı, çıktıkça çıktı. Çok geçmeden küçük bir tuz tepesi oldu.
+
+""Güzel. Şimdi dur,"" dedi kaptan.
+
+Makine durmadı.
+
+""Dur! Lütfen! Yeter!""
+
+Tuz önce ayaklarına, sonra bacaklarına geldi. Gemi tuzla doldu. Çok ağırdı. Suyun altına indi.
+
+Kaptan yüzerek evine döndü. Ne gemisi kalmıştı ne tuzu.
+
+Ya küçük makine? Hâlâ orada, denizin altında. Durdurma sözünü kimse söylemedi. Bugün hâlâ tuz yapıyor.
+
+Bu yaz ağzına biraz deniz suyu al. O, kaptanın tuzu.","[{""type"": ""MultipleChoice"", ""question"": ""What came out of the little machine?"", ""options"": [""Gold"", ""White salt"", ""Water"", ""Bread""], ""correct"": ""White salt"", ""explanation"": ""\""White salt came out of it.\""""}, {""type"": ""MultipleChoice"", ""question"": ""What did the old man say to the captain?"", ""options"": [""\""Give me more money.\"""", ""\""Don't go to sea.\"""", ""\""First learn the stop word.\"""", ""\""Bring it back tomorrow.\""""], ""correct"": ""\""First learn the stop word.\"""", ""explanation"": ""\""Wait,\"" the old man said. \""First learn the stop word.\""""}, {""type"": ""TrueFalse"", ""question"": ""The captain learned the stop word."", ""options"": [""True"", ""False""], ""correct"": ""False"", ""explanation"": ""\""But the captain did not wait.\""""}, {""type"": ""FillInTheBlank"", ""question"": ""\""He took the machine and ran to his ______.\"""", ""options"": [""ship"", ""house"", ""shop"", ""table""], ""correct"": ""ship"", ""explanation"": ""\""He took the machine and ran to his ship.\""""}, {""type"": ""MultipleChoice"", ""question"": ""Why did the ship go down?"", ""options"": [""Because the sea was very cold"", ""Because it was full of salt and too heavy"", ""Because the captain was sleeping"", ""Because the ship was very old""], ""correct"": ""Because it was full of salt and too heavy"", ""explanation"": ""Makine durmadı; gemi tuzla doldu ve çok ağırlaştı.""}]","[{""word"": ""salt"", ""tr"": ""tuz"", ""example"": ""White salt came out of it."", ""WordLevel"": ""A1""}, {""word"": ""ship"", ""tr"": ""gemi"", ""example"": ""The ship was full of salt."", ""WordLevel"": ""A2""}, {""word"": ""sea"", ""tr"": ""deniz"", ""example"": ""It is still down there, under the sea."", ""WordLevel"": ""A1""}, {""word"": ""word"", ""tr"": ""söz, kelime"", ""example"": ""Nobody said the stop word."", ""WordLevel"": ""A1""}, {""word"": ""wait"", ""tr"": ""beklemek"", ""example"": ""But the captain did not wait."", ""WordLevel"": ""A1""}, {""word"": ""stop"", ""tr"": ""durmak, durdurmak"", ""example"": ""The machine did not stop."", ""WordLevel"": ""A1""}]","Dikey 3:4. Deniz altı, yeşil mavi su. Kumlu dipte küçük, eski bir el değirmeni duruyor; kolu kendi kendine dönüyor ve içinden yukarı doğru beyaz bir tuz bulutu yükseliyor. Çok yukarıda, su yüzeyinde ışık ve küçük bir yelkenlinin gölgesi. Yazı yok.","Kaynak anlatı: Norveç halk masalı ""Why the Sea Is Salt"" (Asbjørnsen ve Moe derlemesi, 19. yüzyıl; telifsiz). Benzerleri Kuzey Avrupa'da yaygın.",05_legends-the-captains-salt.md
