@@ -507,6 +507,13 @@ T18. **Kuyruk 58: Sipariş son sistemle üretilecek (Mehmet, 10 Ara 22:30: "sipa
    4. **Ses:** iki çıtayı geçen ve yolculukta boş hücreyi dolduran metinler önce. Liste Mehmet'e gider; ElevenLabs harcaması ve canlıya yazma onun "yap"ıyla.
    5. **Ekip (Tomris, Paul, Nassim):** kart geri bildirimlerine itiraz turu. Türkçe ad ve açıklama denetimi Tomris'te.
 
+T19. **Kuyruk 59: Değerlendirici gerçek okuru öngörüyor mu? (yazar sohbeti, 11 Ara 00:50; Mehmet'in sorusu: "Sorun değerlendirmede mi, metinlerde mi? Değerlendirmenin kaçırdığı noktalar var mı?"; salt okuma)**
+   1. **Puan ile bitirme:** en az 20 başlatanı olan müşteri metinleri için (kuyruk 55 tablosundaki 14 metin ve varsa yenileri) Sonnet ve Opus okur puanını, kelime sayısını ve bitirme oranını yan yana yaz. Soru: aynı uzunluk bandında yüksek puanlı metin daha çok mu bitiriliyor? İlk bakışta ters örnekler var: vitrin çıtasını geçen 1085 (%73) ve 1070 (%70) bitirmede en altta; 124 (%89) ve 127 (%97) vitrin listesinde yok. Örneklem küçük ve yolculuktaki sıra etkili; bunu tabloda belirt.
+   2. **Devam:** aynı metinler için bitirenin bir sonraki metni açma oranı (varsa ertesi gün dönüş). Bitirme uzunluğa bağlı; değerlendiricinin ölçtüğü "çekim" belki burada görünür.
+   3. **Aynı metne iki kez:** aynı değerlendirici aynı 10 metni ikinci kez puanlasın. Fark dağılımı ne? Çıta 4.4 ve geçmeyen metinlerin çoğu 4.0–4.3'te; gürültü ±0.2 ise geç/kal kararının ne kadarı gürültü?
+   4. **A1 okur gözü:** 2 Aralık'taki "kör okur (seviyeye uygun Türk yetişkin)" yöntemiyle, pilot 2 ve 3 (geçti), pilot 4 ve 5 (kaldı) ve 1251 için: okur hangisini bitirir, hangisini arkadaşına gönderir, dönüşü önceden tahmin ediyor mu? Değerlendirici dönüşü ilk ipucunda çözüyor; A1 okuru çözüyor mu, bilinmiyor.
+   5. Çıktı: `raporlar/2026-12-11_degerlendirici_gecerlilik.md`. Karar ekipte: çıta ve ölçüt bu veriye göre gözden geçirilir.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
