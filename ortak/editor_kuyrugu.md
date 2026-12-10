@@ -495,6 +495,13 @@ T17. **Kuyruk 57: Yazarın düzeltmeleri, ikinci kör değerlendirme (Mehmet, 10
    5. **1129 Türkçe çevirisi hazır:** `yazar_v2/1129_tr.md` (8 paragraf, 27 cümle, İngilizceyle birebir). Türkçe denetimi Tomris'te.
    6. **Seslendirme notu (şimdi iş değil):** 1125'te "şalgam", 1228'de "Cádiz" geçiyor; okunuşlar dosyalarda.
 
+T18. **Kuyruk 58: Sipariş son sistemle üretilecek (Mehmet, 10 Ara 22:30: "siparişte metinler vardı. Son sistemimiz ile yazımını sağlamak için ekibe bilgi ver ve en kaliteli şekilde önce planlasın sonra üretsin. Ardından kalite testinden geçmiş olan ve bize acil gerekli olan metinlerin seslerini üreteceğiz")** · sipariş v4 "Üretim akışı"
+   1. **Yazar:** ilk parti yalnız 8 plan kartı: beş pilotun yeni kartları ve A1 Günlük hayat ile A1 Gizem ve efsane hücrelerini tamamlayan 3 kart. Başlangıç mesajı güncellendi: `ortak/yazar_sohbeti_baslangic.md`.
+   2. **Editör:** kartları kör değerlendirir (Sonnet ve Opus, `rubrik_plan.md`, kart çıtası). Tam metinde sırayla bağımsız iz taraması (yazar Fable → tarayan Opus), doğruluk kontrolü ve okur değerlendirmesi.
+   3. **Mevcut katalog:** yolculuğa uygun 74 canlı metin Opus'la ikinci kez değerlendiriliyor (10 Ara gece). İki değerlendiricide okur çıtasını geçenler sipariş adedinden düşülür.
+   4. **Ses:** iki çıtayı geçen ve yolculukta boş hücreyi dolduran metinler önce. Liste Mehmet'e gider; ElevenLabs harcaması ve canlıya yazma onun "yap"ıyla.
+   5. **Ekip (Tomris, Paul, Nassim):** kart geri bildirimlerine itiraz turu. Türkçe ad ve açıklama denetimi Tomris'te.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"

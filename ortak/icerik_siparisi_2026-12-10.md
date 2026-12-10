@@ -7,6 +7,8 @@
 > - 22 karakteri aşan örnek ad değiştirildi.
 > - Duygu havuzu belirlendi.
 
+> **v4, son sistem (Mehmet, 10 Ara 22:30):** "Siparişteki metinler son sistemimizle yazılsın; en kaliteli şekilde önce planlasın sonra üretsin." Üretim aşağıdaki "Üretim akışı" bölümündeki sırayla yürür. Tam metin yalnız kartı geçen plandan yazılır.
+
 > **v3, Mehmet'in çıtası (10 Ara):** "3.6 geçer değil bizim için, viral içerik arıyoruz." Geçme çıtası yükseldi (aşağıda "Kalite ölçütü"). Mevcut katalogdan bu çıtayı geçen kısa metin çok az olduğu için adetler yeniden hesaplandı: 72 → 120 metin; 19'u ekibin 21 metinlik yeniden yazım sonucuna kadar beklemede (`raporlar/2026-12-10_sessiz_21_metin/`).
 
 
@@ -83,6 +85,29 @@ Hiçbir metin plan kartı onaylanmadan yazılmaz. Gerekçe: pilotlarda cümle d�
 4. Kart geçince tam metin yazılır ve aşağıdaki kalite ölçütüyle değerlendirilir.
 5. Bilgi metinlerinde de kart var: mekân ve karakter yerine okuru içine alan sahne ve kişi (1251 ve 1137 sahneye dönünce yükseldi). A1–A2 bilgi metni bu çıtayı nadiren geçer; başlangıç durakları için kurgu tercih edilir.
 
+## Üretim akışı (son sistem, Mehmet 10 Ara)
+Her metin bu yedi adımdan sırayla geçer. Bir adımı geçmeyen metin bir sonrakine gitmez.
+
+| Adım | Kim | Ne | Geçme koşulu |
+|---|---|---|---|
+| 1. Plan kartı | Yazar | Yukarıdaki "Plan kartı" alanları. Kartlar hücre hücre, en çok 8'lik partiler halinde gelir | – |
+| 2. Kart değerlendirmesi | Editör | Sonnet ve Opus, kör, plan ölçütüyle | Kart çıtası (yukarıda). Geçmeyen kart gerekçesiyle döner; iki turda geçmeyen fikir bırakılır, yerine yeni fikir gelir |
+| 3. Tam metin | Yazar | Yalnız geçen karttan; kartın olay sırası, ipuçları ve sonu korunur | Yazarın kendi kontrolü (teslim listesi 1–12) |
+| 4. Bağımsız iz taraması | Editör | Metni **yazmayan** bir model metnin tamamında dört yapay zekâ izini arar ve her biri için alıntı, tür ve önerilen düzeltme listeler. Yazar Fable ise tarayan Opus, yazar Opus ise tarayan Fable | Yazar listeyi uygular ya da gerekçeyle reddeder |
+| 5. Doğruluk | Editör | Bilgi metinlerinde ve gerçek olaylarda ayrı bir kontrol: her ad, sayı, tarih ve iddia | Bulgu kalmaz |
+| 6. Okur değerlendirmesi | Editör | Sonnet ve Opus, kör, okur ölçütüyle | Okur çıtası (4.4; aşağıda "Kalite ölçütü") |
+| 7. Ses ve yayın | Editör | İki çıtayı da geçen metin seslendirilir ve yolculuğa yerleşir | Mehmet'in "yap"ı |
+
+**İz taramasının kuralları (4. adım):**
+- Yazarın kendi metnini taraması işe yaramıyor. Fable kendi metninin yalnız %0–2'sini değiştirdi ve izlerin çoğunu kaçırdı (dört klasikle kör deney, 10 Ara).
+- Bağımsız tarama aynı deneyde ortalamayı insan yazarların düzeyine çıkardı (4.35 → 4.45). Artışı yalnız Opus gördü, Sonnet görmedi. Bu yüzden bulgu hipotezdir; adım ucuz olduğu için uygulanır.
+- **Düzeltme yalnız bulunan ifadeyi değiştirir.** Metne tanım, sözlük açıklaması ya da yeni cümle eklenmez. Open Window deneyinde "snipe, small wild birds that live on wet ground" eki iki değerlendiricinin de puanını düşürdü.
+- Olay, sıra ve son değişmez; tarama yalnız cümle düzeyindedir.
+
+**Öncelik sırası:** Faz 1 önce; Faz 1 içinde A1 → A2 → B1 → B2. Faz 2'nin kartları, Faz 1'in ilk 8 kartı çıtayı geçtikten sonra başlar. Böylece ölçüt ilk partide oturur, kalan partiler daha az geri döner.
+
+**Mevcut katalogdan düşülecekler:** Editör, yolculuğa uygun 74 canlı metni (bağımsız, kısa, Sonnet ≥4.0) Opus'la ikinci kez değerlendiriyor. Okur çıtasını iki değerlendiricide geçenler ilgili hücrenin adedinden düşülür; editör güncel adetleri bu dosyaya yazar.
+
 ## İki çıta (Mehmet onayı, 10 Ara)
 Okur puanı kaliteyi değil çekim gücünü ölçüyor: Kate Chopin'in "A Pair of Silk Stockings" öyküsü 4.3 aldı. Bu yüzden iki ayrı çıta var:
 - **Vitrin çıtası:** başlangıç ve köprü durakları, ilgi alanı yolculukları, sosyal medyaya gidecek metinler. Plan kartı çıtası ve aşağıdaki okur çıtası (4.4). Bu siparişin metinleri vitrin içindir.
@@ -124,6 +149,7 @@ Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçi
     - **Dönem ve dünya uyumu:** Kelime, ölçü, nesne ve deyim hikâyenin yerine ve zamanına uysun (19. yüzyıl Amerika'sında "centimeters" olmaz).
     - **Doğal deyim:** Ana dili İngilizce olan bir yazarın kurmayacağı kalıp yok ("sold and gone as well", "a waterfall of brown water"); anlatıcının sesine birden giren konuşma dili yok ("No, wait.").
     - **İroni ve ses:** Esprili ya da ironik bir anlatıcı sesi düz açıklamaya çevrilmesin.
+    - Yazarın kendi taraması yetmez. Teslimden sonra editör bağımsız tarama yapar ("Üretim akışı" 4. adım).
 
 ## Teslim biçimi ve takvim
 - Tek tablo dosyası (CSV), her satır bir metin, ilk sütun `Slug`. Metin, quiz ve kelime tablosu ayrı sütunlarda ya da ayrı dosyalarda; `Slug` ile eşleşsin.
