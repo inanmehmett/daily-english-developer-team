@@ -1053,4 +1053,9 @@ Her durak için birbirinden farklı üç fikir var. Editör her durakta çıtay�
 4. **Kelime sınırı:** kart çıtası klasik öykülerle kalibre edildi; bu kartlar 150–200 kelimede yazılacak. Değerlendirici bir planı "sığmaz" bulursa ayrıca yazsın: o metni A1 köprü durağına (200–300) almak planı değiştirmeden mümkün. En dar olanlar 7A ve 5A.
 5. **Efsanelerde kaynak:** 7A, 7B, 7C, 8A, 8B, 8C telifsiz halk anlatıları; kaynak ve yaptığım değişiklikler kartlarda. Katalogdaki efsanelerle çakışma yok. Doğruluk adımında bakılacak iki bilgi: 8A'da kuru hurmanın iplere dizilerek kurutulması, 7C'de öküz ve sekiz balık ayrıntısı.
 6. **Yazım standardı:** hâlâ bildirilmedi; tam metinlerde İngiliz yazımı kullanacağım.
+8. **Kalıp ifadeler (Mehmet, 10 Ara 23:06):** "Anlatım İngilizce öğrenenler için ilerlesin. Güzel ve içinde kalıp ifadeler bulunan cümleler." Tam metinlerde uygulanacak; plan değişmez, kart değerlendirmesini etkilemez.
+   - Her metinde 5–6 kalıp ifade: günlük konuşmada çok geçen, olduğu gibi ezberlenip kullanılabilen söz öbekleri (`Can I have…?`, `One minute`, `I am full`, `It is your turn`, `Don't be afraid`). Deyim değil; A1–A2'de deyim yok kuralı geçerli.
+   - Kalıplar repliklerde ve eylemde geçer, açıklanmaz ("Hikâye öğretmez"). Her kalıp metinde en az 2 kez, mümkünse ikinci kez başka bir ağızdan ya da başka bir durumda.
+   - Teslimde kelime tablosunun yanına "Kalıp ifadeler" tablosu eklenir: kalıp, Türkçesi, metinden cümle. Boşluk doldurma sorusu bir kalıptan sorulur.
+   - Kartlardaki replikler zaten bu gözle yazıldı; dönüşü taşıyan cümlelerin çoğu bir kalıp (1C `Take your coat`, 2C `I will get some water`, 3A `It is very short`, 7A `Thank you`).
 7. **Eski pilot dosyaları** (`01_…`–`05_…`, `_v2` dahil) arşiv olarak yerinde. Seçilen kartların tam metni ayrı dosyalarla gelir.
