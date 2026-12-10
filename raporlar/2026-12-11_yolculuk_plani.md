@@ -79,9 +79,9 @@
 | B2 | 3/16 (uzunlarla 7) | siparişte yok | başlangıç 9–13 |
 
 ## Açık noktalar (karar gerektiriyor)
-1. **Mevcut canlı başlangıç durakları ne olacak?** Bugünkü A1 başlangıcında 124 First Ramadan in London (137 kelime) var. Değerlendirici 2.2 verdi, ama gerçek okurda %89 bitiriliyor (117 başlatan). 116 ve 118 de aynı durumda: değerlendirici "at" dedi, okur %86–90 bitiriyor. Değerlendirici puanı ile okur verisi çelişiyor; bu metinler yoldan çıkarılmadan önce ertesi gün dönüş verisine bakılmalı.
+1. **Mevcut canlı başlangıç durakları ne olacak?** Bugünkü A1 başlangıcında 124 First Ramadan in London (137 kelime) var. Değerlendirici 2.2 verdi, ama gerçek okurda bitirme yüksek (kuyruk 55'te %89, 117 başlatan; kayıp noktaları raporunda %72). 116 ve 118 de aynı durumda: değerlendirici "at" dedi, okur %86–90 bitiriyor. Değerlendirici puanı ile okur verisi çelişiyor; bu metinler yoldan çıkarılmadan önce ertesi gün dönüş verisine bakılmalı.
 2. **Uzun metinler.** B1 ve B2'de vitrin çıtasını geçen metinlerin çoğu havuz sınırını aşıyor. Sınır esnetilirse sipariş 12–16 metin azalır, ama bitirme düşebilir.
-3. **Raf çıtasındaki metinler durağa girer mi?** Sipariş "duraklar vitrin içindir" diyor. Bu planda R işaretli 20 metin durakta; çıkarılırlarsa sipariş o kadar artar.
+3. **Raf çıtasındaki metinler durağa girer mi?** Sipariş "duraklar vitrin içindir" diyor. Bu planda R işaretli 22 metin durakta (uzunlarla 27); çıkarılırlarsa sipariş o kadar artar.
 4. **İlgi grubu eşlemesi uygulamada yok.** `Journeys.Interest` tek kategori tutuyor; dört grup için eşleme grup listesine çevrilmeli (editör işi). Ayrıca okur ortalama 6 ilgi seçiyor ve %86'sı Daily Life seçiyor: çoğu okur Günlük hayat yolculuğuna düşecek. En çok okur görecek yolculuk o; en güçlü metinler oraya konmalı.
 5. **Köprü A1 Gizem ve efsane tamamen boş.** A1'de en büyük açık bu.
 
