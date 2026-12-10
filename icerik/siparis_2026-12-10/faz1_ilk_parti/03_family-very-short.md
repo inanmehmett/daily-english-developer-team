@@ -1,6 +1,6 @@
 # 3 · Very Short / Çok Kısa
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). Vitrin çıtasını geçti (4.4). Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). Editörün bağımsız ölçümünde vitrin çıtasını geçti (4.4). 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `family-very-short`

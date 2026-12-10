@@ -1,6 +1,6 @@
 # 2 · Lights Out / Işıklar Söndü
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki değerlendirici "geçer"; ortalama 4.3, ölçüm adayı. Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `daily-life-lights-out`

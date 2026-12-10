@@ -61,6 +61,15 @@ Editör sekiz metni son sürümleriyle, metin başına ayrı çağrıyla yeniden
 - **8'de düzeltme:** "cennet hurması" ve tek başına "hurma" → **Trabzon hurması** (çeviri, quiz açıklaması, kelime tablosu, kaynak satırı; md ve csv). Türkçe ad "Kaplanın Korkusu" ve açıklamada kelime geçmiyor.
 - **Kart çıtası:** 27 kartın 27'si kaldı, tam metinlerin sekizi raf çıtasını geçti. Kart çıtası A1 kısa metinde ayırmıyor; ekip ayrıca konuşacak.
 
+## 3b. Mehmet'in okumasından sonra (11 Ara 01:21)
+
+Mehmet sekiz metni okudu: "Metinler fazla ilgimi çekmedi. Türkçe isim istemiyorduk." 4. metinde "Two sentences, and then the door" cümlesine takıldı.
+
+- **Fiilsiz anlatım cümleleri düzeltildi:** 4 ("Two sentences. Then he closes the door."), 7 ("He wants a big house."), 8 ("He sees yellow and black."). İki yapay zekâ okuru bu cümleleri kusur saymamış, 8'dekini "en iyi an" seçmişti; A1 okuru için fiili okurun tamamlaması gereken cümle yazılmaz. **Seviye kartına öneri:** "A1 anlatımında fiil atılmaz; kalıp sözler, diyalogdaki kısa cevaplar ve bir önceki tam cümleyi tekrar eden saymalar dışında."
+- **Türkçe adlar değişti:** 1'de Efe → Tim; 6'da Leyla → Anna, Sami → Sam. **4 açık:** Emre adı ve "Çay!" sözü hikâyenin dönüşü; ad değişirse dönüş de değişmeli. Mehmet'in sözünü bekliyor.
+- Bu değişiklikler yeniden puanlanmadı.
+- **Asıl bulgu:** metinler iki yapay zekâ okurundan "geçer" aldı ama ilk gerçek okurun ilgisini çekmedi. Ses ve yayın, Mehmet'in geri bildiriminin devamı gelene kadar bekliyor.
+
 ## 4. Bu turda yapılan düzeltmeler (editörün doğruluk bulguları)
 
 - **1128:** "for twenty years" → "for many years"; "still freeze every winter" → "still freeze in cold winters".

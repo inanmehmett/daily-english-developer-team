@@ -1,6 +1,6 @@
 # 7 · The Red Scarf / Kırmızı Atkı
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki değerlendirici "geçer"; ortalama 4.1, ölçüm adayı. Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `legends-the-red-scarf`
@@ -9,7 +9,7 @@
 - **Kategori:** Legends
 - **Tür:** kurgu
 - **Sınıf:** Durak 7 (halk masalı)
-- **Kelime:** 198
+- **Kelime:** 197
 - **Plan kartı:** 7B
 - **Kaynak:** İrlanda halk masalı uyarlaması ("The Field of Boliauns", Thomas Crofton Croker derlemesi, 1825; kamu malı). Uyarlamada kanarya otu küçük ağaç, kırmızı jartiyer kırmızı atkı oldu; "altın hâlâ orada" kapanışı uyarlamaya ait. Plan kartı 7B.
 - **Yazım:** British
@@ -48,7 +48,7 @@ Tom smiles. "I am a clever man," he says. He takes off his red scarf and puts it
 
 "Good. You can go now," Tom says. "I don't need you."
 
-Tom runs home. No more work! A big house!
+Tom runs home. He wants a big house.
 
 He comes back with the spade. He stops.
 
@@ -117,7 +117,7 @@ Tom gülümsüyor. "Ben akıllı adamım," diyor. Kırmızı atkısını çıkar
 
 "Güzel. Artık gidebilirsin," diyor Tom. "Sana ihtiyacım yok."
 
-Tom eve koşuyor. Artık çalışmak yok! Büyük bir ev!
+Tom eve koşuyor. Büyük bir ev istiyor.
 
 Kürekle geri geliyor. Duruyor.
 

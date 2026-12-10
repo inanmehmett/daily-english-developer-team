@@ -1,6 +1,6 @@
 # 4 · Good Morning, Nice Day / Karşı Komşu
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki değerlendirici "geçer"; ortalama 4.2, ölçüm adayı. Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `daily-life-good-morning-nice-day`
@@ -9,7 +9,7 @@
 - **Kategori:** Daily Life
 - **Tür:** kurgu
 - **Sınıf:** Durak 4
-- **Kelime:** 198
+- **Kelime:** 199
 - **Plan kartı:** 4A
 - **Kaynak:** Özgün kurgu. Plan kartı 4A.
 - **Yazım:** British
@@ -38,7 +38,7 @@ It is raining. Emre opens his door. His neighbour opens his door too.
 
 Nice day? Emre looks at the rain.
 
-The man says it every morning. Two sentences, and then the door. His left hand is always in his pocket.
+The man says it every morning. Two sentences. Then he closes the door. His left hand is always in his pocket.
 
 Emre is new in this city. Every evening, he learns one English sentence. Every morning, he writes it on his hand. Today the sentence is long. He knocks on the man's door.
 
@@ -84,7 +84,7 @@ Now they talk every evening, and it is easy. But every morning at the door, they
 | evening | akşam | Every evening, he learns one English sentence. | A1 |
 | door | kapı | Emre opens his door. | A1 |
 | hand | el | His left hand is always in his pocket. | A1 |
-| sentence | cümle | Two sentences, and then the door. | A1 |
+| sentence | cümle | Two sentences. | A1 |
 | tea | çay | "Would you like some tea? | A1 |
 | pocket | cep | His left hand is always in his pocket. | A1 |
 
@@ -109,7 +109,7 @@ Yağmur yağıyor. Emre kapısını açıyor. Komşusu da kapısını açıyor.
 
 Güzel bir gün mü? Emre yağmura bakıyor.
 
-Adam bunu her sabah söylüyor. İki cümle, sonra kapı. Sol eli hep cebinde.
+Adam bunu her sabah söylüyor. İki cümle. Sonra kapıyı kapatıyor. Sol eli hep cebinde.
 
 Emre bu şehirde yeni. Her akşam bir İngilizce cümle öğreniyor. Her sabah onu eline yazıyor. Bugünkü cümle uzun. Adamın kapısını çalıyor.
 

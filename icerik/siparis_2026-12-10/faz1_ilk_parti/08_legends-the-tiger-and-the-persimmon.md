@@ -1,6 +1,6 @@
 # 8 · The Tiger and the Persimmon / Kaplanın Korkusu
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki değerlendirici "geçer"; ortalama 4.2, ölçüm adayı. Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `legends-the-tiger-and-the-persimmon`
@@ -9,7 +9,7 @@
 - **Kategori:** Legends
 - **Tür:** kurgu
 - **Sınıf:** Durak 8 (halk masalı)
-- **Kelime:** 200
+- **Kelime:** 198
 - **Plan kartı:** 8A
 - **Kaynak:** Kore halk masalı uyarlaması ("Kaplan ve kurutulmuş Trabzon hurması", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.
 - **Yazım:** British
@@ -52,19 +52,19 @@ The baby stops.
 
 The tiger cannot move. What is a persimmon? Is it bigger than a tiger?
 
-He runs into the cow house. But a thief is there. The thief wants a cow too. His hands find something big and soft.
+He runs into the cow house. But a thief is there. The thief wants a cow too. He finds something big and soft.
 
 "A fat cow!" the thief thinks. He jumps on it.
 
 "The persimmon!" the tiger thinks. "It is on my back!"
 
-He runs all night. The thief holds on. In the morning, the thief looks down. Yellow. Black. Yellow.
+He runs all night. The thief holds on. In the morning, the thief looks down. He sees yellow and black.
 
 "This is not a cow!"
 
 The thief jumps into a tree. The tiger runs to the mountains and never comes back.
 
-In the house, the mother takes one orange fruit from the string. The baby eats it and smiles.
+The mother takes one orange fruit from the string. The baby eats it and smiles.
 
 ## 8. Quiz
 1. What does the tiger want at the start?
@@ -129,19 +129,19 @@ Bebek susuyor.
 
 Kaplan kıpırdayamıyor. Trabzon hurması da ne? Kaplandan büyük mü?
 
-Ahıra koşuyor. Ama orada bir hırsız var. Hırsız da bir inek istiyor. Elleri büyük ve yumuşak bir şeye değiyor.
+Ahıra koşuyor. Ama orada bir hırsız var. Hırsız da bir inek istiyor. Büyük ve yumuşak bir şey buluyor.
 
 "Şişman bir inek!" diye düşünüyor hırsız. Üstüne atlıyor.
 
 "Trabzon hurması!" diye düşünüyor kaplan. "Sırtımda!"
 
-Bütün gece koşuyor. Hırsız sıkı tutunuyor. Sabah olunca hırsız aşağı bakıyor. Sarı. Siyah. Sarı.
+Bütün gece koşuyor. Hırsız sıkı tutunuyor. Sabah olunca hırsız aşağı bakıyor. Sarı ve siyah görüyor.
 
 "Bu inek değil!"
 
 Hırsız bir ağaca atlıyor. Kaplan dağlara kaçıyor ve bir daha gelmiyor.
 
-Evde anne ipten bir turuncu meyve alıyor. Bebek onu yiyip gülümsüyor.
+Anne ipten bir turuncu meyve alıyor. Bebek onu yiyip gülümsüyor.
 
 ## 12. Kapak tarifi
 Dikey 3:4. Karlı bir gece, saz çatılı eski bir Kore köy evi. Saçağın altında ipe dizilmiş turuncu meyveler. Işıklı kâğıt pencerenin altında, kulak kabartmış ve gözleri kocaman açılmış bir kaplan. Pencerede bebeğini tutan bir annenin gölgesi. Yazı yok.

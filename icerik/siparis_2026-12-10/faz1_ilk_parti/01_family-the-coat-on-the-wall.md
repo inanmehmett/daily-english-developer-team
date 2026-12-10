@@ -1,6 +1,6 @@
 # 1 · The Coat on the Wall / Duvardaki Mont
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki değerlendirici "geçer"; ortalama 4.3, ölçüm adayı. Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.3, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `family-the-coat-on-the-wall`
@@ -24,43 +24,43 @@ A red coat and a low wall
 Duvardaki Mont
 
 ## 5. Türkçe açıklama
-Efe yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce onu bir duvara bırakıyor. Otuz yıl sonra o duvara geri dönecek.
+Tim yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce onu bir duvara bırakıyor. Otuz yıl sonra o duvara geri dönecek.
 
 ## 6. Merak cümlesi
-Efe her sabah montunu bir duvara bırakıyor. Okul çıkışı mont hep yerinde ve ılık.
+Tim her sabah montunu bir duvara bırakıyor. Okul çıkışı mont hep yerinde ve ılık.
 
 ## 7. Metin
-Efe is seven. Every morning, he leaves his coat on a wall.
+Tim is seven. Every morning, he leaves his coat on a wall.
 
 "Take your coat!" his mother says at the door.
 
 "I am not cold!"
 
-She puts the red coat on him. Efe walks to the corner. The baker is at his window. Efe takes off the coat. He puts it on the low wall by the bakery and runs to school.
+She puts the red coat on him. Tim walks to the corner. The baker is at his window. Tim takes off the coat. He puts it on the low wall by the bakery and runs to school.
 
 At three, the coat is still there. It is warm. He puts it on and goes home.
 
 He does this every day for four winters. His mother never says a word.
 
-Efe is thirty-seven. It is snowing. He is going to his mother's house. At the corner, he stops at the bakery.
+Tim is thirty-seven. It is snowing. He is going to his mother's house. At the corner, he stops at the bakery.
 
 "The coat boy!" the baker says. "Your mother came every morning. She took the coat home. At three, she put it back."
 
-Efe puts his hand on the low wall. It is very cold.
+Tim puts his hand on the low wall. It is very cold.
 
 ## 8. Quiz
-1. Where does Efe put his coat every morning?
+1. Where does Tim put his coat every morning?
    **On the low wall** / In his school bag / In the bakery / At home
    Açıklama: "He puts it on the low wall by the bakery and runs to school."
 2. How is the coat at three?
    It is wet / **It is warm** / It is dirty / It is not there
    Açıklama: "At three, the coat is still there. It is warm."
-3. (Doğru/Yanlış) Efe's mother talks to him about the coat on the wall.
+3. (Doğru/Yanlış) Tim's mother talks to him about the coat on the wall.
    True / **False**
    Açıklama: "His mother never says a word."
-4. (Boşluk doldurma) "Efe walks to the ______."
+4. (Boşluk doldurma) "Tim walks to the ______."
    school / **corner** / door / window
-   Açıklama: "Efe walks to the corner."
+   Açıklama: "Tim walks to the corner."
 5. Why was the coat warm every day?
    The bakery is hot inside / The sun was on the wall / **His mother took it home and put it back** / The baker took it into the bakery
    Açıklama: Fırıncı söylüyor: "She took the coat home. At three, she put it back."
@@ -70,7 +70,7 @@ Efe puts his hand on the low wall. It is very cold.
 |---|---|---|---|
 | coat | mont | Every morning, he leaves his coat on a wall. | A1 |
 | wall | duvar | Every morning, he leaves his coat on a wall. | A1 |
-| corner | köşe | Efe walks to the corner. | A1 |
+| corner | köşe | Tim walks to the corner. | A1 |
 | cold | soğuk; üşümüş | "I am not cold!" She puts the red coat on him. | A1 |
 | morning | sabah | Every morning, he leaves his coat on a wall. | A1 |
 | bakery | fırın | He puts it on the low wall by the bakery and runs to school. | A1 |
@@ -87,23 +87,23 @@ Efe puts his hand on the low wall. It is very cold.
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-Efe yedi yaşında. Her sabah montunu bir duvara bırakıyor.
+Tim yedi yaşında. Her sabah montunu bir duvara bırakıyor.
 
 "Montunu al!" diyor annesi kapıda.
 
 "Üşümüyorum!"
 
-Annesi kırmızı montu ona giydiriyor. Efe köşeye kadar yürüyor. Fırıncı penceresinde. Efe montu çıkarıyor. Onu fırının yanındaki alçak duvara koyup okula koşuyor.
+Annesi kırmızı montu ona giydiriyor. Tim köşeye kadar yürüyor. Fırıncı penceresinde. Tim montu çıkarıyor. Onu fırının yanındaki alçak duvara koyup okula koşuyor.
 
-Saat üçte mont hâlâ orada. Ilık. Efe onu giyip eve gidiyor.
+Saat üçte mont hâlâ orada. Ilık. Tim onu giyip eve gidiyor.
 
 Dört kış boyunca her gün böyle yapıyor. Annesi tek kelime etmiyor.
 
-Efe otuz yedi yaşında. Kar yağıyor. Annesinin evine gidiyor. Köşede, fırının önünde duruyor.
+Tim otuz yedi yaşında. Kar yağıyor. Annesinin evine gidiyor. Köşede, fırının önünde duruyor.
 
 "Montlu çocuk!" diyor fırıncı. "Annen her sabah gelirdi. Montu eve götürürdü. Saat üçte geri koyardı."
 
-Efe elini alçak duvara koyuyor. Duvar çok soğuk.
+Tim elini alçak duvara koyuyor. Duvar çok soğuk.
 
 ## 12. Kapak tarifi
 Dikey 3:4. Karlı bir sokak köşesi, sabah ışığı. Fırın vitrininin yanında alçak bir taş duvar; duvarın üstünde katlanmış kırmızı bir çocuk montu. Uzakta okula doğru koşan küçük bir çocuğun sırtı. Fırın penceresinden sarı ışık. Yazı yok.

@@ -1,6 +1,6 @@
 # 6 · The Plant on the Stairs / Merdivendeki Çiçek
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). Vitrin çıtasını geçti (4.4). Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.2, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `mystery-the-plant-on-the-stairs`
@@ -24,27 +24,27 @@ Who waters it at night?
 Merdivendeki Çiçek
 
 ## 5. Türkçe açıklama
-Leyla merdivendeki çiçeği her sabah suluyor. Bu sabah toprak o gelmeden ıslak. Gece merdivene kim iniyor?
+Anna merdivendeki çiçeği her sabah suluyor. Bu sabah toprak o gelmeden ıslak. Gece merdivene kim iniyor?
 
 ## 6. Merak cümlesi
-Leyla çiçeği sulamadan toprak ıslak. Bu akşam karanlık merdivende bekleyecek.
+Anna çiçeği sulamadan toprak ıslak. Bu akşam karanlık merdivende bekleyecek.
 
 ## 7. Metin
-Every morning, Leyla waters the plant on the stairs. She uses her blue cup. In this building, nobody says good morning. So Leyla says it to the plant.
+Every morning, Anna waters the plant on the stairs. She uses her blue cup. In this building, nobody says good morning. So Anna says it to the plant.
 
-This morning the plant is not well. Two leaves are yellow. And the earth in the pot is wet. But Leyla's blue cup is still full.
+This morning the plant is not well. Two leaves are yellow. And the earth in the pot is wet. But Anna's blue cup is still full.
 
 Is it rain? No. The window is closed.
 
 On the next step, there is a small wet circle. A cup was here.
 
-That evening, Leyla sits on the dark stairs and waits.
+That evening, Anna sits on the dark stairs and waits.
 
 At nine, a door opens. The old man from flat two comes out with a teapot. He looks left and right. He waters the plant. "Good girl," he says quietly.
 
 Then the student from flat five comes with a bottle. Then the woman from flat one comes with a big cup.
 
-Leyla looks at the blue cup in her hand.
+Anna looks at the blue cup in her hand.
 
 That night she writes a note and puts it on the plant.
 
@@ -52,12 +52,12 @@ That night she writes a note and puts it on the plant.
 
 On Monday morning, four people stand on the stairs with four cups. They look at each other. Then the old man laughs.
 
-"Good morning," he says. "I am Sami."
+"Good morning," he says. "I am Sam."
 
 ## 8. Quiz
-1. What does Leyla do every morning?
+1. What does Anna do every morning?
    **She waters the plant** / She cleans the stairs / She drinks tea / She writes a note
-   Açıklama: "Every morning, Leyla waters the plant on the stairs."
+   Açıklama: "Every morning, Anna waters the plant on the stairs."
 2. What is on the next step?
    A blue cup / A yellow leaf / **A small wet circle** / A note
    Açıklama: "On the next step, there is a small wet circle."
@@ -74,12 +74,12 @@ On Monday morning, four people stand on the stairs with four cups. They look at 
 ## 9. Kelime tablosu
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
 |---|---|---|---|
-| plant | bitki, çiçek | Every morning, Leyla waters the plant on the stairs. | A1 |
-| stairs | merdiven | Every morning, Leyla waters the plant on the stairs. | A1 |
+| plant | bitki, çiçek | Every morning, Anna waters the plant on the stairs. | A1 |
+| stairs | merdiven | Every morning, Anna waters the plant on the stairs. | A1 |
 | cup | kupa, fincan | She uses her blue cup. | A1 |
 | wet | ıslak | And the earth in the pot is wet. | A1 |
 | flat | daire | The old man from flat two comes out with a teapot. | A1 |
-| water | su; sulamak | Every morning, Leyla waters the plant on the stairs. | A1 |
+| water | su; sulamak | Every morning, Anna waters the plant on the stairs. | A1 |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
@@ -94,21 +94,21 @@ On Monday morning, four people stand on the stairs with four cups. They look at 
 *Sayım, kalıbın değişmeyen çekirdeğine göre yapıldı. Boşluk doldurma sorusu bir kalıptan seçildi.*
 
 ## 11. Türkçe çeviri
-Leyla her sabah merdivendeki çiçeği suluyor. Mavi kupasını kullanıyor. Bu apartmanda kimse günaydın demiyor. Leyla da çiçeğe diyor.
+Anna her sabah merdivendeki çiçeği suluyor. Mavi kupasını kullanıyor. Bu apartmanda kimse günaydın demiyor. Anna da çiçeğe diyor.
 
-Bu sabah çiçek iyi değil. İki yaprağı sarı. Saksıdaki toprak da ıslak. Ama Leyla'nın mavi kupası hâlâ dolu.
+Bu sabah çiçek iyi değil. İki yaprağı sarı. Saksıdaki toprak da ıslak. Ama Anna'nın mavi kupası hâlâ dolu.
 
 Yağmur mu? Hayır. Pencere kapalı.
 
 Bir sonraki basamakta küçük, ıslak bir halka var. Burada bir kupa durmuş.
 
-O akşam Leyla karanlık merdivene oturup bekliyor.
+O akşam Anna karanlık merdivene oturup bekliyor.
 
 Saat dokuzda bir kapı açılıyor. İki numaradaki yaşlı adam elinde demlikle çıkıyor. Sağa sola bakıyor. Çiçeği suluyor. "Aferin kızıma," diyor usulca.
 
 Sonra beş numaradaki öğrenci elinde bir şişeyle geliyor. Sonra bir numaradaki kadın büyük bir kupayla geliyor.
 
-Leyla elindeki mavi kupaya bakıyor.
+Anna elindeki mavi kupaya bakıyor.
 
 O gece bir not yazıp çiçeğin üstüne koyuyor.
 
@@ -116,7 +116,7 @@ O gece bir not yazıp çiçeğin üstüne koyuyor.
 
 Pazartesi sabahı dört kişi, dört kupayla merdivende duruyor. Birbirlerine bakıyorlar. Sonra yaşlı adam gülüyor.
 
-"Günaydın," diyor. "Ben Sami."
+"Günaydın," diyor. "Ben Sam."
 
 ## 12. Kapak tarifi
 Dikey 3:4. Eski bir apartmanın merdiven sahanlığı, gece, loş sarı ışık. Basamakta büyük yapraklı bir saksı bitkisi; iki yaprağı sarı. Üst basamaklarda, karanlıkta oturan ve elinde mavi bir kupa tutan bir kadının silueti. Aşağıda aralanan bir kapıdan ışık sızıyor. Yazı yok.

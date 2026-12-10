@@ -1,6 +1,6 @@
 # 5 · Who Ate My Biscuits? / Bisküvileri Kim Yedi?
 
-**Durum:** tam metin, burada değerlendirildi (11 Aralık). Vitrin çıtasını geçti (4.4). Uygulamaya yüklenmedi.
+**Durum:** tam metin, burada değerlendirildi (11 Aralık). İki ölçümde iki "geçer"; editörün bağımsız ortalaması 4.2, ölçüm adayı. 01:21 düzeltmeleri (fiilsiz cümleler, adlar) yeniden puanlanmadı. Uygulamaya yüklenmedi.
 
 ## 1. Kimlik
 - **Slug:** `mystery-who-ate-my-biscuits`
