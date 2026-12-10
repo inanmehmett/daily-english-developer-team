@@ -1,6 +1,6 @@
 # Canlı bilgi metinlerinde doğruluk taraması (11 Ara 2026, editör; salt okuma)
 
-**Kapsam:** sesi olan 88 aktif bilgi metni. Sonnet ilk taramayı yaptı (); işaretlenen her iddiayı Opus ayrıca doğruladı ("hata", "küçük", "yanlış alarm").
+**Kapsam:** sesi olan 88 aktif bilgi metni. Sonnet ilk taramayı yaptı (`metin-degerlendirme/yeniden/rubrik_dogruluk.md`); işaretlenen her iddiayı Opus ayrıca doğruladı ("hata", "küçük", "yanlış alarm").
 
 ## Sonuç
 - Sonnet 87 metinde 550 işaret koydu. Opus bunların **186**'sını "hata" saydı (71 metin); 361'i "küçük" (öğrenen metni için kabul edilebilir sadeleştirme), 3'ü yanlış alarm.
