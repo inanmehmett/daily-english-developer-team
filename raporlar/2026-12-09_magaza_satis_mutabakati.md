@@ -65,5 +65,5 @@ Apple Units ile panel kayıtları dönem dönem eşleşiyor. Önceki tablo 31 ve
 | 17–24 Kas, aylık | 1 adet, 4,01 $ | 33 (23 Kas) |
 
 - Abonelik kimliklerinde 17'den sonra boşluk yok (silinen kayıtlar yalnız 2, 4, 9, 16, hepsi Ekim öncesi). Bu dönemde hesap silmeyle kaybolan abonelik yok.
-- Eşleşme adet ve tarihle yapıldı; Apple Trends işlem kimliği göstermediği için kimlik düzeyinde doğrulanmadı. App Store Server API anahtarı sunucuda tanımlı değil, gerek de kalmadı.
+- Eşleşme adet ve tarihle yapıldı; Apple Trends işlem kimliği göstermediği için kimlik düzeyinde doğrulanmadı. Sunucu kodunda App Store Server API istemcisi yok; sayılar tuttuğu için gerek de kalmadı.
 - Yan bulgu: `WebhookEventLogs` tablosu boş; mağaza bildirimleri kaydedilmiyor. Hesap silme düzeltmesi (49.2) sonrası mağaza izinin tek kaynağı abonelik satırları olacak. Ayrı iş olarak önerilir, şimdi açılmadı.
