@@ -52,6 +52,15 @@ Akış: yazım (düz A1 ses, mercek yalnız planda) → mekanik denetim (kelime 
 4. **Yeni tur yok.** Bu sekiz metin için editörle yeniden değerlendirme istenmiyor. Kuyruk 59 (değerlendiricinin geçerliliği) ayrı iş olarak sürer; sonucu bu kararı değiştirirse ekip yazar.
 5. **Rafa kalkanlar:** pilot 4 (eski Who Ate My Biscuits?, yerine bu partideki 5 geçti) ve pilot 5 (The Captain's Salt, yerine 7 geçti).
 
+## 3a. Editörün bağımsız ölçümünden sonra güncelleme (11 Ara 01:15)
+
+Editör sekiz metni son sürümleriyle, metin başına ayrı çağrıyla yeniden ölçtü (`editor_bagimsiz_degerlendirme.md`). Sekizi de yine iki "geçer" aldı. Ortalamalar: 1 4.3, 2 4.3, 3 4.4, 4 4.3, 5 4.2, 6 4.2, 7 4.3, 8 4.3.
+
+- **Bölüm 3 madde 2 değişti:** doğrudan vitrin yalnız **3 Very Short**. 5 ve 6 ölçüm adayına indi; ikisi de son turdan sonra değişmiş ve burada yeniden puanlanmamıştı.
+- **Diğer yedi metin** ölçüm adayı olarak yayına çıkar; vitrin kararı uygulama verisiyle (bölüm 3 madde 3).
+- **8'de düzeltme:** "cennet hurması" ve tek başına "hurma" → **Trabzon hurması** (çeviri, quiz açıklaması, kelime tablosu, kaynak satırı; md ve csv). Türkçe ad "Kaplanın Korkusu" ve açıklamada kelime geçmiyor.
+- **Kart çıtası:** 27 kartın 27'si kaldı, tam metinlerin sekizi raf çıtasını geçti. Kart çıtası A1 kısa metinde ayırmıyor; ekip ayrıca konuşacak.
+
 ## 4. Bu turda yapılan düzeltmeler (editörün doğruluk bulguları)
 
 - **1128:** "for twenty years" → "for many years"; "still freeze every winter" → "still freeze in cold winters".

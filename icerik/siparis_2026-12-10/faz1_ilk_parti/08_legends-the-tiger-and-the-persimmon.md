@@ -11,7 +11,7 @@
 - **Sınıf:** Durak 8 (halk masalı)
 - **Kelime:** 200
 - **Plan kartı:** 8A
-- **Kaynak:** Kore halk masalı uyarlaması ("Kaplan ve kurutulmuş hurma", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi: ağlayan bebek, hurma, inek hırsızı kaplanın sırtında. Plan kartı 8A.
+- **Kaynak:** Kore halk masalı uyarlaması ("Kaplan ve kurutulmuş Trabzon hurması", 호랑이와 곶감; anonim, kamu malı). Ana olaylar masaldaki gibi: ağlayan bebek, Trabzon hurması, inek hırsızı kaplanın sırtında. Plan kartı 8A.
 - **Yazım:** British
 
 ## 2. İngilizce ad
@@ -81,7 +81,7 @@ In the house, the mother takes one orange fruit from the string. The baby eats i
    Açıklama: "A bear is coming!"
 5. What is on the tiger's back?
    A persimmon / A cow / The baby / **The thief**
-   Açıklama: Hırsız kaplanı inek sanıp üstüne atlıyor; kaplan onu hurma sanıyor.
+   Açıklama: Hırsız kaplanı inek sanıp üstüne atlıyor; kaplan onu Trabzon hurması sanıyor.
 
 ## 9. Kelime tablosu
 | Kelime | Türkçesi | Metinden örnek | WordLevel |
@@ -92,7 +92,7 @@ In the house, the mother takes one orange fruit from the string. The baby eats i
 | fruit | meyve | Small orange fruits hang on a string under a roof. | A1 |
 | string | ip | Small orange fruits hang on a string under a roof. | A2 |
 | thief | hırsız | But a thief is there. | A2 |
-| persimmon | cennet hurması (Trabzon hurması) | "A persimmon." The baby stops. | seviye üstü, metnin anahtarı |
+| persimmon | Trabzon hurması | "A persimmon." The baby stops. | seviye üstü, metnin anahtarı |
 
 ## 10. Kalıp tablosu
 | Kalıp | Türkçesi | Metinde kaç kez |
@@ -123,17 +123,17 @@ Bebek ağlıyor.
 
 Bebek ağlıyor. Kaplan pencereye yaklaşıyor. Bu bebek kaplanlardan korkmuyor mu?
 
-"Al," diyor annesi. "Cennet hurması."
+"Al," diyor annesi. "Trabzon hurması."
 
 Bebek susuyor.
 
-Kaplan kıpırdayamıyor. Cennet hurması da ne? Kaplandan büyük mü?
+Kaplan kıpırdayamıyor. Trabzon hurması da ne? Kaplandan büyük mü?
 
 Ahıra koşuyor. Ama orada bir hırsız var. Hırsız da bir inek istiyor. Elleri büyük ve yumuşak bir şeye değiyor.
 
 "Şişman bir inek!" diye düşünüyor hırsız. Üstüne atlıyor.
 
-"Cennet hurması!" diye düşünüyor kaplan. "Sırtımda!"
+"Trabzon hurması!" diye düşünüyor kaplan. "Sırtımda!"
 
 Bütün gece koşuyor. Hırsız sıkı tutunuyor. Sabah olunca hırsız aşağı bakıyor. Sarı. Siyah. Sarı.
 
