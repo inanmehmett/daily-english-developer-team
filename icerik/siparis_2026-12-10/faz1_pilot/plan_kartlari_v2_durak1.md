@@ -1,4 +1,4 @@
-# Durak 1: mercekle yeniden kurulan iki kart (1D, 1E)
+# Durak 1: 1D ve 1E (mercek deneyi) ve 1F (yeni fikir)
 
 **Tarih:** 10 Aralık 2026 · **Yazar:** yazar sohbeti (Fable) · **Dayanak:** Mehmet, 10 Ara 23:48: "Editörün geçmedi dediği içeriklerden iki tanesini motor ve yazarlarla gözden geçirelim, tekrar editöre gönderelim; bakalım nasıl bulacak."
 **Hücre:** A1 Günlük hayat, ilk durak, 130–148 kelime. **Durum:** kör kart değerlendirmesini bekliyor. Tam metin yazılmadı.
@@ -87,6 +87,46 @@ Bu iki kart bir deney: geçmeyen 1A ve 1C'nin **durumu** korundu, plan bir yazar
 **Açıklama taslağı:** Efe yedi yaşında ve kırmızı montunu sevmiyor. Her sabah köşeyi dönünce onu duvara bırakıyor. Okul çıkışı mont hep ılık.
 
 ---
+
+## Kart 1F · Aunt Nur Is Coming
+
+**Seviye:** A1 · **Kelime:** 130–148 (ilk durak) · **Grup:** Günlük hayat · **Kategori:** Family · **Tür:** kurgu
+
+**Mekân:** Küçük bir mutfak, pazar öğleden sonrası. Lavabo bulaşıkla dolu. Lavabonun yanında cam kapaklı bir fırın var; mutfakta bir şey saklanabilecek tek yer orası. Sokak kapısı mutfaktan görünüyor.
+
+**Karakter:**
+- **Selin:** evi dağınık; iki dakikası var. Hızlı düşünüyor, kötü yalan söylüyor.
+- **Aunt Nur:** evi her zaman tertemiz olan teyze. Girdiği odada önce lavaboya bakıyor. Elinde bir kek var.
+
+**İstek:** Selin, teyzesinin bulaşıkları görmemesini istiyor.
+
+**Engel:** Teyzesi keki ısıtmak için tam o fırını açmak istiyor.
+
+**Risk:** Selin'in bütün ailede "evi dağınık yeğen" olarak anılması. Teyzesi her şeyi anlatır.
+
+**Olay sırası:**
+1. **Kurulum:** Aunt Nur's kitchen is always clean. Nobody knows how. Telefon çalar: "Selin, I am in your street. Two minutes!" Selin lavaboya bakar. Bütün tabakları fırına koyar, kapağı kapatır ve cam kapağın üstüne bir mutfak havlusu asar.
+2. **Yükseliş:** Aunt Nur girer; önce lavaboya bakar. Lavabo boş. "Very good." Keki uzatır: "Ten minutes in the oven." "The oven is broken," Selin says. "Broken?" Aunt Nur elini fırının kapağına koyar. Selin de elini koyar. İki el aynı kapakta durur.
+3. **Dönüş:** Aunt Nur havluya bakar. Selin'in ıslak kollarına bakar. Elini çeker. "Then we eat it cold," she says. Keki soğuk yerler. Aunt Nur fırına bir daha bakmaz.
+4. **Kapanış:** Kapıda Aunt Nur ayakkabılarını giyer ve Selin'in kulağına eğilir. "The oven is good," she says. "I use the washing machine."
+
+**Ekilen ipuçları:**
+- "Aunt Nur's kitchen is always clean. Nobody knows how.": ilk iki cümle. Son replik bu cümlenin cevabı.
+- Lavaboya ilk bakış: Aunt Nur'un neye baktığını bildiğini gösterir.
+- Cam kapağa asılan havlu ve ıslak kollar: Selin'in yaptığını okur da teyze de görür.
+- "Two minutes": teyzenin habersiz gelişi; onun evine de böyle gelindiğini düşündürür.
+
+**Dönüş:** Teyze yakalar ama bozmaz; çünkü o da aynı şeyi yapıyor. Tertemiz mutfağın sırrı temizlik değil, saklama yeriymiş. Okur bir yakalanma sahnesi bekler; bir suç ortaklığı gelir.
+
+**Son:** Tek replik: "I use the washing machine." Selin'in ne dediği yazılmaz.
+
+**Fikir tek cümlede:** Evi hep tertemiz olan teyze habersiz gelir ve kekini ısıtmak ister; fırın bulaşık doludur. Teyze anlar, hiçbir şey demez ve giderken fısıldar: "Ben çamaşır makinesini kullanıyorum."
+
+**Türk okur bunu biliyor mu?** Misafir gelmeden evi toplama telaşı her evde yaşanır; hikâye bilinen bir fıkra ya da öykü değil.
+
+**Açıklama taslağı:** Teyzesi iki dakika sonra kapıda olacak. Lavabo bulaşık dolu. Selin'in aklına tek bir yer geliyor.
+
+---
 ---
 
 ## Yazar notu (kör değerlendirmede gösterilmez)
@@ -120,5 +160,9 @@ Yazın kurulan Ses Motoru v2 ve Yazar Mercekleri v1–v2 (Mehmet'in Mac'inde `Do
 - **1E:** dört yıl ve otuz yıl, 148 kelimeye ancak sığıyor; zaman atlaması A1'de metin içi işaretle verilir ("Efe is seven." / "Efe is thirty-seven."). Konuşan kişi sayısı 3.
 - **İkisi de** önceki kartlarla aynı durumu kullanıyor. İstek dosyasındaki "öncekilerden farklı 3 yeni fikir" koşulunu bilerek karşılamıyor: bu, Mehmet'in istediği karşılaştırma.
 
-### Eksik: 1F
-İstek üç kart içindi; burada iki kart var. Üçüncüyü bu deneyin sonucunu görünce yazacağım: mercek işe yarıyorsa mercekle, yaramıyorsa başka yoldan.
+### 1F (11 Ara, mercek deneyinin sonucundan sonra)
+`kart_sonucu_mercek_durak1.md` iki şey gösterdi: mercek dönüşü 3'ten 4'e çıkardı (dört değerlendirmenin dördünde), ama çatışma 3.0'da kaldı ve fikir 4.5'in altında. 1F bu yüzden iki şeyi birlikte kuruyor:
+- **Çatışma:** pilot denetiminde çatışmadan 4 alan iki plan (Show Me Your Dinner, One More Story) aynı düzeneği kullanıyordu: süre baskısı altında bir şeyi saklamak ve yüz yüze yakalanma riski. 1F'de iki kişi aynı fırın kapağına el koyuyor.
+- **Ekim:** 1E'de iki değerlendirici de dönüşün dayandığı bilginin ilk sahnede olmadığını yazdı. 1F'de o bilgi metnin ilk iki cümlesi.
+- **Mercek:** plan Maupassant kuralıyla kuruldu (tohum ilk sahnede bir kez ve süssüz; dönüş tek replik; ikinci dönüş yok). Ses uygulanmıyor (A1).
+- **Risk:** "oven" ve "washing machine" A1 sınırında; ikisi de somut ve sahnede görünüyor. Son replik bir ima taşıyor (teyze de bulaşık saklıyor); A1 ima kotası 0. İlk iki cümle bu imanın tutamağı; değerlendirici yetersiz bulursa kart düşer.
