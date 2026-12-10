@@ -4,6 +4,45 @@
 
 **Durum:** plan taslağı. Uygulamada hiçbir şey değişmedi. Yazar sohbetinde hazırlandı; ekip ve Mehmet'in onayını bekliyor.
 
+## v2 kararı: önce her seviyede tek yol (11 Ara 02:05)
+
+Editör canlı veriyi okudu (müşteriler, salt okuma) ve bu taslağın yanlış yerden başladığını gösterdi. Ekip kabul ediyor.
+
+**Canlı veri:**
+- A1 başlangıçta başlayan sayısı duraktan durağa düşüyor: 83 → 62 → 37 → 18. Başlayanların %77–88'i bitiriyor; kayıp metnin içinde değil, bir sonraki durağa gelmemekte.
+- Başlangıcı bitirip sonraki yolculuğa atanan 18 kişiden (A1 new-in-town 10, A2 coffee-shop-stories 8) hiçbiri ilk metni açmadı. O metinler A1'de 390–487, A2'de 564–722 kelime. B1'de (435 kelime) 5 kişiden 4'ü başladı.
+- First Ramadan in London: kör puan 2.2, başlayanların %88'i bitiriyor.
+
+**Karar (ekip; ürün kararı Mehmet'e sorulmaz):**
+1. Dört gruplu yapı şimdilik kurulmaz. Okurların %86'sı Günlük hayatı seçiyor, grup eşlemesi kod işi istiyor ve yaklaşık 110 yeni metin gerektiriyor. Aşağıdaki grup tabloları envanter olarak kalır.
+2. Her seviyede tek yol: başlangıç (4 durak) → köprü.
+3. Gerçek okur verisi kör puandan önce gelir. First Ramadan in London ilk durakta kalır. Bu taslağın onu çıkarıp yerine seslendirilmemiş bir metin koyması yanlıştı.
+4. Raf çıtasındaki metinler durağa girebilir; yerini bitirme ve sonraki durağa geçme verisi belirler.
+
+**A1 yolu:**
+
+| Yer | Durak | Kelime |
+|---|---|---|
+| Başlangıç 1 | 124 First Ramadan in London (kalıyor) | 137 |
+| Başlangıç 2 | Don't Go Into the Kitchen | 149 |
+| Başlangıç 3 | Lights Out | 192 |
+| Başlangıç 4 | Who Ate My Biscuits? | 190 |
+| Köprü 1–8 | Very Short · Show Me Your Dinner · The Tiger and the Persimmon · One More Story · The Plant on the Stairs · Good Morning, Nice Day · The Red Scarf · The Coat on the Wall | 145–196 |
+| Köprü 9–11 | 916 Two Cups · 1083 Thirty-One Mornings · 1085 The Bench (başlangıçtan iner) | 217–290 |
+
+- Editörün önerisinden tek fark: 2. durakta Very Short yerine Kitchen. Gerekçe: Kitchen en kısa ve en yalın yeni metin; Very Short "ben" anlatıcılı ve mizahı ironiye dayanıyor, yeni başlayan okurda nasıl çalıştığı bilinmiyor. Very Short köprünün ilk durağı olur, orada ölçülür.
+- Gizem ve efsane metinleri ayrı yolculuk olmaz, yola serpiştirilir. A1 için yeni sipariş gerekmez.
+
+**A2 yolu:** köprü, coffee-shop-stories'in yerine bu taslaktaki A2 Günlük hayat listesi (232–326 kelime, on metin). Başlangıç şimdilik aynı kalır.
+
+**Ölçü (değişiklikten önce yazıldı):**
+- Duraktan durağa başlayan oranı. Taban: 83 → 62 → 37 → 18 (2. durağa %75, 3. durağa %60, 4. durağa %49).
+- Başlangıcı bitirenlerin köprünün ilk durağını açma oranı. Taban: 0/18.
+- Korkuluk: durak bitirme oranı %77'nin altına düşmesin.
+- Sınır: sonraki yolculuk verisi 18 kişi; uzunluk tek açıklama olmayabilir (dizi adı, kapak, ücretsiz sınır). Değişiklik bunu da sınar.
+
+**Ön koşul:** yeni metinlerin sesi (ElevenLabs) ve canlıya yazma, Mehmet'in açık "yap"ıyla.
+
 ## Veri kaynakları
 - Yolculuk yapısı ve çıtalar: `ortak/icerik_siparisi_2026-12-10.md` (4 grup; başlangıç 4 durak, köprü 6 durak; vitrin ve raf çıtası), `ortak/okuma_yolu_sinirlari.md`.
 - Mevcut metinlerin puanları: editörün puan dosyaları (Sonnet 422 metin, Opus 97 metin), 11 Aralık'ta okundu. Kelime sayısı `katalog.csv`, kategori `veri_2026-12-01_canli_metinler`.
