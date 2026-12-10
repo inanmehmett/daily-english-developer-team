@@ -45,3 +45,27 @@ Bugünkü değerler `raporlar/2026-12-11_yolculuk_plani.md` ölçü bölümünde
 
 ## Mehmet'ten beklenen
 - Seslendirme: One More Story, Lights Out, Show Me Your Dinner — **onaylandı (11 Ara, "Seslendirmeleri yap")**, editörde. Ses: Christopher. One Hundred zaten sesli.
+
+## Ad kuralı (Mehmet, 11 Ara)
+"İlk durakta metin isimleri açık, anlaşılır, basit olmalı. Tanıdık da gelmeli. İlk metinlerde maksimum bağ kurmalıyız."
+
+Başlangıç durakları (özellikle 1. durak) için:
+1. İngilizce adın her kelimesi seviyede; deyim ya da mecaz yok, kelimesi kelimesine anlaşılır.
+2. Türkçe ad İngilizce adın doğal karşılığı; ikisi aynı şeyi söyler (Three Stops Too Far / "Dokuz Yıl Sonra" gibi ayrışma yok).
+3. Ad ve açıklama Türk okurun kendi hayatından tanıdığı bir an kurar: anne telefonu, misafir tabakları, maç saati, kedi, çay.
+4. Okur adı okuyunca ne hakkında olduğunu bilir; merak açıklamadan gelir, addaki belirsizlikten değil.
+
+Mevcut adaylar bu kurala göre:
+
+| Metin | Ad (EN / TR) | Değerlendirme |
+|---|---|---|
+| Show Me Your Dinner | Akşam Ne Yedin? | Çok güçlü: her Türk okurun annesinden duyduğu soru |
+| One More Story | Bir Masal Daha | Güçlü: basit, tanıdık (baba, maç, çocuk) |
+| Lights Out | Işıklar Söndü | İyi: EN kalıp ama TR açık; durum (maç başındaki eş) tanıdık |
+| Who Ate My Biscuits? | Bisküvileri Kim Yedi? | Güçlü: soru adı, tanıdık ofis anı |
+| 956 One Hundred | Hedef Yüz | Zayıf: neyin yüzü belli değil (ip atlama) → köprüye |
+| 1070 The Cat Knows the Time | Saati Bilen Kedi | Güçlü: basit, kedi |
+| 1077 Three Stops Too Far | Dokuz Yıl Sonra | Zayıf: EN ad A2 ilk durak için karmaşık, TR ad farklı şey söylüyor → 2. durak sonrası |
+| 960 The Good Plates | Misafir Tabakları | Çok güçlü: her Türk evinde var |
+
+Sipariş edilen ilk durak adayları bu dört maddeyle yazılır; ad da kör değerlendirmede ayrıca sorulur.
