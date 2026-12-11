@@ -1,5 +1,5 @@
 # Kuyruk 64: Seri kutlama ekranı, karar sayfası (11 Ara 2026, ekip: Don, Dieter, BJ; itiraz Nassim; takvim Kent)
-Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. Taslak görüntü: **geçerli `veri_2026-12-11_k64/kutlama_taslak_v2.png`** (ilk taslak `kutlama_taslak.png` tur 3'te değişti) (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
+Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. Taslak görüntü: **geçerli `veri_2026-12-11_k64/kutlama_taslak.png` (ilk taslak)**; tur 3'teki v2 Mehmet'in sözüyle geri alındı (tur 4) (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
 Mehmet'in sözü: "Kutlama ekranları pek kutlama ekranlarına benzemiyor." Değişmeyenler: her artışta günde bir kez, PR #17 metinleri, Premium kartı yok, özgün, "Devam et" ilk karede basılabilir.
 
 ## Fikir: "okuma damgası"
@@ -34,7 +34,7 @@ Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, da
 - "Hareketi azalt" açıksa: yalnız 150 ms solma, son kare, tek `lightImpact` (titreşim ayarı kapalıysa hiç).
 - Döngüde süren hiçbir şey yok; ekran 1,1 sn'den sonra durgun.
 
-## Tur 3 (Mehmet 11 Ara 19:35: "Bu uygulama dili ile uyumlu mu?") — **ekran bölümünün yerine geçer**
+## Tur 3 (Mehmet 11 Ara 19:35: "Bu uygulama dili ile uyumlu mu?") — **GERİ ALINDI (tur 4)**
 Ölçüt: uygulamadaki mevcut kutlama ekranı (`core/widgets/badge_celebration.dart`, rozet kutlaması). İlk taslak bu dilden üç yerde ayrılıyordu:
 | | Uygulamanın kutlama dili | İlk taslak | v2 |
 |---|---|---|---|
@@ -48,6 +48,11 @@ Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, da
 - Metinler PR #17'deki gibi (uygulamanın sesi kuralından geçmişti); damgadaki "DAILY ENGLISH" uygulamanın adı, çeviri değil.
 - Sonuç: yeni bir renk dünyası açılmıyor; rozet kutlamasıyla aynı aileden, rengi seriye ait.
 - Editöre: `_CelebrationPalette` ortak kullanılsın (kopyalanmasın); sıradan gün için ton listesi parametre.
+
+## Tur 4 (Mehmet 11 Ara 19:43): "Önceki daha iyiydi. Bu yenisinde streak alevinden başka dikkat çeken çok şey var. Odak biraz kayıyor."
+- **Karar: ilk taslak (v1) geçerli.** "Ekran (Dieter)" bölümü ve hareket tablosu olduğu gibi uygulanır; tur 3'teki halkalar, konfeti, Lora başlık ve çerçeveli düğme uygulanmaz.
+- Ders (Dieter, 1 veri noktası, hipotez): kutlamada göz tek öğeye gitmeli; rozet ekranının halka ve konfeti dili, ortada tek bir rozet resmi varken işler, damga + sayı + şerit varken dikkati dağıtır. Uyum, ekranları birbirine benzetmek değil; renk (turuncu/ateş) ve hareket (iniş + titreşim) ortak kalsın yeter.
+- Editöre: `_CelebrationPalette` notu düştü.
 
 ## Akış (Don)
 - Yer: okuma bitiş görünümünde kullanıcı bitiş düğmesine bastıktan sonra; quizde sonuç ekranından çıkarken. Bitiş görünümünün ortasında açılmaz (okuduğunu görme anını bölmez).

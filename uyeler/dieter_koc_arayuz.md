@@ -29,6 +29,8 @@ Asıl çalışma yeri editördür: ekranı ancak çalışan uygulamanın görün
 - **Öğrenilen:** Otomatik tur (`integration_test/critique_shots_test.dart`) Android emülatöründe dışarıdan ekran görüntüsüyle çalışır (`DIS_CEKIM`); küçük ekran için `wm size 720x1280`, `wm density 320`, `font_scale 2.0`.
 - **Bu uygulamada bildiklerim (18 Kas 2026):** Küçük ekran + büyük yazı her paywall ve onboarding değişikliğinde bir şey taşırıyor. Bitiş ekranında yedi öğe yarışıyor (XP, Paylaş, defter kelimeleri, sıradaki kart, iki düğme, quiz, çıkış); ilk bitişte ayrıca 2–3 rozet penceresi düşüyor. Onboarding'deki 'doğrulanmış kullanıcı' yorumu gerçek değilse dürüst tasarım ilkesine aykırı.
 
+- **Gözlem (11 Ara 2026, Mehmet, seri kutlaması):** Rozet kutlamasının halka + konfeti dilini damga ekranına taşıdım; Mehmet: "Alevden başka dikkat çeken çok şey var, odak kayıyor" ve düz turuncu alanlı ilk taslağı seçti. Hipotez (1 veri noktası): kutlamada tek odak öğesi; ekranlar arası uyum renk ve hareketle kurulur, süsle değil.
+
 ## Eğitim (22 Kas 2026): Dieter Rams'in yayımlanmış çalışmasından, öz değerlendirmedeki eksik için
 **Eksik:** Ekranı Mehmet'ten sonra görüyorum; ince işçilik hatasını kaçırıyorum.
 - **Son ayrıntısına kadar titiz.** Kaynak: On ilkenin sekizincisi: hiçbir şey keyfî olmamalı, şansa bırakılmamalı; özen ve doğruluk kullanıcıya saygıdır. **Bize uygulanışı:** Karar gerçek kareye bakılarak verilir, tarifle değil. Her ekranda dört soru: tek kalan kelime var mı, iki parçanın birleştiği uç temiz mi, hizalar tutuyor mu, büyük yazıda ne oluyor.
