@@ -132,3 +132,16 @@ Deneme 4 harf × 1 üretim (4 varyant) = 128 jeton. Tümü yaklaşık 30 üretim
 
 **Atama:** baş harfin sırası mod 6.
 **Maliyet:** deneme 4 hayvan 128 jeton, tamamı ~200–300 jeton.
+
+## 63.1 Ölçüm (editör, 11 Ara gece; canlı, salt okuma)
+| | Hesap | Resmi olan |
+|---|---|---|
+| Müşteri hesabı (toplam) | 735 | 16 |
+| Misafir olmayan müşteri | 89 | 16 |
+| · Google | 28 | 14 |
+| · e-posta | 38 | 2 (kendisi yükledi, `audio.getdailyenglish.com`) |
+| · Apple | 23 | 0 |
+- Misafir hesapların hiçbirinde resim yok; resim yalnız giriş yapmış hesaplarda.
+- **Google fotoğrafı bugün:** adres doğrudan `UserProfiles.ProfilePictureUrl`'e yazılıyor (`lh3.googleusercontent.com`, 14 hesap); kopyalanmıyor (`AuthorizationController.cs` ~1590 ve ~1789).
+- **Hata adayı:** var olan kullanıcı Google ile her girişte adres Google'ınkiyle **değiştiriliyor** (~1789–1795: "farklıysa güncelle"). Kişi galeriden resim yüklemiş olsa bile bir sonraki Google girişinde Google fotoğrafı onun üstüne yazılır. 63.2'deki "kişinin seçimi asla ezilmez" kuralı için bu satır da değişmeli (yalnız boşsa yaz).
+- Apple girişi resim vermiyor (`pictureUrl: null`), 23 hesabın hiçbirinde resim yok: harf avatarının asıl kitlesi Apple ve e-posta (61 hesap) ile misafirler.
