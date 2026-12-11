@@ -588,7 +588,7 @@ T16. **Kuyruk 63: Profil resmi ve hazır avatar — SÜRÜM 51'E ALINDI (Mehmet 
    2. **Sürüm 52:**
       - Google ile ilk girişte fotoğraf sunucuya kopyalanır (mevcut 512 px yolu), adres saklanmaz.
       - **Harf avatarı** (Mehmet, 16:21–16:22): hiç resmi olmayana 6 hayvanlık aileden biri atanır (Baykuş, Kedi, Tilki, Martı, Penguen, Sincap; Mehmet 16:34 "6 ya da 8", ekip 6 seçti). Seçim adın baş harfinin sırasından hesaplanır (mod 6) ve her açılışta aynıdır.
-      - ~~Harf, resmin üstüne koddan net bir rozet olarak çizilir~~ → **Harf arkada (Mehmet 23:44):** daire zemin + arkada büyük baş harf (Lora 700) + önde şeffaf arka planlı hayvan. Taslak ve ölçüler: `raporlar/2026-12-11_profil_resmi.md` "Harf arkada", `raporlar/veri_2026-12-11_avatar/harf_arkada.png`. Hayvan görselleri şeffaf PNG gelecek.
+      - ~~Harf, resmin üstüne koddan net bir rozet olarak çizilir~~ → **Harf arkada (Mehmet 23:44; tur 2 00:05):** daire zemin + **tam arkada, ortada, soluk** büyük baş harf (Lora 700, yüksekliğin ~%92'si, renk zemin ile koyu tonun %45'i) + önde şeffaf arka planlı hayvan. Görüntü `harf_arkada_v2.png`. Taslak ve ölçüler: `raporlar/2026-12-11_profil_resmi.md` "Harf arkada", `raporlar/veri_2026-12-11_avatar/harf_arkada.png`. Hayvan görselleri şeffaf PNG gelecek.
       - Otomatik atama yalnız ilk kez yapılır; kişinin seçimi asla ezilmez.
       - Avatar seçim ekranı: 6 hayvan (2×3), altında Türkçe ve İngilizce adı (Martı / Seagull), ayrıca galeriden fotoğraf. Avatara dokununca açılır.
       - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Bu senin okuma arkadaşın. İstersen değiştir."

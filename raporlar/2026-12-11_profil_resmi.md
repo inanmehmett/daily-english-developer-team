@@ -162,3 +162,5 @@ Taslak: `veri_2026-12-11_avatar/harf_arkada.png` (deneme çizimlerinden kesilmi�
 - Zemin tonu: harfe göre sabit (mod 4), kişi değiştirebilir. Harf, adın ilk harfi; ad yoksa harfsiz (yalnız hayvan).
 - Türkçe harfler (Ç, Ğ, İ, Ö, Ş, Ü) Lora'da var; İ'nin noktası dairenin içinde kalmalı (test).
 - Köşe rozeti fikri bunun yerine geçer.
+
+**Tur 2 (Mehmet 12 Ara 00:05: "Harf tam olarak arkada olsun, üstte kalmasın. Hafif daha az belirgin olsun.")** — GEÇERLİ: `veri_2026-12-11_avatar/harf_arkada_v2.png`. Harf dairenin tam ortasında (dikey merkez %52), yüksekliğin ~%92'si; rengi zemin ile koyu ton arasında %45 (soluk); hayvan önünde, harfin kenarları iki yandan ve üstten görünür.
