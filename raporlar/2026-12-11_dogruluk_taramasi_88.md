@@ -441,3 +441,8 @@ Kalan 67 "hata" metninde her iddia önce gerçek bir kaynakla yeniden kontrol ed
 - Yerel deneme (prod satırlarının salt-okur kopyası): ileri çalışma geçti, ikinci çalışma reddedildi, REVERT birebir geri getirdi (UpdatedAt hariç), 59 metnin hepsinde sunucu bölücüsüyle klip = cümle.
 - Metinle birlikte değişenler: 871–879 tam Türkçe çevirisi, 6 metnin özet/açıklama alanları, 23 quiz sorusu/açıklaması, 18 şık metni (doğru şık değişmedi). Etkin olmayan quiz kopyalarına (732, 734, 969) dokunulmadı.
 - Mehmet'e kalanlar: 1059 "grew up at Panguana" ve 178 "had died believing the machine would never exist" (EL; kırpmayla düzelmiyor). Kesilmiş EL klipler dinlenmeli: 178_1, 178_18, 1215_9, 1082_22, 1009_3, 161_14. EL metinlerin etkin olmayan ikinci ses setleri eski metni taşıyor (etkin ses değişmedikçe görünmez).
+
+
+## Canlıda (11 Ara)
+Parti A (15 metin) ve parti B (44 metin) canlıya yazıldı; 117 yeni Google klibi yüklendi, hepsi 200. ElevenLabs kredisi harcanmadı.
+**Mehmet, 11 Ara:** 1059 (Panguana'da büyüdü) ve 178 ("makinenin hiç var olmayacağına inanarak öldü") "olduğu gibi kalsın".

@@ -69,3 +69,12 @@ Mevcut adaylar bu kurala göre:
 | 960 The Good Plates | Misafir Tabakları | Çok güçlü: her Türk evinde var |
 
 Sipariş edilen ilk durak adayları bu dört maddeyle yazılır; ad da kör değerlendirmede ayrıca sorulur.
+
+## Canlıda (11 Ara)
+- **A2:** Saati Bilen Kedi → Dokuz Yıl Sonra → Baba Yaga → Rabbit Island (`StarterA2B1StrongFirst_2026_12_11.sql`).
+- **B1:** Misafir Tabakları → Çöp mü, Kutu mu? → Kırk Yıllık Çerçeve → İtalyanların Konuşma Aşkı (aynı betik).
+- **A1:** 1275 Akşam Ne Yedin? → 1276 Bir Masal Daha → 1278 Bisküvileri Kim Yedi? → 1277 Işıklar Söndü (Christopher, 154 klip; kapaklar PR #62; `A1StarterOpen_2026_12_11.sql`). Bir Masal Daha ve Işıklar Söndü'nün ikisinde de TV'de maç olduğu için art arda konmadı.
+- Ölçü günü: 11 Aralık. 14 gün sonra (25 Ara) aynı tablo.
+
+## Sipariş durumu
+Yukarıdaki "Sipariş (yazara)" bölümündeki 8 metin (A1, A2, B1 ilk durak ve B1 ikinci durak için ikişer aday) **henüz başlamadı**. Yazar sohbeti bu dosyadan başlasın; ad kuralı (yukarıda) siparişin parçası.
