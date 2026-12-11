@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#ddd;font-family:Inter,sans-serif;display:flex;gap:28px;padding:24px}
+.ph{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;background:#FFFBF4;box-shadow:0 8px 30px #0003}
+.rings{position:absolute;left:0;top:0}
+.stamp{position:absolute;left:50%;top:150px;transform:translateX(-50%) rotate(-6deg);width:220px;height:220px}
+.txt{position:absolute;left:24px;right:24px;top:418px;text-align:center}
+.eb{font:800 12.5px Inter;letter-spacing:2.2px;color:#231F1Acc}
+h1{margin:0;font:600 34px/1.1 Lora,serif;color:#231F1A}
+p{margin:12px 0 0;font:400 15.5px/1.45 Inter;color:#4A443C}
+.strip{display:flex;justify-content:space-between;margin:30px 10px 0}
+.d{text-align:center;font:500 12px Inter;color:#8E8E93}
+.c{width:32px;height:32px;border-radius:50%;margin-top:6px;background:#F5EDE0;display:flex;align-items:center;justify-content:center}
+.c.on{background:#FF9500}.c.today{background:#E8590C;box-shadow:0 0 0 3px #FFFBF4,0 0 0 5px #E8590C}
+.btn{position:absolute;left:50%;transform:translateX(-50%);bottom:56px;padding:14px 64px;border-radius:30px;border:1.4px solid #231F1A;color:#231F1A;font:600 16px Inter;white-space:nowrap}
+.status{position:absolute;top:16px;left:34px;font:600 15px Inter;color:#1D1D1F}
+.cf{position:absolute;width:8px;height:8px}
+</style></head><body>
+<script>
+const P=[255,251,244],A=[232,89,12];
+const tint=t=>`rgb(${P.map((p,i)=>Math.round(p+(A[i]-p)*t)).join(',')})`;
+function rings(ms){const T=ms?[0.06,0.14,0.23,0.34,0.46]:[0.04,0.08,0.12,0.16,0.20];let s='<svg class="rings" width="390" height="844">';
+ for(let i=T.length-1;i>=0;i--)s+=`<circle cx="195" cy="260" r="${135+i*62}" fill="${tint(T[i])}"/>`;return s+'</svg>'}
+const flame=(c,h)=>`<path d="M100 40 C112 62 136 78 136 110 A36 36 0 0 1 64 110 C64 92 74 80 83 70 C85 83 91 90 98 92 C91 74 93 56 100 40 Z" fill="${c}"/><path d="M100 84 C106 96 118 102 118 116 A18 18 0 0 1 82 116 C82 106 90 100 100 84 Z" fill="${h}"/>`;
+function stamp(n,ring,k){const ink='#E8590C';
+ return `<svg class="stamp" viewBox="0 0 200 200"><defs><path id="r${k}" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/><path id="b${k}" d="M16 100 a84 84 0 0 0 168 0"/></defs>
+ <circle cx="100" cy="100" r="96" fill="#FFFBF4" stroke="${ink}" stroke-width="4"/><circle cx="100" cy="100" r="66" fill="none" stroke="${ink}" stroke-width="2"/>
+ <text font-family="Inter" font-weight="700" font-size="13" letter-spacing="3.2" fill="${ink}"><textPath href="#r${k}" startOffset="25%" text-anchor="middle">${ring}</textPath></text>
+ <text font-family="Inter" font-weight="700" font-size="11" letter-spacing="2" fill="${ink}"><textPath href="#b${k}" startOffset="50%" text-anchor="middle">★ DAILY ENGLISH ★</textPath></text>
+ <g transform="translate(30,20) scale(0.7)">${flame(ink,'#FF9500')}</g>
+ <text x="100" y="152" text-anchor="middle" font-family="Inter" font-weight="800" font-size="36" fill="#231F1A">${n}</text></svg>`}
+function conf(){let s='',c=['#F0843F','#F6A86F','#FAC9A0','#fff'];for(let i=0;i<22;i++){const x=(i*53)%370+10,y=(i*97)%330+70;s+=`<div class="cf" style="left:${x}px;top:${y}px;background:${c[i%4]};transform:rotate(${i*37}deg)"></div>`}return s}
+function strip(from,to,today){const g=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'];return '<div class="strip">'+g.map((x,i)=>{const on=i>=from&&i<=to;return `<div class="d">${x}<div class="c ${on?'on':''} ${i==today?'today':''}">${on?'<svg width="15" height="15" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>':''}</div></div>`}).join('')+'</div>'}
+const F=[{ms:1,lab:'1. gün (dönüm)',n:1,ring:'İLK GÜN',eb:'BUGÜN OKUDUN',h:'Serin başladı.',p:'Yarın da okursan 2. gün.',f:4,t:4},
+{ms:0,lab:'Sıradan gün (4. gün)',n:4,ring:'11 ARALIK',eb:'BUGÜN OKUDUN',h:'Serin 4 gün oldu.',p:'Yarın da okursan 5. gün.',f:1,t:4},
+{ms:1,lab:'7. gün (dönüm)',n:7,ring:'1 HAFTA',eb:'BUGÜN OKUDUN',h:'Serin bir hafta oldu.',p:'Yarın da okursan 8. gün.',f:0,t:6}];
+document.body.innerHTML=F.map((f,k)=>`<div><div style="text-align:center;font:600 14px Inter;margin-bottom:8px">${f.lab}</div><div class="ph">${rings(f.ms)}${f.ms?conf():''}<div class="status">09:41</div>${stamp(f.n,f.ring,k)}<div class="txt"><h1>${f.h}</h1><p>${f.p}</p>${strip(f.f,f.t,f.t)}</div><div class="btn">Devam et</div></div></div>`).join('');
+</script></body></html>
