@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#e9e4dc;display:flex;gap:40px;padding:30px 40px;font-family:Inter}
+.wrap{text-align:center;font:600 15px Inter;color:#444}
+canvas{border-radius:44px;box-shadow:0 8px 30px #0003;display:block;margin-top:8px}
+</style></head><body>
+<div class="wrap">Sıradan gün (4. gün)<canvas id="a" width="780" height="1688" style="width:390px;height:844px"></canvas></div>
+<div class="wrap">Dönüm günü (7. gün)<canvas id="b" width="780" height="1688" style="width:390px;height:844px"></canvas></div>
+<script>
+const S=2;
+function n1(x,s){return Math.sin(x*1.7+s)*0.5+Math.sin(x*2.9+s*1.3)*0.3+Math.sin(x*5.1+s*0.7)*0.2}
+const ease=t=>t<0?0:t>1?1:1-Math.pow(1-t,3);
+const back=t=>{if(t<=0)return 0;if(t>=1)return 1;const c=1.7;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+function flamePath(g,cx,by,W,H,t,ph,amp){
+ const sw=n1(t*1.6,ph)*W*0.10*amp, tip=n1(t*2.3,ph+2)*W*0.16*amp;
+ const h=H*(1+n1(t*3.1,ph+4)*0.05*amp);
+ const wl=W*(1+n1(t*2.7,ph+1)*0.06*amp), wr=W*(1+n1(t*2.5,ph+3)*0.06*amp);
+ g.beginPath(); g.moveTo(cx+tip,by-h);
+ g.bezierCurveTo(cx+tip+wr*0.18+sw,by-h*0.72, cx+wr*0.62+sw,by-h*0.5, cx+wr*0.5,by-h*0.22);
+ g.bezierCurveTo(cx+wr*0.42,by+h*0.02, cx+wr*0.2,by+h*0.1, cx,by+h*0.1);
+ g.bezierCurveTo(cx-wl*0.2,by+h*0.1, cx-wl*0.42,by+h*0.02, cx-wl*0.5,by-h*0.22);
+ g.bezierCurveTo(cx-wl*0.62+sw,by-h*0.5, cx+tip-wl*0.12+sw,by-h*0.7, cx+tip,by-h);
+ g.closePath();}
+function draw(id,t,o){const c=document.getElementById(id),g=c.getContext('2d');g.setTransform(S,0,0,S,0,0);
+ const W=390,H=844,P=[255,251,244],A=[232,89,12];const tint=k=>`rgb(${P.map((p,i)=>Math.round(p+(A[i]-p)*k)).join(',')})`;
+ g.fillStyle='#FFFBF4';g.fillRect(0,0,W,H);
+ const T=o.big?[0.06,0.14,0.23,0.34,0.46]:[0.04,0.08,0.12,0.16,0.20]; const ri=ease(t/0.45);
+ for(let i=T.length-1;i>=0;i--){g.fillStyle=tint(T[i]*ri);g.beginPath();g.arc(195,270,135+i*62,0,7);g.fill();}
+ g.fillStyle='#1D1D1F';g.font='600 15px Inter';g.textAlign='left';g.fillText('09:41',34,30);g.textAlign='center';
+ const ig=back((t-0.1)/0.55), cx=195, by=320, sc=(o.big?1.12:1)*0.72;
+ const pulse=0.85+0.15*Math.sin(t*3.2);const gr=g.createRadialGradient(cx,by-60,10,cx,by-60,150*sc);
+ gr.addColorStop(0,`rgba(255,190,90,${0.5*ig*pulse})`);gr.addColorStop(1,'rgba(255,190,90,0)');g.fillStyle=gr;g.fillRect(0,60,W,420);
+ if(o.big){for(let i=0;i<9;i++){const life=((t*0.55+i*0.137)%1);const x=cx+Math.sin(i*2.3+t*1.5)*30*(0.4+life)+(i-4)*5;const y=by-150*sc-life*110;const a=(1-life)*ig*(t>0.6?1:0);g.fillStyle=`rgba(255,${150+i*8},60,${a})`;g.beginPath();g.arc(x,y,2.4*(1-life)+0.8,0,7);g.fill();}}
+ const amp=Math.min(1,Math.max(0,(t-0.2)/0.6));
+ g.save();g.translate(cx,by);g.scale(ig*sc,ig*sc);g.translate(-cx,-by);
+ const L=[[150,230,'#E8590C','#FF7A1A',0,1],[112,178,'#FF8A00','#FFA726',1.7,1.2],[66,110,'#FFC24D','#FFE08A',3.1,1.4]];
+ for(const [w,h,c1,c2,ph,a] of L){const lg=g.createLinearGradient(0,by-h,0,by+20);lg.addColorStop(0,c2);lg.addColorStop(1,c1);g.fillStyle=lg;flamePath(g,cx,by+(h<120?-6:0),w,h,t,ph,a*(0.6+amp*0.4));g.fill();}
+ g.restore();
+ // calm confetti (milestone)
+ if(o.big){const cc=[tint(0.85),tint(0.6),tint(0.38),'#fff'];const ct=(t-0.5)/2.4;if(ct>0&&ct<1){for(let i=0;i<26;i++){const x0=(i*53)%370+10,y=-20+ct*(560+(i%5)*40)+((i*37)%60);const x=x0+Math.sin(ct*6+i)*12;g.save();g.globalAlpha=ct>0.8?(1-ct)/0.2:1;g.translate(x,y);g.rotate(i+ct*4);g.fillStyle=cc[i%4];g.fillRect(-4,-4,8,8);g.restore();}}}
+ const tt=ease((t-0.6)/0.4);g.globalAlpha=tt;g.fillStyle='#231F1A';g.font='600 34px Lora';g.fillText(o.h,cx,500+(1-tt)*10);g.globalAlpha=1;
+ const days=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'];
+ for(let i=0;i<7;i++){const x=56+i*46.5,y=560;g.fillStyle='#8E8E93';g.font='500 12px Inter';g.fillText(days[i],x,y);
+  let on=i>=o.from&&i<=o.to, today=i==o.to; let s=1;
+  if(today){s=back((t-0.95)/0.3)} else if(o.big&&on){s=back((t-0.9-i*0.06)/0.3)}
+  g.fillStyle='#F5EDE0';g.beginPath();g.arc(x,y+24,16,0,7);g.fill();
+  if(on&&s>0){g.save();g.translate(x,y+24);g.scale(s,s);g.fillStyle=today?'#E8590C':'#FF9500';g.beginPath();g.arc(0,0,16,0,7);g.fill();
+   g.strokeStyle='#fff';g.lineWidth=2.4;g.beginPath();g.moveTo(-6,0.5);g.lineTo(-2,4.5);g.lineTo(6,-4);g.stroke();g.restore();}}
+ g.strokeStyle='#231F1A';g.lineWidth=1.4;g.beginPath();g.roundRect(195-90,H-110,180,50,25);g.stroke();g.fillStyle='#231F1A';g.font='600 16px Inter';g.fillText('Devam et',cx,H-79);
+}
+window.render=(t)=>{draw('a',t,{h:'Serin 4 gün oldu.',from:1,to:4});draw('b',t,{big:1,h:'Serin bir hafta oldu.',from:0,to:6});};
+render(0);
+</script></body></html>

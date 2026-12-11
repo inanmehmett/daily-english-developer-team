@@ -1,5 +1,5 @@
 # Kuyruk 64: Seri kutlama ekranı, karar sayfası (11 Ara 2026, ekip: Don, Dieter, BJ; itiraz Nassim; takvim Kent)
-Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. **Geçerli tasarım: tur 6, sade canlı alev** (`veri_2026-12-11_k64/alev_kutlama_v2.mp4`, kare `kare2.jpg`, prototip `alev2.html`); tur 5'in alev çizimi ve hareketi aynen geçerli, ekran tur 6'daki gibi. Damga (v1) ve halkalı v2 geride kaldı. (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
+Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. **Geçerli tasarım: tur 7** (`veri_2026-12-11_k64/alev_kutlama_v3.mp4`, kare `kare3.jpg`, prototip `alev3.html`). Alev çizimi ve hareketi tur 5'teki gibi; ekran tur 7'deki gibi. Damga (v1) ve halkalı v2 geride kaldı. (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
 Mehmet'in sözü: "Kutlama ekranları pek kutlama ekranlarına benzemiyor." Değişmeyenler: her artışta günde bir kez, PR #17 metinleri, Premium kartı yok, özgün, "Devam et" ilk karede basılabilir.
 
 ## Fikir: "okuma damgası"
@@ -49,7 +49,18 @@ Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, da
 - Sonuç: yeni bir renk dünyası açılmıyor; rozet kutlamasıyla aynı aileden, rengi seriye ait.
 - Editöre: `_CelebrationPalette` ortak kullanılsın (kopyalanmasın); sıradan gün için ton listesi parametre.
 
-## Tur 6 (Mehmet 11 Ara 19:52): "Çok büyük oldu. Hafta günleri, 'Serin 4 gün oldu' yazısı olmasın. 'Yarın da okursan' yazısı da olmasın. Söylemeyelim, hissettirsin; bağ kursun, anlasın, çıkarım yapsın." — **GEÇERLİ**
+## Tur 7 (Mehmet 11 Ara 20:25): "Rozet kazanım tarzında yaptığına geri dönelim. İçinde 11 Aralık yazan iki kırmızı halkayı kaldır. 'Yarın da okursan 5. gün' yazısını da kaldır. Alevin hemen altındaki 4 rakamını da kaldır." — **GEÇERLİ**
+**Ekran (yukarıdan aşağı):**
+1. Zemin rozet kutlamasının dili: kâğıt #FFFBF4, `streakEmber`'dan içten dışa koyulaşan 5 eş merkezli halka (merkez alevde). Dönüm günü tonları 0,06/0,14/0,23/0,34/0,46 (rozet ekranıyla aynı), sıradan gün 0,04–0,20. Halkalar açılışta 450 ms'de belirir.
+2. Canlı alev (tur 5 çizimi, tur 5'in %72'si; dönüm gününde %12 büyük + kıvılcım). Damga, halka yazısı, tarih, "DAILY ENGLISH" yok.
+3. Başlık: Lora 34 pt, #231F1A, ortalı. "Serin başladı." / "Serin {n} gün oldu." / "Serin bir hafta oldu." (PR #17). 600 ms'de yumuşak belirir.
+4. 7 günlük şerit (tur 1'deki gibi; bugünün halkası 950 ms'de dolar, 7. günde halkalar sırayla).
+5. "Devam et": çerçeveli kapsül, mürekkep rengi (rozet ekranındaki `OutlinedButton`). İlk karede görünür ve basılabilir.
+- Alt satır ("Yarın da okursan…") ve alevin altındaki sayı yok.
+- Dönüm günü: koyu halkalar + mevcut `_CalmConfetti` (2,4 sn, bir kez) + büyük alev ve kıvılcım.
+- Editöre: `_CelebrationPalette` ortak kullanılsın (rozet ekranından kopyalanmasın); halka tonları parametre.
+
+## Tur 6 (Mehmet 11 Ara 19:52): "Çok büyük oldu. Hafta günleri, 'Serin 4 gün oldu' yazısı olmasın. 'Yarın da okursan' yazısı da olmasın. Söylemeyelim, hissettirsin; bağ kursun, anlasın, çıkarım yapsın." — tur 7 ile değişti
 - Ekranda yalnız: alev (tur 5'in %62'si; dönüm gününde %12 büyük ve kıvılcımlı), altında sayı (52 pt) ve küçük "günlük seri", altta "Devam et". Başlık, alt satır ve haftalık şerit yok.
 - Bu, T0000'daki "metinler PR #17'de" kararını değiştirir: kutlamada metin yok. PR #17'deki başlıklar kullanılmaz (dondurma ve "gelirsen" sorunları da kendiliğinden kalkar).
 - "günlük seri" etiketi kaldı: profil kartında da aynı ifade var ("5 günlük seri"), sayıyı oraya bağlıyor; 1. günde tek başına "1" ne olduğu belirsiz kalırdı. Mehmet istemezse çıkar, tek satırlık iş.
