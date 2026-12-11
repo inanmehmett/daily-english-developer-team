@@ -1,5 +1,5 @@
 # Kuyruk 64: Seri kutlama ekranı, karar sayfası (11 Ara 2026, ekip: Don, Dieter, BJ; itiraz Nassim; takvim Kent)
-Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. Taslak görüntü: **geçerli `veri_2026-12-11_k64/kutlama_taslak.png` (ilk taslak)**; tur 3'teki v2 Mehmet'in sözüyle geri alındı (tur 4) (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
+Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. **Geçerli tasarım: tur 5, canlı alev** (`veri_2026-12-11_k64/alev_kutlama.mp4`, kare `kare.jpg`, prototip `alev.html`). Damga (v1) ve halkalı v2 geride kaldı. (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
 Mehmet'in sözü: "Kutlama ekranları pek kutlama ekranlarına benzemiyor." Değişmeyenler: her artışta günde bir kez, PR #17 metinleri, Premium kartı yok, özgün, "Devam et" ilk karede basılabilir.
 
 ## Fikir: "okuma damgası"
@@ -48,6 +48,25 @@ Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, da
 - Metinler PR #17'deki gibi (uygulamanın sesi kuralından geçmişti); damgadaki "DAILY ENGLISH" uygulamanın adı, çeviri değil.
 - Sonuç: yeni bir renk dünyası açılmıyor; rozet kutlamasıyla aynı aileden, rengi seriye ait.
 - Editöre: `_CelebrationPalette` ortak kullanılsın (kopyalanmasın); sıradan gün için ton listesi parametre.
+
+## Tur 5 (Mehmet 11 Ara 19:44): "Biraz sadeleştirsek… 11 Aralık yazısı, madalyon gibi gerek yok. Asıl olay alevin canlı, hareketli olması." — **GEÇERLİ TASARIM**
+**Ekran:** sıcak krem zemin (üstte #FFF1DF → #FBF4EA), ortada büyük alev, altında sayı (56 pt, 800) ve "günlük seri", başlık 27 pt, alt satır, 7 günlük şerit, turuncu "Devam et". Damga, halka yazısı, tarih, marka yazısı yok.
+**Alev (kodla çizilir, dosya yok):** `CustomPainter`, üç katman (dış `streakEmber`→#FF7A1A, orta #FF8A00→#FFA726, çekirdek #FFC24D→#FFE08A), her biri dört Bézier eğrisi. Uç, yanlar ve boy üç sinüsün toplamıyla (farklı hız ve faz) hafifçe oynar: uç sağa sola ±%16, boy ±%5, genişlik ±%6. Arkada nefes alan yumuşak ışık (3,2 rad/sn).
+**Hareket:**
+| Zaman | Ne |
+|---|---|
+| 0–100 ms | Ekran açılır, "Devam et" görünür ve basılabilir |
+| 100–650 ms | Alev küçük bir korla tutuşur: ölçek 0→1, `easeOutBack` (hafif taşma); tutuşmada `mediumImpact` (dönüm günü) / `lightImpact` |
+| 200–800 ms | Titreme genliği 0'dan tam değere çıkar (tutuşur, sonra yanar) |
+| 550–850 ms | Sayı n−1'den n'ye yukarı kayar |
+| 850 ms | Şeritte bugünün halkası dolar (`selectionClick`); 7. günde yedi halka 60 ms arayla |
+| sonra | Alev ekran açık kaldıkça yanmaya devam eder (döngü); başka hiçbir şey hareket etmez |
+**Dönüm günü (1, 3, 7, 14, 30…):** alev %12 büyük, ışık biraz güçlü, alevden yukarı süzülen birkaç kıvılcım. Başka fark yok.
+**Hareketi azalt açıksa:** alev durgun, tutuşma yerine 150 ms solma; titreşim tek `lightImpact`.
+**Performans:** tek `AnimationController` (`repeat`), `RepaintBoundary` içinde; yalnız alev katmanı yeniden çizilir. Ekran kapanınca durur.
+**Elenen (tur 5):** Lottie/Rive dosyası (özgün animasyon çizdirmek gerekir, 13 Ara'ya yetişmez; kodla çizilen alev özgün ve hafif); damga ve tarih (Mehmet: gerek yok).
+**Kent:** damgadan daha az iş (halka yazısı yok). Yarım gün; 12 Ara sabahı "yap" gelirse 51'e sığar.
+**Nassim:** Döngüde yanan alev Dieter'in "her hareketin işi olsun" ilkesine aykırı mı? Hayır: işi "seri canlı, yanıyor" demek, ekranın tek mesajı bu. Şart: alev dışında hiçbir şey döngüde hareket etmez.
 
 ## Tur 4 (Mehmet 11 Ara 19:43): "Önceki daha iyiydi. Bu yenisinde streak alevinden başka dikkat çeken çok şey var. Odak biraz kayıyor."
 - **Karar: ilk taslak (v1) geçerli.** "Ekran (Dieter)" bölümü ve hareket tablosu olduğu gibi uygulanır; tur 3'teki halkalar, konfeti, Lora başlık ve çerçeveli düğme uygulanmaz.
