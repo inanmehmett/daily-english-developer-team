@@ -2,6 +2,20 @@
 Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. **Geçerli tasarım: tur 7** (`veri_2026-12-11_k64/alev_kutlama_v3.mp4`, kare `kare3.jpg`, prototip `alev3.html`). Alev çizimi ve hareketi tur 5'teki gibi; ekran tur 7'deki gibi. Damga (v1) ve halkalı v2 geride kaldı. (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
 Mehmet'in sözü: "Kutlama ekranları pek kutlama ekranlarına benzemiyor." Değişmeyenler: her artışta günde bir kez, PR #17 metinleri, Premium kartı yok, özgün, "Devam et" ilk karede basılabilir.
 
+## SON HÂL (Mehmet 11 Ara 20:36: "A iyi. Bu sayfa oldu, yapalım. Sol üste belki çıkış için çarpı işareti.") — EDİTÖR BUNU UYGULAR
+Görüntü `veri_2026-12-11_k64/kutlama_son.png`, prototip `alev_son.html` (hareket için `render(t)`), hareket videosu `alev_koz_karsilastirma.mp4` sol taraf.
+1. **Zemin:** rozet kutlamasıyla aynı: kâğıt #FFFBF4 + `streakEmber` tonlu 5 eş merkezli halka, merkez alevde. Dönüm günü tonları 0,06/0,14/0,23/0,34/0,46 (rozet ekranıyla aynı), sıradan gün 0,04–0,20. `_CelebrationPalette` ortak kullanılır, kopyalanmaz.
+2. **Sol üstte çarpı:** kapatır (Devam et ile aynı iş). 44×44 pt dokunma alanı, mürekkep rengi #231F1A, rozet ekranındaki kapatma düğmesiyle aynı stil; güvenli alanın içinde.
+3. **Canlı alev (küçük):** kodla çizilir (`CustomPainter`, üç katman, tur 5'teki çizim ve titreme). Boy ~105 pt (prototipte tur 5 alevinin %46'sı); dönüm gününde ~%13 büyük + yukarı süzülen kıvılcımlar. Arkada nefes alan yumuşak ışık. Tutuşma 100–650 ms (`easeOutBack`) + titreşim (dönüm `mediumImpact`, sıradan `lightImpact`); sonra ekran açık kaldıkça yanar. Hareketi azalt: durgun alev, 150 ms solma.
+4. **Başlık:** Lora 34 pt yarı kalın, #231F1A, ortalı; 600 ms'de belirir. "Serin başladı." / "Serin {n} gün oldu." / "Serin bir hafta oldu." (PR #17 metinleri).
+5. **7 günlük şerit:** bugünün halkası 950 ms'de dolar (`selectionClick`); 7. günde halkalar 60 ms arayla sırayla.
+6. **"Devam et":** çerçeveli kapsül (`OutlinedButton`, rozet ekranındaki gibi), ilk karede görünür ve basılabilir.
+7. **Dönüm günü:** 1, 3, 7, 14, 30, her 30'un katı, 50, 100, 365: koyu halkalar + mevcut `_CalmConfetti` (bir kez) + büyük alev ve kıvılcım.
+8. **Yok:** damga, tarih, "DAILY ENGLISH", alt satır ("Yarın da okursan"), alevin altındaki sayı, döngüde alevden başka hareket.
+9. **Akış:** bitiş düğmesinden (okuma) / sonuçtan çıkışta (quiz) sonra, günde bir kez; ardından rozetler, 1. günde en çok 1 rozet penceresi; `streakRepaired` ise 1. gün kutlaması yok.
+10. **Olay:** `streak_celebration_shown {day, day_type, reduced_motion}`, `streak_celebration_closed {ms_on_screen, via: continue|close, skipped_animation}`.
+11. **Test:** gün tipi hesabı, hareketi azalt, SE 3 + 1,3× yazıda ve büyük ekranda 1., 4., 7. gün görüntüsü Mehmet'e; alev `RepaintBoundary` içinde, ekran kapanınca denetleyici durur.
+
 ## Fikir: "okuma damgası"
 Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, damgaların arka arkaya dizilmesi. Ateş ve sayı damganın içinde (profil kartındaki ateşle aynı dil). Maskot, konfeti, yanıp sönen alev yok; Duolingo'nun alev karakteri ya da EWA'nın kartları değil.
 
