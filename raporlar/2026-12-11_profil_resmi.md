@@ -204,3 +204,15 @@ Eşyalar **üst üste** ekleniyor (1. aşama gözlük, 2. aşama gözlük + atk�
 - Önizleme: `veri_2026-12-12_esya/gozluk_sheet.png`, `esya_sheet_1-2.png`. Kesitler `gozluk/`, `atki/` (ekran yakalama, 360 px; asıl 1536 px dosyalar Leonardo'da, editör "friendly <hayvan>" + "reading glasses" / "scarf" aramasıyla bulur).
 - **3. aşama önerisi (ekip, karar bekliyor):** çay avatarın üstüne değil, yanına konsun, rozet gibi ayrı bir küçük figür olsun. Elimizde aynı stilde tek başına çay bardağı çizimi var (önceki üretim); ince belli bardak için yeniden üretilecek. Alternatif: 3. aşama bir "giyilen" eşya olsun (ör. kitap ayracı, rozet iğnesi). Bunun için Character Reference ile sıfırdan üretim gerekir, MID ile olmuyor.
 - Maliyet: bu tur ~690 jeton, kalan ~17.020.
+
+## Eşyalar ne zaman takılır? (Mehmet 12 Ara 01:02 sordu; ekip önerisi, eşikler veriyle kesinleşecek)
+Henüz karar yoktu; 170. satırda yalnız "okudukça kazanılan eşyalar (sürüm 52)" yazıyordu.
+İlke: yeni bir sayaç kurulmaz, mevcut olaylara bağlanır (İlk Kitap rozeti, K64 seri kilometre taşları, rütbe merdiveni). Eşya okumayla kazanılır, satın alınmaz. **Kazanılan eşya geri alınmaz** (seri bozulsa da atkı kalır; kayıp hissi yok).
+| Aşama | Eşya | Tetik (öneri) | Gerekçe |
+|---|---|---|---|
+| 1 | Gözlük | İlk hikâye bitince (İlk Kitap anı) | Okuyucu oldun; ilk gün hızlı, görünür ödül |
+| 2 | Atkı | 7 günlük seri (K64 "bir hafta" anı) | Süreklilik; sıcaklık |
+| 3 | Çay (yanında) | 30 günlük seri ya da belirli rütbe | Sadık okur; kararı veri verir |
+- Takıldığı an: ilgili kutlama ekranında avatar yeni eşyayla bir kez görünür ("avatarına gözlük takıldı" yazısı yok; görsel söyler). Profil ve seçim ekranında kalıcı.
+- Kişi istemezse eşyayı gizleyebilir (seçim ekranında küçük anahtar).
+- **Veri işi (editör, 52'den önce):** müşterilerin kaçı 1 hikâye, 7 gün seri, 30 gün seri gördü; 3. aşama eşiği buna göre konur (hedef: aktiflerin ~%10–20'si ulaşabilsin).
