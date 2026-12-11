@@ -23,3 +23,14 @@
 
 ## Takvim (Kent)
 3, 4, 5, 6 ve 1'in etiketi metin/yerleşim değişikliği, 13 Ara kesimine sığar. 1'in sunucu tarafı, 2 ve 7 sürüm 52.
+
+## Ek: UI değerlendirmesi (Dieter, Mehmet 22:26: "UI açısından nasıl değerlendirirsin?") — 10 üzerinden 7
+**İyi:** sonuç tipografisi (dev "9", soluk "/10"); 10 parçalı desen; sola yaslı tek kolon; az öğe; uygulamanın renkleri.
+**Zayıf:**
+1. Turuncu dört işte (desen, bağlantı, ana düğme, şerit işaretleri): göz nereye bakacağını bilmiyor. Ana düğme ve bağlantı aynı turuncu, yarışıyor.
+2. Ana düğme ekranın en ağır öğesi, sonuçtan daha ağır; 56 pt dolu turuncu kapsül, asıl haber (9/10) ikinci planda kalıyor.
+3. Üç gri satır art arda (tarih, "Bugünkü quiz tamam", "Yeni quiz…"); hepsi aynı ağırlıkta, hiyerarşi yok.
+4. Dikey ritim düzensiz: tarih ile skor arası çok açık, skor bloğu sıkışık, şeritten sonra boşluk.
+5. Haftalık şerit daireleri (45 pt) sonuç kadar iri; ikincil bilgi birincil gibi duruyor.
+6. "Günün Quizi" başlığı ve sonuç aynı bloğu paylaşıyor; ekranın üst yarısı tek blok, alt yarısı dağınık.
+**Öneri (sürüm 52, görsel taslak istenirse çizilir):** turuncu yalnız desende ve şerit işaretinde; ana düğme çerçeveli ya da ince; bağlantı satırı kelimeyi gösteren sakin bir satır; üç gri satır ikiye iner ("#72 · 11 Aralık" ve "Yeni quiz gece yarısı"); şerit daireleri 32 pt; 8 pt'lik ritim (24/32/48).
