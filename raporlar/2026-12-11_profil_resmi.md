@@ -182,3 +182,10 @@ Ek üretim: 6 hayvan, yakın kadraj istemiyle (192 jeton; kalan ~17.690). Phoeni
 - sincap: generations/1f1f5a6f-d46a-6e00-8042-2a8948ba42b1/…portrait_av-2.jpg
 (Hepsi `https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/` altında; dosya adı `phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_portrait_av-{n}.jpg`.)
 **İşleme:** arka plan temizlenir (şeffaf PNG; önizlemedeki kaba kesimde penguenin arkasındaki turuncu yay ve kedinin bıyık çevresi kalmış, son hâlde olmamalı), 512 px kare, yüz merkeze yakın; `assets/avatars/{baykus,kedi,tilki,marti,penguen,sincap}.png` (@2x/@3x gerekmez, 512 yeter). Zemin dairesi ve renk kodla.
+
+## Eşyalar (Mehmet 12 Ara 00:33: "gözlük, atkı, çay eşyalarını da yap")
+Yöntem: eşyalar ayrı nesne olarak aynı stilde üretildi (3 üretim, 96 jeton) ve hayvanın üstüne kodla yerleştirildi; hayvan değişmez, her eşya 6 hayvana uyar. Önizleme `veri_2026-12-11_avatar/esyalar.png`.
+- **Gözlük:** iyi oturuyor; 56 pt'de seçiliyor. Hayvan başına göz ortası ve göz arası ölçüsüyle yerleşir (tablo kodda).
+- **Çay:** sağ altta küçük fincan; 56 pt'de seçiliyor ama küçük. Türk ince belli bardağı istendi, model kulplu fincan çizdi; gerekirse yeniden.
+- **Atkı: olmadı.** Düz bir nesne olarak boyna yapıştırılınca halka gibi duruyor, ağzı ve kitabı kapatıyor. Atkı boynu sarmalı; bu da hayvan başına ayrı çizim demek (tutarlılık riski).
+- Öneri (Dieter): atkı yerine **bere** (aynı çizgili örgü), başın üstüne oturur, gözlük gibi yerleşir. Mehmet'e soruldu.
