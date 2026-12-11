@@ -44,7 +44,7 @@ Rütbe adına gelen ek (Çaylak'a, Meraklı'ya, Okur'a) Türkçe ses uyumuna gö
 
 Onaylı metinler (26 Kas 17:44): `ortak/editor_gorevi_2026-11-26_bildirim_metinleri.md`. Örnekler ve türlerin dökümü: `raporlar/2026-11-26_bildirim_ornekleri_taslak.md`, `raporlar/2026-11-26_editor_cevap.md` ("Bildirim dökümü"). Reddedilen yön: hikâyeden merak cümlesi çıkarıp başlığa koymak ("Kedi bugün gelmedi.").
 
-**11 Ara 2026 TASLAK, karar bekliyor (Mehmet: "motivasyonel, duygu hoplatan, ama pazarlamacı değil"):** Bildirim sesi "mahalleden bir okur arkadaş": kişisel bilgi + tek küçük değer + umut; mahalle mizahı (hedefi kullanıcı değil), dönen şablonlar, suçlama yok. Kurallar ve bütün metinler: `raporlar/2026-12-11_bildirim_sesi_yeniden.md`.
+**11 Ara 2026 KARAR (§6 geçerli; mahalle mizahı yok, araştırmaya dayalı ses) — eski taslak notu: (Mehmet: "motivasyonel, duygu hoplatan, ama pazarlamacı değil"):** Bildirim sesi "mahalleden bir okur arkadaş": kişisel bilgi + tek küçük değer + umut; mahalle mizahı (hedefi kullanıcı değil), dönen şablonlar, suçlama yok. Kurallar ve bütün metinler: `raporlar/2026-12-11_bildirim_sesi_yeniden.md`.
 
 ## Sonraki iş
 Paul, yayından sonraki iki haftada uygulamadaki bütün metinleri bu kurallarla tarar (yalnız metin değişikliği).

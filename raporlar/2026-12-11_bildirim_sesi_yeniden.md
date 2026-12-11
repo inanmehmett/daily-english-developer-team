@@ -1,4 +1,4 @@
-# Bildirimlerin sesi, baştan (11 Ara 2026 gece) — TASLAK: ses kararı verilmedi (Mehmet 22:02: "sesimiz ve bildirimlerimiz ne olsun, ona karar vereceğiz"); §2–3 bir öneri, onaylı değil
+# Bildirimlerin sesi, baştan (11 Ara 2026 gece) — KARAR: §6 (Mehmet 22:04: "Sunduğum fikirleri boşver. Araştırmaları ve bizim bildirimleri örnek al, nasıl olması gerekiyorsa öyle yap."). §2–3 eski taslak, uygulanmaz.
 **İsteyen:** Mehmet, 21:58: "Önce tüm bildirimlerin tonunu düzeltelim. En iyi yapandan örnek alalım, daha sonra kendi tarzımız." Önceki sözleri: "daha motivasyonel, duygu hoplatan bildirimler" (21:31); umut ver ("yapacağız, başaracağız"); "seni dürtmeyeceğiz", "canın isteyince" reddedildi; "Tık tık… Teyze sizin çocuk…" mizah denemesi (21:56).
 **Kadro:** Paul (metin), Tomris (Türkçe), BJ (davranış), Nate (ölçüm), Nassim (itiraz).
 **Kaynak:** `PushText.cs` (sunucu), 19 tür: E1–E14, D1–D4.
@@ -81,3 +81,51 @@ Kuyruk 66'nın yerine geçer (66 → bu iş).
 - Emoji: https://venturebeat.com/business/emojis-boost-boost-push-notification-open-rates-85-study-says · https://clevertap.com/blog/emojis-in-push-notifications/
 - Suçluluk çağrısı: https://pure.psu.edu/en/publications/guilt-appeals-in-advertising-what-are-their-effects/ · https://www.rti.org/publication/effects-guilt-appeal-intensity-persuasive-and-emotional-outcomes
 - Apple HIG, Managing notifications: https://developer.apple.com/design/human-interface-guidelines/managing-notifications
+
+
+## 6. KARAR (ekip, 11 Ara 22:10): araştırmaya dayalı ses — EDİTÖR BUNU UYGULAR
+Mahalle mizahı ve önceki taslaklar çıktı (Mehmet: "fikirleri boşver"; mizahın bizim kitlede ölçülmüş verisi yok). Ses, kanıtı olan yedi ilkeden çıkar:
+| # | İlke | Dayanak |
+|---|---|---|
+| 1 | Başlık kişinin kendi bilgisi (gün, sonuç, sayı, hikâye adı) | Leanplum: kişisel içerik %5,9 vs genel %1,5; bizde kişisel seri %12,6 vs %2,9 |
+| 2 | Her türün 2 hâli, son gönderilen tekrar edilmez | Duolingo KDD 2020: tekrar ödülü düşürür, yeni şablon etkili |
+| 3 | Ton bağlama göre: dönüm günleri sıcak ve kutlayıcı, günlük hatırlatma sade ve sıcak, para bildirimi düz | Apple HIG (yazım), Intuit içerik kılavuzu |
+| 4 | Suçlama yok ("kaçırdın", "yine", "unuttun") | Coulter & Pinto 1995; Turner ve ark. 2017: ticari mesajda suçluluk öfke doğurur |
+| 5 | Çekingenlik ve boş övgü yok ("canın isterse", "harika") | Mehmet (26 Kas, 11 Ara) ve kendi bildirim kuralımız 7 |
+| 6 | Emoji yalnız seri başlığında (🔥), hâllerden birinde; ölçülür | Emoji etkisi sektöre göre değişiyor (Leanplum/App Annie, CleverTap) |
+| 7 | Gövde: tek somut bilgi + tek kısa davet; söz tutulur | Apple: aynı şey için tek bildirim; bizim kural 3 ve 8 |
+
+| Tür | Hâl | Başlık | Gövde |
+|---|---|---|---|
+| E1 Dün okudu | a | Dün başladın | Bugün de okursan seri 2. güne geçer. {hikâye} hazır. |
+| | b | 2. gün | Dün okudun. Bugünkü hikâye: {hikâye}. |
+| E2 Seri (sıradan gün) | a | {n}. gün | Bir gün bile atlamadın. Bugünkü hikâye geldi. |
+| | b | {n}. gün 🔥 | Bugünkü hikâye geldi: {hikâye}. |
+| E2 Dönüm günü | 3 | 3. gün 🔥 | Üç gündür her gün okuyorsun. Bugünkü hikâye geldi. |
+| | 7 | 1 hafta 🔥 | 7 gündür her gün okuyorsun. Bugün 8. gün. |
+| | 14 | 2 hafta 🔥 | 14 gündür her gün okuyorsun. Bu artık bir alışkanlık. |
+| | 30 ve katları | {ay} ay 🔥 | {n} gündür her gün okuyorsun. Bugünkü hikâye geldi. |
+| E3 Seri onarımı | – | Serin kurtarılabilir | {n} günlük serini bugün geri alabilirsin. Bir hikâye bitirmen yeter. |
+| E4 Günün quizi | quiz serisi ≥3 | Quizde {n}. gün | {n} gündür bırakmadın. Bugünkü 10 soru hazır. |
+| | dün 6–10 doğru | Dün 10'da {s} | Bugünkü 10 soru hazır. |
+| | a | Günün quizi #{no} | 10 soru, 2 dakika. Bugünkü set hazır. |
+| | b | Günün quizi #{no} | Bugünün kelimelerinden biri: {kelime}. Gerisi quizde. |
+| E5 Kelime tekrarı | a | {n} kelimen | Defterindeki {n} kelimenin tekrar günü. Unutmadan bir göz at. |
+| | b | Tekrar günü | Defterine eklediğin {n} kelime seni bekliyor. |
+| E6 Yeni hikâye | – | Yeni hikâye | {hikâye} bugün eklendi, {m} dakikalık. |
+| E7 Hoş geldin | – | Hoş geldin, {ad} | İlk hikâyeni seviyene göre seçtik: {hikâye}. {m} dakika sürer. |
+| E8 Kaldığı yer | – | Kaldığın yer hazır | {hikâye} hikâyesinde kaldığın yer işaretli. Açınca oradan devam edersin. |
+| E9 İlk hikâye | – | İlk hikâyen hazır | {hikâye}, {m} dakikalık ve senin seviyende. |
+| E10 Son (ilk hikâye) | – | Son hatırlatma | İlk hikâyen {hikâye} hazır. Bundan sonra yazmayacağız; uygulama hep burada. |
+| E11 Günlük | a | Okuma vakti | Çayını al, bugünün hikâyesi geldi: {hikâye}. |
+| | b | Okuma vakti | {m} dakikalık bir hikâye: {hikâye}. |
+| | c | Seçtiğin saat | Bugünkü hikâye: {hikâye}. |
+| E12 3. gün | – | Selam {ad} | Sıradaki hikâyen {hikâye} hazır, {m} dakikalık. Müsait olunca uğra. |
+| E13 Bu hafta yeni | – | Bu hafta {k} yeni hikâye | {k} hikâye eklendi. İlki: {hikâye}. |
+| E13b 7. gün | – | Merhaba {ad} | {hikâye} hazır, {m} dakikalık. Kaldığın yerden devam edebilirsin. |
+| E14 Son (dönüş) | – | Son hatırlatma | Bundan sonra yazmayacağız. Döndüğünde kaldığın yer hazır olacak. |
+| D1–D4 Deneme | – | değişmez | (açık, düz) |
+- Değişmeyenler ve neden: E7, E9, E11a, E12, E13 zaten ilkeye uygundu (kişisel bilgi + somut değer), çok az dokunuldu. Kaldırılanlar: "Canın isterse" (E4), "canın isteyince" ve "seni dürtmeyeceğiz" (E10, E14), "Bugün bir bak", "Hemen oku" (reklam emri).
+- E14'teki "kaldığın yer hazır olacak" söz: kaldığı yer gerçekten saklanıyor (E8 aynı veriyi kullanıyor); editör doğrular.
+- Ölçü (Nate): her hâlin anahtarı ayrı (E1a, E2b, E2m7…); 2 hafta sonra hâl başına dokunma ve 2 saat içinde okuma/quiz; taban son 14 gün. Zayıf hâl düşer, yerine yenisi yazılır.
+- Editör iş tanımı §5 geçerli (hâl seçimi, anahtarlar, veri kontrolü, testler), "mizah sınırı" maddesi hariç.
