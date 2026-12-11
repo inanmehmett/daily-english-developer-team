@@ -541,6 +541,19 @@ T22. **Kuyruk 62: Başlangıç ilk durak siparişi teslim; kör değerlendirme (
    4. Quiz, kelime ve kalıp tablosu, Türkçe çeviri ve kapak tarifi **seçilen metinler için** senin sonucundan sonra yazılacak; hangilerinin tam paketi istendiğini sonuçla birlikte bildir.
    5. Ses ve canlıya yazma Mehmet'in açık "yap"ıyla.
 
+T16. **Kuyruk 63: Profil resmi ve hazır avatar (Mehmet, 11 Ara 16:17; ekip kararı; SÜRÜM 52; 63.1 salt okuma, 13 Ara)** · `raporlar/2026-12-11_profil_resmi.md`
+   1. **Ölç (salt okuma):**
+      - müşteri hesaplarında `ProfilePictureUrl` dolu olan sayısı;
+      - misafir olmayan 88 hesabın giriş türü (Apple / Google / e-posta);
+      - Google girişinde bugün fotoğraf adresi alınıyor mu, nereye yazılıyor?
+   2. **Sürüm 52:**
+      - Google ile ilk girişte fotoğraf sunucuya kopyalanır (mevcut 512 px yolu), adres saklanmaz.
+      - Hiç resmi olmayana adının harfine göre otomatik hazır avatar atanır; köşede küçük "değiştir" işareti.
+      - Avatar seçim ekranı: 16 hazır avatar + galeriden fotoğraf. Avatara dokununca açılır.
+      - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Kendine bir okuma arkadaşı seç."
+      - Olaylar: `avatar_chosen` (kaynak: hazır / galeri / google / otomatik).
+   3. Avatar görselleri ekipten gelecek (Leonardo). Geldiğinde `assets/avatars/` için boyut ve biçim bilgisi ver.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
