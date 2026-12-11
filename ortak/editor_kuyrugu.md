@@ -933,6 +933,7 @@ Seri satırında gövde: "{n} gündür bırakmadın." + yukarıdakilerden biri.
 Kaynak ve gerekçe: `raporlar/2026-12-11_bildirim_sistemi_denetimi.md` §5. Metinler `raporlar/2026-12-11_bildirim_sesi_yeniden.md` §8. Yayından önce 14 günlük taban kaydı; yayın Mehmet'in "yap"ıyla. **Tutma grubu İPTAL (Mehmet 22:14: "hatırlatma gönderilsin, test için kullanıcı kaybı riski almayalım"); §5 madde 2 yapılmaz, yerine raporun §6'sı.**
 
 ### 68. Günün Quizi "bitti" ekranı düzeltmeleri (Mehmet 11 Ara 22:20, cihaz görüntüsü)
+**[YAP VERİLDİ: Mehmet 11 Ara 22:32, "68. maddeye onayımı yaz"]** UI değerlendirmesi (raporun "Ek" bölümü) sürüm 52 kısmına eklendi: turuncu yalnız desen ve şerit işaretinde; "Sonucu paylaş" çerçeveli kapsül; gri satırlar ikiye; şerit daireleri 32 pt; 8 pt ritim (24/32/48); yanlış parçanın altında "{n}. soru" işareti, desene dokununca kelime açılır.
 Kaynak: `raporlar/2026-12-11_gunun_quizi_bitti_ekrani.md`. **Sürüm 51 (kod Mehmet'in "yap"ıyla):** etiket "Quiz serisi · {n} gün"; gri metinler `textSecondaryStrong`; "1sa 56dk" yerine "Yeni quiz gece yarısı" / "Yeni quiz {n} saat sonra"; başlık altına "#{no} · tarih"; Alıştırma şeridin altına. **Sürüm 52:** quiz serisi sunucuya (bildirim E4 "Quizde {n}. gün" buna bağlı); kaçırılan kelime satırı kelimeyi göstersin; desenin parça parça dolması ve sayının sayması (≤800 ms, dokununca atlanır, hareketi azaltta yok).
 
 ## Biten
