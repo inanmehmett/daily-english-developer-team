@@ -430,3 +430,14 @@
 ### 1013 · Venice: Standing on a Forest
 - "the longest-surviving republic in European history" — Venedik Cumhuriyeti yaklaşık 1100 yıl sürdü (697–1797). San Marino geleneksel olarak 301'de kuruldu ve hâlâ varlığını sürdürüyor; yani daha uzun ömürlü. **Öneri:** "one of the longest-surviving republics in European history"
 - "a production line four centuries before factories" — Arsenale'nin zirvesi 15.–16. yüzyıl, fabrikalar ise 18. yüzyıl sonunda ortaya çıktı; aradaki fark yaklaşık iki-üç yüzyıl. Dört yüzyıl ancak modern montaj hattı (1913) için doğru olur. **Öneri:** "a production line centuries before modern factories"
+
+## 67 metin düzeltmesi (11 Ara 2026, hazırlandı; prod'a yazılmadı)
+
+Kalan 67 "hata" metninde her iddia önce gerçek bir kaynakla yeniden kontrol edildi. 59 metin düzeltildi; 8 metinde (153, 995, 997, 999, 1004, 1056, 1059, 1074) değişiklik yok (yanlış alarm, zararsız sadeleştirme ya da Mehmet'e kalan). ElevenLabs kredisi harcanmadı: EL sesli metinlerde yalnızca cümle silindi ya da mevcut klip kırpıldı. Google sesli metinlerde değişen cümleler sunucuyla aynı ayarlarla yeniden seslendirildi.
+
+- Parti A (≥1 okur, 15 metin): `MigrationScripts/DogrulukDuzeltme67A_2026_12_11.sql` + `_REVERT.sql`, 21 ses dosyası.
+- Parti B (44 metin): `MigrationScripts/DogrulukDuzeltme67B_2026_12_11.sql` + `_REVERT.sql`, 96 ses dosyası.
+- Yükleme listeleri: `~/DailyEnglish-kapak/ses/dogruluk67/upload_A.tsv`, `upload_B.tsv`. SQL'den ÖNCE yüklenmeli.
+- Yerel deneme (prod satırlarının salt-okur kopyası): ileri çalışma geçti, ikinci çalışma reddedildi, REVERT birebir geri getirdi (UpdatedAt hariç), 59 metnin hepsinde sunucu bölücüsüyle klip = cümle.
+- Metinle birlikte değişenler: 871–879 tam Türkçe çevirisi, 6 metnin özet/açıklama alanları, 23 quiz sorusu/açıklaması, 18 şık metni (doğru şık değişmedi). Etkin olmayan quiz kopyalarına (732, 734, 969) dokunulmadı.
+- Mehmet'e kalanlar: 1059 "grew up at Panguana" ve 178 "had died believing the machine would never exist" (EL; kırpmayla düzelmiyor). Kesilmiş EL klipler dinlenmeli: 178_1, 178_18, 1215_9, 1082_22, 1009_3, 161_14. EL metinlerin etkin olmayan ikinci ses setleri eski metni taşıyor (etkin ses değişmedikçe görünmez).
