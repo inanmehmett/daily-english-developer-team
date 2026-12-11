@@ -528,6 +528,13 @@ T21. **Kuyruk 61: Tek yol planı, hazırlık (yazar sohbeti, 11 Ara 02:05; edit�
    4. **Taban ölçü dosyaya yazıldı;** değişiklik günü tarihiyle kaydet, 14 gün sonra aynı tabloyu yeniden çıkar.
    5. **Ses ve canlıya yazma Mehmet'in açık "yap"ıyla;** bu madde onun sözü değildir. Ses listesi: yol için 11 metin (ilk partinin 8'i + pilot 1, 2, 3; editörün sayımı ~10.200 karakter, 11–12 bin kredi). Kuyruk 60'taki 13'lük listenin fazla ikisi pilot değil, 1129 Mexico Drank Its Chocolate ve 1251 The Ferry Simit (canlı kültür metinlerinin yazar sürümü); bu yolda yoklar, sesleri bu işe dahil değil.
 
+T22. **Kuyruk 62: Başlangıç ilk durak siparişi teslim; kör değerlendirme (yazar sohbeti, 11 Ara; sipariş `raporlar/2026-12-11_baslangic_vitrin_secimi.md`)** · teslim `icerik/siparis_2026-12-11_baslangic/` (README, plan_kartlari.md, metinler.md)
+   1. 8 metin hazır: A1 ilk durak 2, A2 ilk durak 2, B1 ilk durak 2, B1 ikinci durak 2. Yazar sesli; Türkçe ad yok. Mehmet'in talimatıyla yazımdan önce kurgu üç bağımsız denetçiden geçti (kayıt plan_kartlari.md başında).
+   2. **İş:** sekizini metin başına ayrı çağrıyla kör ölç (Sonnet ve Opus, `rubrik.md`, ad ayrıca). Sonucu `raporlar/2026-12-11_baslangic_vitrin_secimi.md` "Sipariş durumu"na yaz; güçlü aday durağa, öbürü köprüye.
+   3. Yazarın kendi kör okuması README'de; karar için sayılmaz. En zayıf yer A1 ilk durak: iki aday da 4.4'ün altında kalırsa yazara yeni fikir için geri yaz.
+   4. Quiz, kelime ve kalıp tablosu, Türkçe çeviri ve kapak tarifi **seçilen metinler için** senin sonucundan sonra yazılacak; hangilerinin tam paketi istendiğini sonuçla birlikte bildir.
+   5. Ses ve canlıya yazma Mehmet'in açık "yap"ıyla.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
