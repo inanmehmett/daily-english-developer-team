@@ -239,3 +239,53 @@ Leonardo yazıyla ince belli bardak çizemedi (8 karenin hepsi kulplu fincan ya 
 - **Hikâye bitirmeyen:** geçici otomatik avatar (kimlikten).
 - **Korkuluk:** ilk hikâyeyi bitirip ikinci metni açma oranı düşmesin; taban 51 öncesi ölçülür.
 - İkinci gün kartı kaldırıldı.
+
+## Ekip incelemesi (Mehmet 12 Ara 01:33: "ekip tüm işi gözden geçirsin")
+Tur 1: bağımsız göz (taslağı görmemiş alt ajan; raporu, kuyruğu, uygulamanın sesini, yolculuk planını ve görselleri okudu) 25 bulgu çıkardı. Tur 2: Don, Dieter, Nate, Nassim, Kent satır satır karar verdi. Kabul edilenler aşağıdaki **SON TANIM**'a işlendi. Önceki bölümlerle çelişirse SON TANIM geçerli.
+
+| # | Bulgu (kısa) | Ciddiyet | Karar |
+|---|---|---|---|
+| 1 | Çayı tetikleyecek 3. yolculuk yok (plan v2: başlangıç → köprü) | yüksek | Kabul. Aşama = bitirilen **farklı yolculuk sayısı** (seviye fark etmez), en çok 3. A1'de 3. yolculuk A2 başlangıcı. |
+| 2 | Otomatik atama iki yerde farklı (harf / kimlik) | yüksek | Kabul. Harf satırı silindi. Atama: kullanıcı kimliğinin SHA-1'i, ilk 4 bayt. Dart `hashCode` yasak. |
+| 3 | mod 6 ile mod 4 aynı sayıdan 12/24 çift verir | orta | Kabul. `h mod 24`: hayvan `÷4`, renk `%4`. |
+| 4 | `avatar_chosen` alanları harfli tasarımdan kalma | yüksek | Kabul. Yeni alanlar SON TANIM'da. |
+| 5 | Fotoğrafı olana zorunlu ekran ne yapar? | yüksek | Kabul. Fotoğrafı olan ekranı görür, üstte "Fotoğrafımla devam et" seçeneği. |
+| 6 | Fotoğraflı kullanıcı eşyayı göremez, yolculuk sözü boşa çıkar (söz tutulur) | yüksek | Kabul. Fotoğraflıda eşya satırı gizli. Aşama yine kaydedilir, hayvana geçerse eşyalar görünür. |
+| 7 | 51/52 kapsamı çelişiyor | yüksek | Kabul. SON TANIM'da sürüm sütunu. |
+| 8 | Zemin rengi nerede seçilir? | orta | Kabul. Seçim ekranında hayvanların altında 4 renk dairesi. |
+| 9 | İlk günde ekran yığılması (bitiş + avatar + seri + rozet) | yüksek | Kabul. Avatar ekranı ilk günün tek rozet penceresinin **yerine** geçer: İlk Kitap anı bu ekrandır. Sıra: bitiş → avatar → seri kutlaması. |
+| 10 | Korkuluk ölçüsü K64 ve metin değişiklikleriyle karışır; %50 bayrak öner | yüksek | Kısmen. %50 bayrak **yok**: seçim zorunlu (Mehmet). Ekran içi bırakma ölçülür (`avatar_choice_shown` → `avatar_chosen`). Önce-sonra kıyası "nedensel değil" diye işaretlenir. |
+| 11 | Açılışta zorunlu ekran bildirim/derin bağlantıyı keser | yüksek | Kabul. Derin bağlantılı açılışta ertelenir; o okuma bitince çıkar. |
+| 12 | Hikâye bitirmemiş mevcut kullanıcı için kural belirsiz | orta | Kabul. Tek kural: seçimi olmayan herkese, ilk hikâye bitişi ya da sürüm sonrası ilk düz açılış, **hangisi önce gelirse**, bir kez. |
+| 13 | Uygulama kapanırsa / çevrimdışı | orta | Kabul. Seçim yerelde hemen kalıcı, sunucuya kuyrukla gider. Görseller pakette. |
+| 14 | Misafir → Google/Apple geçişinde avatar kaybolur | yüksek | Kabul. Hayvan, renk, aşama yeni hesaba "yalnız boşsa yaz" ile kopyalanır. #64 ile aynı PR. |
+| 15 | Hesap silinince | orta | Kabul. Alanlar silinir, yeniden kayıt sıfırdan. |
+| 16 | Aşama yolculuk adına mı, sayısına mı bağlı? | yüksek | Kabul. Sayı (bkz. 1). Geriye dönük atama aynı kural. |
+| 17 | Durak değişince "bitti" ne olur; "4. durakta" sözü kayar | orta | Kabul. Bir kez biten yolculuk bitmiş sayılır (yolculuk kimliğiyle). Silik satırda durak numarası yok. |
+| 18 | Uzak sayı vermek sesin 3. kuralına aykırı | orta | Kabul. "Yolun sonunda gözlük". Son 1–2 durakta sayı: "2 durak sonra gözlük". |
+| 19 | Aşamalar arası kadraj ve renk kayıyor (kedi krem → turuncu, penguen farklı) | yüksek | Kabul. **0. aşama, 1. aşamanın referans aldığı görselin kendisidir** (alti_avatar'daki değil). Hayvan başına tek kırpım tablosu. Üç aşama yan yana onaylanmadan PR yok. |
+| 20 | Arka plan kesimi riski (penguen yayı, martı beyazı, bıyık) | yüksek | Kabul. Kesimler 4 zeminde, 56 ve 150 pt'de kontrol sayfasında. Penguen yayı elle temizlenir. |
+| 21 | Tilki atkısı kolye gibi; baykuşta kontrast düşük | orta | Kabul. Tilki ve baykuş atkısı ekip tarafından yeniden üretilir (krem-çizgili, petrol yaka yok). Kabul ölçütü: 72 pt'de 3 kör bakışta ayırt edilir. |
+| 22 | Çay küçük boyda görünmez, taşma kırpılır | orta | Kabul. Boy tablosu SON TANIM'da. Çay yalnız ≥72 pt'de, kırpmasız ayrı katmanda. 56 pt'de işaret yok (bilinçli). |
+| 23 | Taban örneklemi küçük, etki ayrılamaz | orta | Kabul. Okuma ancak ≥150 yeni okur başlangıca girince. "İşe yaradı" eşiği: başlangıç bitirme %22 → ≥%27. Sonuç nedensel değil diye yazılır. |
+| 24 | Gizleme anahtarı her şeyi gizliyor; zorunlu ekranda anlamsız | düşük | Kabul. Anahtar yalnız profilden açılan seçim ekranında. Aşama bazlı ayar şimdilik yok. |
+| 25 | Dosya adları tutarsız; PNG boyut | düşük | Kabul. `{hayvan}_{0,1,2}.png` → WebP, 512 px, aynı kaynaktan. |
+
+**Nassim'in şerhi:** 3. aşama (çay) en çok görülen boylarda (liste, 56 pt) görünmüyor. Ödülün değeri profil ekranında. Bu bilerek kabul edildi, veride bakılır.
+
+## SON TANIM (12 Ara 01:50; 63.2–63.5'in yerine geçer)
+| Konu | Tanım | Sürüm |
+|---|---|---|
+| Görseller | 6 hayvan × aşama 0/1/2 (+ ayrı çay). 0 = 1'in referans görseli. WebP 512 px, `assets/avatars/{hayvan}_{0,1,2}.webp`, `cay.webp`. Önce kontrol sayfası (4 zemin × 56/150 pt), ekip onayı. | 51 |
+| Geçici avatar | Seçimi olmayana: SHA-1(kullanıcı kimliği) ilk 4 bayt = h; hayvan = (h mod 24) ÷ 4, renk = (h mod 24) % 4. | 51 |
+| Zorunlu seçim ekranı | Seçimi olmayan herkese bir kez: ilk hikâye bitişi ya da sürüm sonrası ilk düz açılış (hangisi önce). Derin bağlantıyla açılışta ertelenir. Başlık "Okuma arkadaşını seç"; ilk hikâye bitişinde üstte küçük satır "İlk hikâyeni bitirdin." 6 hayvan 2×3 + altında 4 renk dairesi + "Devam et". Atla yok. Fotoğrafı olana ek seçenek "Fotoğrafımla devam et". Bu ekran ilk günün rozet penceresinin yerine geçer. Sıra: bitiş → seçim → seri kutlaması. | 51 |
+| Sonradan değiştirme | Avatara dokununca aynı ekran (atla/kapat var) + galeriden fotoğraf + "Eşyalarım görünsün" anahtarı. | 51 (anahtar 52) |
+| Kalıcılık | Yerelde hemen; sunucuya kuyrukla. Misafir → hesap geçişinde kopyalanır (yalnız boşsa). Hesap silinince silinir. | 51 |
+| Google fotoğrafı | İlk girişte sunucuya kopyalanır, adres saklanmaz (#64). | 51 |
+| Aşama | `AvatarStage` = bitirilen farklı yolculuk sayısı, en çok 3; yalnız artar. Bir kez biten yolculuk bitmiş sayılır. Geriye dönük atama aynı kural, kutlamasız (sayı önce salt okuma ile raporlanır). | alan 51 (kapalı), gösterim 52 |
+| Yolculuk sayfası | Fotoğraflı değilse son durağın yanında silik eşya + "Yolun sonunda gözlük"; son 2 durakta "2 durak sonra gözlük". | 52 |
+| Kazanma anı | Yolculuk bitişinde avatar yeni hâline 600 ms yumuşak geçiş. Yazı yok. | 52 |
+| Boylar | 56 pt (liste, üst çubuk): aşama 0–2, çay yok. 72 pt ve üstü (profil kartı, seçim ekranı): çay, kırpmasız ayrı katmanda, avatar çapının ~%42'si, sağ altta. | 52 |
+| Olaylar | `avatar_choice_shown` (yer: ilk_hikaye / acilis / profil), `avatar_chosen` (kaynak: otomatik / zorunlu_ekran / profil / galeri / google / fotografla_devam; hayvan; renk; sure_ms), `avatar_bg_changed`, `avatar_item_earned` (aşama, yolculuk_id), `avatar_items_hidden`. | 51/52 |
+| Ölçü | Seçim ekranında bırakma (shown → chosen). İlk hikâye → ikinci metin oranı (taban 51 öncesi). Başlangıç bitirme %22 (18/83) → ≥%27; köprü açma 0/18. Okuma ≥150 yeni okurdan sonra, nedensel değil. | — |
+| Ekip işi (PR'dan önce) | Tilki ve baykuş atkısı yeniden; üç aşama yan yana sayfa; kesim kontrol sayfası incelemesi. | — |

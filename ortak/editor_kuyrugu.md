@@ -6,12 +6,13 @@
 
 ## Bekleyen
 
-T000000. **ŞİMDİ, ÖNCE BU — Avatar ve eşyalar kodlansın (Mehmet 12 Ara 01:29: "tamam haydi uygulayalım"; bu söz kod yazma ve PR açma içindir. Birleştirme, canlıya yazma, mağaza yine ayrı "yap" ister.)** Tanım: aşağıdaki **T16 / kuyruk 63**, adım 2, 3 ve 5.
-   1. Leonardo'dan 6 hayvanın dört hâlini indir (yalın: 63.3; gözlük ve atkı: 63.5'teki kare sırası; çay: `raporlar/veri_2026-12-12_esya/cay.png`'nin 1536 px aslı). Arka planı temizle (rembg `isnet-general-use` iyi sonuç verdi; `bria` bellek yetmedi). 512 px PNG, `assets/avatars/{hayvan}_{0,1,2}.png` ve `assets/avatars/cay.png`. Kesitleri tek sayfada göster (kalıntı var mı), ekip bakar.
-   2. Sürüm 51 dalı: avatar, geçici otomatik atama, **zorunlu seçim ekranı (ilk hikâye bitişinde; mevcut kullanıcıya ilk açılışta)**, `avatar_chosen`. Ölçü: ilk hikâyeyi bitirip ikinci metni açma oranı düşmesin (önce tabanı salt okuma ile çıkar). `AvatarStage` alanı ve aşama görselleri de girer, eşya gösterimi kapalı bayrakla.
-   3. Sürüm 52 dalı: yolculuk bitişine bağlı aşama, geriye dönük atama (sunucu, salt okuma ile sayıyı önce raporla), yolculuk sayfasındaki silik eşya satırı, bitiş ekranındaki tek seferlik geçiş, gizleme anahtarı, `avatar_item_earned` / `avatar_items_hidden`.
-   4. Yolculuk "bitti" bilgisinin nerede tutulduğunu koddan bul. Yoksa ya da belirsizse kodlamadan önce ekibe yaz.
-   5. Her PR'ın ekran görüntüsünü `raporlar/` altına koy. Cihaz denemesinden önce ekip bakar.
+T000000. **ŞİMDİ, ÖNCE BU — Avatar ve eşyalar kodlansın (Mehmet 12 Ara 01:29: "tamam haydi uygulayalım"; 01:33 ekip incelemesi istedi, inceleme bitti. Bu söz kod yazma ve PR açma içindir. Birleştirme, canlıya yazma, mağaza yine ayrı "yap" ister.)**
+   **Tek kaynak:** `raporlar/2026-12-11_profil_resmi.md` → **"SON TANIM"** tablosu (12 Ara 01:50). Aşağıdaki 63.2–63.5 ile çelişirse SON TANIM geçerli.
+   1. Görseller: 0. aşama = 1. aşamanın referans aldığı görsel (Leonardo'da gözlüklü üretimin ayrıntısında referans görünür). Gözlük ve atkı kareleri 63.5'te; tilki ve baykuş atkısını ekip yeniden üretecek, onları bekle. Kesim (rembg `isnet-general-use`), WebP 512 px. **Önce kontrol sayfası:** 6 hayvan × 3 aşama × 4 zemin, 56 ve 150 pt. Ekip onaylamadan PR açma.
+   2. Sürüm 51: geçici avatar (SHA-1 kuralı), zorunlu seçim ekranı, sonradan değiştirme, kalıcılık, hesap geçişi kopyası (#64 ile aynı PR), `AvatarStage` alanı kapalı, 51 olayları.
+   3. Sürüm 52: aşama gösterimi, geriye dönük atama (önce salt okuma ile sayıyı raporla), yolculuk sayfası satırı, kazanma geçişi, gizleme anahtarı, 52 olayları.
+   4. Koddan bul: yolculuk "bitti" kaydı nerede, yolculuk kimliğiyle mi? İlk gün akışında bitiş → seri kutlaması → rozet penceresi sırası nerede kuruluyor? İkisini kodlamadan önce ekibe yaz.
+   5. Her PR'ın ekran görüntüsü `raporlar/` altına. Cihaz denemesinden önce ekip bakar.
 
 T00000. **[YAPILDI 11 Ara gece — `raporlar/2026-12-11_surum51_kalan_isler.md`: kod bitti, açık PR Flutter #17/#18/#19/#20, sunucu #58/#59/#63/#64; #53 canlı, 53.1 ve 53.2 çalışmış; kalan iş iOS+Android cihaz denemesi ve sürüm notu]** **Sürüm 51 durum tablosu (ekip, 11 Ara 22:40; Mehmet: "sürümden önce kalan iş var mı?"; salt okuma, ÖNCE BU)** Ekip depodan durumu kesin göremiyor (Flutter ve sunucu dalları ekipte yok). Tek tabloyla `raporlar/2026-12-11_surum51_kalan_isler.md` dosyasına yaz, Mehmet'e özetle: her satır için durum (yapıldı / PR açık / kodlanmadı / cihazda denenmedi) ve kalan süre.
    - Sunucu: #53 (olay paketleri iki kez yazılmaz) canlıda mı; 53.1 (54/57 betiği) ve 53.2 (paylaşılan bildirim adresi temizliği) çalıştı mı; #48, #54, #59, `feat/subscriptions-last-activity` durumu.
