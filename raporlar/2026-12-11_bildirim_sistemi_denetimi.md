@@ -46,3 +46,11 @@ Sistemin iskeleti sağlam: tavan, saat, öncelik, susma kuralları doğru kurulm
 6. Dizi devamı, haftalık rapor, "iki bilgi" (≤45 karakter).
 7. İzin oranı sayımı (platforma göre). İzin anı ayrı iş, sürüm 52 (kuyruğa ekip ekleyecek, tasarımı Don ve Dieter).
 8. Yayın Mehmet'in "yap"ıyla; yayından önce 14 günlük taban kaydı alınır.
+
+
+## 6. Karar (Mehmet 22:14): "Hatırlatma gönderilsin. Test için kullanıcı kaybı riski almayalım."
+- **Tutma grubu iptal.** Herkes bildirimini alır. E2 satırı ve §5 madde 2 uygulanmaz.
+- Etki yine de kabaca okunur (Nate), kesin değil:
+  1. Önce/sonra: yeni sistemden önceki 14 günle sonraki 4 hafta, tür başına 24 saatte okuma oranı (sunucu kayıtları).
+  2. Hâller kendi içinde: aynı türün iki hâli aynı kitleye dönüşümlü gittiği için birbirine karşı adil karşılaştırılır.
+  3. Kendiliğinden oluşan karşılaştırma: bildirim izni kapalı olanlar zaten bildirim almıyor. Onlarla izni açık olanların dönüşü karşılaştırılır; iki grup aynı insanlar değil (izin veren daha istekli), o yüzden yalnız yön gösterir.
