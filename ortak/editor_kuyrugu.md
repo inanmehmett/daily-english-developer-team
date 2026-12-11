@@ -580,7 +580,7 @@ T22. **Kuyruk 62: Başlangıç ilk durak siparişi teslim; kör değerlendirme (
    4. Quiz, kelime ve kalıp tablosu, Türkçe çeviri ve kapak tarifi **seçilen metinler için** senin sonucundan sonra yazılacak; hangilerinin tam paketi istendiğini sonuçla birlikte bildir.
    5. Ses ve canlıya yazma Mehmet'in açık "yap"ıyla.
 
-T16. **Kuyruk 63: Profil resmi ve hazır avatar (Mehmet, 11 Ara 16:17; ekip kararı; SÜRÜM 52; 63.1 salt okuma, 13 Ara)** · `raporlar/2026-12-11_profil_resmi.md`
+T16. **Kuyruk 63: Profil resmi ve hazır avatar — SÜRÜM 51'E ALINDI (Mehmet 11 Ara 23:33: "Sürüm gecikebilir, sorun değil. Hemen bu işi yapalım.")** · avatar görselleri üretimde (ekip, Leonardo) · `raporlar/2026-12-11_profil_resmi.md`
    1. **Ölç (salt okuma):**
       - müşteri hesaplarında `ProfilePictureUrl` dolu olan sayısı;
       - misafir olmayan 88 hesabın giriş türü (Apple / Google / e-posta);
