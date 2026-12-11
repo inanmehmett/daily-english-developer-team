@@ -189,3 +189,18 @@ Yöntem: eşyalar ayrı nesne olarak aynı stilde üretildi (3 üretim, 96 jeton
 - **Çay:** sağ altta küçük fincan; 56 pt'de seçiliyor ama küçük. Türk ince belli bardağı istendi, model kulplu fincan çizdi; gerekirse yeniden.
 - **Atkı: olmadı.** Düz bir nesne olarak boyna yapıştırılınca halka gibi duruyor, ağzı ve kitabı kapatıyor. Atkı boynu sarmalı; bu da hayvan başına ayrı çizim demek (tutarlılık riski).
 - Öneri (Dieter): atkı yerine **bere** (aynı çizgili örgü), başın üstüne oturur, gözlük gibi yerleşir. Mehmet'e soruldu.
+
+## Eşyalar, tur 2 (12 Ara; Mehmet: "gözlük hayvanlara güzel oturmamış. eşyalar güzel oturmalı.")
+Üstüne yapıştırma yöntemi bırakıldı. Yeni yöntem: Leonardo **Image to Image, güç MID**. Referans hayvanın kendisi; istemde "same X, same pose, same colors" var. Eşya hayvanla birlikte çiziliyor, burna ya da gagaya oturuyor.
+Eşyalar **üst üste** ekleniyor (1. aşama gözlük, 2. aşama gözlük + atkı). Gerekçe: kazanılan eşyalar birikir. Kombinasyon patlaması olmaz (6 hayvan × aşama sayısı).
+- **Gözlük: 6/6 oldu.** 56 pt'de seçiliyor. Seçilenler: baykuş 1, kedi 2, tilki 4, martı 4, penguen 3, sincap 4.
+- **Atkı: 6/6 oldu, gözlüklü görselin üstüne eklendi.** Seçilenler: baykuş 3, kedi 2, tilki 4, martı 3, penguen (2. deneme, "chunky", 2), sincap 4.
+  - Zayıf: tilkide atkı boncuk kolye gibi duruyor. Penguende atkı ancak ikinci denemede çıktı.
+- **Çay: olmadı (3 deneme).**
+  - MID'de model yeni nesne eklemiyor (sincap 0/4, penguen 1/4 havada küçük fincan).
+  - LOW'da kulplu fincan çıktı, kitabın önüne düştü, yanına başıboş martılar çizildi.
+  - Neden: çay giyilen bir eşya değil. Avatarın dar kadrajında yer yok, kitabı tutan elleri de değiştirmek gerekiyor.
+- **Bere denemesi (sincap, MID): olmadı.** 1/4'te kulak arasında küçük turuncu bir şey çıktı. Başın üstüne yeni nesne eklemek de MID'de tutmuyor.
+- Önizleme: `veri_2026-12-12_esya/gozluk_sheet.png`, `esya_sheet_1-2.png`. Kesitler `gozluk/`, `atki/` (ekran yakalama, 360 px; asıl 1536 px dosyalar Leonardo'da, editör "friendly <hayvan>" + "reading glasses" / "scarf" aramasıyla bulur).
+- **3. aşama önerisi (ekip, karar bekliyor):** çay avatarın üstüne değil, yanına konsun, rozet gibi ayrı bir küçük figür olsun. Elimizde aynı stilde tek başına çay bardağı çizimi var (önceki üretim); ince belli bardak için yeniden üretilecek. Alternatif: 3. aşama bir "giyilen" eşya olsun (ör. kitap ayracı, rozet iğnesi). Bunun için Character Reference ile sıfırdan üretim gerekir, MID ile olmuyor.
+- Maliyet: bu tur ~690 jeton, kalan ~17.020.
