@@ -6,6 +6,12 @@
 
 ## Bekleyen
 
+T000. **Kuyruk 62: Seri görünümü ve cihaz testi bulguları (Mehmet, 11 Ara 16:00–16:30; sürüm 51 öncesi)**
+   **Mehmet:** "Profil kartının içinde seri ateş simgesiyle gösteriliyordu, o gösterim daha iyiydi. Seri başladığında ya da arttığında Duolingo ya da EWA tarzı, rozet gösterimi gibi ekranda seriyi göstermek iyi olurdu."
+   - (a) Ana sayfa başlığındaki her zaman açık büyük seri satırı (sürüm 51, `home_header.dart`, 632aa210) kalkar; seri profil kartındaki ateş simgesiyle gösterilir.
+   - (b) Seri **başladığında (1. gün) ve her arttığında** (günün ilk bitirişi) kısa bir kutlama ekranı: rozet gösterimi gibi, büyük ateş + gün sayısı + 7 günlük şerit, dokununca kapanır. Mevcut `StreakMilestonePage` (3. ve 7. gün) genişletilir; günde en çok bir kez. Görünüm özgün olacak (Dieter), başka uygulamanın kopyası değil.
+   - Cihaz testi bulguları (teşhis editörde): balondaki "Cümleyi çevir" görünmüyor (sunucu 200 dönüyor); uzun basıp çevirdikten sonra play kesildiği yerden devam ediyor, çevrilen cümleden değil; kitap bitince ana sayfadaki seri anında güncellenmedi (#12 bu yolu kapsamıyor olabilir).
+
 T00. **Kuyruk 54: Seri sayacı anında güncellenmiyor (Mehmet, 10 Ara 02:14; ÖNCELİKLİ, sürüm 51'in çekirdeği; kod ayrı dal + test)**
    **Mehmet:** "Profildeki seri sayacının güncellenmesi için uygulamadan çıkıp tekrar girmek gerekiyor. Kullanıcı kitap bitirse de 'acaba bitirmedim mi' diyor. Ödül gelmezse problem. Anında güncellensin."
    **İstenen davranış:** okuma ya da quiz bittiği an seri; bitiş ekranında, ana sayfa başlığında, profilde ve quiz sayfasında aynı anda ve aynı sayıyla görünür. Uygulamayı kapatıp açmak hiçbir zaman gerekmez.
