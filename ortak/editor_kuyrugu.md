@@ -6,7 +6,7 @@
 
 ## Bekleyen
 
-T00000. **Sürüm 51 durum tablosu (ekip, 11 Ara 22:40; Mehmet: "sürümden önce kalan iş var mı?"; salt okuma, ÖNCE BU)** Ekip depodan durumu kesin göremiyor (Flutter ve sunucu dalları ekipte yok). Tek tabloyla `raporlar/2026-12-11_surum51_kalan_isler.md` dosyasına yaz, Mehmet'e özetle: her satır için durum (yapıldı / PR açık / kodlanmadı / cihazda denenmedi) ve kalan süre.
+T00000. **[YAPILDI 11 Ara gece — `raporlar/2026-12-11_surum51_kalan_isler.md`: kod bitti, açık PR Flutter #17/#18/#19/#20, sunucu #58/#59/#63/#64; #53 canlı, 53.1 ve 53.2 çalışmış; kalan iş iOS+Android cihaz denemesi ve sürüm notu]** **Sürüm 51 durum tablosu (ekip, 11 Ara 22:40; Mehmet: "sürümden önce kalan iş var mı?"; salt okuma, ÖNCE BU)** Ekip depodan durumu kesin göremiyor (Flutter ve sunucu dalları ekipte yok). Tek tabloyla `raporlar/2026-12-11_surum51_kalan_isler.md` dosyasına yaz, Mehmet'e özetle: her satır için durum (yapıldı / PR açık / kodlanmadı / cihazda denenmedi) ve kalan süre.
    - Sunucu: #53 (olay paketleri iki kez yazılmaz) canlıda mı; 53.1 (54/57 betiği) ve 53.2 (paylaşılan bildirim adresi temizliği) çalıştı mı; #48, #54, #59, `feat/subscriptions-last-activity` durumu.
    - Uygulama PR'ları: Flutter #10 (olay kaybı), #16, #17, #18 (seri kutlaması) birleşti mi.
    - Kod: 46.3–46.6 (seri, haftalık rapor, ödeme noktaları), 47.2–47.3 (quiz premium), 51 ve 52'nin sürüm 51 kısmı, 68'in sürüm 51 kısmı, 65 (e-posta doğrulama ekranı; küçükse 51).
