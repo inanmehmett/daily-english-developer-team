@@ -101,3 +101,19 @@
 Deneme 4 harf × 1 üretim (4 varyant) = 128 jeton. Tümü yaklaşık 30 üretim ≈ 960 jeton (kalan 18.011). Yeniden üretimler dahil ~1.200.
 
 **Karar:** sürüm 52, kuyruk 63'e işlendi. Deneme üretimi Mehmet'in "üret" demesiyle.
+
+## Tur 4: Mehmet'in düzeltmesi (11 Ara 16:22)
+"Her harf için olmasına gerek yok. Hayvan adının harfle uyumlu olmasına da gerek yok. Hayvanlar bütün harflere uyarlanabilir."
+
+**Yeni model: küçük bir hayvan ailesi ve kişinin harfi.**
+- **Aile 10 hayvan:** Baykuş, Kedi, Tilki, Martı, Penguen, Sincap, Rakun, Kirpi, Fil, Ördek. Hepsi kitap, gözlük, çay bardağı ya da atkıyla, aynı resim dilinde.
+- **Kişiselliği harf taşır:** adın baş harfi, avatarın üstünde koddan çizilen net bir rozet. Hayvan herkesin olabilir; "M" harfiyle kişinin kendisi olur.
+- **Atama:** adın baş harfinden hesaplanır (harf sırası mod 10). Aynı kişi her açılışta aynı hayvanı görür. Arkadaşlar arasında da farklı hayvanlar çıkar.
+- **İkinci gün kartı:** "Bu senin okuma arkadaşın. İstersen değiştir."
+- **Seçim ekranı:** 10 hayvan ve galeri. Her hayvanın altında Türkçe ve İngilizce adı.
+
+**Neden daha iyi (Dieter, Nassim):**
+- 10 karakter 30'dan çok daha tutarlı üretilir.
+- Ucuz: deneme 4 hayvan 128 jeton, tamamı yaklaşık 3 üretim ve yeniden üretimler, ~300–400 jeton.
+- "Hangi harfe hangi hayvan" gibi tuhaf eşleşmeler (Istakoz, Üveyik) ortadan kalkar.
+- Hakaret listesi kuralı aynen geçerli.

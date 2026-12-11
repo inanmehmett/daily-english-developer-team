@@ -548,11 +548,11 @@ T16. **Kuyruk 63: Profil resmi ve hazır avatar (Mehmet, 11 Ara 16:17; ekip kara
       - Google girişinde bugün fotoğraf adresi alınıyor mu, nereye yazılıyor?
    2. **Sürüm 52:**
       - Google ile ilk girişte fotoğraf sunucuya kopyalanır (mevcut 512 px yolu), adres saklanmaz.
-      - **Harf avatarı** (Mehmet, 16:21): hiç resmi olmayana adının Türkçe baş harfine göre hayvan avatarı atanır. Liste raporda (A Arı … Z Zürafa; Q, W, X, rakam ya da boş ad için Kitap kurdu).
+      - **Harf avatarı** (Mehmet, 16:21–16:22): hiç resmi olmayana 10 hayvanlık aileden biri atanır (Baykuş, Kedi, Tilki, Martı, Penguen, Sincap, Rakun, Kirpi, Fil, Ördek). Seçim adın baş harfinin sırasından hesaplanır (mod 10) ve her açılışta aynıdır.
       - Harf, resmin üstüne koddan net bir rozet olarak çizilir (resimde yazı yok).
       - Otomatik atama yalnız ilk kez yapılır; kişinin seçimi asla ezilmez.
-      - Avatar seçim ekranı: 30 avatarın hepsi, altında Türkçe ve İngilizce adı (Martı / Seagull), ayrıca galeriden fotoğraf. Avatara dokununca açılır.
-      - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Senin harfin M, okuma arkadaşın Martı. İstersen değiştir."
+      - Avatar seçim ekranı: 10 hayvan, altında Türkçe ve İngilizce adı (Martı / Seagull), ayrıca galeriden fotoğraf. Avatara dokununca açılır.
+      - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Bu senin okuma arkadaşın. İstersen değiştir."
       - Olaylar: `avatar_chosen` (kaynak: harf_otomatik / hazır / galeri / google; harfini değiştirdi mi).
    3. Avatar görselleri ekipten gelecek (Leonardo). Geldiğinde `assets/avatars/` için boyut ve biçim bilgisi ver.
 
