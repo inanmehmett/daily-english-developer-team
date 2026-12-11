@@ -911,6 +911,16 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 **Yan bulgu:** aynı kullanıcının ilk okumasında (1037) 3 kez `audio_playback_issue: download_failed` (cümle 5, 8, 11). Tekil mi, yaygın mı: son 7 gün `download_failed` sayısı ve etkilenen kullanıcı.
 **Sürüm:** 1 ve 3 küçük; 51'e sığarsa gir, sığmazsa 52. 3 sunucu tarafı, sürüm beklemez.
 
+### 66. E4 "Günün quizi" bildirim metni (Mehmet 11 Ara 21:14, kendi telefonuna geldi; sunucu işi, sürüm beklemez)
+**Şimdiki:** başlık "Günün quizi", gövde "{n} kısa soru geldi. Canın isterse bir dene." (`PushText.cs:73-77`). "Canın isterse" çekingen: Bildirim kuralı 7'ye aykırı; 2 Ara taramasında da işaretlenmişti, değişmemiş (bağımsız değerlendirme İ10).
+**2 Ara önerisi elendi:** "Okuduklarını pekiştirir" doğru değil: günün seti herkese ortak, okunan metinden gelmiyor (kural 8, söz tutulur).
+**Yeni metin (Paul + Tomris, Nassim turu):**
+- Başlık: "Günün quizi #{no}" (ana sayfa kartındaki numarayla aynı; ≤22 karakter).
+- Dünkü quizi çözen: "Dün 10 sorudan {doğru}'ini bildin. Bugünkü set hazır." (ek Türkçe ses uyumuyla: 8'ini, 7'sini, 10'unu, 6'sını, 9'unu, 5'ini, 4'ünü, 3'ünü, 2'sini, 1'ini, 0 → "Dün quizi çözdün. Bugünkü set hazır.")
+- Çözmeyen ya da ilk kez: "Bugünün 10 sorusu hazır. 2 dakika sürer."
+**Nassim:** dünkü skor kullanıcı bazında sunucuda var mı (günlük quiz sonucu tablosu)? Yoksa yalnız ikinci gövde kullanılır. "2 dakika" ana sayfa kartındaki "Yaklaşık 2 dakika" ile aynı iddia; kart değişirse bu da değişir.
+**Test:** iki gövde, ek uyumu (0–10), başlık uzunluğu. Yayın Mehmet'in "yap"ıyla.
+
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
