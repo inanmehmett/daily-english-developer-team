@@ -99,3 +99,109 @@ Mehmet'in sözü T000'da.
 - Önizlemede 151'den 133'ünün kaybı: Don, Sean, Nate.
 - Günün Quizi'ndeki iki bulgu: Charles ve Paul.
 - Okuma dışında Günün Quizi'nin erişimini artırma yolları, okuma ekranına davet olmadan.
+
+## 6. Editörün cevabı: 4 gün, şeritte 5 işaret (ekip yorumu §0)
+
+Bu tutarsızlık görüntü düzeneğinden geliyor, uygulamadan değil.
+- **Düzenek:** 4 günlük seriye, sayıdan bağımsız olarak "pazartesiden bugüne dolu" bir hafta veriyor.
+- **Uygulama:** Şeridi sunucudan alıyor. Sunucu "okundu" gününü serinin kullandığı kanıtın aynısından sayıyor: kullanıcının yerel gününde XP kazandıran bir öğrenme etkinliği (`StreakGateway.GetWeekAsync`).
+- Bu yüzden pazartesiden cumaya her gün dolu birinin serisi en az 5 olur.
+- Sayı ile şeridin ayrıştığı tek gerçek durum dondurma günü. O gün şeritte `protected` olarak çiziliyor ama seriyi +1 artırıyor; aşağıda İ1.
+
+## 7. Bağımsız değerlendirme (ayrı oturum, gerekçeyi görmeden; 11 Ara)
+
+İşaretler: [kod/veri/hesap] doğrulandı, [görüş], [doğrulanmadı].
+
+**Hükümler:**
+
+| Değişiklik | Hüküm |
+|---|---|
+| Hata 1, 2, 3 | Geçer. |
+| Geri sarmanın 100 ms'ye inmesi | Şartlı geçer (İ4). |
+| Seri profil kartında | Şartlı geçer (İ3). |
+| Her artışta kutlama | Şartlı geçer (İ1, İ2, İ5, İ6). |
+| Seri başlat teklifinin 1. günün kutlaması olması | Geçer. |
+| Doğrudan ödeme ekranı | Geçer; "en fazla 4 kayıp" sayısına itiraz (İ7). |
+| Quiz sonucu ve şıklar | Geçer. |
+
+**İtirazlar:**
+
+- **İ1. "{n} gündür her gün buradasın." dondurmada yanlış (kabul).**
+  - Sunucu bir günlük boşluğu dondurmayla kapatıp seriyi +1 artırıyor (`StreakGateway.cs:109`). Gelmediği günden sonra kullanıcı "her gün buradasın" görüyor.
+  - Ekrandaki şerit aynı günü `protected` çiziyor; ekran kendisiyle çelişiyor.
+  - **Editörün doğrulaması:** Kod doğru. Son 30 günde dondurma kullanan 108 hesap var (`UserProfiles.LastFreezeUsedAt`); sorun nadir değil.
+  - Öneri:
+    - 1. gün: "Serin başladı." (aynen)
+    - Diğer günler: "Serin {n} gün oldu."
+    - 7. gün: "Serin bir hafta oldu."
+  - Sürüm 51.
+- **İ2. "Yarın da gelirsen" verdiği sözü tutmuyor (kabul).**
+  - Uygulamayı açmak seriyi artırmıyor, okumak ya da quiz çözmek gerekiyor.
+  - Öneri: "Yarın da okursan {n+1}. gün." Sürüm 51.
+- **İ3. Profil kartındaki seri satırının kontrastı düşük (kabul).**
+  - "Bugün okursan 1. gün" yaklaşık 1,8:1, "5 günlük seri" yaklaşık 3,6:1. Hesap, kart zeminini beyaz kabul ediyor.
+  - Öneri: yazı rengi koyulaşsın. Sürüm 51.
+- **İ4. Simülasyon yalnız bir hata türünü ölçtü.**
+  - Ters hata ölçülmedi: duyulan kelimenin başının atlanması.
+  - Bluetooth kulaklıktaki gecikme de ölçülmedi.
+  - Değişiklik kalır. Kent 13 Ara'dan önce Bluetooth kulaklıkla dener. Raporda "Mehmet'in cihazında düzeldi" yazılır.
+- **İ5. Her gün kutlamak ucuzlatır mı (Nassim ↔ BJ).**
+  - Kutlama günlük kalır; Mehmet'in isteği.
+  - Nate 51'den önce taban yazar: ertesi gün dönüş, seri günlerinin kaçında yalnız quiz olduğu.
+  - 52'de kutlama olayına ekranda kalma süresi eklenir.
+  - Ölçü kötüleşirse tam ekran 1, 3, 7 ve 7'nin katı günlere iner.
+- **İ6. 1. günde ekran yığılması ve seri telafisiyle çakışma [doğrulanmadı].**
+  - Telafi penceresindeki kullanıcı "1 · Serin başladı" görürken, hemen ardından seri telafiyle eski değerine dönebilir.
+  - Kent cihazda dener. Doğrulanırsa düzeltme: `streakRepaired` gelince 1. gün kutlaması gösterilmez.
+- **İ7. "En fazla 4 kayıp" ölçülemez.**
+  - `preview_cta` 3 saniyelik pencerede yazılmıyor.
+  - `lockedContent` tetiği 5 yerden açılıyor.
+  - Raporda "hipotez" değil "ölçülemedi" yazılır. Kararın gerekçesi sayı değil, aynı sorunun iki kez sorulması.
+- **İ8 (küçük, 52):** Quiz sonucundaki satırların dokunma alanı 44 pt'nin altında.
+- **İ9 (küçük):** Kent, ana sayfadaki "Bugün" şeridinin ilk kartını bugün okumamış bir hesapta cihazda kontrol eder. Okuma yolu kuralına göre ilk kart her zaman bugünün durağı olmalı; görüntüde Günün Quizi.
+- **İ10 (sunucu):** E4 bildiriminde hâlâ "Canın isterse bir dene." var (`PushText.cs:73-77`; 2 Ara taramasında değişmesi gerekenler arasındaydı).
+
+**Bölüm 5'in soruları:**
+
+- **Kutlama: rozetli, sürüm 52, "okuma damgası" yönü.**
+  - Damga 176 pt yuvarlak, `streakEmber`'dan turuncuya dolgu.
+  - İçinde profil kartındaki ateş ve sayı.
+  - Halka yazısı: sıradan günlerde tarih ("11 ARALIK"); dönüm günlerinde "İLK GÜN", "3 GÜN", "1 HAFTA".
+  - Hareket: tek bir ~600 ms'lik iniş ve hafif titreşim. Konfeti, maskot ya da döngüde yanan alev yok.
+  - 51'e sığmaz.
+- **Doğrudan ödeme ekranının ölçümü:**
+  - Önce/sonra karşılaştırması, kişi bazında oturum içi sıra.
+  - 52'de `preview_cta` pencereden muaf tutulur ve ödeme ekranı olayına `surface` alanı eklenir.
+- **Önizlemede 133 kişi:** Önce iki taban.
+  - Kilitsiz kitabın önizlemesinde basmadan çıkma oranı.
+  - 133 kişinin kaçı aynı gün başka metin okudu.
+- **Quiz:**
+  - Görünüşünden tahmin edilen kelimelerin süzgeci tercihen sunucuda.
+  - Zorluk için önce soru başına ve seviyeye göre doğru oranı.
+  - Önerilen sıralama: ilk sorular A1–A2'den.
+- **Erişim:** Asıl iş, quizi ikinci kez çözdürmek. E4 metninin yeni taslağı Paul ve Tomris turundan geçer: "Dün 3 yeni kelimeyle tanıştın. Bugünün 10 sorusu hazır." Sunucu işi.
+
+**Elenenler:**
+- 8. günden sonra kutlamayı yalnız dönüm günlerine indirmek (Mehmet'in isteği, veri yok).
+- Kutlamaya "Yarın hatırlat".
+- Kontrol grubu.
+- Geri sarmayı 50 ms'ye indirmek.
+- `sharesRoot` düzeltmesini 51'e almak.
+- Kişiye göre quiz seti.
+- Konfeti.
+
+## 8. İki değerlendirmenin karşılaştırması
+
+| Konu | Ekip yorumu | Bağımsız değerlendirme |
+|---|---|---|
+| Her gün kutlama | 7. günden sonra eşik dışı günlerde tam ekran yerine bitişteki seri satırı. | Günlük kalır (Mehmet'in isteği); ölçüme bağlanır, kötüleşirse iner. |
+| Büyük ateş | 51'e sığarsa girer. | Damgayla birlikte 52'de. |
+| Rozet | 3, 7, 14, 30. günler; 52. | Damga her gün; dönüm günlerinde halka yazısı ayrışır; 52. |
+| Kutlama metni | Değinmedi. | İ1 ve İ2: dondurmada yanlış, "gelirsen" yanlış söz; 51. |
+| Kart kontrastı | Değinmedi. | İ3; 51. |
+| Telafi çakışması | Değinmedi. | İ6, cihazda doğrulanacak. |
+| Quiz süzgeci | Sunucuda, 52. | Tercihen sunucuda. |
+| Quiz zorluğu | Bant A2–B1. | Önce soru analizi, sonra kolaydan zora sıralama. |
+| Quiz tekrar | Okumayan günde bildirimde quiz öne; sonuçta "Yarınki quiz #73 sabah hazır". | E4 metni yenilenir. |
+
+**Editör notu:** Ekip yorumundaki "Yarınki quiz sabah hazır" satırına yakın bir satır sonuç ekranında zaten var: "Yeni quiz 6sa 59dk sonra" (görüntü `quiz_sonuc_eski.png`). Yeni satır yerine bu satırın dili değerlendirilebilir.
