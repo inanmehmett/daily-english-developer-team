@@ -921,3 +921,13 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 | 12.3–12.6 B1 ilk metin verisi, B1 dökümü, 1089 etiketi, tırnaksız konuşmalar; B1 ilk metin önerisi | 28 Kas | `raporlar/veri_2026-11-27_metin_zorlugu/08_baslangic_ikinci_adim.md`, `B1_metinleri.md`. B1 okur Rabbit Island'la daha iyi devam ediyor (ikinciye geçen %56 / %24; hipotez). **B1 ilk metin önerisi: 1032 Egypt: Say No to the Tea** (Mehmet'in kararı bekliyor). 1089: 21 Kas 23:57 etiket betiği, Mehmet'in o geceki kararı. Tırnak sorunu yalnız 127 ve 140 (5 klip) |
 | B1 ilk metni: 1032 Egypt: Say No to the Tea başlangıç paketinde (Mehmet: "1 evet") | 29 Kas | **Canlıda.** Önce 174 kelimelik balon kontrolü, 22 balon düzeltildi (smells → koku, as children → bir, would → rica…). B1 ve üstünün ilk metni 1032; A1, A2 aynı. Betik `StarterB1_2026_11_29.sql` (+ geri alma). `08_baslangic_ikinci_adim.md` son bölüm |
 | 127 ve 140: konuşmalara tırnak (Mehmet: "tırnakları ekle") | 29 Kas | **Canlıda**, yedekli. 5 klip aynı sesle yeniden üretildi ve hizalandı, 12/12 + 12/12. 140'ta Chirp tırnakta durak veriyor (10. cümle 4,8 → 7,1 sn); Mehmet dinledi, yeni ses kalıyor. Betik `QuoteFix_2026_11_29.sql` (+ geri alma) |
+
+### 64. E-posta ile hesaba geçişte doğrulama kodu ekranı açılmıyor (11 Ara, gerçek kullanıcı)
+**Olay:** Misafir kullanıcı (6eecef5c…, Android 1.0.4+50) 19:09'da e-posta ile hesaba geçti. Kod maili gitti; uygulama yalnız "Hesabın oluşturuldu · Doğrulama kodu e-postana gönderildi" toast'ı gösterip ekranı kapattı (`registration_page.dart` ~344–360, `_upgradeVia == 'email'`). Kod girilecek ekran açılmadı; kullanıcı kodu yanıt olarak support@'a yolladı (reply_to = support, `EmailSettings.cs:37`). Sunucuda `emailConfirmed: false`; olay kaydında `/verify-email` hiç açılmamış.
+**İstenen:**
+1. E-posta yoluyla geçişten sonra toast yerine doğrudan `VerifyEmailPage` açılsın (kod alanı odakta). "Sonra" ile kapatılabilsin; ana sayfa şeridi yedek olarak kalsın.
+2. Kod alanında `autofillHints: [AutofillHints.oneTimeCode]` var mı bak; yoksa ekle (iOS mail kodunu klavyede önerir).
+3. Doğrulama mail şablonuna (`EmailTemplates.cs`): "Bu e-postayı yanıtlamanıza gerek yok; kodu uygulamadaki E-posta Doğrulama ekranına girin. Ekranı kapattıysanız ana sayfadaki 'E-postanı doğrula' şeridine dokunun." satırı.
+4. Ölçü: e-posta ile geçişlerde 24 saat içinde `emailConfirmed` oranı (önce/sonra).
+**Yan bulgu:** aynı kullanıcının ilk okumasında (1037) 3 kez `audio_playback_issue: download_failed` (cümle 5, 8, 11). Tekil mi, yaygın mı: son 7 gün `download_failed` sayısı ve etkilenen kullanıcı.
+**Sürüm:** 1 ve 3 küçük; 51'e sığarsa gir, sığmazsa 52. 3 sunucu tarafı, sürüm beklemez.
