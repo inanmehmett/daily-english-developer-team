@@ -231,3 +231,11 @@ Gerekçe (yolculuk planı v2, canlı veri): A1 başlangıçta başlayan sayısı
 
 ### Çay görseli (12 Ara 01:40)
 Leonardo yazıyla ince belli bardak çizemedi (8 karenin hepsi kulplu fincan ya da sürahi). Biçim koddan çizildi (`veri_2026-12-12_esya/cay_vektor.png`, `cay_cizim.py`), Leonardo'ya yüklendi, Image to Image MID ile guaj dokusu verildi. Sonuç ince belli, tabaklı, kaşıklı. Avatarın sağ altında, dairenin dışına taşan ayrı figür: `esya_asama3.png` (150 / 72 pt'de görünür, 56 pt'de gizli). ~130 jeton.
+
+## Seçim zorunlu (Mehmet 12 Ara 01:29: "karakter seçimi mecbur olsun. avatar seçimi nerede olacak?")
+- **Yer:** ilk hikâye bitince, bitiş/İlk Kitap kutlamasından önce tek ekran. Onboarding'e konmaz: Mehmet'in "onboarding'e yeni ekran ekleme" kuralı ve veri (bırakma ilk sayfada, ortanca 51 sn) buna karşı. Hikâyeyi bitiren kişi değer görmüş, seçim onu kaçırmaz; ilk kazanımla bağ kurar.
+- **Biçim:** 6 hayvan 2×3, atla yok, tek dokunuş + "Devam et". Zemin rengi otomatik.
+- **Mevcut kullanıcılar:** sürümden sonraki ilk açılışta, ana sayfadan önce bir kez.
+- **Hikâye bitirmeyen:** geçici otomatik avatar (kimlikten).
+- **Korkuluk:** ilk hikâyeyi bitirip ikinci metni açma oranı düşmesin; taban 51 öncesi ölçülür.
+- İkinci gün kartı kaldırıldı.
