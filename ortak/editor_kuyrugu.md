@@ -920,6 +920,12 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 | Quiz serisi ≥3 gün (öncelikli) | "Quizde {n}. gün" | "{n} gündür bırakmadın. Bugünkü 10 soru hazır." |
 | Dün 6–10 doğru | "Dün 10'da {s}" | "Bugünkü 10 soru hazır." |
 | Dün 0–5 doğru, dün çözmedi ya da ilk kez | "Günün quizi #{no}" | "10 soru, 2 dakika. Bugünkü set hazır." |
+**Tur 4 (Mehmet 21:55: "bu mesajlar yeterli mi, olması gereken ton bu mu?").** Başlıklar kalır. Gövde tek cümle olunca her gün aynı ve kuru; gövde 3 cümle arasında döner (aynı kişiye üst üste aynısı gitmez):
+1. "Bugünkü 10 soru hazır."
+2. "Çay demlenene kadar biter: 10 soru." (2 dakika iddiası kartla aynı)
+3. "Bugünün kelimelerinden biri: {kelime}. Gerisi quizde." ({kelime} günün setinden, A1–A2 olanlardan; Türkçesi verilmez)
+Seri satırında gövde: "{n} gündür bırakmadın." + yukarıdakilerden biri.
+**Ölçü:** E4 dokunma oranı, gövde başına; 2 hafta. Taban: şimdiki "Canın isterse" metninin son 14 günü (editör çeker). En düşük gövde düşer.
 **Nassim:** dünkü skor kullanıcı bazında sunucuda var mı (günlük quiz sonucu tablosu)? Yoksa yalnız ikinci gövde kullanılır. "2 dakika" ana sayfa kartındaki "Yaklaşık 2 dakika" ile aynı iddia; kart değişirse bu da değişir.
 **Test:** iki gövde, ek uyumu (0–10), başlık uzunluğu. Yayın Mehmet'in "yap"ıyla.
 
