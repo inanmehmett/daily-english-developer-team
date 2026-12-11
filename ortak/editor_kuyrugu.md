@@ -929,6 +929,9 @@ Seri satırında gövde: "{n} gündür bırakmadın." + yukarıdakilerden biri.
 **Nassim:** dünkü skor kullanıcı bazında sunucuda var mı (günlük quiz sonucu tablosu)? Yoksa yalnız ikinci gövde kullanılır. "2 dakika" ana sayfa kartındaki "Yaklaşık 2 dakika" ile aynı iddia; kart değişirse bu da değişir.
 **Test:** iki gövde, ek uyumu (0–10), başlık uzunluğu. Yayın Mehmet'in "yap"ıyla.
 
+### 67. Bildirim sistemi: dönüşüm, tutma grubu, ulaşma ölçümü, geri kazanım ve hatırlatma kuralları, yeni türler (11 Ara; 66 ile TEK YAYIN; sunucu)
+Kaynak ve gerekçe: `raporlar/2026-12-11_bildirim_sistemi_denetimi.md` §5. Metinler `raporlar/2026-12-11_bildirim_sesi_yeniden.md` §8. Yayından önce 14 günlük taban kaydı; yayın Mehmet'in "yap"ıyla.
+
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
