@@ -216,3 +216,15 @@ Henüz karar yoktu; 170. satırda yalnız "okudukça kazanılan eşyalar (sürü
 - Takıldığı an: ilgili kutlama ekranında avatar yeni eşyayla bir kez görünür ("avatarına gözlük takıldı" yazısı yok; görsel söyler). Profil ve seçim ekranında kalıcı.
 - Kişi istemezse eşyayı gizleyebilir (seçim ekranında küçük anahtar).
 - **Veri işi (editör, 52'den önce):** müşterilerin kaçı 1 hikâye, 7 gün seri, 30 gün seri gördü; 3. aşama eşiği buna göre konur (hedef: aktiflerin ~%10–20'si ulaşabilsin).
+
+### Tur 2 (Mehmet 01:20: "ilk hikâyeden sonra zaten [ödül] var; yolculuk bitince kazanılsın ya da biri erken verilsin")
+Ekip kabul ediyor: ilk hikâyede İlk Kitap rozeti zaten var, gözlük onu tekrarlar. **Yeni tetikler yolculuğa bağlı:**
+| Aşama | Eşya | Tetik |
+|---|---|---|
+| 1 | Gözlük | Başlangıç yolculuğu (4 kısa durak, 137–192 kelime) bitince. "Erken" eşya bu: 1–2 günde biter. |
+| 2 | Atkı | Köprü yolculuğu bitince |
+| 3 | Çay (yanında) | Sonraki yolculuk bitince |
+Gerekçe (yolculuk planı v2, canlı veri): A1 başlangıçta başlayan sayısı 83 → 62 → 37 → 18. Kayıp metnin içinde değil, sonraki durağa gelmemekte. Ayrıca başlangıcı bitiren 18 kişiden hiçbiri köprünün ilk metnini açmadı (0/18). Görünür bir hedef tam bu iki kaçağa denk geliyor.
+- Yolculuk sayfasında kilitli eşya silik görünür: "4. durakta gözlük". Kazanınca yolculuk bitiş anında avatar eşyayla bir kez görünür.
+- Ölçü (taban): durak geçişleri %75 / %60 / %49; başlangıcı bitirme 18/83 (%22); köprüyü açma 0/18. Örneklem küçük; 52'den sonra 4 hafta izlenir. Eşya tek değişken değil (yolculuk metinleri de değişiyor), bu not edilir.
+- Geri alınmaz, gizlenebilir kuralları aynı.
