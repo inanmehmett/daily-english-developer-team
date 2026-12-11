@@ -164,3 +164,9 @@ Taslak: `veri_2026-12-11_avatar/harf_arkada.png` (deneme çizimlerinden kesilmi�
 - Köşe rozeti fikri bunun yerine geçer.
 
 **Tur 2 (Mehmet 12 Ara 00:05: "Harf tam olarak arkada olsun, üstte kalmasın. Hafif daha az belirgin olsun.")** — GEÇERLİ: `veri_2026-12-11_avatar/harf_arkada_v2.png`. Harf dairenin tam ortasında (dikey merkez %52), yüksekliğin ~%92'si; rengi zemin ile koyu ton arasında %45 (soluk); hayvan önünde, harfin kenarları iki yandan ve üstten görünür.
+
+## KARAR (Mehmet 12 Ara 00:07: "tamam, anlaşıldı, bu kurala göre uygula") — harf YOK
+- Avatarda baş harf kullanılmaz (küçük boyda okunmuyor, adı yanında zaten yazıyor, odağı bölüyor, adsız hesap sorunu). "Harf arkada" taslakları geçmiş kaydıdır.
+- Kişiselleştirme üç yoldan: **kendi seçtiği hayvan** (6), **kendi seçtiği zemin rengi** (4 sıcak ton: şeftali #FFDEB4, açık petrol #D2E8E2, gül kurusu #F5D4C4, krem #EEE2CB), **okudukça kazanılan eşyalar** (sürüm 52; deneme ayrıca).
+- Otomatik atama: hayvan ve renk ilk açılışta hesaptan (kullanıcı kimliğinin karması mod 6 / mod 4; ad gerekmez), kişi değiştirince bir daha ezilmez.
+- Görseller şeffaf arka planla üretilir; daire ve renk kodla çizilir, hayvan önde, yüz dairenin ortasında (yakın kırpım).
