@@ -6,7 +6,7 @@
 
 ## Bekleyen
 
-T0000. **Kuyruk 64: Seri kutlama ekranı yeniden tasarım (Mehmet, 11 Ara; EKİP İŞİ: Don Normal + Dieter Koç, BJ Sis; itiraz Nassim)** · girdi `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7 (S1 "okuma damgası"), §8 · görüntüler `raporlar/veri_2026-12-11_surum51/seri_03..05_*.png`
+T0000. **[KODLANDI 11 Ara gece — Flutter PR #18 (#17'nin üstünde), birleştirme Mehmet'in sözüyle. SON HÂL uygulandı; ek olarak: boş günler düz krem (#F5EDE0), başlık her ekranda tek satır (Mehmet 22:40: "alt satıra geçmesin"), ana sayfa Test menüsünde 1./4./7. gün girişi (release'de yalnız `--dart-define=DEV_MENU=true` ile). 1. gün rozet tavanı 3→1, telafi gelirse 1. gün kutlaması yok, olaylar `streak_celebration_shown/closed`. 1501 test geçti; görüntüler Mehmet'in masaüstünde `Seri_ekranlari/K64`. Cihazda kurulu.]** Kuyruk 64: Seri kutlama ekranı yeniden tasarım (Mehmet, 11 Ara; EKİP İŞİ: Don Normal + Dieter Koç, BJ Sis; itiraz Nassim)** · girdi `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7 (S1 "okuma damgası"), §8 · görüntüler `raporlar/veri_2026-12-11_surum51/seri_03..05_*.png`
    **[YAP VERİLDİ — SIRADAKİ İŞ: Mehmet 11 Ara 21:05 son onay "tamam, bunu kodlayalım"; 20:59 alev 16 pt aşağı; 20:36 "Bu sayfa oldu, yapalım. Sol üste çıkış için çarpı."]** Uygulanacak tasarım: `raporlar/2026-12-11_k64_seri_kutlama_tasarimi.md` **"SON HÂL" bölümü** (görüntü `raporlar/veri_2026-12-11_k64/kutlama_son.png`, prototip `alev_son.html`). Diğer turlar geçmiş kaydıdır, uygulanmaz. Hedef sürüm 51 (13 Ara akşamı kesim); yetişmezse 52 ve Mehmet'e söyle.
    **Mehmet:** "Kutlama ekranları pek kutlama ekranlarına benzemiyor ama." Ardından: "Ekibe ver bu işi. UI ve UX uzmanları baksın."
    **Bugünkü hâl (sürüm 51, PR #16 ve #17):**
