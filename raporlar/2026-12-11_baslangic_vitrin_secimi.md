@@ -77,4 +77,23 @@ Sipariş edilen ilk durak adayları bu dört maddeyle yazılır; ad da kör değ
 - Ölçü günü: 11 Aralık. 14 gün sonra (25 Ara) aynı tablo.
 
 ## Sipariş durumu
-Yukarıdaki "Sipariş (yazara)" bölümündeki 8 metin (A1, A2, B1 ilk durak ve B1 ikinci durak için ikişer aday) **henüz başlamadı**. Yazar sohbeti bu dosyadan başlasın; ad kuralı (yukarıda) siparişin parçası.
+**Teslim edildi** (`icerik/siparis_2026-12-11_baslangic/`). **Kör ölçüm yapıldı (editör, 11 Ara gece; kuyruk 62 / T22).**
+Yöntem: metin başına ayrı çağrı, Sonnet ve Opus, `rubrik.md`; değerlendirici yalnız seviye, İngilizce ad, Türkçe ad, Türkçe açıklama ve metni gördü (yazar, ses, yer, plan kartı, yazarın kendi okuması yok). Çıktılar `~/DailyEnglish-kapak/metin-degerlendirme/cikti/k62_{sonnet,opus}/`.
+Çıta (10 Ara): ikisi de "geçer"; kanca, merak, sahne, son, doğallık ortalaması ≥4,4; kanca, merak, son ayrı ayrı ≥4.
+
+| Durak | Metin | Sonnet / Opus | Çıta ort. (S/O) | Kanca | Merak | Son | Ad (S/O) | Sonuç |
+|---|---|---|---|---|---|---|---|---|
+| A1 ilk | A1a The Last Glass of Tea | geçer / geçer | 4,0 / 4,4 = **4,20** | 4,0 | 4,0 | 4,5 | iyi / iyi | çıta altı; iki A1'in güçlüsü |
+| A1 ilk | A1b The Cat on My Chair | geçer / geçer | 3,8 / 4,0 = **3,90** | 4,0 | 3,5 | 4,0 | iyi / iyi | çıta altı |
+| A2 ilk | A2a Can You Pass the Money? | geçer / geçer | 3,8 / 4,4 = **4,10** | 4,0 | 3,5 | 4,5 | iyi / iyi | çıta altı |
+| A2 ilk | A2b Who Pays the Bill? | geçer / geçer | 4,0 / 4,2 = **4,10** | 4,0 | 4,0 | 4,5 | iyi / iyi | çıta altı; eşitlikte merak yüksek, güçlüsü |
+| B1 ilk | B1a My Mother's Friend's Son | geçer / geçer | 4,0 / 4,2 = **4,10** | 4,0 | 4,0 | 4,5 | iyi / iyi | çıta altı → köprü |
+| B1 ilk | B1b A Message to the Wrong Group | geçer / geçer | 4,0 / 4,8 = **4,40** | 4,5 | 4,5 | 4,5 | zayıf / iyi | **çıtayı geçti → durağa** |
+| B1 ikinci | B1c The Plumber Is Coming Tomorrow | geçer / geçer | 4,2 / 4,2 = **4,20** | 4,0 | 4,0 | 5,0 | iyi / iyi | çıta altı; eşitlikte merak yüksek, güçlüsü |
+| B1 ikinci | B1d Dad in the Passenger Seat | geçer / geçer | 4,0 / 4,4 = **4,20** | 4,0 | 3,5 | 5,0 | iyi / iyi | çıta altı |
+
+- 16 okumanın 16'sı "geçer"; bırakma noktası hiçbirinde yok; doğruluk şüphesi 0. Zayıf yer **merak** (A1b, A2a, B1d'de 3,5): sahne ve son güçlü, "ne olacak?" çekişi orta.
+- **A1 ilk durak:** iki aday da 4,4'ün altında → T22 madde 3 gereği yazara yeni fikir için geri yazılır. A1a eldeki en iyi (4,2).
+- **A2 ilk ve B1 ikinci durak:** çıtayı geçen yok; güçlü aday A2b ve B1c (eşitlikte merak puanı). Durağa koymak çıtanın gevşetilmesi demek: **ekip kararı** (Mehmet'in 10 Ara çıtası).
+- **B1 ilk durak:** B1b durağa, B1a köprüye. Sonnet B1b'nin adını "zayıf" buldu (Opus "iyi"); ad önerileri çıktı dosyasında.
+- **Tam paket istenenler (quiz, kelime/kalıp tablosu, Türkçe çeviri, kapak tarifi):** şimdilik yalnız **B1b**. A2b ve B1c ekip çıtayı esnetirse; A1 yeni fikirden sonra.
