@@ -151,3 +151,46 @@ Mahalle mizahı ve önceki taslaklar çıktı (Mehmet: "fikirleri boşver"; miza
 - Günde tek bildirim hakkı; quiz bildirimi seri ve kelime tekrarıyla yarışır, daha zayıf bir aday olurdu.
 - Mehmet'in kuralı: okuma ile Günün Quizi karışmasın; iki ayrı "quiz" bildirimi kullanıcıda bu karışıklığı yaratır.
 - Ölçülecek (editör): okumayı bitirip kitap quizini açmayanların oranı. Yüksekse çözüm bildirim değil bitiş ekranında.
+
+
+## 8. BİRLEŞİK SON LİSTE (11 Ara 22:15) — §6 ve §7 tablolarının ve 10 Ara "son liste"nin YERİNE GEÇER; EDİTÖR BUNU UYGULAR
+**Neden:** Mehmet "hepsi tamam mı" diye sordu; kontrolde §6'nın 10 Ara listesiyle (`raporlar/2026-12-09_seri_bildirim_ilerleme.md`, kuyruk 46) çeliştiği görüldü: §6 genel selam başlıklarını ("Selam", "Merhaba", "Okuma vakti") ve "Müsait olunca uğra"yı geri getirmişti; 10 Ara'da ekip bunları kaldırmıştı. §6 haftalık ve dizi devamı türlerini ve "tek bildirim, iki bilgi" kuralını da atlamıştı. 10 Ara listesinde de Mehmet'in reddettiği "canın isteyince" kalmıştı. İkisi tek listede birleşti.
+**Kurallar (değişmez):** §6'daki yedi ilke + 10 Ara kuralları: günde en çok 1 bildirim; genel selam başlık olmaz; gövdeye o gün bekleyen ikinci iş en çok 45 karakterlik tek cümleyle eklenebilir, sığmazsa düşer; aynı tür art arda en çok 2 gün (seri hariç); geri kazanım yalnız 3. ve 7. gün, sonra son not ve sessizlik.
+| Tür | Hâl | Başlık (≤22) | Gövde |
+|---|---|---|---|
+| E1 Seri 1. gün sonrası | a | Dün başladın | Bugün de okursan 2. gün. {hikâye}, {dk} dakika. |
+| | b | 2. gün | Dün okudun. Bugünkü hikâye: {hikâye}. |
+| E2 Seri, akşam (bugün okumadı) | a | {n}. gün | Serin bugün de sürsün. Kısa bir hikâye ya da günün quizi yeter. |
+| | b | {n}. gün 🔥 | Bir gün bile atlamadın. Bugünkü hikâye: {hikâye}. |
+| | yalnız quizle gelen | {n}. gün | Serin bugün de sürsün. Günün quizi hazır, 10 soru. |
+| E2 dönüm günü | 3 | 3. gün 🔥 | Üç gündür her gün okuyorsun. Bugün de sürsün. |
+| | 7 | 1 hafta 🔥 | 7 gündür her gün okuyorsun. Bugün 8. gün. |
+| | 14 | 2 hafta 🔥 | 14 gündür her gün okuyorsun. Bu artık bir alışkanlık. |
+| | 30'un katları | {ay} ay 🔥 | {n} gündür her gün okuyorsun. Bugün de sürsün. |
+| E3 Seri onarımı | – | Serin kurtarılabilir | {n} günlük serini bugün geri alabilirsin. Bir hikâye bitirmen yeter. |
+| E4 Günün quizi | quiz serisi ≥3 | Quizde {n}. gün | {n} gündür bırakmadın. Bugünkü 10 soru hazır. |
+| | dün 6–10 doğru | Dün 10'da {s} | Bugünkü 10 soru hazır. |
+| | a | Günün quizi #{no} | 10 soru, 2 dakika. Bugünkü set hazır. |
+| | b | Günün quizi #{no} | Bugünün kelimelerinden biri: {kelime}. Gerisi quizde. |
+| E5 Kelime defteri | a | Tekrar günü: {n} kelime | {kelime} ve {n−1} kelime daha. Unutmadan bir göz at. |
+| | b | Defterinden: {kelime} | Ne demekti? Bugün {n} kelimenin tekrar günü. |
+| ContinueSeries (yeni) | – | {n}. bölüm | {dizi} kaldığın yerden devam ediyor. {dk} dakika. |
+| Haftalık (yeni, pazar 19:00) | – | Haftan hazır | Bu hafta {h} hikâye, {k} kelime. Neler yaptığına bak. |
+| E6 Yeni hikâye | – | Yeni: {hikâye} (sığmazsa "Yeni hikâye") | Bugün eklendi, {dk} dakikalık. |
+| E7 Hoş geldin | – | Hoş geldin, {ad} | İlk hikâyeni seviyene göre seçtik: {hikâye}. {dk} dakika sürer. |
+| E8 Kaldığı yer | – | Yarısındasın | {hikâye}'de kaldığın yer hazır. {kalan dk} dakikada biter. |
+| E9 İlk hikâye | – | İlk hikâyen hazır | {hikâye}, {dk} dakikalık ve senin seviyende. |
+| E10 Son (ilk hikâye) | – | Son hatırlatma | İlk hikâyen {hikâye} hazır. Bundan sonra yazmayacağız; uygulama hep burada. |
+| E11 Günlük hikâye | a | Bugünün hikâyesi | {hikâye}, {dk} dakika. Seviyene göre seçtik. |
+| | b | Bugünün hikâyesi | Çayını al: {hikâye}, {dk} dakika. |
+| | seçtiği saat | Seçtiğin saat | Bugünkü hikâye: {hikâye}, {dk} dakika. |
+| E12 Geri kazanım 3. gün | okudu ≥1 | Yerin hazır | {n} hikâye okudun, sıradaki {hikâye}. Kaldığın yerden devam. |
+| | hiç okumadı | Sıradaki hikâyen | {hikâye}, {dk} dakika. Seviyene göre seçtik. |
+| E13 Bu hafta yeni | – | Bu hafta {k} yeni hikâye | {k} hikâye eklendi. İlki: {hikâye}. |
+| E13b Geri kazanım 7. gün | – | Sıradaki hikâyen | {hikâye}, {dk} dakika. Kaldığın yerden devam edebilirsin. |
+| E14 Son (geri kazanım) | – | Son hatırlatma | Bundan sonra yazmayacağız. Döndüğünde kaldığın yer hazır olacak. |
+| D1–D4 Deneme | – | değişmez | açık ve düz |
+- Boşluk bilinmiyorsa o parça düşer ("{dk} dakika", "{kalan dk} dakikada biter").
+- İkinci bilgi örnekleri (≤45): "7 kelimen de tekrar bekliyor." · "{dizi}'nin 3. bölümü de hazır."
+- Çıkanlar: "Selam", "Merhaba", "Okuma vakti", "İyi haber", "Yerini tuttuk" başlıkları; "Müsait olunca uğra", "Canın isterse", "canın isteyince", "seni dürtmeyeceğiz", "Bugün bir bak", "Hemen oku".
+- Editör: kuyruk 46'daki bildirim metni işi ve 66 bu listeyle tek iştir; 46'da kod yazıldıysa bu listeye göre güncellenir.
