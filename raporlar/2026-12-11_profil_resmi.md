@@ -228,3 +228,6 @@ Gerekçe (yolculuk planı v2, canlı veri): A1 başlangıçta başlayan sayısı
 - Yolculuk sayfasında kilitli eşya silik görünür: "4. durakta gözlük". Kazanınca yolculuk bitiş anında avatar eşyayla bir kez görünür.
 - Ölçü (taban): durak geçişleri %75 / %60 / %49; başlangıcı bitirme 18/83 (%22); köprüyü açma 0/18. Örneklem küçük; 52'den sonra 4 hafta izlenir. Eşya tek değişken değil (yolculuk metinleri de değişiyor), bu not edilir.
 - Geri alınmaz, gizlenebilir kuralları aynı.
+
+### Çay görseli (12 Ara 01:40)
+Leonardo yazıyla ince belli bardak çizemedi (8 karenin hepsi kulplu fincan ya da sürahi). Biçim koddan çizildi (`veri_2026-12-12_esya/cay_vektor.png`, `cay_cizim.py`), Leonardo'ya yüklendi, Image to Image MID ile guaj dokusu verildi. Sonuç ince belli, tabaklı, kaşıklı. Avatarın sağ altında, dairenin dışına taşan ayrı figür: `esya_asama3.png` (150 / 72 pt'de görünür, 56 pt'de gizli). ~130 jeton.
