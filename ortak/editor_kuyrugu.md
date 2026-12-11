@@ -900,7 +900,7 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 6. **Bildirim metinleri, hikâyesiz hâller** · ekip E7, E9–E14 ve E11 için hikâyesiz metin verirse (ya da "gitmesin" derse) uygulanır; D1–D4'te dokununca Profil için derleme 51 ihtiyaç tanımı.
 7. *Bitti (4 Ara gece): panel mantığı veritabanında çalıştırıldı; müşteri kapsamında ücretli 7, deneme 10, ödeme bekleyen 0, erişimi süren 17, editör sayımıyla aynı. "Tümü" kapsamı 23 (3 test, 2 promosyon, 1 iade). Hata yok.*
 
-### 64. E-posta ile hesaba geçişte doğrulama kodu ekranı açılmıyor (11 Ara, gerçek kullanıcı)
+### 65. E-posta ile hesaba geçişte doğrulama kodu ekranı açılmıyor (11 Ara, gerçek kullanıcı)
 **Olay:** Misafir kullanıcı (6eecef5c…, Android 1.0.4+50) 19:09'da e-posta ile hesaba geçti. Kod maili gitti; uygulama yalnız "Hesabın oluşturuldu · Doğrulama kodu e-postana gönderildi" toast'ı gösterip ekranı kapattı (`registration_page.dart` ~344–360, `_upgradeVia == 'email'`). Kod girilecek ekran açılmadı; kullanıcı kodu yanıt olarak support@'a yolladı (reply_to = support, `EmailSettings.cs:37`). Sunucuda `emailConfirmed: false`; olay kaydında `/verify-email` hiç açılmamış.
 **İstenen:**
 1. E-posta yoluyla geçişten sonra toast yerine doğrudan `VerifyEmailPage` açılsın (kod alanı odakta). "Sonra" ile kapatılabilsin; ana sayfa şeridi yedek olarak kalsın.
