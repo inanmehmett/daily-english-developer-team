@@ -117,3 +117,18 @@ Deneme 4 harf × 1 üretim (4 varyant) = 128 jeton. Tümü yaklaşık 30 üretim
 - Ucuz: deneme 4 hayvan 128 jeton, tamamı yaklaşık 3 üretim ve yeniden üretimler, ~300–400 jeton.
 - "Hangi harfe hangi hayvan" gibi tuhaf eşleşmeler (Istakoz, Üveyik) ortadan kalkar.
 - Hakaret listesi kuralı aynen geçerli.
+
+## Tur 5 (11 Ara 16:34): "10 hayvan fazla, 6 ya da 8"
+**Ekip kararı: 6.** Baykuş, Kedi, Tilki, Martı, Penguen, Sincap.
+**Gerekçe:**
+- Kişiselliği harf taşıyor; hayvan sayısı çoğalınca kalite ve tutarlılık düşüyor, katkısı azalıyor.
+- 6 karakter tek bir ailede en sıkı tutulur.
+- Seçim ekranı tek bakışta 2×3 sığar.
+
+**Çıkarılanlar:**
+- Rakun: maske, "hırsız" çağrışımı.
+- Kirpi: dikenli, mesafeli.
+- Fil, Ördek: aileye en zayıf oturanlar.
+
+**Atama:** baş harfin sırası mod 6.
+**Maliyet:** deneme 4 hayvan 128 jeton, tamamı ~200–300 jeton.
