@@ -57,3 +57,47 @@
    - Google fotoğrafının sunucuya kopyalanması.
 2. **Avatar çizimleri:** Leonardo'da, kapak ailesiyle aynı stilde. 16 avatar için 4 üretim (128 jeton) ve gerekirse ek üretim. Önce Dieter 16'lık listeyi ve stil istemini yazar; deneme üretimi ekipte değerlendirilir.
 3. **Ölçü:** avatar seçen payı; seçen ve seçmeyenin 7. gün dönüşü (karşılaştırma, nedensellik değil).
+
+## Tur 3: Mehmet'in fikri, baş harfine göre sıcak bir hayvan figürü (11 Ara 16:21)
+"Mesela A harfiyse ona göre bir hayvan figürü, gözlük ya da kitap gibi nesneler."
+
+**Ekip benimsedi. Önceki 16'lık serbest set yerine harf seti.**
+**Neden daha iyi (BJ, Don):**
+- Kişiye ilk günden, hiçbir şey yapmadan **kendine ait** bir avatar verir. Adının harfi ve hayvanı onu tanıyan bir şey gibi durur.
+- "Rastgele avatar" ile "benim avatarım" arasındaki fark bu.
+- İkinci gün kartı da bir hikâyeye döner: "Senin harfin M, okuma arkadaşın Martı. İstersen değiştir."
+
+### Harf → hayvan listesi (tur 1; Türkçe adın baş harfi)
+| Harf | Hayvan | Harf | Hayvan | Harf | Hayvan |
+|---|---|---|---|---|---|
+| A | Arı | I | Istakoz | R | Rakun |
+| B | Baykuş | İ | İspinoz | S | Sincap |
+| C | Ceylan | J | Jaguar | Ş | Şahin |
+| Ç | Çita | K | Kedi | T | Tilki |
+| D | Dinozor | L | Leylek | U | Uğur böceği |
+| E | Ejderha (sevimli) | M | Martı | Ü | Üveyik |
+| F | Fil | N | Narval | V | Vaşak |
+| G | Geyik | O | Oklu kirpi | Y | Yunus |
+| H | Hamster | Ö | Ördek | Z | Zürafa |
+| | | P | Penguen | Diğer (Q, W, X, rakam, boş ad) | Kitap kurdu |
+
+Ğ ile başlayan ad yok. Ad yabancı harfle başlıyorsa "Kitap kurdu" atanır; uygulamanın maskotu olmaya da aday.
+
+**Bilerek dışarıda bırakılanlar (Tomris, Nassim):** Türkçede kişiye söylenince hakaret ya da alay gibi duran hayvanlar listede yok: ayı, eşek, domuz, inek (argoda "çok çalışan öğrenci"), keçi, karga, öküz, şempanze, orangutan, yılan. Her hayvan sevimli, saygın ya da şirin olmalı.
+
+### Görünüm (Dieter)
+- Her hayvan aynı aileden: kapakların resim dili, yuvarlak çerçeve, sıcak düz zemin.
+- Her birinde bir okuma nesnesi: gözlük, açık kitap, ince bel bardakta çay, atkı. 29 ayrı karakter, tek bir dünya.
+- **Harf resme yazdırılmaz:** yapay zekâ harfleri bozuyor. Harf uygulamada koddan, avatarın köşesinde küçük ve net bir rozet olarak çizilir. Kişi "benim harfim" diye görür.
+- Yüz ifadesi sakin ve dostça; abartılı gülüş yok.
+
+### Tur 2, itirazlar
+- **Nassim:** biri hayvanını sevmeyebilir ("ben martı değilim"). **Kabul:** otomatik avatar yalnız başlangıç. Seçim ekranında 30 avatarın hepsi açık, herkes istediğini seçer. Seçenlerin ne kadarının harfini değiştirdiği ölçülür.
+- **Tomris:** Üveyik ve Narval az bilinen kelimeler. **Kabul:** avatarın altında adı yazar ("Narval"); yeni bir kelime öğrenmek de uygulamanın ruhuna uygun. İngilizce adı da yanında gösterilsin (Narwhal); İngilizce öğrenen için küçük bir hediye.
+- **Kent:** ad değişirse avatar değişmez. Otomatik atama yalnız ilk kez yapılır, kişinin seçimi asla ezilmez.
+- **Dieter:** 30 karakteri tutarlı üretmek zor. **Kabul:** önce 4 harflik deneme (A Arı, K Kedi, M Martı, T Tilki). Aile tutarlıysa kalan 26 üretilir.
+
+### Maliyet
+Deneme 4 harf × 1 üretim (4 varyant) = 128 jeton. Tümü yaklaşık 30 üretim ≈ 960 jeton (kalan 18.011). Yeniden üretimler dahil ~1.200.
+
+**Karar:** sürüm 52, kuyruk 63'e işlendi. Deneme üretimi Mehmet'in "üret" demesiyle.

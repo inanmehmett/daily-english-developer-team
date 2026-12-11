@@ -548,10 +548,12 @@ T16. **Kuyruk 63: Profil resmi ve hazır avatar (Mehmet, 11 Ara 16:17; ekip kara
       - Google girişinde bugün fotoğraf adresi alınıyor mu, nereye yazılıyor?
    2. **Sürüm 52:**
       - Google ile ilk girişte fotoğraf sunucuya kopyalanır (mevcut 512 px yolu), adres saklanmaz.
-      - Hiç resmi olmayana adının harfine göre otomatik hazır avatar atanır; köşede küçük "değiştir" işareti.
-      - Avatar seçim ekranı: 16 hazır avatar + galeriden fotoğraf. Avatara dokununca açılır.
-      - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Kendine bir okuma arkadaşı seç."
-      - Olaylar: `avatar_chosen` (kaynak: hazır / galeri / google / otomatik).
+      - **Harf avatarı** (Mehmet, 16:21): hiç resmi olmayana adının Türkçe baş harfine göre hayvan avatarı atanır. Liste raporda (A Arı … Z Zürafa; Q, W, X, rakam ya da boş ad için Kitap kurdu).
+      - Harf, resmin üstüne koddan net bir rozet olarak çizilir (resimde yazı yok).
+      - Otomatik atama yalnız ilk kez yapılır; kişinin seçimi asla ezilmez.
+      - Avatar seçim ekranı: 30 avatarın hepsi, altında Türkçe ve İngilizce adı (Martı / Seagull), ayrıca galeriden fotoğraf. Avatara dokununca açılır.
+      - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Senin harfin M, okuma arkadaşın Martı. İstersen değiştir."
+      - Olaylar: `avatar_chosen` (kaynak: harf_otomatik / hazır / galeri / google; harfini değiştirdi mi).
    3. Avatar görselleri ekipten gelecek (Leonardo). Geldiğinde `assets/avatars/` için boyut ve biçim bilgisi ver.
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
