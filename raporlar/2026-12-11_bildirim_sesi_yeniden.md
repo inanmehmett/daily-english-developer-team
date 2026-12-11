@@ -1,4 +1,4 @@
-# Bildirimlerin sesi, baştan (11 Ara 2026 gece)
+# Bildirimlerin sesi, baştan (11 Ara 2026 gece) — TASLAK: ses kararı verilmedi (Mehmet 22:02: "sesimiz ve bildirimlerimiz ne olsun, ona karar vereceğiz"); §2–3 bir öneri, onaylı değil
 **İsteyen:** Mehmet, 21:58: "Önce tüm bildirimlerin tonunu düzeltelim. En iyi yapandan örnek alalım, daha sonra kendi tarzımız." Önceki sözleri: "daha motivasyonel, duygu hoplatan bildirimler" (21:31); umut ver ("yapacağız, başaracağız"); "seni dürtmeyeceğiz", "canın isteyince" reddedildi; "Tık tık… Teyze sizin çocuk…" mizah denemesi (21:56).
 **Kadro:** Paul (metin), Tomris (Türkçe), BJ (davranış), Nate (ölçüm), Nassim (itiraz).
 **Kaynak:** `PushText.cs` (sunucu), 19 tür: E1–E14, D1–D4.
