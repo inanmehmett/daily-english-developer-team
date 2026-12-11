@@ -20,6 +20,6 @@ Plan kartı → iki kör denetçi → boşlukların kapatılması → üçüncü
 ## Açık noktalar
 - **A1 ilk durak en zayıf yer.** 120–150 kelimede iki aday da buradaki okumada 4.4'e ulaşmadı. Editörün ölçümünde de kalırlarsa bu yer için yeni fikir gerekir; bugünkü ilk durak (Akşam Ne Yedin?) yerinde kalır.
 - **Türkçe ad sınırı:** "Annemin Arkadaşının Oğlu" 24 karakter; kılavuzdaki sınır 22. Kalıp olduğu için kısaltılmadı; kapakta sığmazsa karar editörde.
-- **İki aday da kedi/çay gibi aynı ailede değil;** A2 ilk durakta bugün Saati Bilen Kedi var, A1 adayı The Cat on My Chair de kedi. Seviyeler farklı, çakışma yok.
+- **Kedi tekrarı:** A2 ilk durakta bugün Saati Bilen Kedi var; A1 adayı The Cat on My Chair de kedi hikâyesi. Seviyeler farklı olduğu için aynı okur ikisini art arda görmez.
 - **Can You Pass the Money?** Türkiye'de geçer ve kahramanı turisttir (Tom); metinde Türkçe ad yok.
 - **Kurallar:** Türkçe ad yok; A1'de anlatımda fiilsiz cümle yok; A1 geniş zaman, A2 ve B1 geçmiş zaman; duygu söylenmedi.

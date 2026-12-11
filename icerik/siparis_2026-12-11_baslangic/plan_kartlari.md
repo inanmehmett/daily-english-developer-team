@@ -4,7 +4,7 @@
 
 ## Kurgu denetimi nasıl yapıldı
 1. Sekiz kart yazıldı.
-2. İki bağımsız kör denetçi (Sonnet ve Opus) kartları plan rubriğiyle, "her mantık boşluğunu listele" talimatıyla okudu. 8 kartta toplam 92 madde yazdılar; tavan puanları 3.5–4.2 (sıkı talimatla).
+2. İki bağımsız kör denetçi (Sonnet ve Opus) kartları plan rubriğiyle, "her mantık boşluğunu listele" talimatıyla okudu. 8 kartta toplam 102 madde yazdılar; tavan puanları 3.5–4.2 (sıkı talimatla).
 3. Geçerli boşlukların hepsi kartlarda kapatıldı (aşağıdaki kartlar bu hâl).
 4. Üçüncü bir bağımsız denetçi (Opus) yalnız kurgu mantığına baktı: 2 kart sağlam, 6 kartta birer küçük boşluk. Altısı da kapatıldı.
 5. Yazım bundan sonra başladı.
