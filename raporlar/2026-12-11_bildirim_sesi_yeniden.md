@@ -110,8 +110,8 @@ Mahalle mizahı ve önceki taslaklar çıktı (Mehmet: "fikirleri boşver"; miza
 | | dün 6–10 doğru | Dün 10'da {s} | Bugünkü 10 soru hazır. |
 | | a | Günün quizi #{no} | 10 soru, 2 dakika. Bugünkü set hazır. |
 | | b | Günün quizi #{no} | Bugünün kelimelerinden biri: {kelime}. Gerisi quizde. |
-| E5 Kelime tekrarı | a | {n} kelimen | Defterindeki {n} kelimenin tekrar günü. Unutmadan bir göz at. |
-| | b | Tekrar günü | Defterine eklediğin {n} kelime seni bekliyor. |
+| E5 Kelime tekrarı | a | Tekrar günü: {n} kelime | {kelime} ve {n−1} kelime daha. Unutmadan bir göz at. |
+| | b | Defterinden: {kelime} | Ne demekti? Bugün {n} kelimenin tekrar günü. |
 | E6 Yeni hikâye | – | Yeni hikâye | {hikâye} bugün eklendi, {m} dakikalık. |
 | E7 Hoş geldin | – | Hoş geldin, {ad} | İlk hikâyeni seviyene göre seçtik: {hikâye}. {m} dakika sürer. |
 | E8 Kaldığı yer | – | Kaldığın yer hazır | {hikâye} hikâyesinde kaldığın yer işaretli. Açınca oradan devam edersin. |
@@ -129,3 +129,25 @@ Mahalle mizahı ve önceki taslaklar çıktı (Mehmet: "fikirleri boşver"; miza
 - E14'teki "kaldığın yer hazır olacak" söz: kaldığı yer gerçekten saklanıyor (E8 aynı veriyi kullanıyor); editör doğrular.
 - Ölçü (Nate): her hâlin anahtarı ayrı (E1a, E2b, E2m7…); 2 hafta sonra hâl başına dokunma ve 2 saat içinde okuma/quiz; taban son 14 gün. Zayıf hâl düşer, yerine yenisi yazılır.
 - Editör iş tanımı §5 geçerli (hâl seçimi, anahtarlar, veri kontrolü, testler), "mizah sınırı" maddesi hariç.
+
+
+## 7. Kelime defteri ve okuma quizleri (Mehmet 22:06: "okuma quizleri, kelime defterim bildirimleri nasıl?")
+**Veri (son 30 gün, `/api/AdminAnalytics/retention/push`):**
+| Tür | Gönderilen | Açılan | Açılma | Ertesi gelen | Gelme |
+|---|---|---|---|---|---|
+| Seri başlangıcı (E1) | 398 | 22 | %5,5 | 84 | %21 |
+| Seri (E2) | 98 | 10 | %10,2 | 38 | %39 |
+| Günün quizi (E4) | 357 | 15 | %4,2 | 71 | %20 |
+| **Kelime tekrarı (E5)** | 375 | 11 | **%2,9** | 52 | %14 |
+| Günlük hatırlatma (E11) | 234 | 3 | %1,3 | 24 | %10 |
+| Geri kazanım (E12–E14) | 821 | 14 | %1,7 | 38 | %5 |
+("Açılan" bildirime dokunan; "gelen" bildirimden sonra uygulamayı açan. Teslim sayımı eksik, oranlar türler arası karşılaştırma için.)
+**Kelime defteri (E5):** En az 5 vadesi gelmiş kelimede, 3 günde bir gidiyor. Açılma seriden düşük. Sebep (Paul): metin genel ("kelimeleri tekrar etme günü"), kişinin kendi kelimesini göstermiyor. Defterdeki kelime kullanıcının kendi seçtiği, en kişisel içeriğimiz; Duolingo şablonları da kişisel boşlukla çalışıyor.
+- Yeni hâller (yukarıda E5): kelimenin kendisi başlıkta ya da gövdede, Türkçesi yok. "Ne demekti?" kişiyi hatırlamaya çağırıyor: tekrarın kendisi bildirimde başlıyor (aralıklı tekrarda hatırlama denemesi öğrenmenin işi).
+- Kelime seçimi: vadesi gelenlerden en eskisi; özel ad ve 2 harften kısa olan seçilmez.
+- Nassim: "Ne demekti?" soru; başlıkta soru kuralımıza aykırı → soru gövdede, başlık "Defterinden: {kelime}". Kabul.
+**Okuma quizleri (kitap quizi):** Bildirimi yok, kodda böyle bir tür yok (`NotificationCandidate.cs`). Ekip kararı: **eklenmiyor.**
+- Kitap quizi okumanın sonunda, okuduğu metnin sorusu; günler sonra bildirimle gelirse metin unutulmuş olur.
+- Günde tek bildirim hakkı; quiz bildirimi seri ve kelime tekrarıyla yarışır, daha zayıf bir aday olurdu.
+- Mehmet'in kuralı: okuma ile Günün Quizi karışmasın; iki ayrı "quiz" bildirimi kullanıcıda bu karışıklığı yaratır.
+- Ölçülecek (editör): okumayı bitirip kitap quizini açmayanların oranı. Yüksekse çözüm bildirim değil bitiş ekranında.
