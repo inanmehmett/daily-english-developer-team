@@ -153,3 +153,12 @@ Leonardo: Phoenix 1.0, Illustration, Quality, 1:1 (1024), 4 varyant, prompt geli
 - Elenen: Kedi 3 (kuyruk ve yaprak, kalabalık), Baykuş 4 (petrol kulak tüyü, yabancı), Martı 1/2/4 (insan eli gibi parmaklar; martı 3 kanatla tutuyor).
 - Sorun (Dieter): 56 px dairede gövde ve kitap baskın, yüz küçük. Uygulamada daire kırpımı yüzü merkeze alacak şekilde ~%140 yakın (üst %65) yapılır; kalan iki hayvanda istem "head and upper chest only, face fills most of the frame" olur, seçilen dördü de gerekirse bu istemle bir tur daha.
 - Sıradaki: Penguen ve Sincap (64 jeton) Mehmet aileyi onaylayınca.
+
+## Harf arkada (Mehmet 11 Ara 23:44: "isimlerinin baş harfi arkada falan görünse")
+Taslak: `veri_2026-12-11_avatar/harf_arkada.png` (deneme çizimlerinden kesilmiş hayvan; kesim kaba, son hâl değil).
+- **Kurgu (kodla, kişi başına çizim yok):** daire zemin (4 sıcak tondan biri) → arkada büyük baş harf (Lora 700, zeminin koyu tonu, dairenin üst yarısında, yüksekliğin ~%78'i) → önde dekupe hayvan, başı dairenin ortasında, harfin alt kısmını örter; üstü ve yanları okunur.
+- 56 pt'de harf okunuyor (M, E, K, A denendi). Hayvanın başı harfin önünde: "benim harfim, benim hayvanım".
+- **Görsel şartı:** hayvanlar **şeffaf arka planla** (PNG, alfa) üretilmeli ya da temiz dekupe edilmeli; şimdiki deneme çizimlerinde krem zemin ve daire var. Kalan üretimler Leonardo'nun şeffaf arka plan seçeneğiyle; seçilen dördü yeniden üretilir ya da dekupe edilir (kedi bıyıklarında kalıntı var).
+- Zemin tonu: harfe göre sabit (mod 4), kişi değiştirebilir. Harf, adın ilk harfi; ad yoksa harfsiz (yalnız hayvan).
+- Türkçe harfler (Ç, Ğ, İ, Ö, Ş, Ü) Lora'da var; İ'nin noktası dairenin içinde kalmalı (test).
+- Köşe rozeti fikri bunun yerine geçer.
