@@ -1,0 +1,83 @@
+# Bildirimlerin sesi, baştan (11 Ara 2026 gece)
+**İsteyen:** Mehmet, 21:58: "Önce tüm bildirimlerin tonunu düzeltelim. En iyi yapandan örnek alalım, daha sonra kendi tarzımız." Önceki sözleri: "daha motivasyonel, duygu hoplatan bildirimler" (21:31); umut ver ("yapacağız, başaracağız"); "seni dürtmeyeceğiz", "canın isteyince" reddedildi; "Tık tık… Teyze sizin çocuk…" mizah denemesi (21:56).
+**Kadro:** Paul (metin), Tomris (Türkçe), BJ (davranış), Nate (ölçüm), Nassim (itiraz).
+**Kaynak:** `PushText.cs` (sunucu), 19 tür: E1–E14, D1–D4.
+
+## 1. En iyi yapanlardan ne öğrendik
+| Kim | Ne yapıyor | Bize ders |
+|---|---|---|
+| **Duolingo** (ölçülmüş) | Yüzlerce el yazımı şablon, kişiye özgü boşluklar ("109 günlük serin"), her gün farklı şablon. KDD 2020 makalesi: aynı şablonu tekrar etmek ödülü düşürüyor (yenilik etkisi, 15 günlük yarı ömür); şablon seçimini öğrenen sistem yeni kullanıcıda 1. gün ve 7. gün tutmayı ~%2 artırdı. | **Dönen şablonlar** ve **kişisel bilgi**. Tek metin her gün gitmez. |
+| **Duolingo** (ses) | Memlerdeki "pasif agresif baykuş" bilinçli bir oyun; ama kendi yazım kılavuzu tehdit, öfke, kabalık, ürkütücülüğü yasaklıyor, örneği "Selam! Seni özledim. Bugün Fransızca çalışalım mı?" | Mizah evet, **suçlama hayır**. Mizahın hedefi kullanıcı değil. |
+| **Headspace / Calm** | Sakin, baskısız; saati kullanıcı seçiyor; bildirim ürünün bir parçası gibi (dokunmadan bile bir şey veriyor). | **Bildirimin kendisi küçük bir değer** taşısın: bir kelime, bir sonuç. |
+| **Araştırma: kişiselleştirme** | Leanplum, 1,5 milyar bildirim: genel %1,5, kişisel içerikli %5,9 açılma; davranışla tetiklenen, toplu gönderimin 9 katı. Bizde: kişiye özgü seri bildirimi %12,6, ortalama %2,9. | Başlık **kişinin kendi bilgisi**: "Dün 10'da 8", "5. gün". |
+| **Araştırma: suçluluk** | Ticari mesajlarda yüksek dozda suçluluk öfke doğuruyor, marka tutumunu düşürüyor (Coulter & Pinto 1995; Turner ve ark. 2017). | "Yine yapmamışsın" yok. |
+| **Araştırma: emoji** | Leanplum/App Annie: emojili bildirim %4,5 vs %2,4 açılma; CleverTap: %3,4 vs %2,7 tıklama. Sektöre göre değişiyor. | Tek emoji, yalnız seri ve kutlamada (🔥); ölçülerek. |
+| **Apple** | Pazarlama bildirimi ayrı izin ister; aynı şey için birden çok bildirim gönderme; sesini bağlama göre ayarla (kutlamada sıcak, uyarıda düz). | Deneme ve ödeme bildirimleri **düz ve açık** kalır. |
+
+## 2. Bizim sesimiz: "Mahalleden bir okur arkadaş"
+Sıcak, kısa, gündelik Türkçe; biraz mizah; umut. Kitap ve çay dünyası (sayfa, raf, köşe kıvırmak, çay demlenmesi).
+1. **Başlık kişinin kendi bilgisi** (seri günü, quiz sonucu, kelime sayısı, hikâyenin adı). Yoksa sade bir selam. ≤22 karakter.
+2. **Gövde tek küçük değer + tek küçük davet.** Değer: süre ("4 dakikalık"), bir kelime, bir hikâye adı, "kaldığın yer işaretli".
+3. **Umut ileriye bakar, söz vermez:** "Seri 2. güne geçer" (doğru), "tam puan senin olabilir" değil (gaz).
+4. **Mizah mahalleden, hedefi kullanıcı değil:** mahalle konuşur, teyzeler duyar, kapı çalınır; kullanıcı her zaman övülen taraftır.
+5. **Dönüşüm:** her türün 2–3 hâli var; aynı kişiye üst üste aynısı gitmez. Mizahlı hâl haftada en çok iki kez.
+6. **Yasak:** suçlama ("yine", "kaçırdın", "unuttun"), sahte aciliyet, reklam sorusu ("kaç kelime kazanacaksın?"), çekingenlik ("canın isterse", "istersen", "acelesi yok"), boş övgü ("harika!"), yarım bırakılan merak cümlesi.
+7. **Para bildirimi (D1–D4) şakasız:** ne olacak, ne zaman, nasıl iptal; tek sıcak cümle.
+8. **Söz tutulur:** "son not" diyen bildirimden sonra susulur; "2 dakika" diyorsak 2 dakika sürer.
+
+## 3. Yeni metinler (her hâlin anahtarı ayrı: E2a, E2b…)
+| Tür | Hâl | Başlık | Gövde |
+|---|---|---|---|
+| E1 Dün okudu (seri 1) | a | Dün başladın | Bugün de okursan seri 2. güne geçer. {hikâye} hazır. |
+| | b | İkinci gün | Dünkü sayfa hâlâ sıcak. Bugünkü hikâye: {hikâye}. |
+| E2 Seri {n} | a | {n}. gün 🔥 | Bir gün bile atlamadın. Bugünkü hikâye geldi. |
+| | b (mizah) | Mahallede konuşuluyor | {n} gündür okuyormuşsun. Bugünkü hikâye hazır. |
+| E3 Seri onarımı | – | Serin kurtarılabilir | {n} günlük serini bugün geri alabilirsin. Bir hikâye bitirmen yeter. |
+| E4 Günün quizi | quiz serisi ≥3 | Quizde {n}. gün | {n} gündür bırakmadın. Bugünkü 10 soru hazır. |
+| | dün 6–10 doğru | Dün 10'da {s} | Bugünkü 10 soru hazır. |
+| | a | Günün quizi #{no} | Çay demlenene kadar biter: 10 soru. |
+| | b | Günün quizi #{no} | Bugünün kelimelerinden biri: {kelime}. Gerisi quizde. |
+| | c (mizah) | Tık tık | Kapıda 10 soru var. Çay demlenene kadar biter. |
+| | dün 10/10 (mizah) | Teyzeler duydu | Dün 10'da 10 yapmışsın. Bugünkü quiz hazır. |
+| E5 Kelime tekrarı | a | {n} kelimen | Defterindeki {n} kelimenin tekrar günü. Unutmadan bir göz at. |
+| | b | Kelimelerin kapıda | Defterine eklediğin {n} kelime seni bekliyor. 2 dakikalık tekrar. |
+| E6 Yeni hikâye | – | Rafa yeni hikâye | {hikâye}, {m} dakikalık. Bugün eklendi. |
+| E7 Hoş geldin | – | Hoş geldin, {ad} | İlk hikâyeni seviyene göre seçtik: {hikâye}. {m} dakika sürer. |
+| E8 Kaldığı yer | – | Sayfanı kıvırdık | {hikâye} hikâyesinde kaldığın yer işaretli. Açınca oradan devam. |
+| E9 İlk hikâye hazır | – | İlk hikâyen hazır | {hikâye}, {m} dakikalık ve tam senin seviyende. |
+| E10 Son not (ilk hikâye) | – | Son bir not | İlk hikâyen {hikâye} seni bekliyor. Bundan sonra yazmayacağız; kapı hep açık. |
+| E11 Günlük hatırlatma | a | Okuma vakti | Çayını al, bugünün hikâyesi geldi: {hikâye}. |
+| | b | Okuma vakti | {m} dakikalık bir hikâye: {hikâye}. Tam bir çay molası. |
+| | c | Seçtiğin saat | Bugünkü hikâye: {hikâye}. |
+| E12 3. gün dönüş | – | Selam {ad} | Sıradaki hikâyen {hikâye} masada, {m} dakikalık. Müsait olunca uğra. |
+| E13 Bu hafta yeni | – | Bu hafta {k} yeni hikâye | Rafa {k} hikâye eklendi. İlki: {hikâye}. |
+| E13b 7. gün dönüş | – | Merhaba {ad} | Bir haftadır görüşemedik. {hikâye} hazır, {m} dakikalık. |
+| E14 Son not (dönüş) | – | Son bir not | Bundan sonra yazmayacağız. Sayfan işaretli, kapı hep açık. |
+| D1–D4 Deneme | – | Küçük bir hatırlatma | Değişmez (açık ve düz; Apple ve bizim kural 6). |
+- Boşluk yoksa o parça yazılmaz (ör. süre bilinmiyorsa "{m} dakikalık" düşer), şimdiki kural.
+- Başlık uzunluğu: "Bu hafta {k} yeni hikâye" k≤9'da 22 karakter; "Mahallede konuşuluyor" 21.
+- Ad yoksa adlı başlıklar sade hâline düşer ("Selam", "Merhaba", "Hoş geldin").
+
+## 4. Turlar
+- **Tomris:** "okuyormuşsun", "yapmışsın" (duyulan geçmiş) mahalle sesini taşır, doğal. "Sayfanı kıvırdık": kitapta köşe kıvırmak yerleşik; anlaşılır. "Dünkü sayfa hâlâ sıcak" mecaz, kısa; kabul.
+- **BJ:** E1a doğru davranış anı: yarın için tek, ulaşılabilir adım ("2. gün"). E8 kayıp korkusu değil kolaylık. Mizah haftada en çok 2: üçüncüsünde eskir.
+- **Nassim itirazları:** (1) "Mahallede konuşuluyor" yalnız kalan, şehirli okurda ironik okunabilir → ölçülür; dokunma oranı a'nın altındaysa düşer. (2) E2a'daki 🔥 editoryal dilimize aykırı mı? → tek emoji, yalnız seride; ölçülür. (3) "Kapı hep açık" E10/E14'te söz: kullanıcı dönerse karşılayan bir ekran yok → kabul, ama metin bir söz değil, karşılama; değişmeden kalır. (4) E4b'deki kelime günün setinden ve A1–A2 olmalı; seviyesi bilinmiyorsa b hâli gönderilmez.
+- **Nate:** Her hâlin kendi anahtarı (E2a/E2b…) gönderim kaydına yazılır; 2 hafta sonra tür içinde hâl başına dokunma ve 2 saat içinde okuma/quiz. En düşük hâl düşer, yerine yenisi yazılır (Duolingo'nun yenilik bulgusu: havuz tazelenmeli).
+
+## 5. Editöre iş tanımı
+Kuyruk 66'nın yerine geçer (66 → bu iş).
+1. `PushText.cs`: tablodaki metinler; çok hâlli türlerde hâl seçimi: son gönderilen hâl tekrar edilmez, mizahlı hâller (E2b, E4c, "Teyzeler duydu") kişi başına 7 günde en çok 2.
+2. Anahtarlar: `E2a`, `E2b`, `E4s` (quiz serisi), `E4d` (dünkü sonuç), `E4a/b/c`, `E4t` (10/10), `E5a/b`, `E11a/b/c`…
+3. Veri: dünkü quiz sonucu ve quiz serisi kişi bazında var mı; yoksa o hâller kapalı. E4b için günün setinden A1–A2 bir kelime.
+4. Ek uyumu: "Dün 10'da {s}" yalnız rakam; "Quizde {n}. gün", "{n}. gün" sıra sayısı.
+5. Testler: her tür ve hâl, boş alan düşmesi, başlık ≤22 (ad sığmazsa adsız), mizah sınırı, tekrar kuralı.
+6. Taban: son 14 günün tür başına dokunma oranı (yeni metinden önce).
+7. Yayın Mehmet'in "yap"ıyla. Sunucu işi, uygulama sürümü beklemez.
+
+## Kaynaklar
+- Yancey & Settles, "A Sleeping, Recovering Bandit Algorithm for Optimizing Recurring Notifications", KDD 2020: https://research.duolingo.com/papers/yancey.kdd20.pdf
+- Duolingo yazım kılavuzu (Duo'nun sesi): https://design.duolingo.com/writing/duo
+- Leanplum, 1,5 milyar bildirim: https://segment.com/blog/push-notification-study-analysis
+- Emoji: https://venturebeat.com/business/emojis-boost-boost-push-notification-open-rates-85-study-says · https://clevertap.com/blog/emojis-in-push-notifications/
+- Suçluluk çağrısı: https://pure.psu.edu/en/publications/guilt-appeals-in-advertising-what-are-their-effects/ · https://www.rti.org/publication/effects-guilt-appeal-intensity-persuasive-and-emotional-outcomes
+- Apple HIG, Managing notifications: https://developer.apple.com/design/human-interface-guidelines/managing-notifications
