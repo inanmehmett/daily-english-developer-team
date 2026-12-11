@@ -129,3 +129,8 @@ Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, da
 5. Dönüm günleri: 1, 3, 7, 14, 30, her 30'un katı, 50, 100, 365. Halka metinleri: İLK GÜN, 3 GÜN, 1 HAFTA, 2 HAFTA, 1 AY, {n/30} AY, 50 GÜN, 100 GÜN, 1 YIL.
 6. Olay: `streak_celebration_shown {day, day_type, reduced_motion}` ve `streak_celebration_closed {ms_on_screen, skipped_animation}` (İ5 ölçümü; 51'e girerse 52'yi beklemez).
 7. Test: gün tipi hesabı, yerel büyük harf ("İLK"), hareketi azalt; SE 3 + 1,3× ve büyük ekranda 1., 4., 7. gün görüntüsü Mehmet'e.
+
+## Tur 8 (Mehmet 11 Ara 20:28): "Alev fazla büyük. Bizim yanma efektli bir alevimiz vardı, başka bir tür bir şeydi. Onu mu kullansak?"
+- Koddan bakıldı (`core/widgets/brand_motif.dart`): uygulamadaki "yanan" motif **köz** (`BrandMotifKind.ember`): nefes alan turuncu çekirdek + ışıltı (2,4 sn, `AppMotion.breath`). Ana sayfa seri sayacında kullanılıyordu; sürüm 51'de editör "küçükte turuncu nokta gibi görünüyor" diye ateş simgesine geçti.
+- Aynı dosyanın notuna göre daha önce **hazır (stok) Lottie alev** de vardı; "çizgi film tarzı, uygulamanın kitapsı diliyle çelişiyor" diye köze çevrilmiş. Dosyası artık `assets/animations/` içinde yok (yalnız `confetti.json`). Mehmet'in hatırladığı bu olabilir; git geçmişinden geri getirilebilir mi ve lisansı ne: **editöre soru.**
+- Karşılaştırma: `veri_2026-12-11_k64/alev_koz_karsilastirma.mp4` (A: alev, tur 7'nin ~%64'ü; B: köz, süzülen közlerle). Dieter: köz büyükte de "ateş" değil "turuncu yuvarlak" okunuyor; seri ateşle anlatılıyor (profil kartında ateş simgesi). Öneri A.
