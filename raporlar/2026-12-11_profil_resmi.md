@@ -170,3 +170,15 @@ Taslak: `veri_2026-12-11_avatar/harf_arkada.png` (deneme çizimlerinden kesilmi�
 - Kişiselleştirme üç yoldan: **kendi seçtiği hayvan** (6), **kendi seçtiği zemin rengi** (4 sıcak ton: şeftali #FFDEB4, açık petrol #D2E8E2, gül kurusu #F5D4C4, krem #EEE2CB), **okudukça kazanılan eşyalar** (sürüm 52; deneme ayrıca).
 - Otomatik atama: hayvan ve renk ilk açılışta hesaptan (kullanıcı kimliğinin karması mod 6 / mod 4; ad gerekmez), kişi değiştirince bir daha ezilmez.
 - Görseller şeffaf arka planla üretilir; daire ve renk kodla çizilir, hayvan önde, yüz dairenin ortasında (yakın kırpım).
+
+## Altı avatar seçildi (12 Ara 00:20)
+Ek üretim: 6 hayvan, yakın kadraj istemiyle (192 jeton; kalan ~17.690). Phoenix "daire yok" olumsuzunu yer yer dinlemedi; yakın kadraj da tam oturmadı. Seçim: ilk turdan **Baykuş 2, Kedi 2, Tilki 1, Martı 3**; ikinci turdan **Penguen 1, Sincap 3**. Önizleme: `veri_2026-12-11_avatar/alti_avatar.png` (harfsiz, 4 zemin rengi, 56 pt dahil).
+**Asıl dosyalar (Leonardo, 1024 px; editör indirip işler):**
+- baykus: generations/1f1f5a25-b7db-6c70-a440-69e0907473e9/…portrait_av-1.jpg
+- kedi: generations/1f1f5a26-0137-6130-b160-2ac711f5d15f/…portrait_av-1.jpg
+- tilki: generations/1f1f5a26-4f1e-6ec0-9755-07944180d1a1/…portrait_av-0.jpg
+- marti: generations/1f1f5a26-75b4-6da0-b434-782c71c80d61/…portrait_av-2.jpg
+- penguen: generations/1f1f5a70-bfb5-6400-85e8-6d77e8fa89d7/…portrait_av-0.jpg
+- sincap: generations/1f1f5a6f-d46a-6e00-8042-2a8948ba42b1/…portrait_av-2.jpg
+(Hepsi `https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/` altında; dosya adı `phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_portrait_av-{n}.jpg`.)
+**İşleme:** arka plan temizlenir (şeffaf PNG; önizlemedeki kaba kesimde penguenin arkasındaki turuncu yay ve kedinin bıyık çevresi kalmış, son hâlde olmamalı), 512 px kare, yüz merkeze yakın; `assets/avatars/{baykus,kedi,tilki,marti,penguen,sincap}.png` (@2x/@3x gerekmez, 512 yeter). Zemin dairesi ve renk kodla.
