@@ -108,7 +108,7 @@
 
 | İş | Durum | Kalan süre |
 |---|---|---|
-| Sürüm 51 bildirimleri (46.6, 66/67): günde bir, seri, haftalık rapor, tutma grubu | **PR açık (sunucu #58).** 66/67 eklemeleri editörde sürüyor, henüz gönderilmedi. Son güncelleme 9 Ara. | Kod ve test 66/67 işi bitince. Sonra birleştirme ve yayın ~30 dk. Tutma grubu sürüm 51'den 3 gün sonra başlar. |
+| Sürüm 51 bildirimleri (46.6, 66/67): günde bir, seri, haftalık rapor, tutma grubu | **PR açık: sunucu #58 + #65 (66/67, #58'in üstünde).** Tutma grubu kaldırıldı (Mehmet'in kararı), metinler `copy_v6` ve iki varyant dönüşümü, erişim ölçümü panelde. Derleme geçti, testler çalıştırılmadı. | Kod ve test 66/67 işi bitince. Sonra birleştirme ve yayın ~30 dk. Tutma grubu sürüm 51'den 3 gün sonra başlar. |
 
 ## 13 Ara akşamı kesmesine kalmayanlar
 
@@ -126,7 +126,7 @@
 1. **Flutter #17, sonra #18** birleşsin (seri kutlaması).
 2. **Flutter #19 ve #20** birleşsin. #21 sürüm 52'ye kalır.
 3. **Sunucu #63 ve #64** birleşsin ve canlıya çıksın. Sürümden bağımsız.
-4. **Sunucu #58** (bildirimler ve 66/67): editör işi bitirince. Pazar bildirimi denenecekse 14 Ara 19:00'dan önce.
+4. **Sunucu #58, ardından #65** (bildirimler ve 66/67). Pazar bildirimi denenecekse 14 Ara 19:00'dan önce.
 5. **Mağazaya gönderim** (1.0.4+51), cihaz denemesi, görüntüler ve sürüm notuyla tek seferde. Planlanan tarih 15 Ara.
 6. **Sunucu #59:** sürüm 51 mağazada yayına çıktıktan sonra.
 
