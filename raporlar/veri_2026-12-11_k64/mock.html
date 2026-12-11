@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#ddd;font-family:Inter,sans-serif;display:flex;gap:28px;padding:24px}
+.ph{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;background:#FBF4EA;box-shadow:0 8px 30px #0003}
+.lab{position:absolute;top:-2px;left:0;right:0;text-align:center;font:600 13px Inter;color:#555}
+.field{position:absolute;left:0;right:0;top:0;height:470px}
+.ms .field{background:radial-gradient(circle at 50% 46%,#FF9F1A 0,#F57C00 45%,#E8590C 100%)}
+.od .field{background:radial-gradient(circle at 50% 46%,#FFE9CF 0,#FDDDB8 60%,#FBD3A6 100%)}
+.stamp{position:absolute;left:50%;top:128px;transform:translateX(-50%) rotate(-6deg);width:236px;height:236px}
+.txt{position:absolute;left:28px;right:28px;top:498px}
+h1{margin:0;font:700 27px/1.2 Inter;color:#1D1D1F}
+p{margin:8px 0 0;font:400 16px Inter;color:#6E6E73}
+.strip{display:flex;justify-content:space-between;margin-top:26px}
+.d{text-align:center;font:500 12px Inter;color:#8E8E93}
+.c{width:34px;height:34px;border-radius:50%;margin-top:6px;background:#F5EDE0;display:flex;align-items:center;justify-content:center}
+.c.on{background:#FF9500}.c.today{background:#E8590C;box-shadow:0 0 0 3px #FBF4EA,0 0 0 5px #E8590C}
+.btn{position:absolute;left:24px;right:24px;bottom:40px;height:56px;border-radius:28px;background:#FF9500;color:#fff;font:600 18px Inter;display:flex;align-items:center;justify-content:center}
+.ms .btn{background:#1D1D1F}
+.status{position:absolute;top:16px;left:34px;font:600 15px Inter;color:#1D1D1F}.ms .status{color:#fff}
+.note{position:absolute;bottom:8px;left:0;right:0;text-align:center;font:11px Inter;color:#aaa}
+</style></head><body>
+<script>
+const flame=(c,h)=>`<path d="M100 40 C112 62 136 78 136 110 A36 36 0 0 1 64 110 C64 92 74 80 83 70 C85 83 91 90 98 92 C91 74 93 56 100 40 Z" fill="${c}"/><path d="M100 84 C106 96 118 102 118 116 A18 18 0 0 1 82 116 C82 106 90 100 100 84 Z" fill="${h}"/>`;
+function stamp(n,ring,ms){
+ const ink=ms?'#fff':'#E8590C', fill=ms?'rgba(255,255,255,.14)':'#FFF3E0';
+ return `<svg class="stamp" viewBox="0 0 200 200"><defs><path id="r${n}${ms}" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/><path id="b${n}${ms}" d="M16 100 a84 84 0 0 0 168 0"/></defs>
+ <circle cx="100" cy="100" r="96" fill="${fill}" stroke="${ink}" stroke-width="4"/>
+ <circle cx="100" cy="100" r="66" fill="none" stroke="${ink}" stroke-width="2"/>
+ ${ms?`<circle cx="100" cy="100" r="90" fill="none" stroke="${ink}" stroke-width="1.5" stroke-dasharray="2 5"/>`:''}
+ <text font-family="Inter" font-weight="700" font-size="13" letter-spacing="3.2" fill="${ink}"><textPath href="#r${n}${ms}" startOffset="25%" text-anchor="middle">${ring}</textPath></text>
+ <text font-family="Inter" font-weight="700" font-size="11" letter-spacing="2" fill="${ink}"><textPath href="#b${n}${ms}" startOffset="50%" text-anchor="middle">★ DAILY ENGLISH ★</textPath></text>
+ <g transform="translate(30,20) scale(0.7)">${flame(ink, ms?'#FFB347':'#FF9500')}</g>
+ <text x="100" y="152" text-anchor="middle" font-family="Inter" font-weight="800" font-size="36" fill="${ms?'#fff':'#1D1D1F'}">${n}</text></svg>`}
+function strip(done,today,from){const F0=from;const g=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'];return '<div class="strip">'+g.map((x,i)=>`<div class="d">${x}<div class="c ${i<done&&i>=(F0||0)?'on':''} ${i==today?'today':''}">${(i<done&&i>=(F0||0))||i==today?'<svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none"/></svg>':''}</div></div>`).join('')+'</div>'}
+const F=[
+ {cls:'ms',lab:'1. gün (dönüm)',n:1,ring:'İLK GÜN',h:'Serin başladı.',p:'Yarın da okursan 2. gün.',done:0,today:4},
+ {cls:'od',lab:'Sıradan gün (4. gün)',n:4,ring:'11 ARALIK',h:'Serin 4 gün oldu.',p:'Yarın da okursan 5. gün.',done:5,today:4,from:1},
+ {cls:'ms',lab:'7. gün (dönüm)',n:7,ring:'1 HAFTA',h:'Serin bir hafta oldu.',p:'Yarın da okursan 8. gün.',done:7,today:6}];
+document.body.innerHTML=F.map(f=>`<div><div style="text-align:center;font:600 14px Inter;margin-bottom:8px">${f.lab}</div><div class="ph ${f.cls}"><div class="field"></div><div class="status">09:41</div>${stamp(f.n,f.ring,f.cls=='ms')}<div class="txt"><h1>${f.h}</h1><p>${f.p}</p>${strip(f.done,f.today,f.from)}</div><div class="btn">Devam et</div></div></div>`).join('');
+</script></body></html>

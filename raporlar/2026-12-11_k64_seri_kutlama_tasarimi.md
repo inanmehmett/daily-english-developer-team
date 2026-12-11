@@ -1,0 +1,74 @@
+# Kuyruk 64: Seri kutlama ekranı, karar sayfası (11 Ara 2026, ekip: Don, Dieter, BJ; itiraz Nassim; takvim Kent)
+Girdi: kuyruk T0000, `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7, §8. Taslak görüntü: `veri_2026-12-11_k64/kutlama_taslak.png` (kaynak `mock.html`; tasarım taslağı, uygulama ekranı değil).
+Mehmet'in sözü: "Kutlama ekranları pek kutlama ekranlarına benzemiyor." Değişmeyenler: her artışta günde bir kez, PR #17 metinleri, Premium kartı yok, özgün, "Devam et" ilk karede basılabilir.
+
+## Fikir: "okuma damgası"
+Kütüphane kartına vurulan tarih damgası. Her okunan gün bir damga; seri, damgaların arka arkaya dizilmesi. Ateş ve sayı damganın içinde (profil kartındaki ateşle aynı dil). Maskot, konfeti, yanıp sönen alev yok; Duolingo'nun alev karakteri ya da EWA'nın kartları değil.
+
+## Ekran (Dieter)
+**İki tip gün, aynı iskelet:**
+| | Dönüm günü (1, 3, 7, 14, 30, sonra her 30 ve 50, 100, 365) | Sıradan gün |
+|---|---|---|
+| Üst alan (ekranın ~%55'i) | Dolu turuncu alan: ortası `primary` #FF9500, kenarlar `streakEmber` #E8590C | Açık şeftali alan (#FFE9CF → #FBD3A6) |
+| Damga | Beyaz mürekkep, iç dolgu %14 beyaz, dışta noktalı ikinci halka | Turuncu mürekkep (#E8590C), krem dolgu |
+| Halka yazısı (üst) | "İLK GÜN", "3 GÜN", "1 HAFTA", "2 HAFTA", "1 AY"… | Tarih: "11 ARALIK" |
+| Halka yazısı (alt) | ★ DAILY ENGLISH ★ | aynı |
+| Damga içi | Ateş (iki katman) + sayı 36 pt, 800 | aynı |
+| Devam et | Koyu (#1D1D1F) dolgu, beyaz yazı | Turuncu dolgu |
+- Damga 236 pt çap, −6° eğik (elle vurulmuş his), üst alanın ortasında.
+- Alt krem bölüm: başlık 27 pt kalın, alt satır 16 pt `textSecondaryStrong` (kontrast ≥4,5:1; İ3 dersi), 7 günlük şerit, "Devam et" altta sabit (`FitOrScroll`).
+- Bugünün halkası koyu turuncu + çift çerçeve; önceki dolu günler `primary`.
+- Büyük harf: halka yazısı Türkçe yerelle büyütülür ("İLK", "ARALIK"); `toUpperCase()` dil ayarsız kullanılırsa "ILK" çıkar.
+- Küçük ekran (SE 3, 1,3× yazı): damga 180 pt'ye iner, üst alan %45; şerit tek satır kalır, gün adları 11 pt. "Devam et" her durumda ilk karede görünür.
+- Beyaz sayı turuncu üstünde ~3,6:1: 36 pt kalın büyük yazı için WCAG eşiği 3:1, geçer.
+
+**Hareket (toplam ≤ 1,1 sn; ekrana dokunmak animasyonu atlar, son kareye geçer):**
+| Zaman | Ne | Süre, eğri |
+|---|---|---|
+| 0 ms | Üst alan ve alt bölüm açılır; "Devam et" görünür ve basılabilir | 200 ms solma |
+| 120 ms | Damga iner: ölçek 1,6→1,0, saydamlık 0→1, açı −14°→−6° | 380 ms, `easeInCubic` (vuruş) |
+| 500 ms | Değme anı: dönüm gününde `mediumImpact`, sıradan günde `lightImpact`; damga 1,0→1,04→1,0 | 160 ms |
+| 560 ms | Sayı n−1'den n'ye yukarı kayar (1. günde 0→1) | 240 ms, `easeOutCubic` |
+| 700 ms | Şeritte bugünün halkası damgalanır (0→1 ölçek) | 200 ms, `selectionClick` |
+| 7. gün | 700 ms'den itibaren 7 halka sırayla dolar (her biri 60 ms arayla), sonda `mediumImpact` | ~620 ms |
+- "Hareketi azalt" açıksa: yalnız 150 ms solma, son kare, tek `lightImpact` (titreşim ayarı kapalıysa hiç).
+- Döngüde süren hiçbir şey yok; ekran 1,1 sn'den sonra durgun.
+
+## Akış (Don)
+- Yer: okuma bitiş görünümünde kullanıcı bitiş düğmesine bastıktan sonra; quizde sonuç ekranından çıkarken. Bitiş görünümünün ortasında açılmaz (okuduğunu görme anını bölmez).
+- Sıra: önce seri kutlaması, sonra rozet pencereleri. 1. günde (ilk okuma) rozetlerden en çok biri pencere olarak gösterilir, kalanlar profile sessiz düşer: ilk bitişte bitiş + kutlama + 2–3 rozet = 4–5 tam ekran, yığılma bu.
+- Dönüm ve sıradan gün ayrımı yukarıdaki tabloda; ölçüt İ5 (ertesi gün dönüş, ekranda kalma süresi) 52'de bağlanır.
+- İ6 (telafi çakışması) geçerli: `streakRepaired` gelirse 1. gün kutlaması gösterilmez.
+
+## His (BJ)
+- Gören ne hisseder: "Bugünün damgasını vurdum." Ödül sayı değil, damganın inişi ve şeritte bugünün dolması; sahiplik ve biriktirme.
+- Ne yapar: 1 sn içinde "Devam et". Sıradan günde ekran kısa ve hafif (açık alan, hafif titreşim); dönüm gününde dolu renk ve halkada "1 HAFTA": fark gözle anlaşılır, 8. günden sonra her gün aynı tören yok.
+- Damganın altındaki "DAILY ENGLISH" yazısı ekran görüntüsü paylaşılırsa markayı taşır; paylaş düğmesi eklenmedi (tek ana eylem).
+
+## İtirazlar (Nassim, tur 2) ve sonuçları
+1. **Sıradan gün yine "bilgi sayfası" gibi kalırsa Mehmet'in şikâyeti sürer.** Kabul: sıradan gün krem değil, şeftali renk alanı; damganın inişi ve titreşim her gün var. Tören farkı renk ve halka yazısında, hareket her gün aynı.
+2. **Her gün tam ekran 2. haftada sıkar.** Kabul edilmedi (Mehmet'in kararı: her gün); 1,1 sn sınırı, dokununca atlama ve İ5 ölçümü bağlandı. Ölçü kötüleşirse tam ekran dönüm günlerine iner.
+3. **"Damga" resmî, bürokratik bir his verebilir.** Kısmen kabul: köşeli resmî mühür yerine yuvarlak, eğik, içi ateşli; renk sıcak. Mehmet görünce karar verir.
+4. **Halka yazısının çizimi zaman alır, 51'i kaçırır.** Kabul: Kent'in yedeği aşağıda.
+5. **Dondurma günü:** seri +1 olduğu gün kutlama açılır; şeritte dünkü gün `protected` (🧊) çizilir, metin PR #17'deki gibi doğru kalır. Halka yazısı tarih.
+
+## Takvim (Kent)
+- İş: yeni bir widget (damga `CustomPainter`: iki halka, halka üstünde harf harf yazı, ateş yolu), mevcut `StreakMilestonePage` yerine; animasyon `AppMotion` ve `AppHaptics` ile; gün tipi hesabı; 3 test (gün tipi, yerel büyük harf, hareketi azalt) + altın görüntü testi 3 karede.
+- Tahmin: editörde yarım gün + cihaz denemesi. 12 Ara sabahı "yap" gelirse **13 Ara kesimine sığar, 51'e girer.**
+- Yedek: halka üstünde yazı yetişmezse damganın üstünde düz yazı ("İLK GÜN" / "11 ARALIK"); geri kalanı aynı. Bu yedek de 51.
+
+## Turlarda elenenler
+- Konfeti, maskot, döngüde yanan alev (özgünlük ve Dieter'in "her hareketin işi olsun" ilkesi).
+- Sayının büyük sayaç olarak tek başına durması (bugünkü hâl; Mehmet'in şikâyeti).
+- Her gün dolu turuncu alan (dönüm günleri değersizleşir).
+- Kutlamada paylaş düğmesi (ikinci eylem; ileride ölçülerek).
+- Kutlamayı bitiş görünümünün içine gömmek (okuma anını böler).
+
+## Editöre iş tanımı (kod Mehmet'in "yap"ıyla)
+1. `StreakMilestonePage`'in yerine `StreakStampPage`: yukarıdaki iki gün tipi, ölçüler, renkler (`AppColors.primary`, `streakEmber`, yeni şeftali tonları tema dosyasına), `FitOrScroll`.
+2. Damga: `CustomPainter`; dış halka 4 pt, iç halka 2 pt, dönüm gününde noktalı üçüncü halka; halka yazısı üstte gün tipi metni, altta "★ DAILY ENGLISH ★"; Türkçe yerelle büyük harf.
+3. Hareket ve titreşim tablodaki gibi; ekrana dokunma animasyonu bitirir; "hareketi azalt" ve uygulamanın titreşim ayarı.
+4. Akış: bitiş düğmesinden sonra açılır; sonra rozetler; 1. günde en çok 1 rozet penceresi; `streakRepaired` ise 1. gün kutlaması yok.
+5. Dönüm günleri: 1, 3, 7, 14, 30, her 30'un katı, 50, 100, 365. Halka metinleri: İLK GÜN, 3 GÜN, 1 HAFTA, 2 HAFTA, 1 AY, {n/30} AY, 50 GÜN, 100 GÜN, 1 YIL.
+6. Olay: `streak_celebration_shown {day, day_type, reduced_motion}` ve `streak_celebration_closed {ms_on_screen, skipped_animation}` (İ5 ölçümü; 51'e girerse 52'yi beklemez).
+7. Test: gün tipi hesabı, yerel büyük harf ("İLK"), hareketi azalt; SE 3 + 1,3× ve büyük ekranda 1., 4., 7. gün görüntüsü Mehmet'e.

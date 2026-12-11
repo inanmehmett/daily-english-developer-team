@@ -7,6 +7,7 @@
 ## Bekleyen
 
 T0000. **Kuyruk 64: Seri kutlama ekranı yeniden tasarım (Mehmet, 11 Ara; EKİP İŞİ: Don Normal + Dieter Koç, BJ Sis; itiraz Nassim)** · girdi `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7 (S1 "okuma damgası"), §8 · görüntüler `raporlar/veri_2026-12-11_surum51/seri_03..05_*.png`
+   **[EKİP TESLİM ETTİ, 11 Ara 19:40]** Karar sayfası ve iş tanımı: `raporlar/2026-12-11_k64_seri_kutlama_tasarimi.md`, taslak `raporlar/veri_2026-12-11_k64/kutlama_taslak.png`. Kod Mehmet'in "yap"ıyla; 12 Ara sabahı başlarsa 51'e sığar (Kent).
    **Mehmet:** "Kutlama ekranları pek kutlama ekranlarına benzemiyor ama." Ardından: "Ekibe ver bu işi. UI ve UX uzmanları baksın."
    **Bugünkü hâl (sürüm 51, PR #16 ve #17):**
    - Krem zemin, sol üstte 96 pt sayı, altında "günlük seri", başlık, alt satır, 7 günlük şerit, "Devam et".
