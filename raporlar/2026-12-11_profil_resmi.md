@@ -278,7 +278,7 @@ Tur 1: bağımsız göz (taslağı görmemiş alt ajan; raporu, kuyruğu, uygula
 |---|---|---|
 | Görseller | 6 hayvan × aşama 0/1/2 (+ ayrı çay). 0 = 1'in referans görseli. WebP 512 px, `assets/avatars/{hayvan}_{0,1,2}.webp`, `cay.webp`. Önce kontrol sayfası (4 zemin × 56/150 pt), ekip onayı. | 51 |
 | Geçici avatar | Seçimi olmayana: SHA-1(kullanıcı kimliği) ilk 4 bayt = h; hayvan = (h mod 24) ÷ 4, renk = (h mod 24) % 4. | 51 |
-| Zorunlu seçim ekranı | Seçimi olmayan herkese bir kez: ilk hikâye bitişi ya da sürüm sonrası ilk düz açılış (hangisi önce). Derin bağlantıyla açılışta ertelenir. Başlık "Okuma arkadaşını seç"; ilk hikâye bitişinde üstte küçük satır "İlk hikâyeni bitirdin." 6 hayvan 2×3 + altında 4 renk dairesi + "Devam et". Atla yok. Fotoğrafı olana ek seçenek "Fotoğrafımla devam et". Bu ekran ilk günün rozet penceresinin yerine geçer. Sıra: bitiş → seçim → seri kutlaması. | 51 |
+| Zorunlu seçim ekranı | Seçimi olmayan herkese bir kez: ilk hikâye bitişi ya da sürüm sonrası ilk düz açılış (hangisi önce). Derin bağlantıyla açılışta ertelenir. Başlık "Okuma arkadaşını seç"; ilk hikâye bitişinde üstte küçük satır "İlk hikâyeni bitirdin." 6 hayvan 2×3 + altında 4 renk dairesi + "Devam et". Atla yok. **Fotoğrafı olan (galeri ya da Google) bu ekranı hiç görmez, fotoğrafla devam eder** (Mehmet 01:59). Bu ekran ilk günün rozet penceresinin yerine geçer. Sıra: bitiş → seçim → seri kutlaması. | 51 |
 | Sonradan değiştirme | Avatara dokununca aynı ekran (atla/kapat var) + galeriden fotoğraf + "Eşyalarım görünsün" anahtarı. | 51 (anahtar 52) |
 | Kalıcılık | Yerelde hemen; sunucuya kuyrukla. Misafir → hesap geçişinde kopyalanır (yalnız boşsa). Hesap silinince silinir. | 51 |
 | Google fotoğrafı | İlk girişte sunucuya kopyalanır, adres saklanmaz (#64). | 51 |
@@ -290,3 +290,18 @@ Tur 1: bağımsız göz (taslağı görmemiş alt ajan; raporu, kuyruğu, uygula
 | Ölçü | Seçim ekranında bırakma (shown → chosen). İlk hikâye → ikinci metin oranı (taban 51 öncesi). Başlangıç bitirme %22 (18/83) → ≥%27; köprü açma 0/18. Okuma ≥150 yeni okurdan sonra, nedensel değil. | — |
 | Ekip işi (PR'dan önce) | Tilki ve baykuş atkısı yeniden; üç aşama yan yana sayfa; kesim kontrol sayfası incelemesi. | — |
 - **Ekip işi tamam (01:58):** tilki ve baykuş atkısı yeniden üretildi (kalın örgü, krem; baykuşta petrol çizgi istendi, krem çıktı, turuncu tüy üstünde okunuyor). Seçim: ikisinde de 2. kare. Üç aşama yan yana `veri_2026-12-12_esya/esya_uc_asama.png`. Kör bakış ölçütü (72 pt'de 1 ile 2 ayırt edilir) kontrol sayfasında editörün kesimleriyle tekrar bakılacak. ~64 jeton.
+
+## Fotoğrafa eşya konur mu? (Mehmet 12 Ara 01:59: "fotoğrafımla devam et seçeneği olmaz. Fotoğraf yükleyen her zaman fotoğrafla devam eder. Kendi fotoğrafına eşya konur mu, bunu tartışsın ekip")
+**Veri (63.1, salt okuma):** 735 müşterinin 16'sında resim var (%2): Google 14, e-posta 2, Apple 0. Galeriden yükleyen bugün 2 kişi.
+**Tur 1**
+- **Dieter (arayüz):** Gözlük ve atkı gerçek yüze oturmaz. Hayvanda bile yapıştırma "yapışık" durdu, Mehmet reddetti. Fotoğrafta yüz yeri, açı, ışık her kişide farklı; yüz bulma gerekir. Sonuç ya gülünç olur ya da filtre uygulaması gibi durur. Çay ise yüze değil dairenin yanına konuyor, fotoğrafın yanında da durabilir.
+- **Don (UX):** Kişinin kendi yüzü onun kimliği. Sormadan üstüne bir şey çizmek "benim fotoğrafımı bozdular" hissi verir. Ödül iyi hissettirmeli.
+- **Steve (ürün):** %2 için yüz algılama ve yerleştirme kurmak yatırıma değmez.
+- **Nassim (şüpheci):** Yalnız çayı fotoğrafa vermek üç aşamalı ilerlemeyi bozar: gözlük ve atkıyı kazanan fotoğraflı kişi hiçbir şey görmez, sonra birden çay görür. Ya hep ya hiç.
+- **Sean (büyüme):** Eşyayı görmek isteyen fotoğraflı kişi hayvana geçebilir. Bu, eşyanın çekiciliğini ölçmenin de yolu.
+**Tur 2 itiraz (Don → Nassim):** Fotoğraflı kişi hiçbir şey görmezse yolculuk bitişinde ödülsüz kalır. Cevap (Nassim, kabul): yolculuk bitişindeki mevcut kutlama ve rozet zaten var; eşya ek ödüldür, eksikliği söz bozmaz, çünkü fotoğraflıya eşya sözü hiç verilmiyor (yolculuk sayfasında satır gizli).
+**KARAR (ekip):**
+1. Fotoğrafa hiçbir eşya konmaz (çay dahil).
+2. Fotoğraflının aşaması yine sayılır ve kaydedilir. Profildeki avatar seçim ekranında hayvanlar kazandığı eşyalarla görünür ("şunu kazanmışsın" yazısı yok, görsel gösterir). Hayvana geçerse eşyalar hemen gelir.
+3. Fotoğraflıya yolculuk sayfasında eşya satırı gösterilmez.
+4. Ölçü: fotoğraflılardan hayvana geçen sayısı (`avatar_chosen`, kaynak profil, önceki galeri/google). Sayı küçük; yalnız not edilir.
