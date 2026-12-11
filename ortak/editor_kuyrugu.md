@@ -6,6 +6,36 @@
 
 ## Bekleyen
 
+T0000. **Kuyruk 64: Seri kutlama ekranı yeniden tasarım (Mehmet, 11 Ara; EKİP İŞİ: Don Normal + Dieter Koç, BJ Sis; itiraz Nassim)** · girdi `raporlar/2026-12-11_surum51_cihaz_testi_degisiklikler.md` §2, §7 (S1 "okuma damgası"), §8 · görüntüler `raporlar/veri_2026-12-11_surum51/seri_03..05_*.png`
+   **Mehmet:** "Kutlama ekranları pek kutlama ekranlarına benzemiyor ama." Ardından: "Ekibe ver bu işi. UI ve UX uzmanları baksın."
+   **Bugünkü hâl (sürüm 51, PR #16 ve #17):**
+   - Krem zemin, sol üstte 96 pt sayı, altında "günlük seri", başlık, alt satır, 7 günlük şerit, "Devam et".
+   - Ateş, renk alanı ve hareket yok. Bir bilgi sayfası gibi duruyor.
+   - T000(b)'deki "büyük ateş, rozet gösterimi gibi" isteği karşılanmadı.
+   **Değişmeyecek kararlar:**
+   - Kutlama seri başladığında ve her arttığında, günde bir kez açılır (Mehmet, 11 Ara: "kutlama her gün açılsın").
+   - Metinler PR #17'de: 1. gün "Serin başladı.", 7. gün "Serin bir hafta oldu.", diğer günler "Serin {n} gün oldu.", alt satır "Yarın da okursan {n+1}. gün." Dondurma gününde de doğru kalırlar.
+   - Premium kartı yok.
+   - Başka bir uygulamanın kopyası değil, özgün olacak (Duolingo ya da EWA değil).
+   - "Devam et" ilk karede görünür ve basılabilir.
+   **İstenen (ekipten, kod değil):**
+   1. **Don (akış):**
+      - Okuma bitiş ekranından sonra kutlamanın yeri ve süresi.
+      - 1. günde ekran yığılması: bitiş, rozet pencereleri, kutlama.
+      - Sıradan gün ile dönüm günü (1, 3, 7, 14, 30) ayrımı.
+   2. **Dieter (görünüm):** Ekran tasarımı.
+      - Yerleşim, renk alanı, büyük ateş ve damga ya da rozet, yazı boyları, hareket (süre, eğri, titreşim), "hareketi azalt" hâli.
+      - Küçük ekran (SE 3) ve büyük yazı boyutu.
+      - Her gün tipi için kare kare ASCII ya da çizim: 1. gün, sıradan gün, 7. gün.
+      - §7'deki "okuma damgası" bir öneri; kabul, değişiklik ya da ret gerekçesiyle.
+   3. **BJ (his):**
+      - Her gün açılan ekranın 8. günden sonra sıkmaması için sıradan günle dönüm günü arasındaki fark.
+      - "Bunu gören ne hisseder, sonra ne yapar?"
+   4. **Nassim:** Tur 2 itirazı.
+   5. **Kent:** 13 Ara kesimine sığar mı, yoksa 52 mi? Editörün kod tahminiyle birlikte.
+   **Teslim:** Mehmet'e "Turlarda elenenler" bölümüyle tek karar sayfası ve editöre kopyalanabilir iş tanımı. Kod Mehmet'in "yap"ıyla editörde yazılır.
+   **Takvim:** Kod kesimi 13 Ara akşamı. Tasarım 12 Ara içinde gelirse 51'e girebilir, gelmezse 52.
+
 T000. **Kuyruk 62: Seri görünümü ve cihaz testi bulguları (Mehmet, 11 Ara 16:00–16:30; sürüm 51 öncesi)**
    **Mehmet:** "Profil kartının içinde seri ateş simgesiyle gösteriliyordu, o gösterim daha iyiydi. Seri başladığında ya da arttığında Duolingo ya da EWA tarzı, rozet gösterimi gibi ekranda seriyi göstermek iyi olurdu."
    - (a) Ana sayfa başlığındaki her zaman açık büyük seri satırı (sürüm 51, `home_header.dart`, 632aa210) kalkar; seri profil kartındaki ateş simgesiyle gösterilir.
