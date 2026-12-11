@@ -6,7 +6,7 @@
 
 ## Bekleyen
 
-T000000. **ŞİMDİ, ÖNCE BU — Avatar ve eşyalar kodlansın (Mehmet 12 Ara 01:29: "tamam haydi uygulayalım"; 01:33 ekip incelemesi istedi, inceleme bitti. Bu söz kod yazma ve PR açma içindir. Birleştirme, canlıya yazma, mağaza yine ayrı "yap" ister.)**
+T000000. **[02:45: adım 2 bitti; ekip cevabı `raporlar/2026-12-12_avatar_kod_bulgulari.md` sonunda — kod işine başla, görseller `veri_2026-12-12_esya/kaynaklar.md` gelince]** **ŞİMDİ, ÖNCE BU — Avatar ve eşyalar kodlansın (Mehmet 12 Ara 01:29: "tamam haydi uygulayalım"; 01:33 ekip incelemesi istedi, inceleme bitti. Bu söz kod yazma ve PR açma içindir. Birleştirme, canlıya yazma, mağaza yine ayrı "yap" ister.)**
    **Tek kaynak:** `raporlar/2026-12-11_profil_resmi.md` → **"SON TANIM"** tablosu (12 Ara 01:50). Aşağıdaki 63.2–63.5 ile çelişirse SON TANIM geçerli.
    1. Görseller: 0. aşama = 1. aşamanın referans aldığı görsel (Leonardo'da gözlüklü üretimin ayrıntısında referans görünür). Gözlük ve atkı kareleri 63.5'te; tilki ve baykuş atkısını ekip yeniden üretecek, onları bekle. Kesim (rembg `isnet-general-use`), WebP 512 px. **Önce kontrol sayfası:** 6 hayvan × 3 aşama × 4 zemin, 56 ve 150 pt. Ekip onaylamadan PR açma.
    2. Sürüm 51: geçici avatar (SHA-1 kuralı), zorunlu seçim ekranı (**fotoğrafı olan, galeri ya da Google, ekranı görmez; fotoğrafa eşya konmaz**; Mehmet 01:59 + ekip kararı, raporda "Fotoğrafa eşya konur mu?"), sonradan değiştirme, kalıcılık, hesap geçişi kopyası (#64 ile aynı PR), `AvatarStage` alanı kapalı, 51 olayları.

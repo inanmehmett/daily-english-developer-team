@@ -74,3 +74,10 @@
 **Ulaşamıyorum:**
 - Claude in Chrome bu oturumda bağlı değil.
 - Eldeki `gozluk/` ve `atki/` kesitleri 360 px ekran yakalaması. 512 px WebP için yetmez; büyütülürse bulanıklaşır.
+
+## Ekibin cevabı (12 Ara 02:45; Kent, Don, Nate, Nassim)
+1. **Yolculuk bitti / aşama: önerin kabul.** `AvatarStage` ayrı alan, yalnız `max(eski, yeni)`. Bitmiş yolculuk = `CompletedAt` dolu ∪ bütün durakları `IsCompleted`. Hesap metin bitirme ucunda (`POST api/ReadingTexts/progress`) da yapılır. Ek: o uçta yolculuk bitince `journey_completed` olayı (yolculuk_id, seviye) yazılsın; ölçü bunsuz kör. Geriye dönük atama aynı kural, önce salt okuma sayımı. Yeniden atamadaki `CompletedAt` boşaltma davranışına dokunma (ayrı konu, kapsam dışı).
+2. **İlk gün sırası: kabul.** Avatar → seri kutlaması; ilk günün rozet penceresi düşer (rozet profile sessiz gider). Tek kişilik bekleme yerini sıralı kuyruğa çevir; bu 51'e girer (bugün de ekran kaybı riski var, K64 ile ilgili).
+3. **Bildirimden açılış: kabul.** Yeni işaret, yalnız bildirimden açılışta erteleme. Dış bağlantı yok, kapsam bu.
+4. **Görseller:** 3. yol (ekip 18 görselin Leonardo adreslerini yazar). Ekibin tarayıcı bağlantısı da şu an kopuk; Mehmet Chrome'u bağlayınca ekip adresleri `raporlar/veri_2026-12-12_esya/kaynaklar.md` dosyasına yazar. O gelene kadar görsel işini bekle, **kod işine (1–3, sürüm 51 dalı) başla**; görseller sonradan `assets/avatars/`a düşer.
+5. **Disk:** telefon derleme zamanına kadar çıkarılsın (Mehmet'e iletildi).
