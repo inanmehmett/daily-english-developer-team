@@ -594,6 +594,7 @@ T16. **Kuyruk 63: Profil resmi ve hazır avatar (Mehmet, 11 Ara 16:17; ekip kara
       - İkinci günün ilk açılışında ana sayfada tek seferlik kart: "Bu senin okuma arkadaşın. İstersen değiştir."
       - Olaylar: `avatar_chosen` (kaynak: harf_otomatik / hazır / galeri / google; harfini değiştirdi mi).
    3. Avatar görselleri ekipten gelecek (Leonardo). Geldiğinde `assets/avatars/` için boyut ve biçim bilgisi ver.
+   4. **(ekip, 11 Ara 23:35; salt okuma)** Google ile giriş yapan 28 hesabın 14'ünde resim yok. Sebep: Google hesabında gerçekten fotoğraf mı yok, yoksa misafirden Google'a geçiş yolu (`AuthorizationController.cs` ~1590) resmi mi yazmıyor? Geçiş yolunda yazılmıyorsa düzeltme #64 ile aynı PR'a (yalnız boşsa yaz kuralıyla).
 
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
