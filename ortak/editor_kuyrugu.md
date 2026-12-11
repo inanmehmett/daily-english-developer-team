@@ -6,6 +6,13 @@
 
 ## Bekleyen
 
+T000000. **ŞİMDİ, ÖNCE BU — Avatar ve eşyalar kodlansın (Mehmet 12 Ara 01:29: "tamam haydi uygulayalım"; bu söz kod yazma ve PR açma içindir. Birleştirme, canlıya yazma, mağaza yine ayrı "yap" ister.)** Tanım: aşağıdaki **T16 / kuyruk 63**, adım 2, 3 ve 5.
+   1. Leonardo'dan 6 hayvanın dört hâlini indir (yalın: 63.3; gözlük ve atkı: 63.5'teki kare sırası; çay: `raporlar/veri_2026-12-12_esya/cay.png`'nin 1536 px aslı). Arka planı temizle (rembg `isnet-general-use` iyi sonuç verdi; `bria` bellek yetmedi). 512 px PNG, `assets/avatars/{hayvan}_{0,1,2}.png` ve `assets/avatars/cay.png`. Kesitleri tek sayfada göster (kalıntı var mı), ekip bakar.
+   2. Sürüm 51 dalı: avatar, otomatik atama, seçim ekranı, ikinci gün kartı, `avatar_chosen`. `AvatarStage` alanı ve aşama görselleri de girer, eşya gösterimi kapalı bayrakla.
+   3. Sürüm 52 dalı: yolculuk bitişine bağlı aşama, geriye dönük atama (sunucu, salt okuma ile sayıyı önce raporla), yolculuk sayfasındaki silik eşya satırı, bitiş ekranındaki tek seferlik geçiş, gizleme anahtarı, `avatar_item_earned` / `avatar_items_hidden`.
+   4. Yolculuk "bitti" bilgisinin nerede tutulduğunu koddan bul. Yoksa ya da belirsizse kodlamadan önce ekibe yaz.
+   5. Her PR'ın ekran görüntüsünü `raporlar/` altına koy. Cihaz denemesinden önce ekip bakar.
+
 T00000. **[YAPILDI 11 Ara gece — `raporlar/2026-12-11_surum51_kalan_isler.md`: kod bitti, açık PR Flutter #17/#18/#19/#20, sunucu #58/#59/#63/#64; #53 canlı, 53.1 ve 53.2 çalışmış; kalan iş iOS+Android cihaz denemesi ve sürüm notu]** **Sürüm 51 durum tablosu (ekip, 11 Ara 22:40; Mehmet: "sürümden önce kalan iş var mı?"; salt okuma, ÖNCE BU)** Ekip depodan durumu kesin göremiyor (Flutter ve sunucu dalları ekipte yok). Tek tabloyla `raporlar/2026-12-11_surum51_kalan_isler.md` dosyasına yaz, Mehmet'e özetle: her satır için durum (yapıldı / PR açık / kodlanmadı / cihazda denenmedi) ve kalan süre.
    - Sunucu: #53 (olay paketleri iki kez yazılmaz) canlıda mı; 53.1 (54/57 betiği) ve 53.2 (paylaşılan bildirim adresi temizliği) çalıştı mı; #48, #54, #59, `feat/subscriptions-last-activity` durumu.
    - Uygulama PR'ları: Flutter #10 (olay kaybı), #16, #17, #18 (seri kutlaması) birleşti mi.
