@@ -914,14 +914,12 @@ Z. **Kuyruk 41: Yeni metin bildirimi (E6) açılış gününe baksın (kod; PR #
 ### 66. E4 "Günün quizi" bildirim metni (Mehmet 11 Ara 21:14, kendi telefonuna geldi; sunucu işi, sürüm beklemez)
 **Şimdiki:** başlık "Günün quizi", gövde "{n} kısa soru geldi. Canın isterse bir dene." (`PushText.cs:73-77`). "Canın isterse" çekingen: Bildirim kuralı 7'ye aykırı; 2 Ara taramasında da işaretlenmişti, değişmemiş (bağımsız değerlendirme İ10).
 **2 Ara önerisi elendi:** "Okuduklarını pekiştirir" doğru değil: günün seti herkese ortak, okunan metinden gelmiyor (kural 8, söz tutulur).
-**Yeni metin (tur 2; Mehmet 21:31: "daha motivasyonel, duygu hoplatan bildirimler istemiştim"; Paul + Tomris, Nassim turu).** His övgü sıfatından değil, kişinin kendi sonucundan ve önündeki umuttan doğar; suçlama ve sahte aciliyet yok:
+**Yeni metin (tur 3; Mehmet 21:51: "bu ses fazla pazarlamacı mı oldu?").** Tur 2'nin üç gövdesi elendi: "tam puan senin olabilir" (gaz), "kaç yeni kelime kazanacaksın?" (reklam sorusu), "daha iyisi geliyor" (tutamayacağımız söz). His başlıktaki kişisel bilgiden doğar, gövde sade bir davet:
 | Durum | Başlık (≤22) | Gövde |
 |---|---|---|
-| Dün tam puan | "Dün 10'da 10" | "Bugün de tam puan senin olabilir. Yeni 10 soru hazır." |
-| Dün 6–9 doğru | "Dün 10'da {s}" | "Bugün 10'a bir adım daha. Yeni 10 soru hazır." |
-| Dün 0–5 doğru | "Günün quizi #{no}" | "Dünkü kelimeler artık tanıdık. Bugün daha iyisi geliyor." |
-| Quiz serisi ≥3 gün (önceliklidir) | "Quizde {n}. gün" | "{n} gündür bırakmadın. Bugünün 10 sorusu hazır." |
-| Dün çözmedi / ilk kez | "Günün quizi #{no}" | "10 soru, 2 dakika. Bugün kaç yeni kelime kazanacaksın?" |
+| Quiz serisi ≥3 gün (öncelikli) | "Quizde {n}. gün" | "{n} gündür bırakmadın. Bugünkü 10 soru hazır." |
+| Dün 6–10 doğru | "Dün 10'da {s}" | "Bugünkü 10 soru hazır." |
+| Dün 0–5 doğru, dün çözmedi ya da ilk kez | "Günün quizi #{no}" | "10 soru, 2 dakika. Bugünkü set hazır." |
 **Nassim:** dünkü skor kullanıcı bazında sunucuda var mı (günlük quiz sonucu tablosu)? Yoksa yalnız ikinci gövde kullanılır. "2 dakika" ana sayfa kartındaki "Yaklaşık 2 dakika" ile aynı iddia; kart değişirse bu da değişir.
 **Test:** iki gövde, ek uyumu (0–10), başlık uzunluğu. Yayın Mehmet'in "yap"ıyla.
 
