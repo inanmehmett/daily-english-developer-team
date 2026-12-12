@@ -97,3 +97,18 @@ Kurallar (Dieter, Don): Gerçek ekran, sahte sayı yok. Ekrandaki sayılar demo 
 - **iOS (1.0.5 taslağı, kaydedildi):** ad bu, alt başlık **"Seviyeli kitap ve okuma metni"** (29). Anahtar kelimeler aynı (hikayeler, kitaplar…). Yayına sürümle girer.
 - **Play (taslak kaydedildi, Yayın özetinde 3 değişiklik):** başlık, kısa açıklama ("Seviyene göre İngilizce hikaye ve kitap oku; kelimeye dokun, Türkçesini gör.") ve tam açıklama. Google'ın hızlı kontrolleri sürüyor. **Engel:** "Uygulama düzeyinde tacirlik durumu beyanı tamamlanmadı" (AB). Bu Mehmet'in yasal beyanı, ekip doldurmaz. "Yine de devam et" ile gönderilebiliyor. Plan: 52 AAB yüklenince sürüm + mağaza metni tek incelemeye gider.
 - **Ölçü tabanı (12 Ara, Play TR araması):** "ingilizce hikaye" ilk 30'da yok · "ingilizce okuma" ilk 30'da yok · "ingilizce oku" 5. Tekrar: 9 Oca 2027.
+
+## Görseller: odak değişti (Mehmet 13 Ara 00:02 "onayladım", 00:04: "güzel bir kütüphane değil, kullanıcıya 'bu uygulama benim ihtiyacım olan şey' dedirtecek görseller; Günün Quizi, Kelime Defterim çalışması, kitap önizleme")
+**İlke (Sean, Don, Dieter):** Her görsel bir öğrencinin bildiği bir derdi alır ve gerçek ekranda çözümünü gösterir. Koyu satır derdi ya da isteği söyler, turuncu satır çözümü. Kütüphanenin büyüklüğünü değil, "işime yarar"ı anlatır. Haftalık sayfa ve avatar çıktı: güzel ama ihtiyaç değil (açıklamada kalıyorlar).
+| # | Koyu / turuncu | Gerçek ekran (52, koddaki sayfa) | Dert |
+|---|---|---|---|
+| 1 | Seviyene uygun / bir hikâye seç | Kitap önizleme (`book_preview_page`): seviye etiketi, dakika, bölüm sayısı, kısa özet | "Bana göre bir şey bulamıyorum" |
+| 2 | Bilmediğin kelimede / takılma, dokun | Okuyucu, kelime balonu | "Her kelimede sözlüğe bakmaktan bıktım" |
+| 3 | Okuduğunu anladın mı? / Hemen gör | Okuma quizi sonucu | "Okuyorum ama anladım mı bilmiyorum" |
+| 4 | Kelimeler / unutmadan geri gelir | Kelime Defterim çalışma ekranı (`vocabulary_study_page`, kart) | "Ezberliyorum, unutuyorum" |
+| 5 | Her gün / 10 soruluk quiz | Günün Quizi soru ekranı | "Düzenli tekrar edemiyorum" |
+| 6 | Nereden başlasam? / Yolun hazır | Okuma yolculuğu: sıradaki durak | "Nereden başlayacağımı bilmiyorum" |
+| 7 | Her gün okudukça / serin uzar | Seri kutlaması | "Başlıyorum, bırakıyorum" |
+| 8 | İstersen / dinleyerek oku | Sesli okuma oynatıcısı | "Telaffuzu da duymak istiyorum" |
+- Süre ya da sayı vaadi yok ("2 dakikada" gibi); ekranda ne varsa o.
+- Ekran sayıları demo hesabın gerçek ilerlemesi.
