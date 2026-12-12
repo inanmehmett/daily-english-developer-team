@@ -90,3 +90,10 @@ Kurallar (Dieter, Don): Gerçek ekran, sahte sayı yok. Ekrandaki sayılar demo 
 
 ### Son görsel sırası (onay bekler)
 1 İngilizce hikâyeler / seviyene göre · 2 Takıldığın yerde / Türkçesi bir dokunuş · 3 Her gün biraz / yolun ilerler · 4 Her gün okudukça / serin uzar · 5 İstersen / dinleyerek oku · 6 Kelimelerin / birikir · 7 Yolculuk bittikçe / avatarın eşya kazanır · 8 Haftana bak / ne kadar yol aldın
+
+## Ad değişikliği (Mehmet 23:56–23:58 onayı: "tamam onaylandı bunları yapalım")
+- Mehmet "Daily English: İngilizce Hikayeler" önerdi; 34 karakter, sığmıyor. Instagram adı "Daily English: Günlük İngilizce". Ortak marka "Daily English"; ardından gelen kısım kanalın aramasına hizmet eder.
+- **Karar:** iki mağazada **"Daily English İngilizce Hikaye"** (30).
+- **iOS (1.0.5 taslağı, kaydedildi):** ad bu, alt başlık **"Seviyeli kitap ve okuma metni"** (29). Anahtar kelimeler aynı (hikayeler, kitaplar…). Yayına sürümle girer.
+- **Play (taslak kaydedildi, Yayın özetinde 3 değişiklik):** başlık, kısa açıklama ("Seviyene göre İngilizce hikaye ve kitap oku; kelimeye dokun, Türkçesini gör.") ve tam açıklama. Google'ın hızlı kontrolleri sürüyor. **Engel:** "Uygulama düzeyinde tacirlik durumu beyanı tamamlanmadı" (AB). Bu Mehmet'in yasal beyanı, ekip doldurmaz. "Yine de devam et" ile gönderilebiliyor. Plan: 52 AAB yüklenince sürüm + mağaza metni tek incelemeye gider.
+- **Ölçü tabanı (12 Ara, Play TR araması):** "ingilizce hikaye" ilk 30'da yok · "ingilizce okuma" ilk 30'da yok · "ingilizce oku" 5. Tekrar: 9 Oca 2027.
