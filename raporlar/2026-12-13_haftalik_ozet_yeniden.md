@@ -158,3 +158,20 @@ Eleştirmen yalnız metinleri ve ses kurallarını gördü, gerekçeleri görmed
 | Seri | {6} günlük seri · {1} seri koruman var *(0 ise ikinci kısım yok)* |
 | Boş hafta | Bu haftanın ilk hikâyesi seni bekliyor. |
 | Bildirim (pazar 19:00) | **Haftan hazır** · Bu hafta {1.240} İngilizce kelime okudun. Haftana bak. |
+
+## 9. Mehmet'in ek notu (01:05) ve yolculuğun ilk metni
+**Mehmet:** "Telefonda kurulu olanı gördüm. UI açısından çok sıradan, basit; 2010'lar öncesi yazılımcı tarzı bir ekran." Bir sonraki adım görsel tasarım listesi; liste Mehmet'in onayına gider, üretim ondan sonra.
+
+**Soru:** "Okuma yolculuğunun ilk metni ücretli mi?"
+
+**Koddan cevap:** Hayır.
+- Başlangıç yolculuklarında ilk 4 durak, seviye yolculuklarında ilk 2 durak ücretsiz (`JourneySeed.FreeStopCount`).
+- Ama ücretsiz durak da günlük "1 yeni metin" hakkını kullanıyor.
+- O gün hak harcandıysa durak `tomorrow` durumuna geçiyor. Bu durumda ana sayfa kartındaki düğme **"Premium'la şimdi oku"** oluyor ve dokununca ödeme ekranı açılıyor (`journey_home_card.dart` `buttonLabel`, `journey_actions.dart` `openStop`).
+- Okur bunu "ücretli" diye okuyor. Ücretsiz bir metnin tek düğmesi Premium. Bu, ses kuralı 8'e (söz tutulur) ve ücretsiz okura dürüstlük ilkesine ters.
+
+**Ekip önerisi:**
+- `tomorrow` durumunda ana düğme "Yarın açılır" olur ve pasif görünür.
+- Premium altta küçük bir bağlantı olur: "Beklemeden okumak için Premium".
+- Ücretsiz duraklarda "Premium" kelimesi düğmede yer almaz.
+- Mehmet'in telefonundaki ekranın aynı durum olup olmadığı ekran görüntüsüyle doğrulanacak.
