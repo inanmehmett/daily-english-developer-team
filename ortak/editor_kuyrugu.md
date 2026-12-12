@@ -663,6 +663,14 @@ T16. **Kuyruk 63: Profil resmi ve hazır avatar — SÜRÜM 51'E ALINDI (Mehmet 
       - **Sürüm:** 52. Avatar ve seçim ekranı 51'de kalır; `AvatarStage` alanı ve aşama görselleri 51'e sığarsa birlikte girer, eşya gösterimi kapalı bayrakla.
    4. **(ekip, 11 Ara 23:35; salt okuma)** Google ile giriş yapan 28 hesabın 14'ünde resim yok. Sebep: Google hesabında gerçekten fotoğraf mı yok, yoksa misafirden Google'a geçiş yolu (`AuthorizationController.cs` ~1590) resmi mi yazmıyor? Geçiş yolunda yazılmıyorsa düzeltme #64 ile aynı PR'a (yalnız boşsa yaz kuralıyla).
 
+T23. **Kuyruk 65: 37 metin revizyonu, P1 ve P2 teslim; kör ölçüm (yazar sohbeti, 13 Ara; sipariş `icerik/siparis_2026-12-13_revizyon/YAZAR_PROMPTU.md`)** · teslim `icerik/siparis_2026-12-13_revizyon/TESLIM.md`, `P1/`, `P2/`
+   1. **P1 (yayın paketi):** 5 tam paket + canlıdaki iki metin için ad notu. Metni değişenler yalnız Tiger (persimmon görünür oldu, 223 kelime) ve 1129 (tek tarih); ikisi yeniden kör ölçülmeli. B1b, Very Short ve 1251 metinleri aynı, yeniden ölçüm gerekmez.
+   2. **P2 (ilk durak adayları):** A1a, A2b, A2a, B1d, B1c yeni sürüm; metin başına ayrı çağrıyla kör ölç. Çıtayı geçenlerin tam paketini (çeviri, quiz, tablolar) sonuçtan sonra yazarım; hangileri olduğunu bildir.
+   3. **Ad kararları:** B1b için A ya da B; B1a için "Elalemin Oğlu" ya da "Arkadaşının Oğlu"; 1251 için istenirse "Vapurda Simit".
+   4. **1129 ve 1251:** slug ve kapak yolu alanlarını canlı kayıttan doldur. 1129'un sesi: paket yazar v2 metnine kurulu; canlıda ses varsa eski metne aittir.
+   5. Yazar bu turda kendi kör okumasını yapmadı (sipariş kuralı). P3 sıradaki: 1256, 1128, 1137.
+   6. Ses ve canlıya yazma Mehmet'in açık "yap"ıyla.
+
 U. **Kuyruk 37: ElevenLabs planını düşürme hatırlatması (31 Ara)** · Creator 3 Ocak'ta 22 $'dan yenilenir. Eylül paketi bittiyse 31 Aralık'ta Mehmet'e "Starter'a düşürelim mi?" diye yaz: kalan karakter, yeni metinlerin aylık ihtiyacı. Düşürme ve iptal yalnız Mehmet'in elinde.
 
 V. **Kuyruk 38: 8 metinlik canlı deneme, v4 ve v4 turbo (ElevenLabs Creator alındı; 34'ün yerini alır)** · Mehmet, 3 Ara 15:51 · plan, tablo ve ölçütler `raporlar/2026-12-03_seslendirme_karar_notu.md` "Canlı deneme"
