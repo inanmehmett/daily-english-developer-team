@@ -22,7 +22,7 @@ penguen_2  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/ge
 sincap_0  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/generations/1f1f5a6f-d46a-6e00-8042-2a8948ba42b1/phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_portrait_av-2.jpg
 sincap_1  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/generations/1f1f5ac4-fb09-6a70-9f8c-62282d4b9e51/phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_portrait_av-0.jpg
 sincap_2  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/generations/1f1f5acb-5565-64f0-9a12-6324e65540a9/phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_portrait_av-0.jpg
-cay  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/generations/1f1f5b1d-a4be-6720-aa76-d4d851b53c62/<dosya adı farklı: 'single object' istemi>-3.jpg  (adı bilinmiyorsa: Leonardo'da 'handleless' ara, en yeni sıra, 1. kare; yoksa veri_2026-12-12_esya/cay.png 360 px yeter, 72 pt'de ~30 px kullanılıyor)
+cay  https://cdn.leonardo.ai/users/dca886b9-387f-4b07-b91f-b7e9dbfd1e14/generations/1f1f5b1d-a4be-6720-aa76-d4d851b53c62/phoenix-v1.0_a_stunning_illustration_of_soft_gouache_children_s_book_illustration_of_a_single-3.jpg
 ```
 
 **Not (Leonardo sırası):** sayfada soldan 1. kare = av-3, 2. = av-2, 3. = av-1, 4. = av-0. Önceki notlardaki "n. kare" bu sırayla çevrildi.
