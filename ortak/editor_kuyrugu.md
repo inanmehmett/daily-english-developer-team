@@ -6,6 +6,34 @@
 
 ## Bekleyen
 
+T00000000. **[13 Ara 01:00, Mehmet 00:57: "teklif indirimsiz olacak; e-posta ya da bildirim için uygun olmak adına ne gerekiyorsa, izin vs. yapalım". Sürüm 53. PR birleştirme, canlı ve yayın Mehmet'in "yap"ıyla.]** İzin altyapısı + indirimsiz deneme sonu ekranı · tek kaynak `raporlar/2026-12-13_izin_altyapisi_ve_deneme_sonu.md` (§3, §4, §8 son metinler)
+   1. **Önce koddan doğrula, sonra yaz (salt okuma):** Ücretsize dönen okurun defterinde 15'ten fazla kelime varsa ne oluyor? Görünüyor mu, çalışılabiliyor mu, yeni ekleme kapalı mı? Cevaba göre ücretsiz kartın son cümlesi kalır ya da çıkar; ekibe yaz.
+   2. **Sunucu:**
+      - `MarketingConsents` tablosu (geçmiş silinmez).
+      - `MarketingPushOptIn` ve `MarketingEmailOptIn` alanları, varsayılan false.
+      - Bildirim türlerine "tanıtım" sınıfı ve gönderici süzgeci.
+      - `TrialEndScreenShownAt` bayrağı.
+      - Deneme sonu ekranı için uç: denemede bitirilen hikâye, okunan kelime, defter, geçilen durak.
+      - Tanıtım e-postası kodu **YAZILMAZ** (İYS bekleniyor).
+   3. **Uygulama:**
+      - Deneme sonu ekranı: yenilenmeden biten denemede bitişten sonraki ilk açılışta, bir kez. Eski deneme bitenlere de bir kez. Ödeyen, promosyon ve testçiye gösterilmez.
+      - Profil > Bildirimler'de "Yenilikler ve kampanyalar" anahtarı, varsayılan kapalı.
+      - Ekrandaki işaretsiz onay kutusu ve aydınlatma metni bağlantısı.
+      - Onboarding'e hiçbir şey eklenmez.
+   4. **Olaylar:**
+      - `trial_end_screen_viewed`
+      - `trial_end_premium_tapped`
+      - `trial_end_free_tapped`
+      - `marketing_consent_changed` (kanal, değer, kaynak)
+   5. Gizlilik politikası paragrafı ve açık rıza metni v1: taslağı ekip yazacak; editör yalnız bağlantı yerini hazırlar.
+   6. Ekran görüntüleri `raporlar/` altına; cihaz denemesinden önce ekip bakar.
+
+T00000001. **[13 Ara 01:00 · SALT OKUMA, kod yok. Sayfanın yeniden yazımı Mehmet'in onayını bekliyor.]** Haftalık özet ön verisi · `raporlar/2026-12-13_haftalik_ozet_yeniden.md`
+   1. Son 4 haftada müşteri başına haftalık okuma günü dağılımı (0, 1, 2…7). Hedef önerisinin (geçen hafta +1, en az 2, en çok 6) kaç kişiye ne önerdiği bu dağılımla sınanır.
+   2. Okunan kelime (bitirilen metinlerin `WordCount` toplamı): kişi başına haftalık ortanca ve dağılım.
+   3. Ücretsiz okurlardan geçen hafta günlük açma sınırına 2 ya da daha fazla kez takılanların sayısı (Premium satırının kaç kişiye çıkacağı).
+   4. 52 sürümündeki haftalık özet sayfasının ekran görüntüsü (simülatör, okumuş bir hesapla). Ekip, Mehmet'in "amatörce" dediği hâli görmek istiyor.
+
 T0000000. **[13 Ara 00:40, Mehmet: 52 görselsiz şimdi çıkar; görseller hazır olunca yeni sürüm (iOS), Play'e hazır olunca. Hesap: sarah (Id 68). Sarah'nın serisi 0'dı (son etkinlik 11 Ara); seri yalnız quiz ve kelime çalışmasıyla artıyor, bu yüzden editör 13, 14 ve 15 Ara'da simülatörde `critique_daily_quiz_test` ile Sarah'ya Günün Quizi'ni gerçekten oynatıyor; çekim 15 Ara, seri 3. Defterde 71 kelime var. Android telefon yok: emülatör kurulacak. iPhone 16 Pro Max yerine aynı çözünürlükte 17 Pro Max.]** **Mağaza görselleri için ham ekranlar (Mehmet 13 Ara 00:02 "onayladım"; liste `raporlar/2026-12-12_magaza_aso_ve_gorseller.md` → "Görseller: odak değişti").** Yayına yazma yok, yalnız ekran alma.
    - Derleme: `chore/release-1.0.5-52`, iOS simülatör **iPhone 16 Pro Max (1320×2868)**, açık tema, Türkçe. Saat 09:41, tam pil (`xcrun simctl status_bar ... override`).
    - Hesap: demo hesap, **gerçekten birkaç gün okumuş** hâlde (seri ≥3 gün, yolculukta 2 durak geçilmiş, defterde 20+ kelime). Yoksa önce okut; sahte sayı girme.

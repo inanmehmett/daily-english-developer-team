@@ -1,0 +1,160 @@
+# Haftalık özet sayfası: yeniden inceleme (13 Ara 2026, gece)
+
+**İsteyen:** Mehmet, 00:57. "Haftalık özet sayfasını inceledim, bana çok amatörce geldi. Ekip tekrar incelesin. Bu sayfa bir önceki haftayla birlikte önümüzdeki haftayla ilgili umut ve hedef de versin."
+
+**Masada:** Don (akış), Dieter (ekran), BJ (alışkanlık), Paul (içerik), Charles (ölçme), Kent (geliştirme), Nassim (itiraz). Metinler ayrıca bağımsız bir eleştirmene okutuldu.
+
+**Not:** Mehmet'in hangi sürümü gördüğü bilinmiyor. Canlıdaki 50 sürümünde sayfa daha da yalın. Ekip, yayına girecek olan 52 sürümünü inceledi (`origin/chore/release-1.0.5-52`, `weekly_summary_page.dart`).
+
+## 1. Bugünkü sayfa (52), yukarıdan aşağıya
+1. "Bu hafta" ya da (pazartesi) "Geçen hafta" başlıklı 7 günlük şerit.
+2. Mor degrade kutu: 📖, "{n} dakika", "Bu hafta İngilizce okudun". Pazartesi gizlenir.
+3. Üç kutu: 🧠 Quiz, 🔤 Kelime, 📅 Aktif gün. Pazartesi gizlenir.
+4. Son 6 haftanın hikâye çubukları ve "Bu tempoyla bu ay {n} hikâye okumuş olursun."
+5. Yolculuk çizgisi: "{n} durak geride. Sıradaki: …"
+6. 🔥 seri satırı, 🧊×n.
+7. 🎯 "Bu haftaki çaban, {rütbe} yolunun %{x}'i".
+8. Premium şeridi.
+
+## 2. Neden amatörce görünüyor (Dieter, Don)
+| # | Sorun | Kanıt |
+|---|---|---|
+| S1 | **Hiyerarşi yok.** Yedi kart aynı ağırlıkta alt alta duruyor. Kullanıcı neye bakacağını bilmiyor. Haftanın tek cümlesi yok. | yukarıdaki sıra |
+| S2 | **Emoji ikon olarak kullanılmış** (📖🧠🔤📅🔥🧊🎯). Uygulamanın geri kalanı çizgi ikon ve sıcak renk paleti kullanıyor; bu sayfa ayrı bir uygulama gibi duruyor. | `_stat`, `_serverTiles` |
+| S3 | **Sayılar yanlış ya da anlamsız.** "Kelime" kutusu deftere eklenen kelimenin yaklaşık 15'te birini sayıyor (3 Ara: 381 yerine 25), hâlâ düzelmedi. "Aktif gün" quiz ve rozet günlerini de sayıyor. %x satırı İngilizce seviyesini değil XP rütbesini anlatıyor; okur için anlamı yok. | `GamificationController.cs` `GetWeeklySummary`; `raporlar/2026-12-03_haftalik_ilerleme.md` |
+| S4 | **Geçen haftayla karşılaştırma yok.** Sunucu yalnız bu haftayı veriyor. Pazartesi sayfanın yarısı boşalıyor. | sayfa yorumu: "Pazartesi … sayı kutuları gizlenir" |
+| S5 | **Gelecek hafta yok.** Tek ileri bakış "bu ay" satırı. Ayın son günlerinde ya hiç çıkmıyor ya da 1–2 hikâye diyor. | `monthEndStories` |
+| S6 | **Okunanlar görünmüyor.** Bitirilen hikâyelerin adı ve kapağı yok, yalnız çubuk var. Kişiye özgü olan tek şey sayılar. | — |
+| S7 | Kişisel bir raporun sonunda Premium şeridi var; rapor reklam gibi bitiyor. | `SmartPremiumBanner` |
+
+## 3. Öneri: üç bölümlü tek sayfa
+Mehmet'in istediği iki şey, geçen hafta ve gelecek hafta, sayfanın iskeletini oluşturuyor. Aradaki her şey ya bu ikisine hizmet eder ya da sayfadan çıkar.
+
+### Bölüm A — Başlık ve haftanın cümlesi
+- **Başlık:** "Haftan" ve tarih aralığı ("7–13 Aralık"). Pazartesi ve salı biten haftayı gösterir, çarşambadan itibaren içinde bulunulan haftayı.
+- **Büyük sayı: okunan İngilizce kelime** (bitirilen metinlerin kelime toplamı). Bu, ilerleme hissini en iyi veren ve doğru sayılabilen sayı (3 Ara: geçen hafta bitirenler ortalama ~616 kelime okudu).
+- **Altında tek satır:** "{n} hikâye · {d} okuma günü".
+- **Geçen haftayla fark:**
+  - Artış varsa: "Geçen haftadan {x} kelime fazla."
+  - Eşitse ya da düşüşse fark gösterilmez. Yerine: "Son 4 haftada {toplam} İngilizce kelime."
+  - **Nassim:** "Düşüşü gizlemek yalan değil mi?" **Kabul edilen gerekçe:** yanlış bir şey yazılmıyor, yalnız suçlayan bir karşılaştırma seçilmiyor (ses kuralı 4). Tam karşılaştırma B bölümünün grafiğinde duruyor.
+- Mor degrade kutu ve emoji kalkar. Sade yüzey, büyük rakam, tek vurgu rengi.
+
+### Bölüm B — Geçen hafta (ne yaptın)
+1. **Yedi günlük şerit** (kalır).
+2. **Bitirdiğin hikâyeler:** kapak, Türkçe ad ve seviye etiketi. Yatay kaydırılır, dokununca ön izleme açılır. Okurun kendi rafı; sayfanın en kişisel ve en "profesyonel" görünen parçası (Dieter).
+3. **Defterine eklediklerin:** sayı (doğru kaynaktan, `UserVocabularies`) ve son eklenen 3 kelime küçük kart olarak. Dokununca Kelime Defterim açılır.
+4. **Son 6 haftanın çubukları** (kalır). Ölçü hikâye sayısından **okunan kelimeye** geçer; bölüm uzunluğu farklı olan kitaplarda hikâye sayısı yanıltıyor.
+5. **Quiz** tek satır: "{q} quiz, {c} doğru cevap". Sıfırsa satır yok.
+
+### Bölüm C — Gelecek hafta (umut ve hedef)
+1. **Haftanın hedefi (BJ).**
+   - Hedef hacim değil, **okuma günü.** Alışkanlığı gün kurar; hikâye sayısı ücretsiz okurda zaten günde 1 ile sınırlı.
+   - Öneri: geçen haftaki gün sayısı + 1, en az 2, en çok 6.
+   - Okur üç seçenekten birine dokunarak değiştirebilir: önerilen, bir eksiği, bir fazlası. Seçim bir **söz** gibi kaydedilir.
+   - Ana sayfadaki şeritte hedef günler ince bir çerçeveyle görünür.
+   - Hafta bitince bir sonraki rapor hedefi ilk satırda söyler: "Hedefin 3 gündü, 4 gün okudun."
+   - Ulaşılmadıysa yalnız sayı yazılır ("3 günde 2"); suçlama yok.
+2. **Umut satırı (Paul).**
+   - "Bu tempoyla 4 hafta sonra {N} hikâye ve yaklaşık {K} İngilizce kelime okumuş olacaksın."
+   - "Bu ay" yerine 4 hafta: ay sonuna bağlı kalmaz, her zaman anlamlı.
+   - Ücretsiz okurda tempo günde 1 hikâyeyi geçmez (bugünkü `monthEndStories` kuralı korunur). Söz tutulur.
+3. **Sıradaki adım (Don).** Yolculuğun sıradaki durağı: kapak, ad ve tek düğme "Oku". Sayfanın **tek** düğmesi bu.
+4. **Seri** bu bölümde tek satır olarak kalır. 🧊 sayısı "Seri koruman: {n}" olur.
+
+### Kalkanlar
+- XP rütbesi yüzde satırı (S3): okur için anlamsız. Rütbe profil sayfasında zaten var.
+- Dakika büyük sayı olmaktan çıkar. Oturumların yaklaşık %22'sinde süre kaydedilmiyor (3 Ara verisi), yani dakika gerçeğin altında kalıyor. Kelime sayısı doğru.
+- Premium şeridi:
+  - **Steve ile Sean arasındaki tartışma:** Sean, Premium şeridinin sayfada kalmasını istedi. Steve, "kişisel raporun sonuna reklam koymak raporu küçültür" dedi.
+  - **Karar:** Şerit kalkar. Ücretsiz okur geçen hafta günlük açma sınırına 2 kez ya da daha fazla takıldıysa, C bölümündeki umut satırının altına tek bir sakin cümle gelir: "Premium'la her gün istediğin kadar hikâye açabilirsin." Bu cümle yalnız gerçekten sınıra takılana çıkar.
+
+## 4. Taslak metinler (eleştirmenden sonraki hâli §8'de)
+| Yer | Metin |
+|---|---|
+| Başlık | Haftan · {7–13 Aralık} |
+| Büyük sayı | {1.240} İngilizce kelime okudun |
+| Alt satır | {3} hikâye · {4} okuma günü |
+| Fark (artış) | Geçen haftadan {300} kelime fazla. |
+| Fark (yerine) | Son 4 haftada {4.100} İngilizce kelime. |
+| Bölüm başlığı | Bitirdiğin hikâyeler |
+| Bölüm başlığı | Defterine eklediklerin |
+| Quiz | {2} quiz, {17} doğru cevap |
+| Bölüm başlığı | Gelecek hafta |
+| Hedef | Bu hafta {4} gün oku |
+| Hedef açıklama | Geçen hafta {3} gün okudun. Bir gün fazlası yeterli. |
+| Geçen haftanın hedefi | Hedefin {3} gündü, {4} gün okudun. / Hedefin {3} gündü, {2} gün okudun. |
+| Umut | Bu tempoyla 4 hafta sonra {12} hikâye, yaklaşık {5.000} İngilizce kelime okumuş olacaksın. |
+| Sıradaki | Sıradaki durak · {Eyfel Kulesi} · Oku |
+| Seri | {6} günlük seri · Seri koruman: {1} |
+| Boş hafta (hiç okuma yok) | Bu haftanın ilk hikâyesi seni bekliyor. (büyük sayı ve B bölümü yerine) |
+
+## 5. Sunucu ve kod (Kent)
+1. **Uç nokta:** `GET gamification/weekly-report?week=current|previous`. İki haftanın da aynı alanlarını döner:
+   - okunan kelime (`ReadingTexts.WordCount`, bitirilenler);
+   - bitirilen hikâyeler (kimlik, ad, kapak, seviye);
+   - deftere eklenen (`UserVocabularies.CreatedAt`, son 3 kelime);
+   - okuma günü (`ReadingSessions`, yerel gün);
+   - quiz ve doğru sayısı;
+   - son 6 haftanın kelime toplamları;
+   - 4 haftalık toplam;
+   - hedef ve gerçekleşen;
+   - seri ve seri koruma.
+2. **`words` düzeltmesi:** eski uç da doğru kaynağa geçer. 50 sürümündeki okurlar da doğru sayıyı görür.
+3. **Hedef:** `WeeklyGoals` tablosu (kullanıcı, hafta başı, hedef gün, kaynak: öneri ya da seçim). Hedef bir kez seçilir. Hafta içinde değiştirilebilir, son seçim geçerlidir.
+4. **Uygulama:** sayfa baştan yazılır (yaklaşık 1,5–2 gün). Bileşenler: kapak rafı (mevcut `UnifiedBookCard` küçük boyda), kelime kartı, çubuk grafik (mevcut), hedef seçici (3 kapsül).
+5. **Ölçü olayları:**
+   - `weekly_summary_viewed` (`source`: card, push, profile);
+   - `weekly_goal_set` (öneri mi, seçim mi);
+   - `weekly_summary_next_tapped`.
+6. **Bildirim:** pazar 19:00 "Haftan hazır" (başlık) / "Bu hafta {1.240} İngilizce kelime okudun." (gövde). Yalnız o hafta en az bir okuma günü olana. Kuyruk 67'deki bildirim kurallarına uyar (günde en çok bir).
+
+## 6. Ölçü (Charles)
+- **Sayfayı açanların oranı:** "Haftan hazır" kartını ya da bildirimini görenler içinde.
+- **Hedef koyanlar:** gelecek hafta okuma günü ve hedefe ulaşma oranı.
+- **Karşılaştırma:** sayfayı açanların ertesi hafta okuma günü, açmayanlarla. Tutma grubu yok (Mehmet, 12 Ara). Bu karşılaştırma kesin neden söylemez; yalnız yön gösterir.
+- **Süre:** 4 hafta sonra yeniden okuma.
+- **Taban:** bugün sayfa açılışı hiç ölçülmüyor. Taban 52'deki kart dokunuşlarından (`weekly_ready_card_tapped`) alınır.
+
+## 7. Turlarda elenenler
+| Öneri | Kim | Sonuç |
+|---|---|---|
+| Hedefi hikâye sayısı olarak koymak | Paul | **Elendi** (BJ): ücretsiz okurda günde 1 sınırı var, hedef satın almaya zorlama gibi durur. Gün sayısı herkes için aynı anlamda. |
+| Hedefi otomatik koyup seçtirmemek | Kent (kolay) | **Elendi** (BJ): kendi seçtiği hedefe bağlılık daha yüksek. Üç kapsül, tek dokunuş. |
+| Liderlik ya da "okurların %x'inden fazla okudun" karşılaştırması | Sean | **Elendi:** sıralama kodda kapalı (`leaderboardEnabled = false`); başkasıyla kıyas küçük okuru yıldırır. |
+| Haftalık paylaşım kartı (Instagram hikâyesi) | Sean | **Ertelendi:** iyi fikir, ama önce sayfa düzelsin. Ayrı iş. |
+| Dakikayı büyük sayı olarak tutmak | Charles | **Elendi:** oturumların yaklaşık %22'sinde süre eksik. |
+
+## 8. Bağımsız eleştirmen ve tur 3
+
+Eleştirmen yalnız metinleri ve ses kurallarını gördü, gerekçeleri görmedi.
+
+**Kabul edilenler:**
+1. **Hedefi tutmayana eksik dili kullanılıyordu (yüksek).** Önce okurun yaptığı yazılır (kural 2, 4).
+2. **"Bu hafta / gelecek hafta" karışıyordu (orta).** Hedef artık tarihle anılır ("14–20 Aralık"), hangi haftanın kastedildiği belli.
+3. **Umut satırı kesin söz veriyordu ve çeviri gibiydi.** "Böyle devam edersen … daha okursun" oldu.
+4. **Seri koruma satırı teknik bir etiketti.** Değer 0 ise gizlenir.
+5. **Ücretsiz okurun açması bitmişse "Oku" sözü tutulmuyordu.** O durumda düğme "Yarın açılır" olur.
+6. **"Son 4 hafta" satırı yeni okurda bir şey anlatmıyordu.** Okur en az 2 haftalık değilse satır gizlenir.
+7. **Bildirimde davet yoktu.** "Haftana bak." eklendi.
+
+**Son metinler:**
+
+| Yer | Metin |
+|---|---|
+| Başlık | Haftan · {7–13 Aralık} |
+| Büyük sayı | {1.240} İngilizce kelime okudun |
+| Alt satır | {3} hikâye · {4} okuma günü |
+| Fark (artış) | Geçen haftadan {300} kelime fazla. |
+| Fark (yerine; okur ≥2 haftalıksa) | Son 4 haftada {4.100} İngilizce kelime. |
+| Bölüm başlıkları | Bitirdiğin hikâyeler · Defterine eklediklerin · {14–20 Aralık} için hedefin |
+| Quiz | {2} quiz, {17} doğru cevap |
+| Hedef seçici | {4} gün oku *(üç kapsül: 3 · 4 · 5)* |
+| Hedef açıklama | Bu hafta {3} gün okudun. Bir gün fazlası yeter. |
+| Geçen hedef (tuttu) | Hedefin {3} gündü, {4} gün okudun. |
+| Geçen hedef (tutmadı) | Bu hafta {2} gün okudun. Yeni haftada yine {3} gün deneyelim. |
+| Umut | Böyle devam edersen 4 haftada yaklaşık {12} hikâye, {5.000} İngilizce kelime daha okursun. |
+| Sıradaki | Sıradaki durak · {Eyfel Kulesi} · **Oku** *(açma bitmişse: Yarın açılır)* |
+| Seri | {6} günlük seri · {1} seri koruman var *(0 ise ikinci kısım yok)* |
+| Boş hafta | Bu haftanın ilk hikâyesi seni bekliyor. |
+| Bildirim (pazar 19:00) | **Haftan hazır** · Bu hafta {1.240} İngilizce kelime okudun. Haftana bak. |
