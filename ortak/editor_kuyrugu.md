@@ -6,7 +6,7 @@
 
 ## Bekleyen
 
-T0000000. **ŞİMDİ — Mağaza görselleri için ham ekranlar (Mehmet 13 Ara 00:02 "onayladım"; liste `raporlar/2026-12-12_magaza_aso_ve_gorseller.md` → "Görseller: odak değişti").** Yayına yazma yok, yalnız ekran alma.
+T0000000. **[13 Ara 00:40, Mehmet: 52 görselsiz şimdi çıkar; görseller hazır olunca yeni sürüm (iOS), Play'e hazır olunca. Hesap: sarah (Id 68). Sarah'nın serisi 0'dı (son etkinlik 11 Ara); seri yalnız quiz ve kelime çalışmasıyla artıyor, bu yüzden editör 13, 14 ve 15 Ara'da simülatörde `critique_daily_quiz_test` ile Sarah'ya Günün Quizi'ni gerçekten oynatıyor; çekim 15 Ara, seri 3. Defterde 71 kelime var. Android telefon yok: emülatör kurulacak. iPhone 16 Pro Max yerine aynı çözünürlükte 17 Pro Max.]** **Mağaza görselleri için ham ekranlar (Mehmet 13 Ara 00:02 "onayladım"; liste `raporlar/2026-12-12_magaza_aso_ve_gorseller.md` → "Görseller: odak değişti").** Yayına yazma yok, yalnız ekran alma.
    - Derleme: `chore/release-1.0.5-52`, iOS simülatör **iPhone 16 Pro Max (1320×2868)**, açık tema, Türkçe. Saat 09:41, tam pil (`xcrun simctl status_bar ... override`).
    - Hesap: demo hesap, **gerçekten birkaç gün okumuş** hâlde (seri ≥3 gün, yolculukta 2 durak geçilmiş, defterde 20+ kelime). Yoksa önce okut; sahte sayı girme.
    - 8 ekran, `store_metadata/appstore/screenshots/raw_v3/01..08.png`:
