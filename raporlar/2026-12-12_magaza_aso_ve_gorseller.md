@@ -112,3 +112,7 @@ Kurallar (Dieter, Don): Gerçek ekran, sahte sayı yok. Ekrandaki sayılar demo 
 | 8 | İstersen / dinleyerek oku | Sesli okuma oynatıcısı | "Telaffuzu da duymak istiyorum" |
 - Süre ya da sayı vaadi yok ("2 dakikada" gibi); ekranda ne varsa o.
 - Ekran sayıları demo hesabın gerçek ilerlemesi.
+
+## Yayın (Mehmet 13 Ara 00:25: "sürüm şimdi çıksın, görselleri sonra çıkaracağız")
+- **iOS 1.0.5 (52) incelemeye gönderildi** (00:26). Onaylanınca otomatik yayına girer, aşamalı değil (herkese birden). Yeni ad, alt başlık, açıklama, anahtar kelime ve sürüm notu bu sürümle birlikte yayında olacak.
+- **Play:** Üretim sürümü taslağı açıldı ("Sürümü hazırlayın", Chrome sekmesinde). Sürüm notu girildi (496 karakter, "İyi okumalar!" sınır yüzünden çıktı). AAB dosyasını Mehmet sürükleyecek; ardından sürüm ve mağaza metni (3 değişiklik) tek seferde incelemeye gider. Tacirlik beyanı uyarısı açık.
