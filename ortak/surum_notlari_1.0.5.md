@@ -12,6 +12,7 @@ Okuma serin artık daha görünür.
 
 • Serin ilk gün başlar; her uzadığında seni bir kutlama karşılar.
 • Haftan tek sayfada: 7 günlük şeridin ve bu hafta bitirdiğin hikâyeler.
+• Profiline altı hayvandan birini ve bir arka plan rengi seç; sıralamada da o görünür.
 • Günün Quizi'nin bitiş ekranı yenilendi: skorun ve sıradaki quizin ne zaman açılacağı bir bakışta.
 • Sesli okurken uzun basıp bir cümleyi çevirirsen okuma o cümleden sürer.
 • Okuyucuda ve yolculukta birçok düzeltme.
@@ -25,6 +26,7 @@ Your reading streak is easier to spot now.
 
 • Your streak starts on day one, and each time it grows, a celebration greets you.
 • Your week on one page: your 7-day strip and the stories you finished this week.
+• Pick one of six animals and a background color for your profile; it shows on the leaderboard too.
 • A fresh Daily Quiz done screen: your score and when the next quiz opens, at a glance.
 • Long-press to translate a sentence during read-aloud, and playback carries on from it.
 • Many fixes in the reader and on your journey.
@@ -42,6 +44,15 @@ Happy reading!
 | "sonucun hemen önünde" | Doğal bir Türkçe değil. | "skorun … bir bakışta" |
 | "Sesli okuma, çevirdiğin cümleden devam ediyor" | Bu davranış yalnız sesli okurken uzun basıp çevirince oluyor. | Koşul eklendi |
 
+## Avatar maddesi: turlarda elenenler (ekip + bağımsız eleştirmen, 12 Ara)
+| Taslaktaki ifade | Sebep | Sonuç |
+|---|---|---|
+| "Okuma arkadaşını seç" | Avatar okumaya katılmıyor; olmayan bir arkadaş özelliğini ve henüz gelmeyen eşyaları çağrıştırır (kural 8). Ekrandaki başlık kalır, mağaza notu sade. | Çıkarıldı |
+| "rengini seç" | Hayvanın rengi sanılır; seçilen arka plan rengi. | "bir arka plan rengi" |
+| "İstersen kendi fotoğrafını koyabilirsin" | Galeriden fotoğraf yeni değil; seçicide fotoğraf seçeneği yok. | Çıkarıldı |
+| İlk madde olarak | Başlık seriyle ilgili; bağı koparır. | Seri maddelerinden sonra |
+| (eksik) | Sıralamada da görünmesi doğru ve değerli. | Eklendi |
+
 ## Maddelerin koddaki karşılığı (derleme 51, `chore/release-1.0.5-51`)
 
 | Madde | Kod |
@@ -51,6 +62,7 @@ Happy reading!
 | Günün Quizi | #11 (`0f3441f8`), #16, #19 |
 | Sesli okuma devamı | #16 |
 | Okuyucu ve yolculuk düzeltmeleri | #9, #16 |
+| Avatar (hayvan + arka plan, sıralamada görünür) | Flutter #22, sunucu DailyEnglish#66 |
 
 **Nota girmeyen ama sürümde olanlar:**
 - 3. metin bitişinde ödeme kartı;
