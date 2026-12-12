@@ -175,3 +175,5 @@ Eleştirmen yalnız metinleri ve ses kurallarını gördü, gerekçeleri görmed
 - Premium altta küçük bir bağlantı olur: "Beklemeden okumak için Premium".
 - Ücretsiz duraklarda "Premium" kelimesi düğmede yer almaz.
 - Mehmet'in telefonundaki ekranın aynı durum olup olmadığı ekran görüntüsüyle doğrulanacak.
+
+**Mehmet kararı (01:07):** "İlk durak metni tamamen ücretsiz olur. Günlük bir haktan da yememeli." Kuyruğa T000000000 olarak girdi.

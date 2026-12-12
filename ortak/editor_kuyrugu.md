@@ -6,6 +6,19 @@
 
 ## Bekleyen
 
+T000000000. **[13 Ara 01:07, MEHMET KARARI: "İlk durak metni tamamen ücretsiz olur. Günlük bir haktan da yememeli." Sunucu ağırlıklı; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Her yolculuğun 1. durağı günlük haktan bağımsız açık · `raporlar/2026-12-13_haftalik_ozet_yeniden.md` §9
+   1. **Sunucu:**
+      - `JourneyService.BuildView`: `Position == 1` olan durak, ücretsiz okurda da her zaman `Open` döner (`Available`/`Tomorrow` olmaz).
+      - `JourneyService.openStop` ve `FreeUnlockService`: 1. durak açılınca günlük hak **harcanmaz**. Okurun o günkü hakkı başka bir metin için duruyor olmalı.
+      - Okuyucunun erişim denetimi (metin açma, ses, quiz): 1. durak metni ücretsiz okura açık. `StoryAccess.cs` ve okuma uçlarına bak.
+   2. **Eski sürümler:** sunucu `Open` döndürdüğü için 50 ve 52 düğmesi "Oku" olur. Uygulamada ayrıca bak: `journey_models.dart:184–192` bir sonraki durağın durumunu istemcide tahmin ediyor. Yeni yolculuğa geçişte 1. durak yanlışlıkla `tomorrow` görünmesin.
+   3. **İlgili düzeltme (ekip önerisi, 53):** ücretsiz durak `tomorrow` olduğunda ana düğme "Yarın açılır", altta küçük bağlantı "Beklemeden okumak için Premium". Ücretsiz durağın düğmesinde "Premium" kelimesi geçmez (`journey_home_card.dart` `buttonLabel`).
+   4. **Testler:**
+      - Ücretsiz okur, hakkını başka metne harcamış; yolculuğun 1. durağı yine `Open`, açılıyor, hak sayacı değişmiyor.
+      - Ücretsiz okur, hakkı duruyor; 1. durağı açıyor; hak hâlâ 1.
+      - Durak 2 için eski kurallar aynen.
+   5. **Ölçü:** yayın öncesi ve sonrası 14 gün, yolculuğa atanıp 1. durağı bitirenlerin oranı (müşteri, platforma göre).
+
 T00000000. **[13 Ara 01:00, Mehmet 00:57: "teklif indirimsiz olacak; e-posta ya da bildirim için uygun olmak adına ne gerekiyorsa, izin vs. yapalım". Sürüm 53. PR birleştirme, canlı ve yayın Mehmet'in "yap"ıyla.]** İzin altyapısı + indirimsiz deneme sonu ekranı · tek kaynak `raporlar/2026-12-13_izin_altyapisi_ve_deneme_sonu.md` (§3, §4, §8 son metinler)
    1. **Önce koddan doğrula, sonra yaz (salt okuma):** Ücretsize dönen okurun defterinde 15'ten fazla kelime varsa ne oluyor? Görünüyor mu, çalışılabiliyor mu, yeni ekleme kapalı mı? Cevaba göre ücretsiz kartın son cümlesi kalır ya da çıkar; ekibe yaz.
    2. **Sunucu:**
