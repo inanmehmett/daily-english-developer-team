@@ -6,6 +6,22 @@
 
 ## Bekleyen
 
+T0000000000. **[13 Ara 11:05 · ACİL, gerçek kullanıcı etkisi. Sunucu kısmı sürüm beklemez; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Mehmet'in telefonundan üç hata · `raporlar/2026-12-13_misafir_ekran_hatalari.md`
+   1. **H3, sunucu:**
+      - `FreeUnlockService.UnlockedIdsAsync`: bir kez açılan metin, havuzdan ya da yolculuktan çıkarılsa da kalıcı açık kalır (yalnız `IsActive = false` kapatır).
+      - Önce **salt okuma:** bu kural yüzünden erişimi kapanmış ve bitirilmemiş müşteri açmalarının metin başına sayısı. Mehmet'in misafir hesabında First Ramadan in London nedeninin bu olduğunu doğrula.
+      - **Test:** açılmış durak yolculuktan çıkarılınca hâlâ okunuyor.
+   2. **H1, sunucu:** T000000000 ile aynı PR'da çıksın (1. durak her zaman açık, haktan düşmez).
+   3. **H2, istemci (53):**
+      - `home_hero_carousel.dart:297`: "Bugün ücretsiz" etiketi yalnız `canUnlockToday` doğruysa görünür; hak bittiyse "Yarın ücretsiz".
+      - Raf, ön izleme ve "Bugün aç" düğmesi de aynı kontrolden geçer.
+      - Ekle: l10n `heroFreeTomorrowChip` = "Yarın ücretsiz".
+   4. **H4, istemci (53):**
+      - `abandon_reason_strip.dart`, rapordaki yeni kart: Devam et ana düğme, sebep küçük bağlantıda.
+      - Kart yalnız okurun metne erişimi varsa çıkar.
+      - Cevaptan sonra kart kaybolmaz, Devam et yerinde kalır.
+   5. Sunucu PR'ı hazır olunca dur ve Mehmet'e sor (dağıtım).
+
 T000000000. **[13 Ara 01:07, MEHMET KARARI: "İlk durak metni tamamen ücretsiz olur. Günlük bir haktan da yememeli." Sunucu ağırlıklı; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Her yolculuğun 1. durağı günlük haktan bağımsız açık · `raporlar/2026-12-13_haftalik_ozet_yeniden.md` §9
    1. **Sunucu:**
       - `JourneyService.BuildView`: `Position == 1` olan durak, ücretsiz okurda da her zaman `Open` döner (`Available`/`Tomorrow` olmaz).
