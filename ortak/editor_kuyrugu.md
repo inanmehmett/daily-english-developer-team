@@ -20,7 +20,11 @@ T0000000000. **[13 Ara 11:05 · ACİL, gerçek kullanıcı etkisi. Sunucu kısm�
       - `abandon_reason_strip.dart`, rapordaki yeni kart: Devam et ana düğme, sebep küçük bağlantıda.
       - Kart yalnız okurun metne erişimi varsa çıkar.
       - Cevaptan sonra kart kaybolmaz, Devam et yerinde kalır.
-   5. Sunucu PR'ı hazır olunca dur ve Mehmet'e sor (dağıtım).
+   5. **H2 ara çözüm, sunucu (Mehmet 11:27: "yeni sürüm çıkmadan düzelir mi"):**
+      - Okurun bugünkü hakkı bittiyse (`CanUnlockToday == false`), kitap listesi ve vitrin uçları o okura `isDailyUnlock = false` dönsün. 50 ve 52'de etiket kaybolur.
+      - Önce koddan doğrula: `isDailyUnlock` istemcide başka nerede kullanılıyor (ön izleme "Bugün aç", kilitli içerik sayfası, önbellek)? Yan etki varsa yazıp dur.
+      - Cihaz önbelleği: liste yenilenene kadar eski değer kalabilir; ne kadar kaldığını yaz.
+   6. Sunucu PR'ı (H1 + H3 + H2 ara çözüm) hazır olunca dur ve Mehmet'e sor (dağıtım). 52 mağaza onayından önce çıkması hedef.
 
 T000000000. **[13 Ara 01:07, MEHMET KARARI: "İlk durak metni tamamen ücretsiz olur. Günlük bir haktan da yememeli." Sunucu ağırlıklı; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Her yolculuğun 1. durağı günlük haktan bağımsız açık · `raporlar/2026-12-13_haftalik_ozet_yeniden.md` §9
    1. **Sunucu:**
