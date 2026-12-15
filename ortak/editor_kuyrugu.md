@@ -6,6 +6,29 @@
 
 ## Bekleyen
 
+T00000000000. **[16 Ara · Mehmet'in 10 gözlemi, ekip toplantısı. KOD İŞİ (53) + SALT OKUMA. Kod yazma ve PR açma serbest; birleştirme, canlıya yazma, sunucu ve mağaza yayını Mehmet'in "yap"ıyla.]** Tek kaynak: `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` (metinler: "Kullanıcıya giden metinler (SON HÂL)" tablosu; kararlar tur 3 ile güncel). **Sıra:**
+   0. **Önce durum, salt okuma:** T000000000 (yolculuğun 1. durağı ücretsiz) ve T0000000000/H2 ara çözümü sunucuda canlıda mı? Yerel kopyada `master`'da görünmüyor (13 Ara 23:11'e kadar). Değilse en önce bunlar: 52'de her yeni okur ilk durakta "Premium'la şimdi oku" görüyor.
+   1. **Veri (salt okuma, rapora `raporlar/2026-12-16_veri_gozlemler.md`):**
+      - (K1a) Son 30 gün: yarıda kalan metinlerin yüzde kaçı yolculuk dışı.
+      - (K1b) Gerçek ödeme yapan her müşterinin ödemeden önceki son 3 olayı: onboarding, yolculuk kartı, kilitli kitap, sınır ya da seri.
+      - (K4) Her yolculuğun durak sayısı. Kaç okur bir yolculuğu bitirdi? 52'den beri `avatar_item_earned` sayısı.
+      - (K5) 51'den beri `abandon_reason_shown/answered` dağılımı. Son 30 günde 20'den çok bitireni olan metin sayısı.
+      - (K6) Mehmet'in hesabında 52'den beri seri geçmişi ve `streak_celebration_shown`. Kutlama neden çıkmadı? Kod hatasıysa 53'e.
+      - (K7) Son 14 günde ses açılan okuma oturumu oranı (`audio_listened`). `maxPageBudget` değeri.
+      - (K8) Uzunluk ve bitirme. Her metin için: seviye, kelime sayısı, başlatan, bitiren, bitirme oranı, ortanca okuma süresi, bırakmaların sayfa dağılımı (1. sayfa payı). Aynı seviye içinde kelime sayısına göre üç dilim. Anlamlı fark: kısa dilim uzundan ≥10 puan yüksek ve iki dilimde de ≥100 başlatan.
+   2. **Hata, Baba Yaga (1045) son sayfa (K9):** Sunucunun cümle listesi ile istemcinin vurgu aralıkları yan yana çıkarılsın; kalın satır (`**`/`#`) cümle sayımını kaydırıyor mu? Nedeni yazıp düzelt. Son sayfasında `**` ya da `#` geçen diğer metinleri tara. Düzeltme sunucudaysa sürüm beklemez.
+   3. **Sürüm 53, istemci:**
+      - (K1) "Kaldığın yer" kartı. Koşullar: yolculuk dışı, son 14 günde açılmış, bitmemiş. Metin başına 3 görüp dokunmama sınırı. Erişimi kapalıysa Premium değişkeni. Kart yolculuk kartının üstünde. Sayfa sayısı yazılmaz, ilerleme çubuğu var. Bu, H4'ün **yerine** geçer: "neden bıraktın" kartı ve sebep bağlantısı kaldırılır.
+      - (K1) Yolculuk durağı yarıdaysa kart düğmesi "Devam et".
+      - (K1) Kitaplar sekmesinde "Yarım kalanlar" rafı.
+      - (K2+K3) Hatırlatma kalıcı olsun: zaman ve durak cihazda saklanır, bekleyen bildirim varsa "kurulu" çizilir. Geniş düğme yerine sağda zil (44×44 pt) ve altında yazı. "Bugün/Yarın" her çizimde yeniden hesaplanır. İzin yoksa izin metni çıkar. Kurulmuşken dokununca "Tamam" / "Vazgeç". Küçük ekran ve en büyük yazı görüntüleri Dieter'e.
+      - (K5) Bitiş ekranında 5 yıldız satırı. Önizlemede "Senin puanın". Önizlemede **ortalama gösterilmez**. Hikâye puanı `requestReview` koşullarında hiç kullanılmaz; yıldız verilen oturumda yorum istemi çağrılmaz.
+      - (K7) Okuyucuda ekran: son dokunuştan ya da ses bitiminden 10 dk sonra bırakılır. Düşük güç modunda eski süre.
+      - Olaylar: `continue_card_shown/tapped` {kaynak: home/books, kilitli}, `reminder_bell_tapped` {durum}, `story_rated` {metin, puan, ilk/değişiklik}.
+   4. **Sürüm 53, sunucu:** `ReadingTextRatings` (okur, metin, puan 1–5, tarih; okur+metin tekil). Uç: oy yaz/oku. Panelde metin başına Bayes ortalaması, oy sayısı ve bitirme oranı.
+   5. Ekran görüntüleri `raporlar/ekran_2026-12-16/` altına; Mehmet'e gitmeden önce Dieter ve Don bakar. PR'lar hazır olunca dur, Mehmet'e sor.
+   6. **YAPMA:** kutu açılışı ve eşya alanı (karar 10, tasarım ve veri bekliyor); arka planda dinleme; önizlemede ortalama puan.
+
 T0000000000. **[13 Ara 11:05 · ACİL, gerçek kullanıcı etkisi. Sunucu kısmı sürüm beklemez; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Mehmet'in telefonundan üç hata · `raporlar/2026-12-13_misafir_ekran_hatalari.md`
    1. **H3, sunucu:**
       - `FreeUnlockService.UnlockedIdsAsync`: bir kez açılan metin, havuzdan ya da yolculuktan çıkarılsa da kalıcı açık kalır (yalnız `IsActive = false` kapatır).
