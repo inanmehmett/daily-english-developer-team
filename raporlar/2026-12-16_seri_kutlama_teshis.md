@@ -104,3 +104,23 @@ Bu rapordaki hiçbir sonuç cihazda doğrulanmadı. Gerekenler:
 4. SignalR `streakUpdated`'ın REST cevabına göre sırası (quiz akışlarında).
 5. Mehmet'in hesabında son 14 günün seri artışları ile `streak_celebration_shown` olayları yan yana (okuma yolu hiç çıkmıyorsa 3.1 yerine 3.2–3.5'e bakılmalı).
 6. Önbellekli `/streak`'in 60 sn–5 dk penceresinde seriyi geri yazdığı (3.3) ve sunucunun gün başı düşüşü (3.4) ayrıca gözlenmeli.
+
+## Ek (16 Ara, editör, canlı veri + sunucu kodu): Mehmet'in 16 Ara 00:49 serisi neden kutlanmadı
+
+**Kısa cevap:** Uygulama açılışta seriyi 0 gördü, okumadan sonra 3 oldu. 0 → 3 "zıplama" sayıldığı için `StreakMilestone.claim` kutlamayı bilerek reddetti (`streak_milestone_page.dart:44`, `previous != current - 1`).
+
+**Zincir (hesap `0c54…`, sürüm 52):**
+- Etkinlik günleri: 13 Ara kelime çalışması, 14 Ara okuma (130 XP), 15 Ara hiçbir şey (02:00'deki 18 sn'lik okuma 0 XP). Seri 14 Ara sonunda 2.
+- 16 Ara 00:47 soğuk açılış: `GET /api/ApiProgressStats/streak` → `StreakGateway.GetCurrentStreakAsync` son etkinliği 14 Ara görüyor (aradaki gün 2) ve **görünümü 0'a düşürüyor** (`StreakGateway.cs`, `streakBroken`). Dondurma hakkı olduğu hâlde. Uygulama yerel seriyi 0 yapıyor (`xp_state_service.dart` `fetchFromAPI`). Ana sayfada da açılışta 0 görünmüş olmalı.
+- 00:49:13 okuma bitti (20 XP). Yazma yolu dondurmayı harcadı (`StreakGateway.cs:109`, 2 → 3), SignalR 3 gönderdi (`streak_milestone` olayı 00:49:15).
+- Uygulamada önceki değer 0, yeni değer 3: kutlama yok.
+
+**Kanıt:** `FreezeCount` şimdi 0, `LastFreezeUsedAt` hâlâ 12 Ağu. Saatlik bakım işi dondurmayı harcasaydı bu alanı yazardı; yazma yolu yazmıyor. Yani 00:49'a kadar dondurma harcanmamıştı ve okuma ucu 0 döndürüyordu.
+
+**Sorun mu:** Evet, iki etkisi var:
+1. Dondurma hakkı olan ve bir gün kaçıran okur, ertesi gün uygulamayı açınca serisini 0 görüyor. Etkinlikten sonra seri geri geliyor.
+2. Seriyi dondurmayla kurtaran okurun kutlaması hiç çıkmıyor.
+
+**Açık soru:** Saatlik bakım işi (`StreakMaintenanceJob`, her saat :10) 16 Ara 00:10'da bu hesabın dondurmasını neden harcamadı? Bilinmiyor. Kayıtlar Railway'de artık görünmüyor.
+
+**Önerilen düzeltme (sunucu, sürüm beklemez, ayrı PR):** `GetCurrentStreakAsync` yazma yolundaki kuralı aynen uygular. Aradaki boşluk tek gün ve `FreezeCount > 0` ise seri kırık sayılmaz, `CurrentStreak` döner. Haftalık şeritte dün "protected" görünür. Bu düzeltme bakım işinin zamanlamasına bağımlılığı da kaldırır.
