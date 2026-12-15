@@ -6,28 +6,63 @@
 
 ## Bekleyen
 
-T00000000000. **[16 Ara · Mehmet'in 10 gözlemi, ekip toplantısı. KOD İŞİ (53) + SALT OKUMA. Kod yazma ve PR açma serbest; birleştirme, canlıya yazma, sunucu ve mağaza yayını Mehmet'in "yap"ıyla.]** Tek kaynak: `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` (metinler: "Kullanıcıya giden metinler (SON HÂL)" tablosu; kararlar tur 3 ile güncel). **Sıra:**
-   0. **Önce durum, salt okuma:** T000000000 (yolculuğun 1. durağı ücretsiz) ve T0000000000/H2 ara çözümü sunucuda canlıda mı? Yerel kopyada `master`'da görünmüyor (13 Ara 23:11'e kadar). Değilse en önce bunlar: 52'de her yeni okur ilk durakta "Premium'la şimdi oku" görüyor.
-   1. **Veri (salt okuma, rapora `raporlar/2026-12-16_veri_gozlemler.md`):**
-      - (K1a) Son 30 gün: yarıda kalan metinlerin yüzde kaçı yolculuk dışı.
-      - (K1b) Gerçek ödeme yapan her müşterinin ödemeden önceki son 3 olayı: onboarding, yolculuk kartı, kilitli kitap, sınır ya da seri.
-      - (K4) Her yolculuğun durak sayısı. Kaç okur bir yolculuğu bitirdi? 52'den beri `avatar_item_earned` sayısı.
-      - (K5) 51'den beri `abandon_reason_shown/answered` dağılımı. Son 30 günde 20'den çok bitireni olan metin sayısı.
-      - (K6) Mehmet'in hesabında 52'den beri seri geçmişi ve `streak_celebration_shown`. Kutlama neden çıkmadı? Kod hatasıysa 53'e.
-      - (K7) Son 14 günde ses açılan okuma oturumu oranı (`audio_listened`). `maxPageBudget` değeri.
-      - (K8) Uzunluk ve bitirme. Her metin için: seviye, kelime sayısı, başlatan, bitiren, bitirme oranı, ortanca okuma süresi, bırakmaların sayfa dağılımı (1. sayfa payı). Aynı seviye içinde kelime sayısına göre üç dilim. Anlamlı fark: kısa dilim uzundan ≥10 puan yüksek ve iki dilimde de ≥100 başlatan.
-   2. **Hata, Baba Yaga (1045) son sayfa (K9):** Sunucunun cümle listesi ile istemcinin vurgu aralıkları yan yana çıkarılsın; kalın satır (`**`/`#`) cümle sayımını kaydırıyor mu? Nedeni yazıp düzelt. Son sayfasında `**` ya da `#` geçen diğer metinleri tara. Düzeltme sunucudaysa sürüm beklemez.
-   3. **Sürüm 53, istemci:**
-      - (K1) "Kaldığın yer" kartı. Koşullar: yolculuk dışı, son 14 günde açılmış, bitmemiş. Metin başına 3 görüp dokunmama sınırı. Erişimi kapalıysa Premium değişkeni. Kart yolculuk kartının üstünde. Sayfa sayısı yazılmaz, ilerleme çubuğu var. Bu, H4'ün **yerine** geçer: "neden bıraktın" kartı ve sebep bağlantısı kaldırılır.
-      - (K1) Yolculuk durağı yarıdaysa kart düğmesi "Devam et".
-      - (K1) Kitaplar sekmesinde "Yarım kalanlar" rafı.
-      - (K2+K3) Hatırlatma kalıcı olsun: zaman ve durak cihazda saklanır, bekleyen bildirim varsa "kurulu" çizilir. Geniş düğme yerine sağda zil (44×44 pt) ve altında yazı. "Bugün/Yarın" her çizimde yeniden hesaplanır. İzin yoksa izin metni çıkar. Kurulmuşken dokununca "Tamam" / "Vazgeç". Küçük ekran ve en büyük yazı görüntüleri Dieter'e.
-      - (K5) Bitiş ekranında 5 yıldız satırı. Önizlemede "Senin puanın". Önizlemede **ortalama gösterilmez**. Hikâye puanı `requestReview` koşullarında hiç kullanılmaz; yıldız verilen oturumda yorum istemi çağrılmaz.
-      - (K7) Okuyucuda ekran: son dokunuştan ya da ses bitiminden 10 dk sonra bırakılır. Düşük güç modunda eski süre.
-      - Olaylar: `continue_card_shown/tapped` {kaynak: home/books, kilitli}, `reminder_bell_tapped` {durum}, `story_rated` {metin, puan, ilk/değişiklik}.
-   4. **Sürüm 53, sunucu:** `ReadingTextRatings` (okur, metin, puan 1–5, tarih; okur+metin tekil). Uç: oy yaz/oku. Panelde metin başına Bayes ortalaması, oy sayısı ve bitirme oranı.
-   5. Ekran görüntüleri `raporlar/ekran_2026-12-16/` altına; Mehmet'e gitmeden önce Dieter ve Don bakar. PR'lar hazır olunca dur, Mehmet'e sor.
-   6. **YAPMA:** kutu açılışı ve eşya alanı (karar 10, tasarım ve veri bekliyor); arka planda dinleme; önizlemede ortalama puan.
+T00000000000. **[16 Ara 01:30 · TEK GEÇERLİ TANIM. Bu madde T0000000000/H4 ve T000000000.3'ün yerine geçer; çelişirse bu madde geçerli. Kod yazma ve PR açma serbest. Birleştirme, canlıya yazma, sunucu ve mağaza yayını Mehmet'in "yap"ıyla.]** Mehmet'in 10 gözlemi. Kaynak: `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` → **"Tur 4"** bölümü. Metinler: "Kullanıcıya giden metinler (SON HÂL)" ve "Son metin değişiklikleri (Tomris, tur 4)" tabloları; ikisi çelişirse tur 4 tablosu geçerli.
+   **A. Sunucu, sürüm beklemez (EN ÖNCE):**
+      1. **Durum (salt okuma):** Şunları kontrol et:
+         - H3 (#70, `master` 13 Ara 23:11) canlıda mı?
+         - H1 (T000000000.1, 1. durak her zaman açık ve günlük haktan düşmüyor) yapıldı mı? Yerel depoda dal görünmüyor.
+         - H2 ara çözümü (T0000000000.5) yapıldı mı?
+      2. Yapılmayanları tek sunucu PR'ında kodla: H1, H2 ara çözümü ve aşağıdaki 3. madde. Testler T000000000.4'te.
+      3. **Okurun seçtiği saatte push (Mehmet 16 Ara 00:51: "Kullanıcı kaçta isterse o saatte bildirim gider"):**
+         - `NotificationDispatchService.cs:459` genel gece bandı yalnız saatini sunucunun seçtiği gönderimlere uygulanır (öğrenilen saat, varsayılan, kampanya, geri kazanım).
+         - Okurun `ReminderLocalHours` ve seri saati olarak kendi seçtiği saatte gönderim bandın dışında da gider.
+         - `MobileController.cs:227` 09–22 reddi kalkar.
+         - Test: 08:00 ve 23:00 seçen okura o saatte gider. Seçimi olmayan okura 02:00'de gitmez.
+      4. Baba Yaga (1045) vurgu kayması:
+         - Son sayfada sunucunun cümle listesi ile istemcinin vurgu aralıklarını yan yana çıkar.
+         - Kalın satır (`**`/`#`) cümle sayımını kaydırıyor mu? Neden bul, düzelt.
+         - Son sayfasında `**` ya da `#` geçen diğer metinleri tara.
+         - Düzeltme sunucudaysa bu PR'a, istemcideyse 53'e.
+      5. PR hazır olunca dur, Mehmet'e sor (dağıtım).
+   **B. Veri (salt okuma) → `raporlar/2026-12-16_veri_gozlemler.md`:**
+      - K1a: Son 30 gün, yarım kalan metinlerin yüzde kaçı yolculuk dışı? **%25'in altındaysa kartı (C4) yapma.** Yerine yalnız yolculuk kartında "Devam et" ve Kitaplar'daki mevcut rafın son 3 yarım metne genişlemesi.
+      - K1b: Gerçek ödeme yapan her müşterinin ödemeden önceki son 3 olayı: onboarding, yolculuk kartı, kilitli kitap, sınır ya da seri.
+      - K4: 52'den beri `avatar_item_earned` sayısı. Başlangıç yolculuğunda 2. durağı bitirenlerin 3. durağa geçme oranı (52 öncesi taban).
+      - K5: 51'den beri `abandon_reason_shown/answered` dağılımı.
+      - K6: Mehmet'in hesabını panelden bul (e-postası ya da misafir cihazı). 52'den beri seri geçmişi, `streak_celebration_shown`, o günlerde XP kazanıp kazanmadığı (günlük tavan dolunca okuma seriyi işletmiyor olabilir). Kutlama neden çıkmadı? Kod hatasıysa 53'e.
+      - K7: Son 14 günde ses açılan okuma oturumu oranı.
+      - K8: Her metin için seviye, kelime sayısı, başlatan, bitiren, bitirme oranı, ortanca süre ve bırakmanın sayfa dağılımı. Aynı seviye içinde kelime sayısına göre üç dilim, dilim başına en az 30 başlatan, 30 gün; yetmezse 60 gün.
+   **C. Sürüm 53, tek konu "satış anı ve devam yolu", bu sırayla:**
+      1. T00000000 (izin altyapısı ve indirimsiz deneme sonu ekranı), o maddedeki tanımla.
+      2. Zil (karar 3'):
+         - Kartta geniş "Yarın hatırlat" düğmesi kalkar. Seviye ve "yarın açılır" satırlarının sağına zil gelir: 44×44 pt, altında yazı.
+         - Kurulan zaman ve durak cihazda saklanır. Bekleyen bildirim varsa zil "kurulu" çizilir. "Bugün/Yarın" her çizimde yeniden hesaplanır.
+         - Kurulmuşken dokununca: "Tamam" / "Saati değiştir" (her saat seçilebilir) / "Vazgeç".
+         - İzin yoksa izin metni ve "Ayarlara git".
+         - Bitiş panelindeki "Yarın hatırlat" da aynı kalıcı durumu kullanır.
+      3. Hatırlatma bildirimi metni (`journeyReminderTitle/Body`): tur 4 tablosu. Durağın Türkçe adı (`titleTr`) varsa kullanılır.
+      4. "Kaldığın yer" kartı (K1a şartıyla):
+         - Koşullar: yolculuk dışı, son 14 günde açılmış, bitmemiş. Birden çoksa en son açılan.
+         - Aynı metinde 3 kez görülüp dokunulmazsa o metin için bir daha çıkmaz.
+         - Sayfa sayısı yazılmaz, ilerleme çubuğu var.
+         - Erişimi kapalıysa Premium değişkeni çıkar, **ama yalnız A1'de H3 canlıda doğrulandıysa**.
+         - Kart yolculuk kartının üstünde durur.
+         - "Neden bıraktın" kartı (`abandon_reason_strip`) ve sebep bağlantısı kaldırılır.
+         - Yolculuk durağı yarıdaysa yolculuk kartının düğmesi "Devam et" olur.
+      5. H2 istemci: "Bugün ücretsiz" etiketi yalnız `canUnlockToday` doğruysa görünür. Hak bittiyse etiket "Yarın ücretsiz" olur (T0000000000.3).
+      6. Olaylar:
+         - `continue_card_shown/tapped` {kilitli}
+         - `reminder_bell_tapped` {durum: kur/kurulu/saat_degistir/vazgec}
+         - `journey_card_premium_tapped`
+         - `daily_unlock_limit_reached`
+      7. Ekran görüntüleri `raporlar/ekran_2026-12-16/` altına: küçük ekran ve en büyük yazı. Dieter ve Don bakar. PR'lar hazır olunca dur, Mehmet'e sor.
+   **D. 54'e kalanlar, 53'te YAPMA:**
+      - Yıldız
+      - Ekranın 10 dk açık kalması
+      - Eşya eşiği değişikliği (gözlük 2. durakta)
+      - Kutu açılışı ve "Kullan"
+      - Eşya alanı (Kent katman maliyetini yazacak)
+      - Arka planda dinleme (Kent iş büyüklüğünü yazacak)
 
 T0000000000. **[13 Ara 11:05 · ACİL, gerçek kullanıcı etkisi. Sunucu kısmı sürüm beklemez; birleştirme ve dağıtım Mehmet'in "yap"ıyla.]** Mehmet'in telefonundan üç hata · `raporlar/2026-12-13_misafir_ekran_hatalari.md`
    1. **H3, sunucu:**
@@ -39,7 +74,7 @@ T0000000000. **[13 Ara 11:05 · ACİL, gerçek kullanıcı etkisi. Sunucu kısm�
       - `home_hero_carousel.dart:297`: "Bugün ücretsiz" etiketi yalnız `canUnlockToday` doğruysa görünür; hak bittiyse "Yarın ücretsiz".
       - Raf, ön izleme ve "Bugün aç" düğmesi de aynı kontrolden geçer.
       - Ekle: l10n `heroFreeTomorrowChip` = "Yarın ücretsiz".
-   4. **H4, istemci (53):**
+   4. **[YERİNE GEÇTİ → T00000000000/C4, 16 Ara: "neden bıraktın" sorusu tamamen kalkıyor; bu alt maddeyi yapma]** **H4, istemci (53):**
       - `abandon_reason_strip.dart`, rapordaki yeni kart: Devam et ana düğme, sebep küçük bağlantıda.
       - Kart yalnız okurun metne erişimi varsa çıkar.
       - Cevaptan sonra kart kaybolmaz, Devam et yerinde kalır.
@@ -55,7 +90,7 @@ T000000000. **[13 Ara 01:07, MEHMET KARARI: "İlk durak metni tamamen ücretsiz 
       - `JourneyService.openStop` ve `FreeUnlockService`: 1. durak açılınca günlük hak **harcanmaz**. Okurun o günkü hakkı başka bir metin için duruyor olmalı.
       - Okuyucunun erişim denetimi (metin açma, ses, quiz): 1. durak metni ücretsiz okura açık. `StoryAccess.cs` ve okuma uçlarına bak.
    2. **Eski sürümler:** sunucu `Open` döndürdüğü için 50 ve 52 düğmesi "Oku" olur. Uygulamada ayrıca bak: `journey_models.dart:184–192` bir sonraki durağın durumunu istemcide tahmin ediyor. Yeni yolculuğa geçişte 1. durak yanlışlıkla `tomorrow` görünmesin.
-   3. **İlgili düzeltme (ekip önerisi, 53):** ücretsiz durak `tomorrow` olduğunda ana düğme "Yarın açılır", altta küçük bağlantı "Beklemeden okumak için Premium". Ücretsiz durağın düğmesinde "Premium" kelimesi geçmez (`journey_home_card.dart` `buttonLabel`).
+   3. **[YERİNE GEÇTİ → T00000000000/C2, 16 Ara: 1. durak H1 ile hiç "yarın" olmuyor; 2.+ duraklarda ana düğme "Premium'la şimdi oku" + zil; bu alt maddeyi yapma]** **İlgili düzeltme (ekip önerisi, 53):** ücretsiz durak `tomorrow` olduğunda ana düğme "Yarın açılır", altta küçük bağlantı "Beklemeden okumak için Premium". Ücretsiz durağın düğmesinde "Premium" kelimesi geçmez (`journey_home_card.dart` `buttonLabel`).
    4. **Testler:**
       - Ücretsiz okur, hakkını başka metne harcamış; yolculuğun 1. durağı yine `Open`, açılıyor, hak sayacı değişmiyor.
       - Ücretsiz okur, hakkı duruyor; 1. durağı açıyor; hak hâlâ 1.
@@ -90,7 +125,7 @@ T00000001. **[13 Ara 01:00 · SALT OKUMA, kod yok. Sayfanın yeniden yazımı Me
    3. Ücretsiz okurlardan geçen hafta günlük açma sınırına 2 ya da daha fazla kez takılanların sayısı (Premium satırının kaç kişiye çıkacağı).
    4. 52 sürümündeki haftalık özet sayfasının ekran görüntüsü (simülatör, okumuş bir hesapla). Ekip, Mehmet'in "amatörce" dediği hâli görmek istiyor.
 
-T0000000. **[13 Ara 00:40, Mehmet: 52 görselsiz şimdi çıkar; görseller hazır olunca yeni sürüm (iOS), Play'e hazır olunca. Hesap: sarah (Id 68). Sarah'nın serisi 0'dı (son etkinlik 11 Ara); seri yalnız quiz ve kelime çalışmasıyla artıyor, bu yüzden editör 13, 14 ve 15 Ara'da simülatörde `critique_daily_quiz_test` ile Sarah'ya Günün Quizi'ni gerçekten oynatıyor; çekim 15 Ara, seri 3. Defterde 71 kelime var. Android telefon yok: emülatör kurulacak. iPhone 16 Pro Max yerine aynı çözünürlükte 17 Pro Max.]** **Mağaza görselleri için ham ekranlar (Mehmet 13 Ara 00:02 "onayladım"; liste `raporlar/2026-12-12_magaza_aso_ve_gorseller.md` → "Görseller: odak değişti").** Yayına yazma yok, yalnız ekran alma.
+T0000000. **[13 Ara 00:40, Mehmet: 52 görselsiz şimdi çıkar; görseller hazır olunca yeni sürüm (iOS), Play'e hazır olunca. Hesap: sarah (Id 68). Sarah'nın serisi 0'dı (son etkinlik 11 Ara); seri yalnız quiz ve kelime çalışmasıyla artıyor (16 Ara düzeltme: okuma da XP kazandırdıysa seriyi işletiyor, `ReadingSessionService.cs:166`; Sarah planı yine geçerli), bu yüzden editör 13, 14 ve 15 Ara'da simülatörde `critique_daily_quiz_test` ile Sarah'ya Günün Quizi'ni gerçekten oynatıyor; çekim 15 Ara, seri 3. Defterde 71 kelime var. Android telefon yok: emülatör kurulacak. iPhone 16 Pro Max yerine aynı çözünürlükte 17 Pro Max.]** **Mağaza görselleri için ham ekranlar (Mehmet 13 Ara 00:02 "onayladım"; liste `raporlar/2026-12-12_magaza_aso_ve_gorseller.md` → "Görseller: odak değişti").** Yayına yazma yok, yalnız ekran alma.
    - Derleme: `chore/release-1.0.5-52`, iOS simülatör **iPhone 16 Pro Max (1320×2868)**, açık tema, Türkçe. Saat 09:41, tam pil (`xcrun simctl status_bar ... override`).
    - Hesap: demo hesap, **gerçekten birkaç gün okumuş** hâlde (seri ≥3 gün, yolculukta 2 durak geçilmiş, defterde 20+ kelime). Yoksa önce okut; sahte sayı girme.
    - 8 ekran, `store_metadata/appstore/screenshots/raw_v3/01..08.png`:

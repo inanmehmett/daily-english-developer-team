@@ -13,10 +13,10 @@
 **Kod (doğrulandı):**
 - `home_page.dart:1084`: `ContinueReadingCard` yalnız `JourneyHomeCard`'ın **yedeği**. Sunucu yolculuk verince hiç çizilmiyor.
 - `home_page.dart:1115, 1132, 1264`: yarıda kalan metinler (`_continueReadingIds`) vitrin ve raflardan **bilerek çıkarılıyor**.
-- Sonuç: yolculuk dışında yarıda kalan bir metne ana sayfadan dönülemiyor. Kitaplar sekmesinde de "devam eden" bölümü yok.
+- Sonuç: yolculuk dışında yarıda kalan bir metne ana sayfadan dönülemiyor. **Düzeltme (tur 4):** Kitaplar sekmesinde en üstte yarım kalan son kitabın rafı **var** (`book_list_page.dart:462`, `_buildContinueShelf`). Toplantıda "yok" demiştik, yanlıştı.
 - **Ekibin hatası:** 10 Ara toplantısında "Kaldığın yer kartı zaten var" denip iş kapatıldı (`raporlar/2026-12-10_surum51_planlama_toplantilari.md:180`). Kart vardı ama yolculuk varken hiç görünmüyordu. Koda bakıldı, koşula bakılmadı.
 
-**Veri (depoda, 10 Ara):** Kayıpların %28'i "metni açtı, bitirmedi" basamağında. Bırakanların ilerleme kaydı olanların %75'i 1. sayfada kalmış. Hiç okumadan gidenlerle birlikte kaybın %55'i değer görmeden gidiyor. Kaynak: `raporlar/2026-12-10_kullanici_kayip_noktalari.md`.
+**Veri (depoda, 10 Ara):** Kayıpların %28'i "metni açtı, bitirmedi" basamağında. Bırakanların ilerleme kaydı olanlarda 1. sayfada kalanlar en çok %75 (raporun kendi düzeltmesine göre üst sınır). Hiç okumadan gidenlerle birlikte kaybın %55'i değer görmeden gidiyor. Kaynak: `raporlar/2026-12-10_kullanici_kayip_noktalari.md`.
 
 **Tur 1**
 - **Don:** Yolculuğu seçmeli yapmak (her gelene "başlamak ister misin?" diye sormak) karar yükünü geri getirir; yolculuğun var oluş sebebi bu. Onboarding'e soru da eklenmez (Mehmet'in kuralı). Sorun yolculukta değil, devam yolunun kapanmış olmasında.
@@ -128,7 +128,7 @@
 
 ## 8. Okuma parçaları uzun mu? Kısa ve uzun metinlerin bitirme oranları
 
-**Elde olan (10 Ara, metin başına tek ölçüm, hipotez):** İki örnekten kesin bir şey çıkmıyor. Two Cups (A1, 217 kelime) %59 bitirilmiş, Baba Yaga (A2, 446 kelime) %40. Bırakmaların çoğu 1. sayfada, ilk dakikada oluyor (ortanca 51 sn). Bu da sorunun uzunluk kadar açılış sayfası olabileceğini gösteriyor.
+**Elde olan:** Güvenilir metin bazlı veri yok. 10 Aralık raporunun metin tablosu olay sayımı hatası yüzünden aynı raporun içinde geri çekildi; tur 1'de oradan sayı alınmıştı, silindi (tur 4). Bırakmanın ortanca 51. saniyede, çoğunlukla 1. sayfada olması (üst sınır) açılış sorununa işaret edebilir; hipotez.
 
 **Tur 1**
 - **Charles:** "Kısa metin daha çok bitirilir" beklenen bir sonuç; anlamlı olan **farkın büyüklüğü**. Seviye içinde karşılaştırmak şart: A1 metinleri hem kısa hem kolay, karıştırırsak uzunluğu değil seviyeyi ölçeriz.
@@ -250,3 +250,122 @@ Ekip her bulguyu karara bağladı. Koda dayanan iddialar yeniden kontrol edildi:
 
 ## İtirazlar
 Her maddenin "Tur 2" bölümünde, kabul edilip edilmediğiyle birlikte.
+
+---
+
+## Tur 4: Mehmet'in kararı ve bağımsız denetim (16 Ara 00:51 sonrası)
+
+**Mehmet'in kararı (00:51):** "Kullanıcı kaçta isterse o saatte bildirim gider." B18 kapandı.
+- README madde 9 güncellendi: okurun kendi seçtiği saatteki hatırlatma kuralın dışında. Gece bandı (09:00–23:00 dışı) yalnız saatini bizim seçtiğimiz bildirimlere uygulanır.
+- Koddan çıkan iki iş:
+  - Uygulama okurun seçtiği hatırlatmayı zaten o saatte kuruyor (`notification_service.dart:37`).
+  - **Sunucu kurmuyor.** `NotificationDispatchService.cs:459` genel bandın dışındaki her push'u atlıyor. Onboarding'de "Sabah" seçenin saati 08:00, push'u 09:00'da gidiyor. 23:00 sonrası seçen hiç push almıyor. `MobileController.cs:227` seri saatini 09–22 dışında reddediyor.
+  - Bu kısıtlar okurun kendi seçtiği saatler için kalkıyor.
+
+**Bağımsız denetim** (taslağı görmemiş ayrı alt ajan, 26 bulgu). Mehmet'in sorusu: "Hata yaptık mı, unuttuğumuz yer var mı, vasat iş yapıyor muyuz?"
+- Denetçinin hükmü: "vasatın biraz üstünde, ama para hedefine göre zayıf". Ekip bu hükmü kabul etti.
+- Ekibin kendi koda karşı kontrolü üç hata daha buldu:
+  - Kitaplar sekmesinde "devam" rafı var; toplantıda "yok" demiştik.
+  - Hatırlatma bildiriminin başlığı ("Hikâyen açıldı: {title}") bildirim kuralı 4'e (ad yalnız gövdede, Türkçe) ve kural 8'e (22 karakter) aykırı.
+  - Sunucunun gece bandı, yukarıda.
+
+### Hatalarımız (kabul)
+1. **Satışa en doğrudan dokunan işi unuttuk.** Deneme sonu ekranı ve izin altyapısı (T00000000) 53'e planlıydı; toplantıda hiç anılmadı. Kendi 13 Aralık raporumuz "satış etkisi buradan gelir" diyordu. **53'te 1. sıraya alındı.**
+2. **H3'ü unuttuk:** Bir kez açılan metin sonradan kapanıyordu. Düzeltme #70 ile 13 Ara 23:11'de `master`'a birleşti. Canlıda olup olmadığı doğrulanacak. Yeni kartın "Bu hikâye Premium'da" hâli H3 canlıda doğrulanmadan açılmaz; aksi hâlde okurun açtığı metni ona satarız.
+3. **H1 (yolculuğun 1. durağı ücretsiz) kodlanmamış görünüyor.** Yerel depoda bu iş için dal ya da commit yok; son fetch 13 Ara. 52'de yeni okur ilk durakta "Premium'la şimdi oku" görüyor olabilir. **Sunucuda en önce bu yapılacak.** Dağıtım için Mehmet'in "yap"ı gerekiyor. Bunu Mehmet'e ayrıca sormamıştık.
+4. **Kuyrukta birbiriyle çelişen üç madde bıraktık:** H4 kartı, T000000000.3 ("ücretsiz durakta Premium kelimesi geçmez") ve karar 3. Editör yukarıdan aşağı işlediği için ikisini birden yapabilirdi. H4 ve T000000000.3 "[YERİNE GEÇTİ]" diye işaretlendi; tek geçerli tanım T00000000000.
+5. **Karar 3, yazılı kuralımızı tek cümleyle ezdi:** "Teklif olan her ekranda ücretsiz yol aynı görünürlükte" (`ortak/butun_plan.md`). Kural açıkça değiştirildi (aşağıda, karar 3').
+6. **"Bir derleme, bir konu" kuralını çiğnedik:** 53'e sekiz konu koymuştuk. Kapsam ikiye bölündü (aşağıda).
+7. **Geri çekilmiş veriyi kullandık:** Karar 8'deki "Two Cups %59, Baba Yaga %40" ve "%75" sayıları. Silindi ya da düzeltildi.
+8. **Karar 4'te eldeki veriye bakmadık.** Başlangıç yolculuğu 4, köprü 6 durak (`raporlar/2026-12-11_yolculuk_plani.md`). Başlangıcı bitiren okur %22 (18/83), köprüyü açan 0/18 (`raporlar/2026-12-11_profil_resmi.md`). Yani okurların beşte dördü ilk ödülü hiç görmüyor. "Kural doğru çalışıyor" deyip geçmek vasat bir cevaptı. Karar 4' aşağıda.
+9. **Mehmet'in üç isteğini ölçülemeyen eşiklerin arkasına ittik:** kutu ("100 kazanan" eşiği pratikte hiç aşılmaz), önizleme puanı (tanımsız "yeterli"), arka planda dinleme (%25, kaynaksız). Bu, adı konmamış bir retti. Aşağıda düzeltildi.
+10. **"Kullan" kelimesini gerekçesiz değiştirdik.** Mehmet "Kullan" demişti; "Tak" elendikten sonra da "Avatarıma ekle"ye geçtik. Tomris tur 4'te baktı: "Kullan" üç eşyada da doğru Türkçe. Mehmet'in kelimesi geri geldi.
+11. **Metinler kendi içinde çelişiyordu:** Zilde "Bugün/Yarın" yazarken iletide sabit "Yarın" vardı. Hatırlatma saatinin kaynağı da iki farklı yazılmıştı. Kod: `dailyReminderHours.first`, yani onboarding dilimi (Sabah 8, Öğle 12, Akşam 20, Gece 22) ya da Bildirimler sayfasında seçilen saat; ikisi de yoksa 19:00.
+12. **Karar 10, onaylı K64 alevini küçültüyordu** ve rozet için iki farklı kural yazmıştık. Düzeltildi: alev olduğu gibi kalıyor.
+13. **Toplantı kuralları eksik kaldı:** mağaza durumu iki konsoldan okunmadı (yalnız Mehmet'in sözü var), Türkçe sorumlusu masada yoktu, Sean'ın "yaygın bir sosyal kanıt" sözü ve bazı eşikler kaynaksızdı. Eşikler aşağıda "başlangıç değeri, veriyle değişir" diye işaretlendi.
+14. **10 Aralık'taki bir karar sessizce düştü:** "Yarım metin ikinci kez açılmazsa daha kısa metin öner". Karar 8'in verisine bağlandı.
+
+### Kontrolde düzeltilen olgular
+- **Okuma seriyi işletiyor.** `ReadingSessionService.cs:166`, XP kazanıldıysa. Kuyruktaki "seri yalnız quiz ve kelimeyle artar" notu yanlıştı, düzeltildi. Kenar durum: günlük XP tavanı dolduysa okuma seriyi işletmiyor olabilir. Karar 6 teşhisine eklendi.
+- **Sesli okumada ekran kararmıyor:** ses sayfayı kendisi çeviriyor (`audio_controller.dart:1498`). Kararma sessiz okumada oluyor: sayfa süresi 90 sn ile 6 dk arası (`reading_session_tracker.dart:31–32`). 10 dakika bu en uzun sürenin üstünde (doğrulandı). Asıl kayıp, ekran kilitlenince sesin durması.
+
+### Güncellenen kararlar (tur 4; önceki metinle çelişirse bunlar geçerli)
+
+**Kapsam: iki derleme, her biri tek konu.**
+| | Konu | İçerik |
+|---|---|---|
+| **Sunucu, sürüm beklemez** | Hatalar ve saat | H1, H3'ün canlıda doğrulanması, H2 ara çözümü, okurun seçtiği saatte push, Baba Yaga düzeltmesi sunucudaysa |
+| **53** | **Satış anı ve devam yolu** | 1) Deneme sonu ekranı ve izin (T00000000). 2) Zil, kalıcılık ve saat değiştirme (karar 2, 3'). 3) Hatırlatma bildirimi metni. 4) "Kaldığın yer" kartı ve "neden bıraktın"ın kaldırılması (karar 1, K1a şartıyla). 5) H2 istemci etiketi. 6) Baba Yaga düzeltmesi istemcideyse |
+| **54** | **Ödül ve okur sesi** | Eşya eşiği (4'), kutu açılışı ve "Kullan" (10'), eşya alanı, yıldız (5), ekran 10 dk (7) |
+
+- 53 ve 54 arasında en az 2 hafta olacak. Böylece iki konunun etkisi kabaca ayrılır.
+- Kontrol grubu yine yok. Mehmet'in 11 Aralık kuralı hatırlatmayı okurdan saklamamayı söylüyor; 9 Aralık ilkesi de bütün olarak düzenlemeyi istiyor. Denetçi ilkenin ilk kullanımında bir tutma grubu olduğunu hatırlattı. Ekip ret kararında kaldı. Nassim şerhini yineledi.
+
+**Karar 3' (zil ve ücretsiz yol kuralı).**
+- `ortak/butun_plan.md` kuralı açıkça değişti. Eski kural: "ücretsiz yol aynı görünürlükte". Yeni kural: "Ücretsiz yol aynı kartta, adıyla ve dokunulabilir hâlde görünür. Boyutu Premium düğmesiyle eşit olmak zorunda değil."
+- Gerekçe: Mehmet'in kendi tasarım isteği (zil), satış anının netleşmesi ve README madde 9 testi (okur nasıl yaptığımızı bilse rahatsız olmaz).
+- T000000000.3 ("ücretsiz durakta 'Premium' kelimesi geçmez") H1 ile anlamını yitiriyor: 1. durak artık hiç "yarın" olmuyor. 2. ve sonraki duraklarda "Premium'la şimdi oku" dürüst bir teklif, çünkü durak gerçekten yarın açılıyor.
+- Zil kurulu hâldeyken dokununca üç seçenek: "Tamam", "Saati değiştir", "Vazgeç". Saat seçici her saati kabul eder (Mehmet 00:51).
+- **Ölçü:** Taban küçük (10 Ara: bitiş ekranındaki soruya bir ayda 5 dokunuş). Bu yüzden oran yerine mutlak sayılar 4 hafta izlenir: zile dokunan, kartta Premium'a dokunan, ertesi gün dönen ücretsiz okur. Geri alma şartı: kartta Premium'a dokunma artmaz **ve** ertesi gün dönüş düşerse eski geniş düğmeye dönülür.
+
+**Karar 1' (kart).**
+- Kart koşulu: 14 gün. Birden çok yarım metin varsa en son açılan gösterilir.
+- **Şart (K1a):** Son 30 günde yarım kalan metinlerin %25'ten azı yolculuk dışıysa kart yapılmaz. Bunun yerine yalnız yolculuk kartındaki "Devam et" yapılır ve Kitaplar'daki mevcut raf son 3 yarım metni gösterecek şekilde genişler.
+- "Yarım kalanlar" adıyla yeni bir raf yapılmıyor (raf zaten var).
+- Ölçü: yarıda kalan metnin 7 gün içinde bitirilme oranı, 53 öncesi ve sonrası. Bu ölçü kartı görmüş olmayı gerektirmiyor.
+
+**Karar 4' (eşya eşiği, ekip kararı, hipotez).**
+- Gözlük: ilk yolculuğun **2. durağı** bitince.
+- Atkı: ilk yolculuk bitince.
+- Çay: ikinci yolculuk bitince.
+- Gerekçe: Okurların %78'i başlangıç yolculuğunu bitirmiyor. İlk ödül ilk iki günün içine çekiliyor, böylece "başardım" hissi dönüş kararından önce geliyor.
+- Görseller birikimli (`{hayvan}_{0,1,2}`), sıra değişmediği için yeni görsel gerekmiyor. Sunucu aşama hesabı değişir; geriye dönük atama aynı kuralla ve kutlamasız.
+- Ölçü: 2. durağı bitirenlerde 3. durağa geçme oranı. Taban, 52 öncesi verisi.
+
+**Karar 10' (kutu, "Kullan", eşya alanı).**
+- Kutu ve "Kullan" 54'te yapılır. "100 kazanan" eşiği kaldırıldı: 4' ile gözlüğü çok daha fazla okur kazanacak.
+- Tasarımı ekip verir (README: Mehmet'e soru değil, sonuç). K64'te olduğu gibi video Mehmet'e gösterilir.
+- Kutu açılan gün K64 alevi **tam** hâliyle gösterilir. Rozet aynı gün kısa şerit olur, ertesi güne taşınmaz. Kutu başlığı yine "{n} hikâye, bir yolculuk. Gözlük artık senin." Gözlük ilk yolculuğun 2. durağında geldiği için gözlükte başlık şöyle: "İki hikâye geride kaldı. Gözlük artık senin." Tomris, "bitti" kelimesini ses kuralı 4 yüzünden kullanmadı.
+- **Eşya alanı:** Görseller birikimli olduğu için eşyayı tek tek gösterip gizlemek yeni katmanlı görsel ister: 6 hayvan × eşya katmanları. Kent maliyeti 54 planlamasında yazar. O zamana kadar profilde eşyalar listelenir, hepsi birlikte göster/gizle (mevcut anahtar).
+
+**Karar 5' (yıldız).**
+- 54'te toplanmaya başlar.
+- Önizlemede ortalama şu şartla açılır: en az 20 oyu olan metin sayısı 30'a ulaşınca. Gösterim yarım yıldızlı, Mehmet'in istediği gibi. "Yeterli" artık tanımlı.
+- Olay: `story_rating_shown` eklendi.
+
+**Karar 7' (ekran ve dinleme).**
+- 10 dakika kuralı 54'te.
+- **Arka planda dinleme Premium'a bağlanmaz.** Temel bir düzeltmeyi satışa çevirmek olur; denetçi ve Don aynı fikirde, ekip kabul etti. %25 eşiği kaldırıldı.
+- Kent 54 planlamasından önce iş büyüklüğünü yazar. Öneri: dinleme süresi okuma süresinden ayrı sayılır, XP doğrulaması bozulmaz.
+
+**Karar 8'.**
+- Dilim başına başlatan eşiği 100 yerine **30**. Pencere 30 gün; yetmezse 60 güne uzar.
+- Kısa ve uzun metin arasındaki 10 puan eşiği başlangıç değeri; veriye göre değişebilir.
+- "Yarım metin ikinci kez açılmazsa daha kısa metin öner" kararı bu verinin sonucuna bağlandı.
+
+**Karar 6'.**
+- Teşhise iki soru eklendi: (a) okuma seriyi artırdı mı (XP tavanı), (b) Mehmet'in hesap kimliği. Hesap kimliğini editör panelden Mehmet'in e-postası ya da cihazından bulur; Mehmet'e sorulmaz.
+
+### Son metin değişiklikleri (Tomris, tur 4)
+| Yer | Metin |
+|---|---|
+| Kurulunca ileti | "Tamam, {Bugün/Yarın} saat {saat} için hatırlatma kurduk." |
+| Kurulmuşken pencere | "{Bugün/Yarın} saat {saat} için hatırlatma kurulu." Düğmeler: "Tamam" / "Saati değiştir" / "Vazgeç" |
+| Hatırlatma bildirimi | Başlık: "Yeni hikâyen açıldı" (19 karakter). Gövde: "{Türkçe ad} hazır. Yolculuğun kaldığın yerden devam ediyor." Türkçe ad yoksa: "Sıradaki hikâyen hazır. Yolculuğun kaldığın yerden devam ediyor." |
+| Kutu düğmeleri | "Kullan" / "Şimdi değil"; altta küçük: "Eşyalarım'dan istediğin zaman kullanabilirsin." |
+| Profil | "Eşyalarım"; tek anahtar "Eşyalarım görünsün" (54'te katman maliyeti netleşene kadar) |
+| Kilitli eşya | Gözlük: "İlk yolculukta 2. hikâyeden sonra". Atkı: "İlk yolculuğu tamamlayınca". Çay: "İkinci yolculuğu tamamlayınca" |
+
+### Turlarda elenenler (tur 4)
+- Tek derlemede sekiz konu.
+- "Kitaplar'a yeni Yarım kalanlar rafı" (raf zaten var).
+- "100 kazanan" kutu eşiği.
+- "%25 ses" eşiği ve "arka planda dinleme Premium" fikri.
+- "Avatarıma ekle".
+- "Hikâyen açıldı: {title}" bildirim başlığı.
+- Rozetin ertesi güne taşınması.
+- Kutu gününde alevin küçültülmesi.
+
+### Mehmet'e çıkan
+- Sunucu PR'ı (H1 + H2 ara çözümü + okurun seçtiği saatte push) hazır olunca dağıtım için "yap". Editör hazır olunca soracak.
+- Başka soru yok.

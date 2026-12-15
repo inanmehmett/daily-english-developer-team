@@ -1,5 +1,7 @@
 # Güncel iş listesi – tek görev kaynağı
 
+> **16 Ara 2026:** Bu liste 26 Kasım'dan beri güncellenmedi. Güncel iş: `ortak/editor_kuyrugu.md` (en üstte T00000000000) ve `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md`.
+
 **Son güncelleme:** 26 Kasım 2026 (editör). Mehmet'in sözüyle ("hepsi onaylı, yap") sadeleştirildi. 26 Kasım'a kadarki liste ve Mehmet'in bütün doğrudan sözleri: `raporlar/2026-11-26_is_listesi_arsivi.md`.
 
 

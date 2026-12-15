@@ -28,7 +28,7 @@ Kullanıcının her adımı bir durakla biter ve her bitişte iki kapı vardır:
 | **Satın al'a basıp vazgeçen** | Ekran kapanmaz: "Aylık planla başla" · ertesi gün tek hatırlatma | — | Ödeme adımındaki 10/14 kaçak |
 
 ## Kurallar
-- Bir ekranda tek ana eylem; teklif olan her ekranda ücretsiz yol aynı görünürlükte.
+- Bir ekranda tek ana eylem; teklif olan her ekranda ücretsiz yol aynı kartta, adıyla ve dokunulabilir hâlde görünür; boyutu Premium düğmesiyle eşit olmak zorunda değil (16 Ara 2026 değişikliği, gerekçe `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` tur 4, karar 3'; önceki hâli: "ücretsiz yol aynı görünürlükte").
 - Ekranı kesen teklif: ilk oturumda en çok iki (onboarding sonu, durak 2 bitişi), sonra günde bir. Şerit, kilit ve bitiş ekranındaki ikinci kapı kesme sayılmaz.
 - Sahte aciliyet, geri sayım, utandıran ret yok (README madde 9).
 - Sayılar yalnız doğru olanlar; fiyat mağazadan.
