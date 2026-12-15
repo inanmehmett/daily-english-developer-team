@@ -35,7 +35,33 @@ T000000000000. **[16 Ara 01:15 · SIRA BURADAN. Mehmet 01:03: "Adım adım ve do
          - Uygulama arka plana gidip gelince.
          - Tablodaki bütün "hayır" satırları düzeltmeden sonra tekrar denenir. Görüntüler Dieter'e.
       6. **Bitti tanımı:** Taramadaki her satır "evet". Mehmet'in telefonunda seriden sonra profil doğru.
-   - **Adım 3 (54, "kutlama anları"):** alev, eşya kazanma ekranı (rozet ailesinden), gözlük 2. durakta. Önce N2'nin kanıtı.
+   - **Bozuk çalışan, 53'e girer: seri kutlaması gerçek akışta çıkmıyor (Mehmet 16 Ara 01:45: "Test kısmında çalışıyor ama gerçekte hiç görmedim.")**
+      - Test menüsünde çalışması, çizimin sağlam olduğunu gösteriyor. Sorun tetiklemede.
+      1. **En güçlü aday neden (kodda bulundu, kanıtla doğrula):**
+         - `StreakMilestone.claim` (`streak_milestone_page.dart:39`) iki şartla kutlama açıyor: `XPStateService.lastActivityAt` bugün olmalı ve seri tam 1 artmalı.
+         - `lastActivityAt`'i yalnız iki yer yazıyor: okuma bitişi (`reading_session_service.dart:159`, `syncAfterActivity`) ve SignalR `streakUpdated` (`main.dart:1151`).
+         - **Günün Quizi, metin quizi ve kelime çalışması** sunucuda seriyi artırıyor ama uygulama `noteActivity` çağırmıyor. SignalR bildirimi ulaşmazsa seri sonradan genel yenilemeyle gelir, şart tutmaz, kutlama çıkmaz.
+         - Okuma yolunda da başka bir sorun olabilir: yerel önbellekteki seri sunucudakinden farklıysa "tam 1 artış" şartı tutmuyor olabilir.
+      2. **Kanıt (önce bu, `raporlar/2026-12-16_seri_kutlama_teshis.md`):**
+         - Simülatörde **test menüsü kullanmadan**, yeni hesapla dört akışı ayrı ayrı dene: (a) ilk hikâyeyi bitir, (b) ertesi gün (saat ileri) yalnız Günün Quizi, (c) yalnız kelime çalışması, (d) metin quizi.
+         - Her biri için yaz: kutlama çıktı mı, `streak_celebration_shown` düştü mü, `previous`/`current`/`lastActivityAt` değerleri (geçici log).
+         - Mehmet'in hesabında son 14 günün seri artışları ile `streak_celebration_shown` olayları yan yana.
+      3. **Düzeltme:** Seriyi artırabilen her etkinlik, sunucu cevabından sonra okuma yolundaki gibi `syncAfterActivity` çağırır: okuma, Günün Quizi, metin quizi, kelime çalışması. Kutlama, sunucunun döndürdüğü önceki ve yeni seriyle tetiklenir; yerel önbelleğe dayanmaz.
+      4. **Halkalar küçülsün (Mehmet: "daireler bir tık küçük olsun, fazla büyük geldi"):**
+         - Seri kutlamasındaki halkaların çapı %15 küçülür. Alev, başlık ve şerit yerinde kalır.
+         - Önce ve sonra görüntüsü (1. ve 7. gün, SE 3 ve büyük ekran) Dieter'e, sonra Mehmet'e.
+         - Rozet ekranının halkaları değişmez. Tutarlılığa Dieter bakar, değiştirilmesi gerekiyorsa yazar.
+      5. **Bitti tanımı:** Dört akışın dördünde kutlama gerçek akışta çıkıyor (ekran kaydı). Mehmet'in telefonunda bir sonraki seri artışında kutlama görünüyor.
+   - **Adım 3 (54, "kutlama ve motivasyon"):** eşya kazanma ekranı (rozet ailesinden), gözlüğün 2. durakta kazanılması, **haftalık özet**. Seri kutlaması düzeltmesi 53'te (yukarıda).
+      - **Haftalık özet (Mehmet 16 Ara: "çok iyi seviyeye çıkardığımızdan emin olmalıyız"):** İçerik planı hazır: `raporlar/2026-12-13_haftalik_ozet_yeniden.md` §3 ve §8 (geçen hafta, gelecek hafta umut ve hedef, metinler eleştirmenden geçti).
+      - **Eksik olan, Mehmet'in asıl itirazı: görsel tasarım** ("2010 öncesi yazılımcı tarzı").
+      - Sıra:
+        1. T00000001 verisi (hedef önerisinin dağılımla sınanması).
+        2. Dieter iki görsel yön hazırlar. Her biri gerçek veriyle doldurulmuş, iki hesap tipiyle (az okuyan, çok okuyan), K64 ve rozet ekranlarıyla aynı aileden: kâğıt zemin, halka dili, yazı tipi.
+        3. Don, BJ ve Nassim itiraz turu, ardından bağımsız göz.
+        4. Mehmet'e iki yön görüntü olarak gider. Seçtiği yön kodlanır.
+        5. Cihazda doğrulanır: küçük ekran, büyük yazı, boş hafta ve ilk hafta durumları.
+      - Bitti tanımı: Mehmet'in telefonunda onayladığı tasarım. Ölçü: sayfayı açanların ertesi hafta okuma günü (raporun 6. bölümü).
    - **Adım 4 (55, "satış anı"):** T00000000 (deneme sonu ve izin), zil ve saat değiştirme.
    - **Paralel salt okuma (hemen) → `raporlar/2026-12-16_veri_gozlemler.md`:**
       - N2: Mehmet'in hesabında `streak_celebration_shown` ve rozet olayları, saatleriyle.

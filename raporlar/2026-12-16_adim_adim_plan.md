@@ -102,3 +102,11 @@ Adım 2 bitince aynı biçimde ayrıntılanır. Şimdi yazılmaz: önceki adım�
 - Adım 2 için gerçek karakter uzunlukları: bütün etkin metinlerin `contentLength` dağılımı. Hesap, gerçek uzunlukla N1 sonucunu doğruluyor mu?
 - Denemesi 20 Ara – 10 Oca arasında bitecek okur sayısı (Sean'ın şerhi).
 - Toplantı raporundaki B listesi (K1a, K1b, K5, K7, K8).
+
+## Güncelleme (01:45, Mehmet)
+- **N2 netleşti:** Test menüsünde kutlama çalışıyor, gerçekte hiç çıkmamış. Yani çizim sağlam, sorun tetiklemede.
+  - En güçlü aday: quiz ve kelime çalışması `lastActivityAt`'i yazmıyor.
+  - Bozuk çalışan bir şey olduğu için 53'e girdi.
+  - Halkaları %15 küçültme de aynı ekranın işi, aynı PR'a girdi.
+- **Haftalık özet:** İçerik planı 13 Aralık'ta hazırlandı. Mehmet'in asıl itirazı olan görsel tasarım hiç yapılmadı; "yaptık" denemez. Adım 3'e (54, "kutlama ve motivasyon") girdi: önce veri, sonra iki görsel yön, sonra Mehmet seçer.
+- **Profil anında güncellenmiyor** (`profile_page.dart:546–552`) ve uygulama geneli tarama: 53.
