@@ -12,7 +12,7 @@ T000000000000. **[16 Ara 01:15 · SIRA BURADAN. Mehmet 01:03: "Adım adım ve do
       - H1: `JourneyService.cs:621–640`, 1. durak ücretsiz okurda her zaman `Open` döner ve günlük haktan düşmez. Tanım T000000000.1, testler T000000000.4.
       - H3 (#70) canlıda mı, doğrula.
       - Aynı PR'a girebilir: okurun seçtiği saatte push (T00000000000/A3).
-      - PR hazır olunca dur, Mehmet'e sor. Bitti tanımı planda.
+      - PR hazır olunca **önce ekip incelemesi**: PR bağlantısını, değişen dosyaları ve test çıktısını `raporlar/2026-12-16_adim1_pr.md` dosyasına yaz, depoya gönder ve dur. Ekip satır satır baktıktan sonra Mehmet'e "yap" için gelinir. Bitti tanımı planda.
    - **Adım 2 (53, "kaldığın yerden devam"):**
       - Tek doğru ilerleme kaynağı. 2000 karakter varsayımı dört yerden kalkar: `book_list_page.dart:136`, `home_page.dart:212`, `continue_reading_card.dart:254`, `book_preview_page.dart:373`.
       - Kayda toplam sayfa sayısı yazılır. "Bitti" bilgisi sunucunun bitirilenler listesinden gelir.
