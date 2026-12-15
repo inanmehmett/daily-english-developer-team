@@ -19,6 +19,22 @@ T000000000000. **[16 Ara 01:15 · SIRA BURADAN. Mehmet 01:03: "Adım adım ve do
       - Keşfet rafı.
       - Ana sayfa kartı (T00000000000/C4).
       - Bozuk çalışan şeylerin düzeltmeleri de 53'e girer: hatırlatmanın unutulması (C2'nin yalnız kalıcılık kısmı; zilin yeni tasarımı Adım 4'te), Baba Yaga istemci düzeltmesi, N2 çizim hatasıysa o.
+   - **Bozuk çalışan, 53'e girer: profil anında güncellenmiyor (Mehmet 16 Ara 01:42: "Seriden sonra profile girince seri görünmüyor. Seri, rozet, ilerleme anında verilmeli ki motivasyon kaybı olmasın.")**
+      1. **Neden (kodda bulundu, cihazda doğrula):** `profile_page.dart:546–552`.
+         - `build` her çalıştığında `FutureBuilder`'ın eski sonucu (`_levelGoalFuture`) `_lastLevelGoal`'ın üstüne yazılıyor. Bu sonuç `initState`'te bir kez çekiliyor; profil sekmesi `IndexedStack` içinde olduğu için oturum boyunca bir daha çekilmiyor.
+         - `snapshotStream`'den gelen taze seri ve XP `setState` yapıyor, ama aynı `build` içinde eski veri yeniden üstüne yazılıyor. Sonuç: profil, uygulamanın açıldığı andaki seriyi gösteriyor.
+      2. **Düzeltme:** Profil seri, XP, rütbe ve ilerleme için tek kaynak `XPStateService` akışını kullanır. Future yalnız ilk dolumda kullanılır, sonra akışın üstüne yazmaz. Sekmeye her girişte ve uygulama öne gelince tazelenir.
+      3. **Bütün uygulama taraması (salt okuma, kod yazmadan önce, `raporlar/2026-12-16_aninda_guncelleme_taramasi.md`):**
+         - Olaylar: okuma bitişi, günün quizi, metin quizi, kelime çalışması, rozet kazanma, yolculuk durağı bitişi, avatar aşaması, Premium satın alma.
+         - Her olaydan sonra şu yüzeylerin **dokunmadan, en geç 2 sn içinde** doğru değeri gösterip göstermediği tablolanır: ana sayfa üst bilgi ve seri şeridi, profil kartı (seri, en uzun seri, XP, rütbe, ilerleme çubuğu), rozetler sayfası, yolculuk kartı ve sayfası, avatar (ana sayfa, profil), kariyer sayfası, haftalık özet, Günün Quizi seri satırı, Keşfet devam rafı.
+         - Her satır için: kaynak (akış / tek seferlik future / önbellek) ve gecikme. Gerekiyorsa sebep (`file:line`).
+      4. **Kural (ekip, kalıcı):** İlerleme gösteren her yüzey `XPStateService`'e (ya da ilgili servisin akışına) bağlanır. Bir kez çekilip saklanan değer, akışın verdiği taze değerin üstüne yazamaz. Yeni yüzeyler kod incelemesinde bununla denetlenir.
+      5. **Doğrulama:**
+         - Simülatörde yeni hesap: ilk hikâyeyi bitir → hemen profil sekmesi. Seri 1, XP ve rozet görünmeli.
+         - Günün Quizi → profil.
+         - Uygulama arka plana gidip gelince.
+         - Tablodaki bütün "hayır" satırları düzeltmeden sonra tekrar denenir. Görüntüler Dieter'e.
+      6. **Bitti tanımı:** Taramadaki her satır "evet". Mehmet'in telefonunda seriden sonra profil doğru.
    - **Adım 3 (54, "kutlama anları"):** alev, eşya kazanma ekranı (rozet ailesinden), gözlük 2. durakta. Önce N2'nin kanıtı.
    - **Adım 4 (55, "satış anı"):** T00000000 (deneme sonu ve izin), zil ve saat değiştirme.
    - **Paralel salt okuma (hemen) → `raporlar/2026-12-16_veri_gozlemler.md`:**
