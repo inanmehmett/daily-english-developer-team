@@ -99,3 +99,4 @@
 - **Kural (Mehmet, 10 Ara 2026):** iptal eden ya da bırakan kullanıcıya indirimli geri dönüş teklifi yok; tam fiyatla alana haksızlık olur, iptali taktiğe çevirir.
 
 - **Gündem (metin kontrolü bitince):** 10 Ara içerik siparişinin (v2) yeni metinlerinin başlangıç ve köprü yolculuklarına yerleştirilmesi.
+- 2026-12-16 (01:15): Adım adım plan (`raporlar/2026-12-16_adim_adim_plan.md`): aynı anda tek adım, her adımda dört kapı. Sıra: 1. durak ücretsiz (sunucu) → kaldığın yerden devam (53) → kutlama anları (54) → satış anı (55). Bulunan nedenler: Keşfet'teki devam rafı, 2000 karakter/sayfa varsayımı yüzünden kısa metinlerde hiç görünmüyor; alevin görünmemesinin nedeni henüz kanıtlanmadı.

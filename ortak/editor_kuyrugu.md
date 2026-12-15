@@ -6,7 +6,29 @@
 
 ## Bekleyen
 
-T00000000000. **[16 Ara 01:30 · TEK GEÇERLİ TANIM. Bu madde T0000000000/H4 ve T000000000.3'ün yerine geçer; çelişirse bu madde geçerli. Kod yazma ve PR açma serbest. Birleştirme, canlıya yazma, sunucu ve mağaza yayını Mehmet'in "yap"ıyla.]** Mehmet'in 10 gözlemi. Kaynak: `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` → **"Tur 4"** bölümü. Metinler: "Kullanıcıya giden metinler (SON HÂL)" ve "Son metin değişiklikleri (Tomris, tur 4)" tabloları; ikisi çelişirse tur 4 tablosu geçerli.
+T000000000000. **[16 Ara 01:15 · SIRA BURADAN. Mehmet 01:03: "Adım adım ve doğru yapalım. Hepsini vasat yapacağımıza birini sağlam yapalım."]** Tek kaynak `raporlar/2026-12-16_adim_adim_plan.md`. Bu madde, aşağıdaki T00000000000'ın **sırasını** belirler; içerik tanımları T00000000000'da kalır.
+   - **Aynı anda tek adım.** Bir adımın dört kapısı (neden, tek PR, cihazda doğrulama, bitti tanımı) kapanmadan sonraki adımın kodu yazılmaz. Salt okuma işleri paralel yürür.
+   - **Adım 1 (ŞİMDİ, sunucu):**
+      - H1: `JourneyService.cs:621–640`, 1. durak ücretsiz okurda her zaman `Open` döner ve günlük haktan düşmez. Tanım T000000000.1, testler T000000000.4.
+      - H3 (#70) canlıda mı, doğrula.
+      - Aynı PR'a girebilir: okurun seçtiği saatte push (T00000000000/A3).
+      - PR hazır olunca dur, Mehmet'e sor. Bitti tanımı planda.
+   - **Adım 2 (53, "kaldığın yerden devam"):**
+      - Tek doğru ilerleme kaynağı. 2000 karakter varsayımı dört yerden kalkar: `book_list_page.dart:136`, `home_page.dart:212`, `continue_reading_card.dart:254`, `book_preview_page.dart:373`.
+      - Kayda toplam sayfa sayısı yazılır. "Bitti" bilgisi sunucunun bitirilenler listesinden gelir.
+      - Keşfet rafı.
+      - Ana sayfa kartı (T00000000000/C4).
+      - Bozuk çalışan şeylerin düzeltmeleri de 53'e girer: hatırlatmanın unutulması (C2'nin yalnız kalıcılık kısmı; zilin yeni tasarımı Adım 4'te), Baba Yaga istemci düzeltmesi, N2 çizim hatasıysa o.
+   - **Adım 3 (54, "kutlama anları"):** alev, eşya kazanma ekranı (rozet ailesinden), gözlük 2. durakta. Önce N2'nin kanıtı.
+   - **Adım 4 (55, "satış anı"):** T00000000 (deneme sonu ve izin), zil ve saat değiştirme.
+   - **Paralel salt okuma (hemen) → `raporlar/2026-12-16_veri_gozlemler.md`:**
+      - N2: Mehmet'in hesabında `streak_celebration_shown` ve rozet olayları, saatleriyle.
+      - N2: simülatörde yeni hesapla ilk hikâye bitişinin ekran kaydı.
+      - Bütün etkin metinlerin `contentLength` dağılımı. N1 hesabı gerçek uzunlukla tutuyor mu?
+      - Denemesi 20 Ara – 10 Oca arasında bitecek okur sayısı.
+      - T00000000000/B listesi.
+
+T00000000000. **[SIRA: T000000000000'a göre; buradaki C sırası geçersiz.] [16 Ara 01:30 · TEK GEÇERLİ TANIM. Bu madde T0000000000/H4 ve T000000000.3'ün yerine geçer; çelişirse bu madde geçerli. Kod yazma ve PR açma serbest. Birleştirme, canlıya yazma, sunucu ve mağaza yayını Mehmet'in "yap"ıyla.]** Mehmet'in 10 gözlemi. Kaynak: `raporlar/2026-12-16_mehmet_gozlemleri_toplantisi.md` → **"Tur 4"** bölümü. Metinler: "Kullanıcıya giden metinler (SON HÂL)" ve "Son metin değişiklikleri (Tomris, tur 4)" tabloları; ikisi çelişirse tur 4 tablosu geçerli.
    **A. Sunucu, sürüm beklemez (EN ÖNCE):**
       1. **Durum (salt okuma):** Şunları kontrol et:
          - H3 (#70, `master` 13 Ara 23:11) canlıda mı?
