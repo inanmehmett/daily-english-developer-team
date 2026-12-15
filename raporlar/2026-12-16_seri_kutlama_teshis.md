@@ -107,20 +107,20 @@ Bu rapordaki hiçbir sonuç cihazda doğrulanmadı. Gerekenler:
 
 ## Ek (16 Ara, editör, canlı veri + sunucu kodu): Mehmet'in 16 Ara 00:49 serisi neden kutlanmadı
 
-**Kısa cevap:** Uygulama açılışta seriyi 0 gördü, okumadan sonra 3 oldu. 0 → 3 "zıplama" sayıldığı için `StreakMilestone.claim` kutlamayı bilerek reddetti (`streak_milestone_page.dart:44`, `previous != current - 1`).
+**Düzeltme:** Bu ekin ilk hâli (`5c44029`) yanlıştı. Orada "okuma ucu dondurmalı seriyi 0 gösteriyor" deniyor ve sunucu düzeltmesi öneriliyordu. Yazma yolu dondurma harcarken `LastFreezeUsedAt`'i de yazıyor; alanın Ağustos'ta kalması 16 Ara'da dondurma harcanmadığını gösteriyor. O öneri geri çekildi, sunucu PR'ı açılmadı.
 
-**Zincir (hesap `0c54…`, sürüm 52):**
-- Etkinlik günleri: 13 Ara kelime çalışması, 14 Ara okuma (130 XP), 15 Ara hiçbir şey (02:00'deki 18 sn'lik okuma 0 XP). Seri 14 Ara sonunda 2.
-- 16 Ara 00:47 soğuk açılış: `GET /api/ApiProgressStats/streak` → `StreakGateway.GetCurrentStreakAsync` son etkinliği 14 Ara görüyor (aradaki gün 2) ve **görünümü 0'a düşürüyor** (`StreakGateway.cs`, `streakBroken`). Dondurma hakkı olduğu hâlde. Uygulama yerel seriyi 0 yapıyor (`xp_state_service.dart` `fetchFromAPI`). Ana sayfada da açılışta 0 görünmüş olmalı.
-- 00:49:13 okuma bitti (20 XP). Yazma yolu dondurmayı harcadı (`StreakGateway.cs:109`, 2 → 3), SignalR 3 gönderdi (`streak_milestone` olayı 00:49:15).
-- Uygulamada önceki değer 0, yeni değer 3: kutlama yok.
+**Doğru zincir (hesap `0c54…`, sürüm 52; `LearningActivities` ve `UserProfiles`):**
+- Seri günleri 13 ve 14 Ara, seri 2. 15 Ara'da XP'li etkinlik yok. 02:00'deki 18 saniyelik okuma 0 XP getirdi.
+- Dondurma yok (`FreezeCount` 0). Saatlik bakım işi 16 Ara gece yarısından sonra seriyi kırdı: `CurrentStreak` 0, `BrokenStreakValue` 2.
+- 00:47 açılış: `/streak` 0 döndü. Bu doğru, seri gerçekten kırıktı.
+- 00:49:13 hikâye bitti. Yazma yolu seriyi 1'den başlattı. Bitiş, telafi penceresinde olduğu için `TryRepairAsync` seriyi 2 + 1 = 3'e onardı (`ReadingTextsController.cs:1470`, `LastRepairAt` 00:49:15). SignalR `streakUpdated` {currentStreak 3, streakRepaired true} gitti (`streak_milestone` olayı 00:49:15).
 
-**Kanıt:** `FreezeCount` şimdi 0, `LastFreezeUsedAt` hâlâ 12 Ağu. Saatlik bakım işi dondurmayı harcasaydı bu alanı yazardı; yazma yolu yazmıyor. Yani 00:49'a kadar dondurma harcanmamıştı ve okuma ucu 0 döndürüyordu.
+**Uygulama neden hiçbir şey göstermedi:**
+1. **Alevli kutlama** bilerek çıkmadı. Önceki değer 0, yeni değer 3; telafi "+1" değil. Kural `streak_milestone_page.dart:44`'te, gerekçesi `main.dart:745` civarındaki İ6 notunda.
+2. **Telafi mesajı** ("Serin kurtarıldı", `streakRepairedToast`) da çıkmadı. `main.dart:1170` civarında mesaj yalnız `CelebrationGate.isOpen` iken gösteriliyor. 00:49:15'te okur bitiş ekranındaydı, kapı kapalıydı, mesaj sessizce düştü. Kuyruğa da alınmıyor.
 
-**Sorun mu:** Evet, iki etkisi var:
-1. Dondurma hakkı olan ve bir gün kaçıran okur, ertesi gün uygulamayı açınca serisini 0 görüyor. Etkinlikten sonra seri geri geliyor.
-2. Seriyi dondurmayla kurtaran okurun kutlaması hiç çıkmıyor.
+**Sorun mu:** Evet. Kırılan serisini hikâye bitirerek kurtaran okur, en güçlü motivasyon anında hiçbir şey görmüyor. Seri sessizce 0'dan 3'e geçiyor.
 
-**Açık soru:** Saatlik bakım işi (`StreakMaintenanceJob`, her saat :10) 16 Ara 00:10'da bu hesabın dondurmasını neden harcamadı? Bilinmiyor. Kayıtlar Railway'de artık görünmüyor.
-
-**Önerilen düzeltme (sunucu, sürüm beklemez, ayrı PR):** `GetCurrentStreakAsync` yazma yolundaki kuralı aynen uygular. Aradaki boşluk tek gün ve `FreezeCount > 0` ise seri kırık sayılmaz, `CurrentStreak` döner. Haftalık şeritte dün "protected" görünür. Bu düzeltme bakım işinin zamanlamasına bağımlılığı da kaldırır.
+**Önerilen düzeltme (uygulama, 53, "seri kutlaması" maddesine eklenir):**
+- Telafi mesajı kapı kapalıyken düşmesin; kapı açılınca gösterilsin (`_runWhenGateOpen` ile, alev kutlamasıyla aynı yol).
+- **Mehmet kararı (16 Ara):** "Telafi için mesaj yeter." Telafiye ayrı alevli kutlama yapılmaz; yalnız bekletilip gösterilen mesaj eklenir.
