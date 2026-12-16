@@ -73,3 +73,29 @@ Mehmet'in "yap"ı ile kodlanır.
   - `_retry`'nin 4xx'i bir kez yeniden denemesi.
   - Sınır penceresinin metni (Tomris).
 - **Cihaz doğrulaması:** 14 kelimelik ücretsiz hesapla 1 ekle → eklendi. Bir daha ekle → sınır penceresi çıkar, uygulama yeniden açılınca kelime defterde yoktur. 1 sil → ekleme yeniden açılır.
+
+## 3. kararın doğrulaması (17 Ara): telefonda kalan kelimeler görünüyor mu?
+**Cevap: Hayır, uygulama yeniden açılınca görünmüyor.**
+- Reddedilen kelime iki yere yazılıyordu:
+  - Hive'daki eski yerel kutu (`VocabLearningService.addWord`, kalıcı);
+  - bellekteki `LocalVocabularyStore` (`local_vocabulary_store.dart:10`, "In-memory store"; diske yazılmıyor).
+- Defter listesi (`getUserWords`, `vocabulary_repository_impl.dart:368-377`) sunucu listesine yalnız bellekteki depoyu ekliyor. Yani kelime yalnız eklendiği oturumda görünüyordu.
+- Hive kopyası yalnız sunucu hata verince okunuyor (çevrimdışı yedek yolları: `:441, 462, 633, 792`). Normal kullanımda okur o kelimeyi bir daha hiç görmüyor.
+- Okur "eklendi" görüp kelimeyi kaybetmiş. Ekibin kararına göre kelimeler sunucuya **bir defaya mahsus, sınırın üstüne** yazılmalı.
+
+**Önemli kısıt: sunucu tarafında geri yükleme mümkün değil.**
+- `AuditLogs` reddi kaydediyor ama kelimeyi kaydetmiyor. Kelimeler yalnız okurların telefonlarındaki Hive kutusunda.
+- Bu yüzden geri yükleme uygulamadan yapılmalı ve yalnız 53'e güncelleyen okurlarda çalışır.
+
+**Ayrı PR önerisi (sunucu + uygulama; canlıya yazma Mehmet'in "yap"ıyla):**
+1. **Sunucu:** tek seferlik geri yükleme ucu `POST /api/ApiUserVocabulary/restore`.
+   - Sınırı yok sayar, ama yalnız 53 öncesinde `AuditLogs`'ta vocabulary sınır reddi olan okura açıktır.
+   - Okur başına üst sınır: o okurun red sayısının yarısı (her ekleme iki kez denendiği için). İstemciye güvenilmez.
+   - Aynı okur için bir kez çalışır (bayrak).
+2. **Uygulama:** açılışta bir kez çalışır.
+   - Hive'daki kelimelerden sunucu listesinde olmayanlar (normalize edilmiş kelimeyle) ve silinmiş listesinde olmayanlar seçilir.
+   - Seçilenler tek istekle gönderilir, sonra bayrak konur.
+3. **Risk:** Hive'da çevrimdışıyken eklenmiş, sunucuya hiç gitmemiş başka kelimeler de olabilir. Bunlar da aynı sözün kapsamında. Üst sınır, beklenenden fazla yazımı keser.
+4. **Ölçü:** geri yüklenen kelime ve okur sayısı. Beklenen üst sınır yaklaşık 356 kelime ve 47 okur.
+
+**PR #30'a eklenen (yerel commit `253f869d`):** Sınır penceresinin yeni metni ("…hepsi yerinde duruyor. Yeni kelime eklemek istersen Premium'da yer bol."). İngilizcesi de buna göre değişti. `paywall_sheets_test` güncellendi.
