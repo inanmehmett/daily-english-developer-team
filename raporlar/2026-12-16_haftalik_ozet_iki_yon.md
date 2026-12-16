@@ -37,3 +37,18 @@
 3. **Dar ekran ve büyük yazı:** SE ekranı ve büyük yazı boyutu henüz çizilmedi. Seçilen yönle birlikte cihazda doğrulanacak (sıradaki 5. madde).
 
 **Sıradaki:** Don, BJ ve Nassim itiraz turu, ardından bağımsız göz. Sonra Mehmet'e iki görüntü gider.
+
+## 17 Ara: ekibin ilk okumasından sonra
+- **Uygulanan düzeltmeler** (ekip incelemesi 1–3; `yon_a.png` ve `yon_b.png` yeniden çizildi):
+  1. Hedef açıklaması geçen haftayı söylüyor: "Geçen hafta {n} gün okudun. Bir gün fazlası yeter."
+  2. Gün kısaltmaları: Pt Sa Ça Pe Cu Ct Pz.
+  3. Tahmin satırı seçili hedefle hesaplanıyor: "Haftada {hedef} gün okursan 4 haftada yaklaşık {n} hikâye, {k} İngilizce kelime okursun."
+     - Hesap: hedef gün × geçen haftanın gün başına hikâyesi × 4. Kelime sayısı, hikâye başına ortalama kelimeyle bulunup yüze yuvarlanıyor.
+     - Az okuyan hesapta: 2 gün → 8 hikâye, 1.900 kelime. Çok okuyan hesapta: 5 gün → 20 hikâye, 5.600 kelime.
+     - Kapsül değişince satır yeniden hesaplanır. Ücretsiz okurda gün başına en çok 1 hikâye sayılır.
+     - Metin değişti ("Böyle devam edersen" → "Haftada {n} gün okursan"). Tomris'e.
+- **Üçüncü görüntü:** `yon_ab.png`, A'nın iskeleti ile B'nin hedef kartı ve 7 dilimli halkası.
+  - Hikâyeler A'daki gibi ilk ekranda.
+  - Hedef bölümü sıcak tonlu kart.
+  - Kapsüller kâğıt zeminli, seçili olan mürekkep renginde.
+- Sıradaki adım ekipte: itiraz turu ve bağımsız göz. Sonra Mehmet'e üç görüntü (A, B, A+B) gider.
