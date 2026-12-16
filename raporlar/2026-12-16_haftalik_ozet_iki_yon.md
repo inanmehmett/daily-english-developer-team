@@ -1,0 +1,39 @@
+# Haftalık özet: iki görsel yön (16 Ara, inceleme için)
+
+**Kaynak:** Adım 3, haftalık özet sırasının 2. maddesi.
+- İçerik: `2026-12-13_haftalik_ozet_yeniden.md` §3 ve son metinler.
+- Veri: aynı raporun T00000001 bölümü.
+- Görseller: `veri_2026-12-16_haftalik_yonler/yon_a.png` ve `yon_b.png`.
+- Kod yazılmadı. Taslaklar HTML'de çizildi: uygulamanın Lora ve Inter yazı tipleri, `CelebrationPalette` renkleri (kâğıt `#FFFBF4`, mürekkep `#231F1A`, sıcak vurgu `#F2A93B`, halka tonları).
+
+**Ortak noktalar**
+- İki hesap tipi gösteriliyor:
+  - **Az okuyan, ücretsiz:** 1 gün, 1 hikâye, 242 kelime. Ortanca okurun bir haftası.
+  - **Çok okuyan, Premium:** 4 gün, 4 hikâye, 1.122 kelime. Geçen haftanın hedefini tutmuş.
+- Kapaklar, Türkçe adlar, seviyeler ve kelime sayıları canlıdaki gerçek metinlerden. Defter kelimeleri ve 6 haftalık çubuklar örnek.
+- Bölüm sırası §3'teki gibi:
+  - A: büyük sayı, alt satır ve fark.
+  - B: şerit, hikâyeler, defter, çubuklar ve quiz.
+  - C: hedef, umut, sıradaki durak ve seri.
+- Premium şeridi ve emoji yok. Sayfanın tek düğmesi "Oku".
+- Kırmızı kesikli çizgi, 844 pt yüksekliğindeki ekranda ilk görünen alanın sonu.
+
+**Yön A · Defter**
+- Basılı bir rapor gibi: kâğıt zemin, ince çizgiler, büyük Lora rakam, mürekkep daireler.
+- Renk neredeyse hiç yok. Hedef bölümü hafif gölgeli bir sayfa gibi ayrılıyor.
+- Sakin ve "profesyonel" bir görünüm. Az okuyan hesapta boşluk fazla hissedilebilir.
+
+**Yön B · Halka**
+- Seri ve rozet kutlamasındaki halkalar başlıkta, haftanın sayısı ortalarında.
+- Okunan günler küçük halka. Hedef 7 dilimli bir halka.
+- Bölümler sıcak tonlu kartlarda. Kutlama ekranlarıyla aynı aileden, daha sevinçli.
+- Az okuyan hesapta 242 kelime de büyük ve kutlanmış görünüyor. Bu bir artı.
+
+**Ekibin karar vermesi gerekenler**
+1. **Öneri 2 olduğunda seçenekler** (okurların %71'i): taslakta 2 · 3 · 4. "Bir eksiği" 1 olur ve "en az 2" kuralına ters düşer.
+2. **İlk ekranda ne görünüyor:**
+   - A'da hikâyeler ilk ekranda görünüyor.
+   - B'de halka başlığı yer kaplıyor. Çok okuyan hesapta hikâyeler ilk ekranın sınırında kalıyor, hedef ikinci ekranda.
+3. **Dar ekran ve büyük yazı:** SE ekranı ve büyük yazı boyutu henüz çizilmedi. Seçilen yönle birlikte cihazda doğrulanacak (sıradaki 5. madde).
+
+**Sıradaki:** Don, BJ ve Nassim itiraz turu, ardından bağımsız göz. Sonra Mehmet'e iki görüntü gider.

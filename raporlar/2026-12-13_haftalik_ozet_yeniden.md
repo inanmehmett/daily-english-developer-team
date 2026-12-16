@@ -226,7 +226,7 @@ Eleştirmen yalnız metinleri ve ses kurallarını gördü, gerekçeleri görmed
 **Veriden çıkanlar (karar değil, ekibe girdi):**
 - Kural okurların %71'ine "2 gün" diyecek.
 - Bugünkü davranışla önerilen hedefi okurların ancak %5'i tutuyor (25/446). Sayfanın en çok görülecek hâli bu yüzden "hedefi tutmayan" hâli olur. Kural 2 ve 4'e göre önce okurun yaptığı yazılıyor, bu metin özenle seçilmeli.
-- Metin tablosundaki hedef seçici "3 · 4 · 5" kapsülleri kuralla uyuşmuyor. Kural çoğunluğa 2 öneriyor, 2 ise kapsüllerde yok. Ya kapsüller 2'den başlar ya da kuralın alt sınırı 3 olur; bu ekip kararı.
+- Kapsüller önerinin bir eksiği, kendisi ve bir fazlası (§3; tablodaki "3 · 4 · 5" 4 önerisinin örneği). Öneri 2 olunca "bir eksiği" 1 olur ve "en az 2" kuralının altına düşer. Okurların %71'i bu durumda. Taslaklarda 2 · 3 · 4 gösterildi; ekip onaylamalı.
 - Bu sayılar bütün okurlara ait, yalnız sayfayı açanlara değil. Sayfayı açanlar büyük olasılıkla daha düzenli okur, onlarda oran yüksek çıkabilir.
 
 ### 2. Okunan kelime (bitirilen metinlerin `WordCount` toplamı)
