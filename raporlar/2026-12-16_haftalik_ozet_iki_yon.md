@@ -136,3 +136,16 @@ Gerekçe: A'nın sakin ve özenli iskeleti, sıcaklığın yalnız geleceği anl
      - (a) Okudu ama bitirmedi şablonu: büyük sayı yerine "{d} gün okudun", hikâyeler yerine yarım kalan metin ve "Devam et".
      - (b) Yarım metinlerin okunan sayfalarından kelime tahmini. Ama sayfa → kelime eşlemesi 2000 karakter varsayımına dayanıyor, #26 bu varsayımı kaldırıyor.
      - Önerim (a). Bu şablon henüz çizilmedi.
+
+## 17 Ara 02:50: ekip kararları (editörün açık bıraktıkları)
+1. **Boş hafta varsayılanları kabul:** öneri 1 gün (kapsüller 1, 2, 3); tahmin gün başına 1 hikâye ve 240 kelimeyle hesaplanır.
+2. **"Geçen haftadan fazla" satırı** yalnız önceki hafta 0'dan büyükse çıkar. Kabul.
+3. **Hedef kartının başlığı (Tomris):**
+   - Okur dokunmadan önce: "14–20 Aralık için bir hedef seç".
+   - Dokunduktan sonra: "14–20 Aralık için hedefin".
+4. **SE: (b), bütün ekranlarda tek düzen.** Sıradaki durak ve "Oku" hedef kartının üstüne çıkar. Sayfanın tek eylemi en önde; büyük ekranda da aynı sıra. Yeni sıra: büyük sayı → şerit → hikâyeler → sıradaki durak → hedef kartı → seri → defter → 6 hafta ve quiz.
+5. **Sunucu işi (54'te, Adım 3):**
+   - Haftalık hedef kaydı: hafta başı, gün sayısı, dokunuldu mu.
+   - `weekly-summary` ucu sayfanın tanımlarıyla yeniden yazılır: okuma günü = hikâye bitirilen gün; kelime = bitirilen hikâyelerin kelime toplamı; hikâye listesi, gün şeridi, 6 hafta.
+6. **Salt okuma (hemen):** `CalculateWeeklyGoalCompletionRateAsync` her zaman 80 döndürüyor. Bu sayı herhangi bir okura gösteriliyor mu? Gösteriliyorsa uydurma bir sayıdır, söz tutulur kuralına aykırıdır; bozuk çalışan iş olarak en yakın derlemeye girer.
+7. 3. ve 4. maddeler görüntülere işlenince Mehmet'e gider: az ve çok okuyan, boş hafta ve SE.

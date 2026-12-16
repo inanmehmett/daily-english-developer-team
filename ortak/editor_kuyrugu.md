@@ -30,6 +30,7 @@ T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_inceleme
       - Hepsi `yon_ab_*.png` adıyla.
       - 8. maddenin kod doğrulamasını aynı rapora yaz.
       - Sonra dur: Mehmet'e ekip götürür.
+      - **17 Ara 02:50:** Ekip kararları raporun son bölümünde. 3 ve 4'ü görüntülere işle, 6'yı salt okumayla cevapla, dur.
       - **17 Ara, editör: yapıldı.** Altı görüntü `yon_ab_*.png` adıyla, 8. madde raporda. Ekibin üç kararı bekleniyor: SE'de ilk kaydırma kuralı tutmuyor; bitmiş hikâyesi olmayan okur (%20) için şablon; hedef kartının başlığı.
    4. **Salt okuma:** Ekran kapalıyken dinlemenin iş büyüklüğü (Kent). XP ve süre doğrulaması nasıl korunur, iOS arka plan ses ayarı, kilit ekranı kontrolleri. `raporlar/2026-12-17_arka_plan_dinleme.md`.
       - **17 Ara, editör:** Rapor yazıldı. Mehmet 1 günlük iOS denemesini istemedi ("denemeye gerek yok"). 2 ile 2b arasındaki seçim 56'nın planına kaldı; ayrıntı raporun son bölümünde.
