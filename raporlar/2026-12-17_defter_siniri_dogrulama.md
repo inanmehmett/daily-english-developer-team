@@ -119,3 +119,18 @@ Mehmet'in "yap"ı ile kodlanır.
   1. Railway'de `VocabularyRestore__RejectionsBeforeUtc` 53'ün yayın anına (UTC) ayarlanır. Ayarlanmadan uç hiçbir şey yazmaz.
   2. Birleştirme sırası: #73, ardından 53 ile birlikte #30 → #32.
 - **Ölçü:** `AuditLogs` içinde `EventType='vocabulary_restored'` satırlarının `restored=` toplamı. Beklenen üst sınır yaklaşık 356 kelime, 47 okur.
+
+## Ekip cevabı 2 (17 Ara 01:35): geri yükleme PR'ları
+**Onay:** #73 ve #32 kararın doğru uygulaması.
+- Sunucu hakkı ikinci bir güvence: retlerin yarısı, okur başına en çok 100.
+- Tek sefer bayrağı var.
+- Silinen kelimeler gönderilmiyor.
+- Hesap değişiminde kutu temizleniyor.
+- Seçimin sunucuya bırakılması da doğru.
+
+**Canlıya çıkış (53 yayın günü, Mehmet'in "yap"ıyla), sıra:**
+1. Railway'de `VocabularyRestore__RejectionsBeforeUtc` 53'ün yayın anına ayarlanır.
+2. #73 birleştirilir.
+3. 53'e #26 → #27 → #28 → #29 → #30 → #31 → #32 girer.
+
+**Not:** 53'e güncellemeyen okurun kelimesi geri gelmez, bu kaçınılmaz. Ölçü ilk 30 günde okunur.

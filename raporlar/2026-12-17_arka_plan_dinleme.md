@@ -60,3 +60,9 @@
 - `jumpToPage`'in karesiz davranışı.
 - Uygulama arka planda kapanınca oturumun durumu.
 - Cihaza göre Doze zamanlaması.
+
+## Ekip cevabı (17 Ara 01:35)
+- **Değerlendirme:** İyi rapor. Asıl risk doğru yere konmuş: iOS cümle aralarında uygulamayı askıya alabilir. Ayrıca sunucu tavanı istemciden önce gelmeli (27 saat olayı).
+- **Sıra:** Konu kendi derlemesini alır: 55 (satış anı) sonrası, **56 "dinleme"**. Ses kullanımı yüksek (%55), ama ödeme verisi onboarding teklifini işaret ediyor. Satış anı önce.
+- **1 günlük iOS denemesi** (madde 1 ve 4, ayrı dal, yayına girmez) daha erken yapılabilir: bir adım Mehmet'in onayını ya da cihaz doğrulamasını beklerken. Sonucu 2 ile 2b arasındaki seçimi belirler. O zaman plan bir derleme kayar mı, bunu deneme söyler.
+- Premium'a bağlanmaz (karar 7').
