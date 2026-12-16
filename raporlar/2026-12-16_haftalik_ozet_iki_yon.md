@@ -79,3 +79,60 @@ Gerekçe: A'nın sakin ve özenli iskeleti, sıcaklığın yalnız geleceği anl
 8. **Kodda doğrulanacak:** haftalık hedefin saklanıp saklanmadığı; "okuma günü" ve "okunan kelime" tanımlarının hikâye listesiyle aynı olup olmadığı.
 
 **Reddedilen:** yok.
+
+## 17 Ara: A+B'ye 1–8 uygulandı (editör)
+**Görüntüler** (`veri_2026-12-16_haftalik_yonler/`; üreten betik `yap_ab.py`):
+- `yon_ab_az_cok.png`: az okuyan (ücretsiz, hedefe dokunmamış) ve çok okuyan (Premium, hedefini tutmuş). Yeni sırayla.
+- `yon_ab_bos_hafta.png`: hiç okumayan hafta.
+- `yon_ab_hedef_tutmadi.png`: hedefi 3 gün, 2 gün okumuş. Defteri 0.
+- `yon_ab_ilk_hafta.png`: çarşamba kurmuş. Quizi 0.
+- `yon_ab_7_gun.png`: 7 gün okuyan.
+- `yon_ab_se_buyuk_yazi.png`: SE (320 pt), uygulamanın en büyük yazısı (1.3×; `AppTypography.maxSystemTextScale`).
+
+**Uygulananlar:**
+1. Sıra: büyük sayı → şerit → hikâyeler → hedef kartı → sıradaki durak → seri → defter → 6 hafta ve quiz.
+2. Hedef halkası kalktı.
+3. "Hedefin…" satırı yalnız okur kapsüle dokunduysa ve hedefi tuttuysa çıkıyor. Tutmadıysa satır yok.
+4. Seri yalnız 2 gün ve üstünde. Çok okuyan hesapta seri şeritten hesaplandı (Cu, Ct → 2).
+   - "Son 4 hafta" ve "Geçen haftadan" satırları çubuk verisinden hesaplanıyor. Eski taslaktaki "Son 4 haftada 820" çubuklarla çelişiyordu; düzeldi (410).
+5. Tomris'in metinleri.
+6. Eksik durum şablonları: boş hafta, hedefi tutmayan hafta, ilk hafta, 7 gün. 0 olan defter ve quiz gizli.
+7. SE'de kapsüller ve defter kartları alt alta.
+
+**Taslakta verdiğim, ekibin onaylaması gereken kararlar:**
+- **Boş hafta:**
+  - Şerit, çubuklar, defter ve quiz de gizli.
+  - Hedef önerisi 1 gün (kapsüller 1, 2, 3).
+  - Tahmin satırı varsayılanlarla hesaplanıyor: ücretsiz okurda gün başına 1 hikâye, hikâye başına 240 kelime.
+- **"Geçen haftadan fazla" satırı yalnız önceki hafta 0'dan büyükse çıkıyor.** Önceki hafta 0 iken "242 kelime fazla" yazıyordu, garip duruyordu.
+- **Hedef kartı başlığı:** okur dokunmadan da "14–20 Aralık için hedefin" yazıyor. 3. madde hedefi dokunulana kadar öneri sayıyor, başlık buna uymuyor olabilir. Tomris'e.
+
+**Bulgu: SE'de 1. madde tutmuyor.**
+- 1.3× yazıda hedef kartı ikinci ekranda başlıyor, "Oku" düğmesi üçüncü ekrana düşüyor. Büyük ekranda ikisi de ilk kaydırmada.
+- Seçenekler:
+  - (a) Küçük ekranda hikâyeler tek satır küçük kapakla gösterilir.
+  - (b) Sıradaki durak hedef kartının üstüne alınır.
+- Karar ekipte.
+
+## 8. madde: kod doğrulaması
+1. **Haftalık hedef saklanmıyor.**
+   - `UserProfiles` tablosunda alanı yok.
+   - `WeeklyGoalXP = 500` ve `WeeklyGoalActivities = 15` sabit (`UserProfileService.cs:1157-1158`).
+   - `CalculateWeeklyGoalCompletionRateAsync` her zaman 80 döndürüyor (`UserProfileService.cs:1908`).
+   - Sonuç: "dokunana kadar öneri" kuralı için sunucuda yeni bir kayıt gerekiyor. İçeriği: hafta başlangıcı, seçilen gün sayısı, okurun dokunup dokunmadığı. Gelecek haftanın "Hedefin… okudun" satırı bu kayıttan okunur.
+2. **Bugünkü uç sayfanın tanımlarını kullanmıyor.** `GET /api/Gamification/weekly-summary` (`GamificationController.cs:307`):
+   - `activeDays` her tür etkinliğin gününü sayıyor; quiz ve kelime çalışması da dahil.
+   - `words`, defter etkinliği sayısı (`VocabularyLearning`). Okunan kelime değil.
+   - Hikâye listesi, gün şeridi ve 6 hafta verisi yok.
+   - Sonuç: sayfa için yeni bir uç gerekiyor ya da bu uç genişletilmeli. Uygulamadaki eski sayfa (`weekly_summary_page.dart`) bu ucu kullanıyor.
+3. **"Okuma günü" ile hikâye listesi aynı tanımdan gelmiyor.**
+   - Okuma günü: yerel günde tamamlanmış `ReadingSessions` kaydı. Hikâyeler ve okunan kelime: `ReadingProgresses.IsCompleted` ve `ReadingTexts.WordCount`.
+   - `ReadingProgresses.WordsRead` hiç dolmuyor: son haftanın 453 kaydında 0.
+   - 7–13 Ara, okuma günü olan 147 okur (salt okuma):
+     - **30'unda (%20) bitmiş hikâye yok.** Sayfa bu okura "0 İngilizce kelime okudun" der.
+     - 49'unda okuma günü bitirme gününden fazla. Sorun değil: şerit okuma günü, liste bitirilen hikâye.
+     - Hikâye bitirip okuma günü olmayan okur yok.
+   - **Karar ekipte:**
+     - (a) Okudu ama bitirmedi şablonu: büyük sayı yerine "{d} gün okudun", hikâyeler yerine yarım kalan metin ve "Devam et".
+     - (b) Yarım metinlerin okunan sayfalarından kelime tahmini. Ama sayfa → kelime eşlemesi 2000 karakter varsayımına dayanıyor, #26 bu varsayımı kaldırıyor.
+     - Önerim (a). Bu şablon henüz çizilmedi.
