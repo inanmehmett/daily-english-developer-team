@@ -15,6 +15,7 @@ T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_inceleme
       - Önerilen düzeltme ve yeni pencere metni.
       - PR içinde önce doğrula: defter listesi telefonda kalan kelimeleri gösteriyor mu? Cevaba göre 3. karar uygulanır.
       - Birleştirme Mehmet'in "yap"ıyla.
+      - **17 Ara, editör: kodlandı.** Düzeltme Flutter #30'da. Doğrulama sonucu: telefonda kalan kelimeler görünmüyor, 3. karar uygulandı. Geri yükleme için sunucu #73 ve Flutter #32 açıldı (#30'un üstünde). Şerit kaldırma Flutter #31'de. Ayrıntı raporun son bölümünde. Hepsi Mehmet'in "yap"ını bekliyor; #73 için Railway kesim ayarı da gerekli.
    3. **Haftalık özet:** Raporun 1–3. maddelerindeki düzeltmeleri iki görüntüye uygula, üçüncü bir görüntü (A iskeleti + B'nin hedef halkası ve kartı) çiz. Sonra dur: itiraz turu ve bağımsız göz ekipte.
    4. **Salt okuma:** Ekran kapalıyken dinlemenin iş büyüklüğü (Kent). XP ve süre doğrulaması nasıl korunur, iOS arka plan ses ayarı, kilit ekranı kontrolleri. `raporlar/2026-12-17_arka_plan_dinleme.md`.
 

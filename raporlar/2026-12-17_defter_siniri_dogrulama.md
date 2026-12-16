@@ -99,3 +99,23 @@ Mehmet'in "yap"ı ile kodlanır.
 4. **Ölçü:** geri yüklenen kelime ve okur sayısı. Beklenen üst sınır yaklaşık 356 kelime ve 47 okur.
 
 **PR #30'a eklenen (yerel commit `253f869d`):** Sınır penceresinin yeni metni ("…hepsi yerinde duruyor. Yeni kelime eklemek istersen Premium'da yer bol."). İngilizcesi de buna göre değişti. `paywall_sheets_test` güncellendi.
+
+## Geri yükleme PR'ları (17 Ara): 3. kararın uygulaması
+- **Sunucu #73** `fix/restore-local-only-words` (base `master`):
+  - `POST /api/ApiUserVocabulary/restore`, istek başına en çok 500 kelime.
+  - Hak: kesim anından önceki retlerin yarısı, okur başına en çok 100.
+  - Defterde zaten olan kelime atlanır ve hakkı harcamaz.
+  - `vocabulary_restored` denetim satırı, okur başına tek sefer.
+  - Testler: 6 yeni; tam takım 2176 geçti, 3 atlandı.
+- **Flutter #32** `fix/restore-local-only-words` (base `fix/notebook-word-limit`, yani #30'un üstünde):
+  - Oturum açılınca Hive'daki kelimeler gönderilir. Okurun sildikleri gönderilmez.
+  - Bayrak hesap başına konur, yalnız sunucu `enabled: true` derse. Kesim ayarlanmadan açan telefon sonra tekrar dener.
+  - Telefonunda kelime olmayan okur hiç istek atmaz.
+  - Kelime yazıldıysa kota yenilenir.
+  - Testler: 6 yeni; tam takım 1542 geçti. Mutasyon kontrolü: silinenler filtresi ve `enabled` şartı ayrı ayrı kaldırılınca ilgili test kırılıyor.
+- **Önerideki "sunucu listesinde olmayanlar" seçimi sunucuya bırakıldı.** Sunucu zaten var olan kelimeyi atlıyor ve bu hakkı harcamıyor. İstemcinin sunucu listesini sayfa sayfa çekmesine gerek kalmadı.
+- **Hesap değiştirme riski:** Çıkışta Hive `user_words` kutusu zaten temizleniyor (`auth_bloc.dart`, `_clearAllHiveBoxes`). Bir hesabın kelimeleri başka hesaba gitmez; sunucunun hakkı ikinci güvence.
+- **Canlıya çıkış (Mehmet'in "yap"ıyla):**
+  1. Railway'de `VocabularyRestore__RejectionsBeforeUtc` 53'ün yayın anına (UTC) ayarlanır. Ayarlanmadan uç hiçbir şey yazmaz.
+  2. Birleştirme sırası: #73, ardından 53 ile birlikte #30 → #32.
+- **Ölçü:** `AuditLogs` içinde `EventType='vocabulary_restored'` satırlarının `restored=` toplamı. Beklenen üst sınır yaklaşık 356 kelime, 47 okur.
