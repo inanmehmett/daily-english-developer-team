@@ -177,3 +177,110 @@ Eleştirmen yalnız metinleri ve ses kurallarını gördü, gerekçeleri görmed
 - Mehmet'in telefonundaki ekranın aynı durum olup olmadığı ekran görüntüsüyle doğrulanacak.
 
 **Mehmet kararı (01:07):** "İlk durak metni tamamen ücretsiz olur. Günlük bir haktan da yememeli." Kuyruğa T000000000 olarak girdi.
+
+---
+
+## T00000001 verisi (16 Ara, canlı veritabanı, salt okuma)
+
+**Tanımlar.**
+- **Hafta:** pazartesi başlar, okurun yerel günü (profil saat farkı, yoksa +3). Son 4 tam hafta: 16 Kas – 13 Ara.
+- **Okuma günü:** o yerel günde tamamlanmış en az bir `ReadingSessions` kaydı. Sayfanın kullanacağı tanımla aynı.
+- **Kitle:** bu 4 haftada en az 1 gün okumuş 418 kişi. Test hesapları hariç.
+
+### 1. Haftalık okuma günü dağılımı (418 kişi)
+
+| Hafta | 0 gün | 1 | 2 | 3 | 4 | 5 | 6 | 7 | O hafta okuyan | Bunların 1 gün okuyanı |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 Kas | 259 | 106 | 29 | 9 | 7 | 6 | 2 | 0 | 159 | %67 |
+| 23 Kas | 334 | 56 | 13 | 8 | 1 | 5 | 0 | 1 | 84 | %67 |
+| 30 Kas | 284 | 100 | 21 | 6 | 4 | 2 | 1 | 0 | 134 | %75 |
+| 7 Ara | 274 | 96 | 22 | 14 | 6 | 4 | 2 | 0 | 144 | %67 |
+
+**Hedef kuralı geçmişe uygulandı** (geçen hafta +1, en az 2, en çok 6):
+- Kapsam: geçen hafta en az 1 gün okuyan herkes, 4 hafta çifti birlikte. Toplam 446 kişi-hafta.
+- Karşılaştırma: önerilen hedef, ertesi hafta gerçekte okunan gün.
+
+| Önerilen hedef | Kişi | Pay | Ertesi hafta hedefi tuttu | Ertesi hafta ort. gün |
+|---|---|---|---|---|
+| 2 gün | 316 | %71 | 14 (%4) | 0,24 |
+| 3 gün | 73 | %16 | 6 (%8) | 0,55 |
+| 4 gün | 27 | %6 | 3 (%11) | 1,00 |
+| 5 gün | 12 | %3 | 1 (%8) | 1,08 |
+| 6 gün | 18 | %4 | 1 (%6) | 2,06 |
+
+**Ertesi hafta hiç okumayanlar:**
+
+| Geçen hafta okunan gün | Ertesi hafta 0 gün |
+|---|---|
+| 1 | 267/316 (%84) |
+| 2 | 52/73 (%71) |
+| 3 | 17/27 |
+| 4 | 6/12 |
+| 5 | 5/14 |
+| 6 ve 7 | 0/4 |
+
+**Yeni ve eski hesaplar:**
+- Bu 446 kişi-haftanın 346'sı (%78) o hafta açılmış yeni hesap.
+- Eski hesaplarda da hedefi tutma oranı aynı düzeyde. Örnek: "2 gün" önerilen 67 kişiden 2'si tuttu.
+
+**Veriden çıkanlar (karar değil, ekibe girdi):**
+- Kural okurların %71'ine "2 gün" diyecek.
+- Bugünkü davranışla önerilen hedefi okurların ancak %5'i tutuyor (25/446). Sayfanın en çok görülecek hâli bu yüzden "hedefi tutmayan" hâli olur. Kural 2 ve 4'e göre önce okurun yaptığı yazılıyor, bu metin özenle seçilmeli.
+- Metin tablosundaki hedef seçici "3 · 4 · 5" kapsülleri kuralla uyuşmuyor. Kural çoğunluğa 2 öneriyor, 2 ise kapsüllerde yok. Ya kapsüller 2'den başlar ya da kuralın alt sınırı 3 olur; bu ekip kararı.
+- Bu sayılar bütün okurlara ait, yalnız sayfayı açanlara değil. Sayfayı açanlar büyük olasılıkla daha düzenli okur, onlarda oran yüksek çıkabilir.
+
+### 2. Okunan kelime (bitirilen metinlerin `WordCount` toplamı)
+
+- **Kaynak:** `ReadingProgresses.IsCompleted`, yerel haftasına göre.
+- **Kapsam:** o hafta en az 1 metin bitiren kişi.
+- "Metni bitiren" sayısı "okuma günü olan" sayısından azdır. Tamamlanan oturum, metnin bitmesi demek değil.
+
+| Hafta | Kişi | %25 | Ortanca | %75 | %90 | En çok | Ortanca metin |
+|---|---|---|---|---|---|---|---|
+| 16 Kas | 126 | 235 | 278 | 706 | 1.079 | 2.449 | 1 |
+| 23 Kas | 65 | 225 | 395 | 690 | 1.301 | 3.663 | 2 |
+| 30 Kas | 106 | 156 | 177 | 484 | 1.063 | 3.143 | 1 |
+| 7 Ara | 115 | 177 | 354 | 737 | 1.335 | 3.795 | 1 |
+| 4 hafta (412 kişi-hafta) | | 177 | **291** | 608 | 1.147 | 3.795 | 1 |
+
+**Dağılım (412 kişi-hafta):**
+
+| Okunan kelime | Kişi-hafta |
+|---|---|
+| 500'den az | 280 (%68) |
+| 500–999 | 78 |
+| 1.000–2.499 | 49 |
+| 2.500–4.999 | 5 |
+| 5.000 ve üstü | 0 |
+
+**Karşılaştırma için:** etkin metinlerin kelime sayısı %10'da 242, ortancada 517, %90'da 3.150.
+
+**Bildirime etkisi:**
+- Taslaktaki "Bu hafta {1.240} İngilizce kelime okudun." örneği %90 dilimine denk geliyor.
+- Tipik okur bu bildirimde 200–400 arası bir sayı görecek. Görsel yönler gerçekçi örnek olarak "291 kelime, 1 hikâye" hesabıyla da denenmeli.
+
+### 3. Günlük açma sınırına takılan ücretsiz okurlar (7–13 Ara)
+
+- **Kapsam:** olay anında Premium olmayan, test olmayan hesaplar.
+- **O hafta okuyan ücretsiz okur:** 134 kişi.
+- **Kaynak:** `UserEvents` içindeki `limit_reached` olayının `type=locked_content` türü.
+- **Not:** Bu olay, günün hakkı henüz duruyorken havuz metninin önizlemesi açıldığında da yazılıyor (15 olay). Bu yüzden bu olay tek başına "sınıra takıldı" anlamına gelmez. Asıl ölçüt, o gün `FreeTextUnlocks` hakkı kullanıldıktan sonra yazılan olay.
+
+| Tanım | En az 1 gün | 2+ gün |
+|---|---|---|
+| **Sıkı:** havuz metni, o gün hak kullanılmış (asıl "günlük sınır") | 14 | **2** |
+| Herhangi bir kilit, o gün hak kullanılmış (yalnız Premium seri bölümleri dahil) | 26 | 5 |
+| Herhangi bir kilit olayı (hak durumu bakılmadan) | 41 | 13 |
+
+- **Sonuç:** sayfada "günlük sınıra 2+ kez takıldın" koşuluyla bir Premium satırı geçen hafta **2 kişiye** çıkardı.
+- Koşul "hakkı bittikten sonra herhangi bir kilide 2+ gün çarptı" olursa sayı 5 olur.
+- Olay aynı kitap ve yüzey için günde bir kez yazılıyor (`shouldTrackSurface`). Sayılar bu yüzden alt sınır.
+
+### 4. 52 sürümündeki sayfanın ekran görüntüsü
+
+- **Durum:** yapılmadı.
+- **Gerekenler:** simülatörde 52 derlemesi ve okumuş bir hesap.
+- **Engel:** Mac diski dar; ek simülatör derlemesinden kaçınılıyor.
+- **Seçenekler:** Mehmet'in telefonundaki 53 test derlemesinde sayfa aynı (#26–29 bu sayfaya dokunmuyor). Mehmet oradan bir görüntü alabilir, ya da derleme Adım 3'ün görsel turuna bırakılır.
+
+*Sorgular: `scratchpad/t1_*.sql` (oturum içi). Hepsi `de-prod-psql-ro` ile, salt okuma.*
