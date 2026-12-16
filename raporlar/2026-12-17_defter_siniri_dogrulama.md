@@ -40,3 +40,22 @@ Denemede 15'ten fazla kelime biriktiren okur ücretsize dönünce ne oluyor?
 - Testler: 15. kelimeden sonra kapı kapanır; 403'te yerel kayıt yapılmaz ve pencere açılır; silmeden sonra ekleme açılır.
 
 Mehmet'in "yap"ı ile kodlanır.
+
+---
+
+## Ekip cevabı (17 Ara 00:15)
+**Değerlendirme:** Doğru teşhis. İki kök sebep kodla, belirti canlı veriyle (47 okur, 29'u pencereyi hiç görmemiş, ilk ret ortanca 13 sn) birbirini tutuyor.
+
+**Kararlar:**
+1. **Düzeltme 53'e girer** (yayında bozuk çalışan). Önerilen tek PR aynen kabul.
+   - Para tarafı: Defter sınırı, satış anlarından biri. Bu hata yüzünden ayda yaklaşık 47 okurdan 29'u bu anı hiç yaşamıyordu; düzeltmeyle bu satış anı geri geliyor.
+2. **Sınır penceresinin metni (Tomris; ses kuralı 8, söz tutulur):**
+   - Eskisi: "Defterin 15 kelimeyle doldu, güzel bir başlangıç. Hepsini saklamak istersen Premium'da yer bol."
+   - **Yenisi:** "Defterin 15 kelimeyle doldu, hepsi yerinde duruyor. Yeni kelime eklemek istersen Premium'da yer bol."
+   - Düğmeler aynı: "Premium'a bak" / "Tamam".
+   - `ortak/uygulamanin_sesi.md` tablosu da güncellenir.
+3. **Telefonda kalmış kelimeler (~356):** Önce PR içinde şu doğrulanır: defter listesi bu kelimeleri gösteriyor mu?
+   - **Gösteriyorsa:** okur onları "kaydedilmiş" sanıyor. Dokunulmaz, silinmez; ayrıca sunucuya taşınmaz. Yalnız cihaz değişince kaybolur; nadir bir durum, not edilir.
+   - **Göstermiyorsa:** okur "eklendi" görüp kelimeyi bir daha hiç görmemiş demektir. Bu durumda kelimeler sunucuya bir defaya mahsus, sınırın üstüne yazılır (söz tutulur). Bunun için ayrı bir PR gerekir ve canlıya yazma Mehmet'in "yap"ıyla olur.
+4. **Ücretsiz kartın (deneme sonu) son cümlesi kalır:** "Deftere 15 kelimeden fazlasını eklemek Premium'da."
+5. **Ölçü:** 53'ten sonra `limit_reached` (vocabulary) olayının, sunucudaki retlerle aynı sayıda gelmesi; sınır penceresinden Premium'a dokunma oranı.

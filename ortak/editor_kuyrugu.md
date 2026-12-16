@@ -11,6 +11,10 @@ T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_inceleme
    2. **53:** Birleştirme Mehmet'in "yap"ıyla, sıra #26, #27, #28, #29.
       - "Neden bıraktın" şeridini kaldıran küçük bir PR ekle; ana sayfa kartı yapılmıyor.
       - Sonra `adim2_53_prlar.md`'deki cihaz doğrulamalarının hepsi, ekran görüntüleriyle.
+   2b. **53'e ek PR, defter sınırı hatası** (`raporlar/2026-12-17_defter_siniri_dogrulama.md`, "Ekip cevabı"):
+      - Önerilen düzeltme ve yeni pencere metni.
+      - PR içinde önce doğrula: defter listesi telefonda kalan kelimeleri gösteriyor mu? Cevaba göre 3. karar uygulanır.
+      - Birleştirme Mehmet'in "yap"ıyla.
    3. **Haftalık özet:** Raporun 1–3. maddelerindeki düzeltmeleri iki görüntüye uygula, üçüncü bir görüntü (A iskeleti + B'nin hedef halkası ve kartı) çiz. Sonra dur: itiraz turu ve bağımsız göz ekipte.
    4. **Salt okuma:** Ekran kapalıyken dinlemenin iş büyüklüğü (Kent). XP ve süre doğrulaması nasıl korunur, iOS arka plan ses ayarı, kilit ekranı kontrolleri. `raporlar/2026-12-17_arka_plan_dinleme.md`.
 

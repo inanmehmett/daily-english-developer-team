@@ -23,7 +23,7 @@ Uygulamada kullanıcının okuduğu her cümle bu belgeye uyar.
 | Ana sayfa kişi kartı | Yakın (200 ve altı) | "{Rütbe}'a {kalan} XP · yolunu gör ›" |
 | | Uzak | "{Rütbe} yolundasın · ilerlemeni gör ›" |
 | Çeviri sınırı | | "Bugün 25 kelimeye baktın, eline sağlık. Yarın yine buradayız. Sınırsız bakmak istersen Premium seni bekliyor." Düğmeler: "Premium'a bak" / "Okumaya devam et" |
-| Defter sınırı | | "Defterin 15 kelimeyle doldu, güzel bir başlangıç. Hepsini saklamak istersen Premium'da yer bol." Düğmeler: "Premium'a bak" / "Tamam" |
+| Defter sınırı | | "Defterin 15 kelimeyle doldu, hepsi yerinde duruyor. Yeni kelime eklemek istersen Premium'da yer bol." (17 Ara: eski metin kelimelerin silineceğini ima ediyordu) Düğmeler: "Premium'a bak" / "Tamam" |
 | Günün son hikâyesi bitti | İlk gün (iki hikâye) | "Bugünlük iki hikâye, harika gidiyorsun. Sıradaki yarın seni bekliyor." |
 | | Sonraki günler (bir hikâye) | "Bugünün hikâyesini okudun, harika gidiyorsun. Sıradaki yarın seni bekliyor." |
 | Kilitli içerik | | "Bu hikâye Premium'da. İstersen şimdi açalım." Düğmeler: "Premium'a bak" / "Şimdi değil" |
