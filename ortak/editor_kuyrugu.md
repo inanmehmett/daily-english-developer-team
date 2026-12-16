@@ -6,6 +6,22 @@
 
 ## Bekleyen
 
+T000000000000000. **[17 Ara 03:00 · Mehmet: "54'e kalmadan yapalım." Penguen ve tilki avatarlarına görünür kitap]**
+   - **Neden:** Avatar ailesi "kitap okuyan hayvanlar" olarak kuruldu (`2026-12-11_profil_resmi.md:109, 152`). Kitap kazanılan bir eşya değil, karakterin kendisi.
+     - Kedi, baykuş, martı ve sincapta açık kitap belirgin.
+     - **Penguende kitap yok.** Tilkide yalnız alt kenarda yeşil bir şerit var; 56 pt'de kitap olarak okunmuyor.
+   1. **Üretim:** `penguen_0/1/2` ve `tilki_0/1/2` yeniden üretilir.
+      - Aynı fırça ve üç renk (krem, turuncu, petrol).
+      - Açık kitap, kedideki gibi göğüs hizasında ve petrol renginde. Yüz ve poz mümkün olduğunca aynı kalır.
+      - 1. aşama gözlük, 2. aşama gözlük + atkı; görseller birikimli.
+      - Yöntem ve istemler `veri_2026-12-12_esya/kaynaklar.md` ile aynı: Leonardo ve referans, kesim rembg `isnet-general-use`, WebP 512 px.
+      - **Üretim kredi harcıyorsa önce tutarı yaz, Mehmet'in "yap"ını bekle.**
+   2. **Kontrol sayfası:** 6 hayvan × 3 aşama × 4 zemin, 56 ve 150 pt. Yeni görseller diğer dördüyle yan yana. `raporlar/veri_2026-12-17_avatar_kitap/` altına. Sonra dur: ekip bakar, Mehmet onaylar.
+   3. **Onaydan sonra:** Yalnız 6 dosya değişir (kod yok), ayrı bir PR açılır.
+      - 53 henüz derlenmediyse 53'e girer: yayındaki görsel tutarsızlığı düzeltiyor.
+      - Derlendiyse bir sonraki derlemeye.
+      - Geriye dönük işlem gerekmez; dosya adları aynı.
+
 T00000000000000. **[17 Ara 02:55 · Mehmet: "Cihazda ciddi alan açmak gerek. Kullanılmayan ya da mükerrer dosyaları silsek nasıl olur?" + "Mağaza görsellerini de ele alalım."]**
    **A. Mac'te yer açma, 53'ün derlenmesinden ve cihaz denemesinden önce:**
    - Durum: disk 229 GB, %97 dolu.
