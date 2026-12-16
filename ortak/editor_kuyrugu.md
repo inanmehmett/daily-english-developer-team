@@ -6,6 +6,38 @@
 
 ## Bekleyen
 
+T00000000000000. **[17 Ara 02:55 · Mehmet: "Cihazda ciddi alan açmak gerek. Kullanılmayan ya da mükerrer dosyaları silsek nasıl olur?" + "Mağaza görsellerini de ele alalım."]**
+   **A. Mac'te yer açma, 53'ün derlenmesinden ve cihaz denemesinden önce:**
+   - Durum: disk 229 GB, %97 dolu.
+   - Ekip ölçtü (`~/Projects/github`): eski çalışma ağaçları yaklaşık 2,8 GB.
+     - Flutter-b51 898M, DailyEnglish-k51 701M, DailyEnglish-k65 280M, DailyEnglish-k67 278M, DailyEnglish-covers-a1 279M.
+     - Flutter-k49, Flutter-k51 ve Flutter-k54 80'er MB, Flutter_clean 25M.
+     - Hepsinde 0 değişiklik var.
+     - `Flutter` 6,9 GB, `DailyEnglish` 3,6 GB.
+   1. **Önce yalnız ölç, silme.** Rapor `raporlar/2026-12-17_mac_yer_acma.md`. Her satıra boyut, ne olduğu, silinirse ne olacağı (yeniden oluşur mu) ve risk yazılsın.
+      - `~/Library/Developer/Xcode/DerivedData`
+      - `~/Library/Developer/Xcode/Archives`: tarih ve sürüm listesi
+      - `~/Library/Developer/Xcode/iOS DeviceSupport`
+      - `~/Library/Developer/CoreSimulator`: `xcrun simctl list` çıktısı, kullanılmayan cihazlar ve çalışma ortamları
+      - `~/Library/Caches`: en büyük 10 klasör
+      - `~/.gradle`, `~/.pub-cache`, `~/.cocoapods`, `~/.npm`, `~/.cache`, `~/.android` (AVD'ler)
+      - `Flutter` ve `DailyEnglish` içindeki `build/`, `.dart_tool/`, `bin/` ve `obj/` klasörleri
+      - Yukarıdaki çalışma ağaçları: her biri için `git worktree list`, dalın uzakta olup olmadığı, push edilmemiş commit var mı
+      - `~/backups`, `~/DailyEnglish-backups`, `~/DailyEnglish-kapak`, `~/DailyEnglish-quiz-fix`, `~/whisper-models`, `~/.u2net` (rembg modeli, avatar kesiminde kullanılıyor)
+      - `~/Downloads` ve `~/Movies`: 500 MB üstü dosyalar
+      - **Mükerrer dosyalar** (yalnız `~/Downloads`, `~/Desktop`, `~/Movies`, `~/Pictures`): aynı boyut ve aynı SHA-256, gruplar halinde, en büyük 20 grup
+   2. **Ekip, silinecekleri üç sınıfa ayırır:**
+      - **Güvenli (yeniden oluşur):** DerivedData, kullanılmayan simülatörler (`xcrun simctl delete unavailable`), eski DeviceSupport, `build/` klasörleri, temiz çalışma ağaçları (`git worktree remove`; yalnız push edilmemiş commit'i yoksa).
+      - **Sor:** Archives (52 ve son 2 sürüm kalır; çökme kayıtlarını çözmek için gerekli), önbellekler (yeniden indirilir).
+      - **Dokunma:** yedekler, modeller, kişisel dosyalar ve mükerrerler. Mükerrerler yalnız Mehmet tek tek onaylarsa ve **Çöp Kutusu'na taşınarak** silinir, kalıcı silinmez.
+   3. Mehmet onaylayınca yalnız "güvenli" sınıf silinir. Önce ve sonra boş alan rapora yazılır.
+   **B. Mağaza görselleri (T0000000), sıra:**
+   - Ham ekranlar henüz çekilmedi (`veri_2026-12-13_magaza_ham/` yok).
+   - Ekip kararı: **53 cihazda doğrulandıktan sonra, 53 derlemesinden** çekilecek. Görseller yeni Keşfet rafını ve düzelen profili göstermeli.
+   1. Hemen: Sarah'nın serisi yeniden kurulsun. Günün Quizi 3 gün üst üste gerçekten oynanır (simülatör, `critique_daily_quiz_test`). Bugünkü durumu (seri, defter, rozet, avatar aşaması) `raporlar/2026-12-17_magaza_sarah_durum.md` dosyasına yaz.
+   2. 53 doğrulanınca 8 ekran `2026-12-12_magaza_aso_ve_gorseller.md` listesine göre çekilir. 17 Pro Max ve Android emülatörü.
+   3. Ekip bakar, Mehmet onaylar. iOS'ta yeni sürümle, Play'de hemen yüklenir; mağaza yazma Mehmet'in "yap"ıyla.
+
 T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_incelemesi_editor_16ara.md`]** Sıra:
    1. **Bekle:** Mehmet'in #71 ve #72 için "yap"ı. Gelince birleştir, canlıda Adım 1 doğrulamasını yap (rapordaki "Doğrulama" bölümü), sonucu `raporlar/2026-12-17_adim1_dogrulama.md` dosyasına yaz.
       - **17 Ara, editör: yapıldı.** #71 ve #72 birleşti, canlıda. Canlı API doğrulaması geçti. Açık kalanlar: cihaz görüntüleri (50 ve 52), 24 Ara paywall kontrolü, 31 Ara bitirme oranı. Ayrıntı raporda.
