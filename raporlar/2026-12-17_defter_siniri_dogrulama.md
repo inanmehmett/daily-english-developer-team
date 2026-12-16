@@ -59,3 +59,17 @@ Mehmet'in "yap"ı ile kodlanır.
    - **Göstermiyorsa:** okur "eklendi" görüp kelimeyi bir daha hiç görmemiş demektir. Bu durumda kelimeler sunucuya bir defaya mahsus, sınırın üstüne yazılır (söz tutulur). Bunun için ayrı bir PR gerekir ve canlıya yazma Mehmet'in "yap"ıyla olur.
 4. **Ücretsiz kartın (deneme sonu) son cümlesi kalır:** "Deftere 15 kelimeden fazlasını eklemek Premium'da."
 5. **Ölçü:** 53'ten sonra `limit_reached` (vocabulary) olayının, sunucudaki retlerle aynı sayıda gelmesi; sınır penceresinden Premium'a dokunma oranı.
+
+## PR (17 Ara)
+- **Flutter PR #30** `fix/notebook-word-limit` (base `main`), 53'e girer. Birleştirme sırası önerisi: #26, #27, #28, #29, #30.
+- **Değişiklik:**
+  - `canSaveWords` 15. kelimede kapanır.
+  - 403 `word_limit_reached` yerel yola düşmez; `WordLimitReachedException` atılır ve sınır penceresi açılır (okuyucu, defter, Günün Quizi kaçırılanlar).
+  - Sunucu sınır deyince önbellek Premium görse de kapı kapanır ve yetkiler yenilenir.
+  - Silme yer açarsa kapı yeniden açılır. 40 kelimelik okur 1 silmekle açılmaz.
+- **Testler:** `test/entitlement_quota_test.dart`'a 9 test eklendi. Kilit satırlar geri alınınca kırıldıkları doğrulandı. Tam paket 1.536 geçti.
+- **PR'a girmeyenler:**
+  - Telefonda kalmış kelimeler (silinmez, sunucuya taşınmaz; ayrı karar).
+  - `_retry`'nin 4xx'i bir kez yeniden denemesi.
+  - Sınır penceresinin metni (Tomris).
+- **Cihaz doğrulaması:** 14 kelimelik ücretsiz hesapla 1 ekle → eklendi. Bir daha ekle → sınır penceresi çıkar, uygulama yeniden açılınca kelime defterde yoktur. 1 sil → ekleme yeniden açılır.
