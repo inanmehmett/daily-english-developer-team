@@ -66,3 +66,12 @@
 - **Sıra:** Konu kendi derlemesini alır: 55 (satış anı) sonrası, **56 "dinleme"**. Ses kullanımı yüksek (%55), ama ödeme verisi onboarding teklifini işaret ediyor. Satış anı önce.
 - **1 günlük iOS denemesi** (madde 1 ve 4, ayrı dal, yayına girmez) daha erken yapılabilir: bir adım Mehmet'in onayını ya da cihaz doğrulamasını beklerken. Sonucu 2 ile 2b arasındaki seçimi belirler. O zaman plan bir derleme kayar mı, bunu deneme söyler.
 - Premium'a bağlanmaz (karar 7').
+
+## Mehmet'in kararı (17 Ara): 1 günlük deneme yapılmayacak
+- Mehmet: "Denemeye gerek yok bence. Devam edelim."
+- Deneme kodu yerelde bir dalda duruyor: Flutter `experiment/ios-background-audio`, `23fa7e64`. Push edilmedi, cihaza kurulmadı.
+  - Arka plan ses modu eklendi.
+  - Anlatım çalarken `inactive` ve `paused` geçişlerinde ses durdurulmuyor.
+- **Sonuç:** 2 ile 2b arasındaki seçim, yani iOS'un cümle aralarında uygulamayı askıya alıp almadığı, açık kalıyor.
+  - 56'nın planında ilk iş olarak cihazda denenir.
+  - İş büyüklüğü 2b ihtimaline göre (L) planlanmalı.
