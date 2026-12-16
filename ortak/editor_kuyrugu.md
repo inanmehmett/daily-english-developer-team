@@ -8,6 +8,7 @@
 
 T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_incelemesi_editor_16ara.md`]** Sıra:
    1. **Bekle:** Mehmet'in #71 ve #72 için "yap"ı. Gelince birleştir, canlıda Adım 1 doğrulamasını yap (rapordaki "Doğrulama" bölümü), sonucu `raporlar/2026-12-17_adim1_dogrulama.md` dosyasına yaz.
+      - **17 Ara, editör: yapıldı.** #71 ve #72 birleşti, canlıda. Canlı API doğrulaması geçti. Açık kalanlar: cihaz görüntüleri (50 ve 52), 24 Ara paywall kontrolü, 31 Ara bitirme oranı. Ayrıntı raporda.
    2. **53:** Birleştirme Mehmet'in "yap"ıyla, sıra #26, #27, #28, #29.
       - "Neden bıraktın" şeridini kaldıran küçük bir PR ekle; ana sayfa kartı yapılmıyor.
       - Sonra `adim2_53_prlar.md`'deki cihaz doğrulamalarının hepsi, ekran görüntüleriyle.
