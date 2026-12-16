@@ -16,7 +16,19 @@ T0000000000000. **[17 Ara · ekip incelemesi: `raporlar/2026-12-17_ekip_inceleme
       - PR içinde önce doğrula: defter listesi telefonda kalan kelimeleri gösteriyor mu? Cevaba göre 3. karar uygulanır.
       - Birleştirme Mehmet'in "yap"ıyla.
       - **17 Ara, editör: kodlandı.** Düzeltme Flutter #30'da. Doğrulama sonucu: telefonda kalan kelimeler görünmüyor, 3. karar uygulandı. Geri yükleme için sunucu #73 ve Flutter #32 açıldı (#30'un üstünde). Şerit kaldırma Flutter #31'de. Ayrıntı raporun son bölümünde. Hepsi Mehmet'in "yap"ını bekliyor; #73 için Railway kesim ayarı da gerekli.
-   3. **Haftalık özet:** Raporun 1–3. maddelerindeki düzeltmeleri iki görüntüye uygula, üçüncü bir görüntü (A iskeleti + B'nin hedef halkası ve kartı) çiz. Sonra dur: itiraz turu ve bağımsız göz ekipte.
+   3. **Haftalık özet:**
+      - [YAPILDI 17 Ara 00:24]
+      - **YENİ (17 Ara 01:45):** Seçilen yön A+B. `2026-12-16_haftalik_ozet_iki_yon.md` dosyasının "itiraz turu ve bağımsız göz" bölümündeki 1–8. maddeleri uygula.
+      - Çizilecek görüntüler:
+        - az okuyan ve çok okuyan, yeni sırayla;
+        - hiç okumayan hafta;
+        - hedefi tutmayan hafta;
+        - ilk hafta;
+        - 7 gün;
+        - SE ekranında en büyük yazı.
+      - Hepsi `yon_ab_*.png` adıyla.
+      - 8. maddenin kod doğrulamasını aynı rapora yaz.
+      - Sonra dur: Mehmet'e ekip götürür.
    4. **Salt okuma:** Ekran kapalıyken dinlemenin iş büyüklüğü (Kent). XP ve süre doğrulaması nasıl korunur, iOS arka plan ses ayarı, kilit ekranı kontrolleri. `raporlar/2026-12-17_arka_plan_dinleme.md`.
 
 T000000000000. **[16 Ara 01:15 · SIRA BURADAN. Mehmet 01:03: "Adım adım ve doğru yapalım. Hepsini vasat yapacağımıza birini sağlam yapalım."]** Tek kaynak `raporlar/2026-12-16_adim_adim_plan.md`. Bu madde, aşağıdaki T00000000000'ın **sırasını** belirler; içerik tanımları T00000000000'da kalır.

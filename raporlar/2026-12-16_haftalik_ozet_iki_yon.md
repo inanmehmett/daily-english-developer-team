@@ -52,3 +52,30 @@
   - Hedef bölümü sıcak tonlu kart.
   - Kapsüller kâğıt zeminli, seçili olan mürekkep renginde.
 - Sıradaki adım ekipte: itiraz turu ve bağımsız göz. Sonra Mehmet'e üç görüntü (A, B, A+B) gider.
+
+## 17 Ara 01:45: itiraz turu ve bağımsız göz (ekip)
+Bağımsız göz (alt ajan, taslağı görmemiş) A+B'yi seçti. Ekip de A+B dedi.
+Gerekçe: A'nın sakin ve özenli iskeleti, sıcaklığın yalnız geleceği anlatan hedef kartında olması. B'nin büyük halkası ilk ekranı israf ediyor ve fitness uygulamalarında sık görülen bir kalıp.
+
+**Kabul edilen düzeltmeler (A+B'ye uygulanacak):**
+1. **Sıra amaca göre:** büyük sayı → şerit → hikâyeler → **hedef kartı → Sıradaki durak / Oku** → defter → 6 hafta çubukları ve quiz. Umut ve düğme ilk kaydırmada görünsün.
+2. **Hedef halkası kalkar.** Altındaki seçili kapsülle aynı bilgiyi tekrarlıyor. Sıcak tonlu kart kalır.
+3. **Hedef, okur dokunana kadar öneridir.**
+   - Okur kapsüle dokunmadıysa gelecek hafta "Hedefin…" satırı yazılmaz.
+   - Hedefi tutmayan okura "kaçırdın" denmez. Üst satır gizlenir; yalnız okunan günler söylenir.
+4. **Sayılar tek kaynaktan gelir.**
+   - Seri satırı gerçek seri değerinden gelir; 0 ya da 1 ise gizlenir. Taslaktaki "1 günlük seri" ve "6 günlük seri" şeritle çelişiyordu.
+   - "Son 4 haftada" ve "Geçen haftadan fark" satırları çubuklarla aynı sorgudan gelir.
+5. **Metinler (Tomris onaylı):**
+   - "Bir gün fazlası yeter." → "Bu hafta bir gün fazlasını dene."
+   - Tahmin: "Haftada {n} gün okursan dört hafta sonra yaklaşık {h} hikâye, {k} İngilizce kelime okumuş olursun."
+6. **Eksik durum şablonları çizilmeden sayfa Mehmet'e gitmez:**
+   - **Hiç okumayan hafta:** büyük sayı yok. Başlık: "Yeni hafta, yeni hikâye". Hemen sıradaki durak ve "Oku". Hedef önerisi 1–2 gün. "Haftan hazır" bildirimi bu okura bu şablonla gider.
+   - **Hedefi tutmayan hafta:** madde 3.
+   - **İlk hafta:** 6 hafta çubukları, "Son 4 hafta…" ve "Geçen haftadan…" satırları gizlenir. Kurulumdan önceki günler boş daire olarak çizilmez.
+   - **6–7 gün okuyan:** kapsüller 7'de kesilir. Metin: "Her gün okudun." ya da "Bir gün fazlasını dene" yerine uygun bir cümle.
+   - **Defter ya da quiz 0 ise:** o bölüm ya da satır gizlenir.
+7. **SE (320 pt) ve en büyük yazıda:** kapsüller ve defter kartları alt alta düşer. Görüntü buna göre çizilir.
+8. **Kodda doğrulanacak:** haftalık hedefin saklanıp saklanmadığı; "okuma günü" ve "okunan kelime" tanımlarının hikâye listesiyle aynı olup olmadığı.
+
+**Reddedilen:** yok.
