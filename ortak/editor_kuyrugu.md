@@ -8,18 +8,21 @@
 
 T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
    1. **Ekran erken kararıyor (Mehmet: "okuma esnasında ekran sanırım yine erken kararıyor").** 16 Ara KARAR 7 sürüm 53'e yazılmıştı: okuyucu önde iken ekran, son dokunuştan ya da sesin bitmesinden **10 dakika** sonraya kadar açık kalır; düşük güç modunda eski süre. `adim2_53_prlar.md`'de bu iş yok; adım adım planda düşmüş görünüyor.
+      - **18 Ara, editör: kodlandı.** 10 dk kuralı zaten #35'teydi ve telefondaki derlemede vardı. Neden: sıradaki hikâyeye geçişte eski okuyucunun `dispose`'u uygulama genelindeki kilidi bırakıyor. Düzeltme #35'e eklendi (d1141e7a, paylaşılan kilit sayacı, testli). Ayrıntı: `raporlar/2026-12-18_mehmet_cihaz_bulgulari.md`.
       - Önce doğrula: `main`'de `screen_awake_controller.dart` hâlâ "sayfanın beklenen okuma süresi, en az ~90 sn" mı? Rapora satır numarasıyla yaz.
       - Öyleyse kodla, ayrı PR, **53'e girer** (karar 53 içindi). Ekran kilitlenince sesin durması bu işin dışında (ayrı karar).
       - Kabul: sessiz okumada 9 dk dokunmadan ekran açık; 10. dakikadan sonra telefonun kendi kilidi; düşük güç modunda eski davranış.
    2. **İkinci yolculuk 4 kitap (Mehmet).** Plan: başlangıç 4, köprü 6 durak (`2026-12-11_yolculuk_plani.md`). Salt okuma: Mehmet'in hesabında ilk ve ikinci yolculuğun kimliği, adı, durak sayısı. 4 durak, köprü havuzunda metin eksikliğinden mi (A1 Günlük hayat köprüsünde 4 metin vardı) yoksa başka bir yolculuk mu atandı? Sonucu `raporlar/2026-12-18_ikinci_yolculuk.md`'ye yaz; değiştirme.
    3. **Zil:** Ana sayfada eski alt düğme duruyor; yeni zil tasarımı plana göre Adım 4'te (sürüm 55). Hata değil, iş yok. Hatırlatmanın kapatıp açınca "kuruldu" görünmesi geçti.
    5. **[01:05, Mehmet] Kutu açılırken içindeki eşyanın resmi üstte görünüyor: sürpriz bozuluyor. HATA.**
+      - **18 Ara, editör: kodlandı.** Flutter #38 (#37'nin üstünde): kapalı kutudaki ipucu bloğu kaldırıldı, testli.
       - **Kanıt:** `veri_2026-12-18_mehmet_cihaz/kutu_acilmadan_0100.png`. "Açmak için kutuya dokun" ekranında, avatarın altında ve kutunun üstünde silik gözlük çizgisi ile "GÖZLÜK" yazısı duruyor.
       - Kutu açılmadan önce ekranda yalnız avatar (bugünkü hâli), kutu ve "Açmak için kutuya dokun" olsun. Eşya simgesi ve adı ancak kapak açılınca gelsin, avatara takılma onun ardından.
       - Koddan bul: hangi widget eşya görselini kutu kapalıyken çiziyor (başlık alanı, önizleme, `Hero` vb.). Satır numarasıyla rapora yaz, düzelt, ayrı PR. Kutu özelliğiyle aynı sürüme girer.
       - Kabul: açılışın kare kare kaydında (ilk 1 sn) eşya görünmüyor; kapak açıldıktan sonra görünüyor. Dieter kareleri görür.
    6. **İkinci yolculuk kanıtı (Mehmet'in ekranı, `veri_2026-12-18_mehmet_cihaz/ana_sayfa_0102.png`):** ilk yolculuğun son metni "Why Italians Love Talking"; ikinci yolculuk "1/4", sıradaki "One More Story" (A1 Günlük hayat köprüsü). Köprü 6 yerine 4 durak: madde 2'deki kontrolde bu yolculuğun tanımını oku. Ayrıca "Why Italians Love Talking" planlanan başlangıç listesinde yok (`2026-12-11_yolculuk_plani.md`: Don't Go Into the Kitchen, Very Short, Show Me Your Dinner, Lights Out); Mehmet'in hesabına hangi başlangıç yolculuğu atanmış, yaz.
    7. **[01:07, Mehmet] İlk yolculuk bitince kutudan GÖZLÜK çıktı; "Kullan"a bastı, gözlük takılı. Atkı gelmedi. HATA.**
+      - **18 Ara, editör:** Hata değil. Canlı sunucu eski kuralla çalışıyor, #75 birleşmedi. Aşama 1'de 13 okur var, #75'in betiği düzeltir. Açık soru Dieter'e: 0'dan 2'ye birden çıkan okurda iki kutu mu, tek kutu mu? Ayrıntı raporda.
       - Merdiven: gözlük = bir yolculukta 2. durak, atkı = ilk yolculuk bitince. Yolculuğu bitiren okurda ikisi de olmalı.
       - İki ihtimal, koddan ve canlıdan (salt okuma) hangisi olduğunu bul:
         a) 2. durakta gözlük verilmedi (o duraklar eşya kodu yokken okunduysa geriye dönük betik bu hesabı kapsamadı mı?), yolculuk sonunda aşama hesabı sırayla bir sonraki eşyayı (gözlük) verdi, atkıyı atladı.
@@ -30,6 +33,7 @@ T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build
    4. Mehmet ilk yolculuğu bitirdi: atkı kazanma kutlaması ve "Eşyalarım"daki gözlük/atkı düğmeleri bu derlemede var mı, varsa kayıtlarda `avatar_item_earned {item: atki}` olayı oluştu mu? Salt okuma.
 
 T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
+   - **18 Ara, editör: kodlandı.** Flutter #39 (`main`'den, 53): yalnız hiç kayıt yapılmamışsa çıkışta ve arka plana geçişte kaydeder; göz atılıp başa alınan metin bozulmaz. Testli. Simülatör sonucu PR'a yorum olarak eklenecek. Sarah Premium: `2026-12-17_magaza_sarah_durum.md`.
    - **Neden:** #26'nın amacı "kaldığın yerden devam". Metni açıp 60 saniyeden önce ve sayfa çevirmeden çıkan okur rafta o metni görmüyor; özellik tam da bu okurda bozuk. Plana göre bozuk çalışan şeyin düzeltmesi 53'e girer (16 Ara, Adım 2).
    - **Ne:** `_persistLastRead` okuyucudan çıkışta (sayfa kapanışı / `close` / uygulama arka plana geçince) bir kez daha çağrılsın. 60 sn ve sayfa çevirme kuralı aynen kalsın.
    - **Kabul:** metni aç, 10 sn içinde sayfa çevirmeden çık; Keşfet rafında o metin %X ile görünür. Mevcut `build53_verify_test` bu senaryoyla genişlesin. Bitmiş metin rafa girmemeye devam etmeli.
