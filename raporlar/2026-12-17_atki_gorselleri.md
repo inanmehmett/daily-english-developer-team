@@ -43,4 +43,4 @@ Eski atkı üretimiyle aynı yöntem, yalnız referans değişiyor:
   - "Eşyalarım"da gözlük ve atkı ayrı ayrı takılıp çıkar.
   - Liderlik tablosu aynı maskeyi kullanır.
   - Kutu: atkı kazanıldığında gözlük takılı değilse "Kullan" yalnız atkıyı takar.
-- Editör kodu şimdiden hazırlıyor; görseller gelmeden birleştirilmez.
+- **Kod hazır (17 Ara, yerel, push bekliyor):** sunucu `feat/avatar-scarf-independent` (c4eeed3f, #75 üstünde), uygulama `feat/item-scarf-independent` (fc791f78, #36 üstünde). Görseller gelmeden birleştirilmez: `_3` yoksa yalnız atkılı okurun dairesi boş çıkar.
