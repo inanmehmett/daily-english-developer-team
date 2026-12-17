@@ -18,7 +18,14 @@ T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build
       - Koddan bul: hangi widget eşya görselini kutu kapalıyken çiziyor (başlık alanı, önizleme, `Hero` vb.). Satır numarasıyla rapora yaz, düzelt, ayrı PR. Kutu özelliğiyle aynı sürüme girer.
       - Kabul: açılışın kare kare kaydında (ilk 1 sn) eşya görünmüyor; kapak açıldıktan sonra görünüyor. Dieter kareleri görür.
    6. **İkinci yolculuk kanıtı (Mehmet'in ekranı, `veri_2026-12-18_mehmet_cihaz/ana_sayfa_0102.png`):** ilk yolculuğun son metni "Why Italians Love Talking"; ikinci yolculuk "1/4", sıradaki "One More Story" (A1 Günlük hayat köprüsü). Köprü 6 yerine 4 durak: madde 2'deki kontrolde bu yolculuğun tanımını oku. Ayrıca "Why Italians Love Talking" planlanan başlangıç listesinde yok (`2026-12-11_yolculuk_plani.md`: Don't Go Into the Kitchen, Very Short, Show Me Your Dinner, Lights Out); Mehmet'in hesabına hangi başlangıç yolculuğu atanmış, yaz.
-   7. **Avatar ekranda yalnız gözlüklü.** İlk yolculuk bitti, kutu geldi; atkı takılı görünmüyor. Kutudan ne çıktı, "Kullan"a basıldı mı, sunucuda eşya kaydı ne diyor? Salt okuma.
+   7. **[01:07, Mehmet] İlk yolculuk bitince kutudan GÖZLÜK çıktı; "Kullan"a bastı, gözlük takılı. Atkı gelmedi. HATA.**
+      - Merdiven: gözlük = bir yolculukta 2. durak, atkı = ilk yolculuk bitince. Yolculuğu bitiren okurda ikisi de olmalı.
+      - İki ihtimal, koddan ve canlıdan (salt okuma) hangisi olduğunu bul:
+        a) 2. durakta gözlük verilmedi (o duraklar eşya kodu yokken okunduysa geriye dönük betik bu hesabı kapsamadı mı?), yolculuk sonunda aşama hesabı sırayla bir sonraki eşyayı (gözlük) verdi, atkıyı atladı.
+        b) Bir olayda en çok bir eşya veriliyor; ikisi birden hak edilince yalnız ilki veriliyor.
+      - Düzeltme ilkesi: hak edilen her eşya verilir. İkisi aynı anda hak edilirse kutu sırayla iki kez açılır (önce gözlük, sonra atkı) ya da tek kutuda ikisi; Dieter hangisi olacağına karar verir.
+      - Mehmet'in hesabında atkı eksik: düzeltmeden sonra kutlamasız ya da kutuyla verilir, canlıya yazma Mehmet'in "yap"ıyla.
+      - Aynı durumdaki başka okurlar var mı (yolculuğu bitirmiş, atkısı yok)? Say ve yaz.
    4. Mehmet ilk yolculuğu bitirdi: atkı kazanma kutlaması ve "Eşyalarım"daki gözlük/atkı düğmeleri bu derlemede var mı, varsa kayıtlarda `avatar_item_earned {item: atki}` olayı oluştu mu? Salt okuma.
 
 T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
