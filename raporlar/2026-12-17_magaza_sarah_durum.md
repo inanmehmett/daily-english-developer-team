@@ -29,3 +29,11 @@ Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17
 - Günün Quizi no. 79 da oynandı: 00:49 TR, 4 doğru. Simülatörde `critique_daily_quiz_test`.
 - Sunucu Sarah'yı Premium sayıyor: günlük hak isteği `premium` döndü. Yukarıdaki "Premium yok" bilgisi bu yüzden eksik; mağaza görsellerinde Premium ekranları farklı görünebilir.
 - 3. gün: 19 Ara.
+
+## Premium (18 Ara, salt okuma)
+- `UserProfiles`: `IsPremium = false`, `PremiumExpiresAt` boş.
+- `Subscriptions` Id 3:
+  - Yearly, iOS, `com.dailyenglish.premium.yearly.launch`, işlem kimliği `store-demo-sarah-2026` (elle konmuş demo kaydı).
+  - Durum `Cancelled`, `EndDate` 2027-08-10, `IsFreeGrant = false`.
+- **Sonuç:** Sunucu, iptal edilmiş ama süresi dolmamış aboneliği Premium sayıyor; günlük hak isteği `premium` dönüyor. Bu yüzden Sarah kilitli metinleri okuyabiliyor. Profil bayrağı ise Premium değil diyor.
+- **Mağaza görsellerine etkisi:** Uygulamanın Premium rozeti ve kilit gösterimi hangi kaynaktan okuyorsa ona göre görünür. Çekimden önce Premium'lu mu Premium'suz mu görüneceğine ekip karar versin. Değiştirilmedi.
