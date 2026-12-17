@@ -41,3 +41,21 @@
   - K64 seri kutlaması tam hâliyle kalır.
   - Rozet kısa şerit (toast) olur ve aynı gün görünür.
 - **Açık karar:** Fotoğraf kullanan okur kutuyu görmüyor (52'deki gibi). Eşya yine kazanılıyor ve Eşyalarım'da görünüyor.
+
+# Karar 4' kodlandı (17 Ara, editör)
+- **Dallar (yerel):**
+  - Sunucu `feat/avatar-item-thresholds` (99df6dd5, #74'ün üstünde).
+  - Flutter `feat/item-thresholds` (89aaa575, #33'ün üstünde).
+- **Eşya merdiveni:**
+  - Gözlük: herhangi bir yolculukta 2. durak okununca.
+  - Atkı: ilk yolculuk bitince.
+  - Çay: ikinci yolculuk bitince.
+  - Kahve (14:50 tanımı, 3. yolculuk) görsel onayından sonra eklenecek.
+- **Geriye dönük atama:**
+  - Veri migration'ı ile yapılıyor, yani dağıtımla birlikte çalışıyor ve kutu açmıyor.
+  - Canlıda bugünkü etki: 55 okur aşama 0'dan 1'e (gözlük), 12 okur aşama 1'den 2'ye (atkı). Aşama hiç düşmüyor.
+- **Uygulama:**
+  - Gözlük kutusu 2. durakta açılıyor. Başlığı "İki hikâye geride kaldı. Gözlük artık senin."
+  - Kilitli eşya metinleri tur 4 tablosundan alındı.
+  - Yolculuk sayfası gözlüğe durakla geri sayıyor ("1 durak sonra gözlük").
+- **Eski sürümler (52, 53):** gözlük 2. durakta sessizce görünüyor. Kutu yok; kutu 54'le geliyor.
