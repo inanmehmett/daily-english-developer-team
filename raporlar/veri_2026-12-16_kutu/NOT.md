@@ -13,3 +13,31 @@
 - **Görsel kısıtı:**
   - Avatar görselleri birikimli: `{hayvan}_1` gözlüklü, `{hayvan}_2` gözlük ve atkılı. Çay ayrı görsel.
   - Atkıyı gözlüksüz takmak için 6 hayvana yeni görsel gerekiyor.
+
+# Kodlandı (17 Ara, Mehmet'in onayı: "kutu prototipini kodla, atkı gözlükle birlikte takılsın")
+- **Dallar (yerel, push edilmedi):**
+  - Flutter `feat/item-box-opening` (e8a9a820).
+  - Sunucu `feat/avatar-hidden-items` (2b8fa649), migration `AddAvatarHiddenItems`.
+- **Kareler gerçek koddan:**
+  - `kod_gozluk_kareler.png`: gözlük açılışı, 5 an.
+  - `kod_atki_cay_esyalarim.png`: atkı ve çay son hâlleri, profilde Eşyalarım.
+- **Eşya kuralı:**
+  - Her eşya ayrı takılıp çıkarılır.
+  - Atkı gözlükle birlikte takılır; gözlük çıkınca atkı da çıkar. Görseller birikimli olduğu için yeni görsel gerekmedi.
+  - Çay bağımsız.
+- **Sunucu:**
+  - `AvatarHiddenItems` bit maskesi: gözlük 1, atkı 2, çay 4.
+  - Eski sürümlerin tek anahtarı hepsini açar ya da kapatır.
+  - `AvatarItemsHidden` yalnız hepsi gizliyken true kalır.
+  - Daha önce hepsini gizlemiş okurlar maske 7 ile başlar.
+- **Kutu:**
+  - Başlık "{n} hikâye, bir yolculuk. Gözlük artık senin." Kural 4' kodlanınca gözlük başlığı "İki hikâye geride kaldı…" olacak; şimdilik gözlük 1. yolculuk sonunda geliyor.
+  - "Kullan" eşyayı takar. "Şimdi değil" eşyayı Eşyalarım'da kapalı bırakır.
+  - Ekran kapatılırsa eşya takılı kalır (52'deki varsayılan).
+- **Ses:**
+  - `assets/audio/item_box_open.mp3`, 0,9 sn. ffmpeg ile sentezle üretildi (gürültü vuruşu ve iki nota). Dış kaynak yok, lisans gerekmiyor.
+  - Ambient oturumda çalar: sessiz anahtar ve uygulamanın ses ayarı kapatır. Sonra okuma sesinin oturumu geri kurulur.
+- **Aynı gün:**
+  - K64 seri kutlaması tam hâliyle kalır.
+  - Rozet kısa şerit (toast) olur ve aynı gün görünür.
+- **Açık karar:** Fotoğraf kullanan okur kutuyu görmüyor (52'deki gibi). Eşya yine kazanılıyor ve Eşyalarım'da görünüyor.
