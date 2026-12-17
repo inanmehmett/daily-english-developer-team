@@ -18,3 +18,8 @@ Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17
 - 1. gün 17 Ara (bu oturum), 2. gün 18 Ara, 3. gün 19 Ara. Gün atlanırsa seri sıfırlanır; plan baştan başlar.
 - Mehmet'in 13 Ara onayı ("onayladım", T0000000) bu oynatmayı kapsıyor; yayına yazma yok.
 - Ekran çekimi 53 cihazda doğrulandıktan sonra, 53 derlemesinden (ekip kararı).
+
+## 1. gün · 17 Ara
+- Günün Quizi oynandı (`critique_daily_quiz_test`, test geçti; 11 ekran, editörün geçici klasöründe).
+- Canlı: seri 0 → **1**, son etkinlik 17 Ara 15:31 UTC.
+- Sıradaki: 18 Ara ve 19 Ara'da aynı test. Simülatör derlemesi ~7 GB geçici yer kullanıyor; bitince DerivedData temizlenir.
