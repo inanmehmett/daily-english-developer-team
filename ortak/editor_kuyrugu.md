@@ -13,6 +13,12 @@ T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build
       - Kabul: sessiz okumada 9 dk dokunmadan ekran açık; 10. dakikadan sonra telefonun kendi kilidi; düşük güç modunda eski davranış.
    2. **İkinci yolculuk 4 kitap (Mehmet).** Plan: başlangıç 4, köprü 6 durak (`2026-12-11_yolculuk_plani.md`). Salt okuma: Mehmet'in hesabında ilk ve ikinci yolculuğun kimliği, adı, durak sayısı. 4 durak, köprü havuzunda metin eksikliğinden mi (A1 Günlük hayat köprüsünde 4 metin vardı) yoksa başka bir yolculuk mu atandı? Sonucu `raporlar/2026-12-18_ikinci_yolculuk.md`'ye yaz; değiştirme.
    3. **Zil:** Ana sayfada eski alt düğme duruyor; yeni zil tasarımı plana göre Adım 4'te (sürüm 55). Hata değil, iş yok. Hatırlatmanın kapatıp açınca "kuruldu" görünmesi geçti.
+   5. **[01:05, Mehmet] Kutu açılırken içindeki eşyanın resmi üstte görünüyor: sürpriz bozuluyor. HATA.**
+      - Kutu açılış animasyonu bitmeden eşya görseli (ve adı) hiçbir katmanda görünmemeli; yalnız kapak açılınca ortaya çıkmalı.
+      - Koddan bul: hangi widget eşya görselini kutu kapalıyken çiziyor (başlık alanı, önizleme, `Hero` vb.). Satır numarasıyla rapora yaz, düzelt, ayrı PR. Kutu özelliğiyle aynı sürüme girer.
+      - Kabul: açılışın kare kare kaydında (ilk 1 sn) eşya görünmüyor; kapak açıldıktan sonra görünüyor. Dieter kareleri görür.
+   6. **İkinci yolculuk kanıtı (Mehmet'in ekranı, `veri_2026-12-18_mehmet_cihaz/ana_sayfa_0102.png`):** ilk yolculuğun son metni "Why Italians Love Talking"; ikinci yolculuk "1/4", sıradaki "One More Story" (A1 Günlük hayat köprüsü). Köprü 6 yerine 4 durak: madde 2'deki kontrolde bu yolculuğun tanımını oku. Ayrıca "Why Italians Love Talking" planlanan başlangıç listesinde yok (`2026-12-11_yolculuk_plani.md`: Don't Go Into the Kitchen, Very Short, Show Me Your Dinner, Lights Out); Mehmet'in hesabına hangi başlangıç yolculuğu atanmış, yaz.
+   7. **Avatar ekranda yalnız gözlüklü.** İlk yolculuk bitti, kutu geldi; atkı takılı görünmüyor. Kutudan ne çıktı, "Kullan"a basıldı mı, sunucuda eşya kaydı ne diyor? Salt okuma.
    4. Mehmet ilk yolculuğu bitirdi: atkı kazanma kutlaması ve "Eşyalarım"daki gözlük/atkı düğmeleri bu derlemede var mı, varsa kayıtlarda `avatar_item_earned {item: atki}` olayı oluştu mu? Salt okuma.
 
 T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
