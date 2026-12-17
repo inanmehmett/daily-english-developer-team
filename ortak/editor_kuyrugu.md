@@ -19,8 +19,11 @@ T0000000000000000. **[17 Ara 14:50 · GÜNCEL TANIM. 09:05 tanımının yerine g
      | Atkı | İlk yolculuk bitince | İlk yolunu tamamladın |
      | Çay | 2. yolculuk bitince | Okuma alışkanlığın oluştu |
      | **Kahve** | **3. yolculuk bitince** | Uzun yolun okuru |
-   - **Çay ve kahve aynılaşmaz:**
-     - Yan yana iki ayrı yerde durur: çay sağ alt, kahve sol alt. Ikisi de görünür, okur "Eşyalarım"dan her birini ayrı ayrı gizleyebilir. Birbirinin yerine geçmez; okur birini seçmek zorunda değil.
+   - **Çay ve kahve (Mehmet 15:08: "Çay ve kahve aynı anda içilemez, ikisinden biri seçilsin."):**
+     - İkisi de kazanılır ve kalıcıdır; "Eşyalarım"da ikisi de durur.
+     - Avatarın yanında (sağ alt) **aynı anda yalnız biri** görünür. Okur "Eşyalarım"dan seçer: Çay / Kahve / Hiçbiri.
+     - Kahve kazanılınca kutlamadaki "Kullan" düğmesi kahveyi seçer, "Şimdi değil" çayı bırakır.
+     - Yalnız çayı olan okurda seçenekler Çay / Hiçbiri. Kahve kilitli ve silik görünür: "3. yolculuğu tamamlayınca".
      - Görsel fark: çay ince belli cam bardak, kızıl çay. Kahve porselen fincan ve tabak, köpük, koyu renk. Siluetleri 56 pt'de karıştırılmamalı.
    - **Not (Nassim):** 3. yolculuğa ulaşan az (köprüyü açan 0/18, 16 Ara verisi). Kahve uzak bir ödül. Bu bilinçli: merdivenin tepesi zor olmalı. 2. ve 3. yolculuğa geçiş oranı 54'ten sonra izlenir.
    1. **Görsel:** kahve fincanı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi).
@@ -28,7 +31,7 @@ T0000000000000000. **[17 Ara 14:50 · GÜNCEL TANIM. 09:05 tanımının yerine g
       - Ekip bakar, Mehmet onaylar.
    2. **Kod (Adım 3, eşya kazanma ekranıyla):**
       - aşama hesabı en çok 4'e çıkar;
-      - kahve için ayrı görünürlük anahtarı;
+      - içecek seçimi tek alan: `AvatarDrink` = cay / kahve / yok (eski çay görünürlüğü buraya taşınır);
       - olay `avatar_item_earned {item: kahve}`;
       - geriye dönük: 3 yolculuk bitirmiş okur varsa kutlamasız kazanır, canlıya yazma Mehmet'in "yap"ıyla.
    3. Kutlama ekranı rozet kutlamasıyla aynı aileden ama farklı. Rozet madalya ve halka; eşya hediye kutusu, açılış ve avatara takılma. Dieter iki ekranı yan yana gösterir.
