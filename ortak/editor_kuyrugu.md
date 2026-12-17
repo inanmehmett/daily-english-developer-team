@@ -6,6 +6,15 @@
 
 ## Bekleyen
 
+T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
+   1. **Ekran erken kararıyor (Mehmet: "okuma esnasında ekran sanırım yine erken kararıyor").** 16 Ara KARAR 7 sürüm 53'e yazılmıştı: okuyucu önde iken ekran, son dokunuştan ya da sesin bitmesinden **10 dakika** sonraya kadar açık kalır; düşük güç modunda eski süre. `adim2_53_prlar.md`'de bu iş yok; adım adım planda düşmüş görünüyor.
+      - Önce doğrula: `main`'de `screen_awake_controller.dart` hâlâ "sayfanın beklenen okuma süresi, en az ~90 sn" mı? Rapora satır numarasıyla yaz.
+      - Öyleyse kodla, ayrı PR, **53'e girer** (karar 53 içindi). Ekran kilitlenince sesin durması bu işin dışında (ayrı karar).
+      - Kabul: sessiz okumada 9 dk dokunmadan ekran açık; 10. dakikadan sonra telefonun kendi kilidi; düşük güç modunda eski davranış.
+   2. **İkinci yolculuk 4 kitap (Mehmet).** Plan: başlangıç 4, köprü 6 durak (`2026-12-11_yolculuk_plani.md`). Salt okuma: Mehmet'in hesabında ilk ve ikinci yolculuğun kimliği, adı, durak sayısı. 4 durak, köprü havuzunda metin eksikliğinden mi (A1 Günlük hayat köprüsünde 4 metin vardı) yoksa başka bir yolculuk mu atandı? Sonucu `raporlar/2026-12-18_ikinci_yolculuk.md`'ye yaz; değiştirme.
+   3. **Zil:** Ana sayfada eski alt düğme duruyor; yeni zil tasarımı plana göre Adım 4'te (sürüm 55). Hata değil, iş yok. Hatırlatmanın kapatıp açınca "kuruldu" görünmesi geçti.
+   4. Mehmet ilk yolculuğu bitirdi: atkı kazanma kutlaması ve "Eşyalarım"daki gözlük/atkı düğmeleri bu derlemede var mı, varsa kayıtlarda `avatar_item_earned {item: atki}` olayı oluştu mu? Salt okuma.
+
 T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
    - **Neden:** #26'nın amacı "kaldığın yerden devam". Metni açıp 60 saniyeden önce ve sayfa çevirmeden çıkan okur rafta o metni görmüyor; özellik tam da bu okurda bozuk. Plana göre bozuk çalışan şeyin düzeltmesi 53'e girer (16 Ara, Adım 2).
    - **Ne:** `_persistLastRead` okuyucudan çıkışta (sayfa kapanışı / `close` / uygulama arka plana geçince) bir kez daha çağrılsın. 60 sn ve sayfa çevirme kuralı aynen kalsın.
