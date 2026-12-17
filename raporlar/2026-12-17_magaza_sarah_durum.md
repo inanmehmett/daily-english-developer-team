@@ -23,3 +23,9 @@ Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17
 - Günün Quizi oynandı (`critique_daily_quiz_test`, test geçti; 11 ekran, editörün geçici klasöründe).
 - Canlı: seri 0 → **1**, son etkinlik 17 Ara 15:31 UTC.
 - Sıradaki: 18 Ara ve 19 Ara'da aynı test. Simülatör derlemesi ~7 GB geçici yer kullanıyor; bitince DerivedData temizlenir.
+
+## 2. gün (18 Ara, editör)
+- Seri 2. 53 doğrulama testindeki okuma (00:13 TR) günü saydı.
+- Günün Quizi no. 79 da oynandı: 00:49 TR, 10 sorudan 4 doğru. Simülatörde `critique_daily_quiz_test`.
+- Sunucu Sarah'yı Premium sayıyor: günlük hak isteği `premium` döndü. Yukarıdaki "Premium yok" bilgisi bu yüzden eksik; mağaza görsellerinde Premium ekranları farklı görünebilir.
+- 3. gün: 19 Ara.
