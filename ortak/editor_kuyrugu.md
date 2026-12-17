@@ -6,6 +6,13 @@
 
 ## Bekleyen
 
+T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
+   - **Neden:** #26'nın amacı "kaldığın yerden devam". Metni açıp 60 saniyeden önce ve sayfa çevirmeden çıkan okur rafta o metni görmüyor; özellik tam da bu okurda bozuk. Plana göre bozuk çalışan şeyin düzeltmesi 53'e girer (16 Ara, Adım 2).
+   - **Ne:** `_persistLastRead` okuyucudan çıkışta (sayfa kapanışı / `close` / uygulama arka plana geçince) bir kez daha çağrılsın. 60 sn ve sayfa çevirme kuralı aynen kalsın.
+   - **Kabul:** metni aç, 10 sn içinde sayfa çevirmeden çık; Keşfet rafında o metin %X ile görünür. Mevcut `build53_verify_test` bu senaryoyla genişlesin. Bitmiş metin rafa girmemeye devam etmeli.
+   - **Dikkat:** açıp hemen çıkılan her metin rafa düşer. Raf yalnız son okunanı gösteriyorsa sorun yok; birden fazla gösteriyorsa raf kalabalıklaşmasın diye en az bir sayfa ya da birkaç saniye eşiği öner, ekibe yaz.
+   - **Sunucu Sarah'yı Premium sayıyor:** mağaza görselleri için `PremiumExpiresAt` ve abonelik kaynağını salt okumayla kontrol et, `2026-12-17_magaza_sarah_durum.md`'ye yaz. Değiştirme.
+
 T000000000000000000. **[17 Ara 18:37 · MEHMET: "ekip kararlarını onayladım. 2 ve 3 onaylandı." Bu satır aşağıdaki maddelerin "yap"ıdır.]**
    1. **53 birleştirme: YAP.** Sıra: Flutter #26, #27, #28, #29, sonra #30 (defter sınırı), #31 (şerit kaldırma), sunucu #73 ve Flutter #32 (geri yükleme, #30'un üstünde).
       - Her birleştirmeden önce testler yeşil olmalı; çakışma çıkarsa dur ve ekibe yaz.
