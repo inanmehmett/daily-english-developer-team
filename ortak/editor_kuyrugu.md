@@ -13,6 +13,7 @@ T000000000000000000000. **[18 Ara 02:20 · SÜRÜM ÖNCESİ KALANLAR. Ekip karar
    2. **#39 simülatör turu** disk yüzünden yarım kalmıştı: yer açıldıktan sonra tamamla, görüntüyle.
    3. **Sürüm notu (TR, kısa, samimi; `ortak/uygulamanin_sesi.md`):** iki mağaza için taslak. Kaldığın yerden devam rafı, okurken ekran açık kalır, gözlük ve atkı ayrı takılır, kutu sürprizi, düzeltmeler. Ekip turundan geçer, Mehmet'e gider.
    4. **Sürüm numarası:** `main` 53 ve 54 içeriğini birlikte taşıyor. Tek sürüm olarak çıkar (öneri 1.0.6+53); `pubspec` ve iki mağaza için rapora yaz.
+   - **Ekip kararı C (18 Ara 02:25, Mehmet: "ekip ne diyorsa o"): sürüm görselleri BEKLEMEZ.** Ekranın kararması, raf ve atkı düzeltmeleri okuru bugün etkiliyor. Sıra: Android denemesi + sürüm notu biter bitmez iki mağazaya gönderilir (mevcut görsellerle). Yeni görseller: Play'de hazır olunca hemen yüklenir (sürüm gerektirmez); iOS'ta bir sonraki sürümle (iki kutu işi) gider. Sarah'nın serisi ve 8 ekranlık çekim planı aynen sürer.
    5. **Yayın günü listesi:** `VocabularyRestore__RejectionsBeforeUtc` değeri (Railway), mağaza durumu iki konsoldan okunur. Mehmet'in "yap"ıyla.
 
 T00000000000000000000. **[18 Ara 02:15 · YAPILDI: #35, #38, #39 `main`'de, #75 canlıda (Mehmet aşama 2); telefona `main` (63bb32ec) kuruldu. Ayrıntı `raporlar/2026-12-18_birlestirme.md`. Açık: Dieter'in iki eşya kararı, A1 başlangıç listesi kararı.]** **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
