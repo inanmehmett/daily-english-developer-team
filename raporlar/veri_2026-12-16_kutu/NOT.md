@@ -1,0 +1,15 @@
+# Kutu açılışı: ilk prototip (17 Ara, editör; Mehmet'in isteği)
+- `kutu_acilisi.mp4`: yaklaşık 3,4 sn açılış, ardından 2 sn son kare. `kutu_kareler.png`: 4 ara kare. `kutu_prototip.html`: kaynak (`?t=saniye` o anı çizer).
+- Karar 10' ve B36–B39'a göre:
+  - Açılıştan önce eşyanın silueti ve adı görünüyor (sahte belirsizlik yok).
+  - Hediye paketi: parıltı ve ışık patlaması yok; "sandık", "şans", "nadir" kelimeleri yok.
+  - Kapak açılıyor, gözlük yükseliyor ve avatara ön izleme olarak takılıyor.
+  - "Dokun, geç" ile atlanabiliyor.
+  - Metinler Tomris'in tur 4 hâli: "İki hikâye geride kaldı. Gözlük artık senin." / "Kullan" / "Şimdi değil" / "Eşyalarım'dan istediğin zaman kullanabilirsin."
+- **Prototipte olmayanlar:**
+  - Ses (ambient oturum, sessiz anahtara uyar) ve titreşim (`mediumImpact`).
+  - Atkı ve çay hâlleri.
+  - Fotoğraf kullanan okur. Bu okurda avatar yok; kutu ne gösterecek, karar gerekiyor.
+- **Görsel kısıtı:**
+  - Avatar görselleri birikimli: `{hayvan}_1` gözlüklü, `{hayvan}_2` gözlük ve atkılı. Çay ayrı görsel.
+  - Atkıyı gözlüksüz takmak için 6 hayvana yeni görsel gerekiyor.

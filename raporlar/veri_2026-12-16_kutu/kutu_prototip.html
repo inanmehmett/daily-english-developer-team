@@ -1,0 +1,54 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Lora;src:url(font/Lora.ttf)}
+@font-face{font-family:Inter;src:url(font/Inter.ttf)}
+*{box-sizing:border-box}
+html,body{margin:0;background:#FFFBF4;font-family:Inter;color:#231F1A}
+#ph{position:relative;width:390px;height:844px;overflow:hidden;background:#FFFBF4}
+.a{animation-play-state:paused!important;animation-fill-mode:both!important}
+.rings{position:absolute;left:0;top:0}
+.av{position:absolute;left:115px;top:150px;width:160px;height:160px;border-radius:80px;overflow:hidden;background:#FFDEB4;box-shadow:0 0 0 6px #FFFBF4}
+.av img{position:absolute;left:0;top:0;width:160px;height:160px}
+#av1{animation:fadeIn .35s ease-out 2.15s}
+.box{position:absolute;left:125px;top:430px;width:140px;height:110px}
+.body{position:absolute;left:0;bottom:0;width:140px;height:84px;background:#F7E3C2;border:2px solid #231F1A;border-radius:10px}
+.body .rib{position:absolute;left:61px;top:0;width:18px;height:100%;background:#F2A93B;border-left:2px solid #231F1A;border-right:2px solid #231F1A}
+.lid{position:absolute;left:-8px;top:0;width:156px;height:32px;background:#F7E3C2;border:2px solid #231F1A;border-radius:8px;transform-origin:12px 30px;animation:lid .6s cubic-bezier(.3,1.4,.5,1) .7s}
+.lid .rib{position:absolute;left:67px;top:0;width:18px;height:100%;background:#F2A93B;border-left:2px solid #231F1A;border-right:2px solid #231F1A}
+.bow{position:absolute;left:52px;top:-26px;width:48px;height:28px}
+.hint{position:absolute;left:0;right:0;top:336px;text-align:center;animation:fadeOut .25s ease-in .65s}
+.hint .cap{font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:#8A8275;font-weight:600;margin-top:6px}
+.gl{position:absolute;left:153px;top:470px;width:84px;height:34px;animation:rise 1.05s cubic-bezier(.4,0,.2,1) 1.15s}
+.box{animation:boxOut .35s ease-in 2.1s}
+.txt{position:absolute;left:24px;right:24px;top:356px;text-align:center;animation:fadeUp .45s ease-out 2.4s}
+.t1{font-family:Lora;font-size:27px;line-height:1.25}
+.btns{position:absolute;left:24px;right:24px;top:600px;animation:fadeUp .45s ease-out 2.6s}
+.primary{background:#231F1A;color:#FFFBF4;border-radius:999px;padding:16px 0;text-align:center;font-weight:600;font-size:17px}
+.secondary{text-align:center;font-weight:600;font-size:16px;margin-top:16px;color:#4A443C}
+.small{text-align:center;font-size:13px;color:#8A8275;margin-top:18px}
+.skip{position:absolute;right:20px;top:58px;font-size:13px;color:#8A8275;animation:fadeOut .2s ease-in 2.4s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeOut{from{opacity:1}to{opacity:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes lid{from{transform:rotate(0) translateY(0)}to{transform:rotate(-24deg) translateY(-18px)}}
+@keyframes rise{0%{opacity:0;transform:translateY(10px) scale(.7)}22%{opacity:1;transform:translateY(-60px) scale(1)}45%{opacity:1;transform:translateY(-80px) scale(1.05)}88%{opacity:1;transform:translateY(-262px) scale(1.45)}100%{opacity:0;transform:translateY(-262px) scale(1.45)}}
+@keyframes boxOut{from{opacity:1;transform:none}to{opacity:0;transform:translateY(20px)}}
+</style></head><body><div id="ph">
+<svg class="rings" width="390" height="844">
+ <circle cx="195" cy="230" r="236" fill="rgb(253,242,229)"/>
+ <circle cx="195" cy="230" r="196" fill="rgb(252,236,214)"/>
+ <circle cx="195" cy="230" r="156" fill="rgb(251,229,199)"/>
+ <circle cx="195" cy="230" r="118" fill="rgb(249,221,180)"/>
+</svg>
+<div class="skip a">Dokun, geç</div>
+<div class="av"><img src="kedi_0.png"><img id="av1" class="a" src="kedi_1.png"></div>
+<div class="hint a"><svg width="70" height="28" viewBox="0 0 84 34"><g fill="none" stroke="rgba(35,31,26,.35)" stroke-width="5"><circle cx="18" cy="17" r="13"/><circle cx="66" cy="17" r="13"/><path d="M31 15 Q42 8 53 15"/></g></svg><div class="cap">Gözlük</div></div>
+<div class="box a"><div class="body"><div class="rib"></div></div>
+ <div class="lid a"><div class="rib"></div><svg class="bow" viewBox="0 0 48 28"><g fill="#F2A93B" stroke="#231F1A" stroke-width="2"><path d="M24 26 C10 4 0 8 4 18 C8 26 18 26 24 26Z"/><path d="M24 26 C38 4 48 8 44 18 C40 26 30 26 24 26Z"/></g></svg></div></div>
+<svg class="gl a" viewBox="0 0 84 34"><g fill="none" stroke="#231F1A" stroke-width="5"><circle cx="18" cy="17" r="13"/><circle cx="66" cy="17" r="13"/><path d="M31 15 Q42 8 53 15"/></g></svg>
+<div class="txt a"><div class="t1">İki hikâye geride kaldı.<br>Gözlük artık senin.</div></div>
+<div class="btns a"><div class="primary">Kullan</div><div class="secondary">Şimdi değil</div><div class="small">Eşyalarım'dan istediğin zaman kullanabilirsin.</div></div>
+</div><script>
+const t=parseFloat(new URLSearchParams(location.search).get('t')||'0');
+document.querySelectorAll('.a').forEach(e=>{const s=getComputedStyle(e);const d=parseFloat(s.animationDelay)||0;e.style.animationDelay=(d-t)+'s';});
+</script>
+</body></html>
