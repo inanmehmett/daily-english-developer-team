@@ -6,6 +6,21 @@
 
 ## Bekleyen
 
+T0000000000000000. **[17 Ara 09:05 · Mehmet: "Çay gibi kahve eşyası da kazanılsın." Adım 3'e (54, "kutlama ve motivasyon") girer]**
+   - **Ekip kararı (hipotez):**
+     - Kahve, çay gibi avatarın **yanında** duran ayrı bir figür; avatar görsellerine eklenmez, hayvan görselleri yeniden üretilmez.
+     - Görsel: Türk kahvesi fincanı ve tabağı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi). İndirme: 512 px WebP.
+     - **Kazanma yolu yolculuktan ayrı: 7 günlük seri** (K64 kilometre taşı). İlke 12 Ara'da yazıldı: yeni sayaç kurulmaz, mevcut olaya bağlanır.
+     - Gerekçe: Yolculuk okuru gözlük, atkı ve çay kazanır; her gün gelen okur (çoğu Günün Quizi ile) kahve kazanır. Kazanılan geri alınmaz: seri kırılsa da kahve kalır.
+     - Yanında aynı anda tek figür durur. Çay da kahve de kazanılmışsa okur "Eşyalarım"dan hangisinin görüneceğini seçer ("Kullan"). Varsayılan, en son kazanılan.
+     - Kutlama 54'teki eşya kazanma ekranıyla aynı. 7. gün seri kutlamasıyla aynı gün gelirse önce seri alevi, ardından kahve.
+   1. **Salt okuma, önce bu:** Son 30 günde seriyi 7'ye ulaştıran okur sayısı. Ödül çok uzaksa (ayda 5'ten az okur) eşik 3 gün olarak yeniden önerilir. `raporlar/2026-12-17_kahve_esik.md`.
+   2. Görsel: kahve fincanı çizimi ve kontrol sayfası (56 ve 150 pt, çayla yan yana, 4 zemin) `raporlar/veri_2026-12-17_kahve/` altına. Ekip bakar, Mehmet onaylar.
+   3. Kod Adım 3 sırasında, eşya kazanma ekranıyla birlikte:
+      - sunucuda `CoffeeEarnedAt` (kazanma anı, geri alınmaz);
+      - geriye dönük işlem: daha önce 7 güne ulaşmış okurlar kutlamasız kazanır; canlıya yazma Mehmet'in "yap"ıyla;
+      - olay `avatar_item_earned {item: kahve}`.
+
 T000000000000000. **[17 Ara 03:00 · Mehmet: "54'e kalmadan yapalım." Penguen ve tilki avatarlarına görünür kitap]**
    - **Neden:** Avatar ailesi "kitap okuyan hayvanlar" olarak kuruldu (`2026-12-11_profil_resmi.md:109, 152`). Kitap kazanılan bir eşya değil, karakterin kendisi.
      - Kedi, baykuş, martı ve sincapta açık kitap belirgin.
