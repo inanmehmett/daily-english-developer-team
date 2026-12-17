@@ -1,0 +1,20 @@
+# Mağaza demo hesabı Sarah · durum · 17 Ara
+
+Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17:45.
+
+| Alan | Değer | Mağaza görseli için |
+|---|---|---|
+| Profil | Id 68, "Sarah" | — |
+| Seri | **0** (en uzun 23), son etkinlik **12 Ara 22:09 UTC** | Görselde seri ≥ 3 isteniyor: Günün Quizi 17, 18, 19 Ara oynanır |
+| Defter | 71 kelime | Yeterli |
+| Rozet | 42 | Yeterli |
+| Okuma | 91 başlanan, 24 biten metin; son bitiş 11 Ara | — |
+| Yolculuk | `starter-a2` (20 Kas'tan beri, bitmedi), `coffee-shop-stories` (11 Ara'dan beri, bitmedi) | Atkı için bir yolculuğun bitmesi gerekir; şu an yalnız gözlük |
+| Avatar | Aşama 1 (gözlük); hayvan seçilmemiş (`AvatarAnimal` boş, uygulama otomatik atar) | Görselden önce hayvan ve zemin seçilmeli (ekip kararı) |
+| Premium | `PremiumExpiresAt` boş | Premium ekranları gerekiyorsa ayrı karar |
+
+## Seri planı
+- Günün Quizi `critique_daily_quiz_test` ile simülatörde (iPhone 17 Pro Max) gerçekten oynanır.
+- 1. gün 17 Ara (bu oturum), 2. gün 18 Ara, 3. gün 19 Ara. Gün atlanırsa seri sıfırlanır; plan baştan başlar.
+- Mehmet'in 13 Ara onayı ("onayladım", T0000000) bu oynatmayı kapsıyor; yayına yazma yok.
+- Ekran çekimi 53 cihazda doğrulandıktan sonra, 53 derlemesinden (ekip kararı).
