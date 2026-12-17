@@ -6,20 +6,32 @@
 
 ## Bekleyen
 
-T0000000000000000. **[17 Ara 09:05 · Mehmet: "Çay gibi kahve eşyası da kazanılsın." Adım 3'e (54, "kutlama ve motivasyon") girer]**
-   - **Ekip kararı (hipotez):**
-     - Kahve, çay gibi avatarın **yanında** duran ayrı bir figür; avatar görsellerine eklenmez, hayvan görselleri yeniden üretilmez.
-     - Görsel: Türk kahvesi fincanı ve tabağı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi). İndirme: 512 px WebP.
-     - **Kazanma yolu yolculuktan ayrı: 7 günlük seri** (K64 kilometre taşı). İlke 12 Ara'da yazıldı: yeni sayaç kurulmaz, mevcut olaya bağlanır.
-     - Gerekçe: Yolculuk okuru gözlük, atkı ve çay kazanır; her gün gelen okur (çoğu Günün Quizi ile) kahve kazanır. Kazanılan geri alınmaz: seri kırılsa da kahve kalır.
-     - Yanında aynı anda tek figür durur. Çay da kahve de kazanılmışsa okur "Eşyalarım"dan hangisinin görüneceğini seçer ("Kullan"). Varsayılan, en son kazanılan.
-     - Kutlama 54'teki eşya kazanma ekranıyla aynı. 7. gün seri kutlamasıyla aynı gün gelirse önce seri alevi, ardından kahve.
-   1. **Salt okuma, önce bu:** Son 30 günde seriyi 7'ye ulaştıran okur sayısı. Ödül çok uzaksa (ayda 5'ten az okur) eşik 3 gün olarak yeniden önerilir. `raporlar/2026-12-17_kahve_esik.md`.
-   2. Görsel: kahve fincanı çizimi ve kontrol sayfası (56 ve 150 pt, çayla yan yana, 4 zemin) `raporlar/veri_2026-12-17_kahve/` altına. Ekip bakar, Mehmet onaylar.
-   3. Kod Adım 3 sırasında, eşya kazanma ekranıyla birlikte:
-      - sunucuda `CoffeeEarnedAt` (kazanma anı, geri alınmaz);
-      - geriye dönük işlem: daha önce 7 güne ulaşmış okurlar kutlamasız kazanır; canlıya yazma Mehmet'in "yap"ıyla;
-      - olay `avatar_item_earned {item: kahve}`.
+T0000000000000000. **[17 Ara 14:50 · GÜNCEL TANIM. 09:05 tanımının yerine geçer. Mehmet: "Kahve kalıcı mı? Eşyalar rozetlerle aynı statüde olmasın, birbirleriyle aynılaşmasın." Adım 3'e (54) girer]**
+   - **09:05 kararı geri alındı:** "Kahve = 7 günlük seri" yazmıştık, ama zaten 7 günlük seri rozeti var ("Haftalık", `DbInitializer.cs:296`). Kahve rozetin kopyası olurdu.
+   - **Kural (ekip, kalıcı): rozet ve eşya ayrı iki dünya.**
+     - **Rozet:** sayaçtan gelir (seri, quiz, okunan metin sayısı, kelime, hız, saat). Rozetler sayfasında koleksiyon olarak durur. Madalya dili.
+     - **Eşya:** yalnız **okuma yolundan** (yolculuk ilerlemesi) gelir. Avatarın üstünde ya da yanında, herkesin gördüğü kimlik. Hediye kutusu dili.
+     - Hiçbir eşya, bir rozetle aynı olaydan kazanılmaz. Yeni eşya önerilerinde ilk kontrol `DbInitializer` rozet listesidir.
+   - **Eşya merdiveni (hepsi kalıcı, geri alınmaz):**
+     | Eşya | Ne zaman | Anlamı |
+     |---|---|---|
+     | Gözlük | Bir yolculukta 2. durak | Okumaya başladın |
+     | Atkı | İlk yolculuk bitince | İlk yolunu tamamladın |
+     | Çay | 2. yolculuk bitince | Okuma alışkanlığın oluştu |
+     | **Kahve** | **3. yolculuk bitince** | Uzun yolun okuru |
+   - **Çay ve kahve aynılaşmaz:**
+     - Yan yana iki ayrı yerde durur: çay sağ alt, kahve sol alt. Ikisi de görünür, okur "Eşyalarım"dan her birini ayrı ayrı gizleyebilir. Birbirinin yerine geçmez; okur birini seçmek zorunda değil.
+     - Görsel fark: çay ince belli cam bardak, kızıl çay. Kahve porselen fincan ve tabak, köpük, koyu renk. Siluetleri 56 pt'de karıştırılmamalı.
+   - **Not (Nassim):** 3. yolculuğa ulaşan az (köprüyü açan 0/18, 16 Ara verisi). Kahve uzak bir ödül. Bu bilinçli: merdivenin tepesi zor olmalı. 2. ve 3. yolculuğa geçiş oranı 54'ten sonra izlenir.
+   1. **Görsel:** kahve fincanı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi).
+      - Kontrol sayfası: 6 hayvan, çay ve kahve birlikte, 56 ve 150 pt, 4 zemin, `raporlar/veri_2026-12-17_kahve/` altında.
+      - Ekip bakar, Mehmet onaylar.
+   2. **Kod (Adım 3, eşya kazanma ekranıyla):**
+      - aşama hesabı en çok 4'e çıkar;
+      - kahve için ayrı görünürlük anahtarı;
+      - olay `avatar_item_earned {item: kahve}`;
+      - geriye dönük: 3 yolculuk bitirmiş okur varsa kutlamasız kazanır, canlıya yazma Mehmet'in "yap"ıyla.
+   3. Kutlama ekranı rozet kutlamasıyla aynı aileden ama farklı. Rozet madalya ve halka; eşya hediye kutusu, açılış ve avatara takılma. Dieter iki ekranı yan yana gösterir.
 
 T000000000000000. **[17 Ara 03:00 · Mehmet: "54'e kalmadan yapalım." Penguen ve tilki avatarlarına görünür kitap]**
    - **Neden:** Avatar ailesi "kitap okuyan hayvanlar" olarak kuruldu (`2026-12-11_profil_resmi.md:109, 152`). Kitap kazanılan bir eşya değil, karakterin kendisi.
