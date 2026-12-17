@@ -6,7 +6,7 @@
 
 ## Bekleyen
 
-T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
+T00000000000000000000. **[18 Ara 02:15 · YAPILDI: #35, #38, #39 `main`'de, #75 canlıda (Mehmet aşama 2); telefona `main` (63bb32ec) kuruldu. Ayrıntı `raporlar/2026-12-18_birlestirme.md`. Açık: Dieter'in iki eşya kararı, A1 başlangıç listesi kararı.]** **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
    1. **Ekran erken kararıyor (Mehmet: "okuma esnasında ekran sanırım yine erken kararıyor").** 16 Ara KARAR 7 sürüm 53'e yazılmıştı: okuyucu önde iken ekran, son dokunuştan ya da sesin bitmesinden **10 dakika** sonraya kadar açık kalır; düşük güç modunda eski süre. `adim2_53_prlar.md`'de bu iş yok; adım adım planda düşmüş görünüyor.
       - **18 Ara, editör: kodlandı.** 10 dk kuralı zaten #35'teydi ve telefondaki derlemede vardı. Neden: sıradaki hikâyeye geçişte eski okuyucunun `dispose`'u uygulama genelindeki kilidi bırakıyor. Düzeltme #35'e eklendi (d1141e7a, paylaşılan kilit sayacı, testli). Ayrıntı: `raporlar/2026-12-18_mehmet_cihaz_bulgulari.md`.
       - Önce doğrula: `main`'de `screen_awake_controller.dart` hâlâ "sayfanın beklenen okuma süresi, en az ~90 sn" mı? Rapora satır numarasıyla yaz.
@@ -32,7 +32,7 @@ T00000000000000000000. **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build
       - Aynı durumdaki başka okurlar var mı (yolculuğu bitirmiş, atkısı yok)? Say ve yaz.
    4. Mehmet ilk yolculuğu bitirdi: atkı kazanma kutlaması ve "Eşyalarım"daki gözlük/atkı düğmeleri bu derlemede var mı, varsa kayıtlarda `avatar_item_earned {item: atki}` olayı oluştu mu? Salt okuma.
 
-T0000000000000000000. **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
+T0000000000000000000. **[YAPILDI 18 Ara: #39 `main`'de]** **[18 Ara 01:00 · EKİP KARARI, `2026-12-18_53_simulator_dogrulama.md` bulgusu üzerine. Kod yaz, PR aç; birleştirme Mehmet'in "yap"ıyla]** Okuyucu çıkışta da kaldığı yeri kaydetsin, **53'e girer**
    - **18 Ara, editör: kodlandı.** Flutter #39 (`main`'den, 53): yalnız hiç kayıt yapılmamışsa çıkışta ve arka plana geçişte kaydeder; göz atılıp başa alınan metin bozulmaz. Testli. Simülatör sonucu PR'a yorum olarak eklenecek. Sarah Premium: `2026-12-17_magaza_sarah_durum.md`.
    - **Neden:** #26'nın amacı "kaldığın yerden devam". Metni açıp 60 saniyeden önce ve sayfa çevirmeden çıkan okur rafta o metni görmüyor; özellik tam da bu okurda bozuk. Plana göre bozuk çalışan şeyin düzeltmesi 53'e girer (16 Ara, Adım 2).
    - **Ne:** `_persistLastRead` okuyucudan çıkışta (sayfa kapanışı / `close` / uygulama arka plana geçince) bir kez daha çağrılsın. 60 sn ve sayfa çevirme kuralı aynen kalsın.
