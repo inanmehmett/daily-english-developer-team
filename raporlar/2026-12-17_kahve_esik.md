@@ -28,4 +28,6 @@
 ## Not
 - Kahve, son 30 günde etkin okurların yaklaşık %3–5'ine gider. Çay ise yolculuk bitirene gider. İki eşyanın kitlesi farklı; kuyruktaki gerekçeyle uyumlu.
 - Geriye dönük işlem: daha önce 7'ye ulaşmış okurlar `LongestStreak >= 7` ile bulunur. Canlıya yazma Mehmet'in "yap"ıyla.
-- Sıradaki adım (2): kahve fincanı çizimi ve kontrol sayfası. `cay_cizim.py` yöntemiyle yerelde üretilebilir; Leonardo jetonu gerekmez.
+- Sıradaki adım (2): kahve fincanı çizimi ve kontrol sayfası.
+  - Çaydaki yöntem: biçim koddan çizilir (`cay_cizim.py`), Leonardo'da Image to Image MID ile guaj dokusu verilir. Çay ~130 jetona çıkmıştı (`2026-12-11_profil_resmi.md:233`).
+  - Jeton harcadığı için Mehmet'in "yap"ını bekliyor.
