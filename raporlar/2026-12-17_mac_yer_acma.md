@@ -68,3 +68,13 @@ Hepsinde değişiklik yok, push edilmemiş commit yok, dalları uzakta var. `git
 | Dokunma | DeviceSupport, yedekler, modeller, kapak hattı, kişisel videolar, mükerrerler | — |
 
 Sıradaki adım: Mehmet "güvenli" sınıfı onaylarsa yalnız o sınıf silinir; önce ve sonra boş alan buraya yazılır.
+
+## Silme (17 Ara, Mehmet: "evet, güvenli sınıfı sil")
+**Boş alan önce 7,05 GB, sonra 14,8 GB.**
+
+| Kalem | Durum |
+|---|---|
+| 9 çalışma ağacı (`git worktree remove`, Flutter_clean klonu silindi) | Silindi |
+| Xcode DerivedData, `DailyEnglish/bin` ve `obj` | Silindi |
+| iOS 18.2 ve 18.3.1 simülatör ortamları | `simctl` listesinden çıktı. **Dosyaları duruyor (16,8 GB):** `/System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime/` altında `3ee34d77…asset` (22C150) ve `fb8de9a3…asset` (22D8075). Silmek root ister; Mehmet `sudo` ile siler. |
+| `Flutter/.dart_tool` (5,4 GB) ve `Flutter/build` | **Atlandı:** başka bir oturumun `flutter run` süreci (16 Ara'dan beri) bu klasörde çalışıyor. O süreç kapanınca silinebilir. |
