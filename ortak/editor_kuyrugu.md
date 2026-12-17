@@ -6,6 +6,15 @@
 
 ## Bekleyen
 
+T000000000000000000000. **[18 Ara 02:20 · SÜRÜM ÖNCESİ KALANLAR. Ekip kararları dahil; mağazaya gönderme Mehmet'in ayrı "yap"ıyla]**
+   - **Ekip kararı A (Dieter, iki eşya aynı anda):** İki kutu art arda açılır, önce gözlük sonra atkı. Her eşyanın kendi anı olur; ikinci kutuda giriş kısaltılır (yalnız kutu + dokun). **Bu sürüme girmez:** yeni kuralda gözlük 2. durakta geldiği için 0→2 atlaması yalnız çevrimdışı eşitleme gibi nadir durumda olur; backfill okurları kutlamasız. Sonraki sürüme PR.
+   - **Ekip kararı B (A1 başlangıç listesi):** Canlıdaki liste (Show Me Your Dinner, One More Story, Who Ate My Biscuits?, Lights Out) bu sürüm için kalır; sunucu verisi, sürüm beklemez. Plan dosyasıyla farkın nedenini (kim, ne zaman değiştirdi) salt okumayla `2026-12-11_yolculuk_plani.md` sonuna yaz; ekip sonra karar verir.
+   1. **Android denemesi:** `main` (63bb32ec) Android emülatöründe: okuyucuda sıradaki hikâyeye geçişten sonra ekranın 10 dk açık kalması (wakelock sayacı), çıkışta kaydetme (10 sn içinde çık → Keşfet rafı), kutu ekranında ipucu yok, Eşyalarım'da gözlük ve atkı ayrı ayrı. Görüntüler `veri_2026-12-18_android/`.
+   2. **#39 simülatör turu** disk yüzünden yarım kalmıştı: yer açıldıktan sonra tamamla, görüntüyle.
+   3. **Sürüm notu (TR, kısa, samimi; `ortak/uygulamanin_sesi.md`):** iki mağaza için taslak. Kaldığın yerden devam rafı, okurken ekran açık kalır, gözlük ve atkı ayrı takılır, kutu sürprizi, düzeltmeler. Ekip turundan geçer, Mehmet'e gider.
+   4. **Sürüm numarası:** `main` 53 ve 54 içeriğini birlikte taşıyor. Tek sürüm olarak çıkar (öneri 1.0.6+53); `pubspec` ve iki mağaza için rapora yaz.
+   5. **Yayın günü listesi:** `VocabularyRestore__RejectionsBeforeUtc` değeri (Railway), mağaza durumu iki konsoldan okunur. Mehmet'in "yap"ıyla.
+
 T00000000000000000000. **[18 Ara 02:15 · YAPILDI: #35, #38, #39 `main`'de, #75 canlıda (Mehmet aşama 2); telefona `main` (63bb32ec) kuruldu. Ayrıntı `raporlar/2026-12-18_birlestirme.md`. Açık: Dieter'in iki eşya kararı, A1 başlangıç listesi kararı.]** **[18 Ara 01:05 · Mehmet'in telefon denemesi (test/build54-device): #27, #28 quiz, #29 GEÇTİ. Hatırlatma kuruluyor.]**
    1. **Ekran erken kararıyor (Mehmet: "okuma esnasında ekran sanırım yine erken kararıyor").** 16 Ara KARAR 7 sürüm 53'e yazılmıştı: okuyucu önde iken ekran, son dokunuştan ya da sesin bitmesinden **10 dakika** sonraya kadar açık kalır; düşük güç modunda eski süre. `adim2_53_prlar.md`'de bu iş yok; adım adım planda düşmüş görünüyor.
       - **18 Ara, editör: kodlandı.** 10 dk kuralı zaten #35'teydi ve telefondaki derlemede vardı. Neden: sıradaki hikâyeye geçişte eski okuyucunun `dispose`'u uygulama genelindeki kilidi bırakıyor. Düzeltme #35'e eklendi (d1141e7a, paylaşılan kilit sayacı, testli). Ayrıntı: `raporlar/2026-12-18_mehmet_cihaz_bulgulari.md`.
