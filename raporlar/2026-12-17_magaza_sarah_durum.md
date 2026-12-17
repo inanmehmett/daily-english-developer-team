@@ -26,6 +26,6 @@ Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17
 
 ## 2. gün (18 Ara, editör)
 - Seri 2. 53 doğrulama testindeki okuma (00:13 TR) günü saydı.
-- Günün Quizi no. 79 da oynandı: 00:49 TR, 10 sorudan 4 doğru. Simülatörde `critique_daily_quiz_test`.
+- Günün Quizi no. 79 da oynandı: 00:49 TR, 4 doğru. Simülatörde `critique_daily_quiz_test`.
 - Sunucu Sarah'yı Premium sayıyor: günlük hak isteği `premium` döndü. Yukarıdaki "Premium yok" bilgisi bu yüzden eksik; mağaza görsellerinde Premium ekranları farklı görünebilir.
 - 3. gün: 19 Ara.
