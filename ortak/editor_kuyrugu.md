@@ -21,6 +21,7 @@ T000000000000000000. **[17 Ara 18:37 · MEHMET: "ekip kararlarını onayladım. 
       - Dört dosyayı `assets/avatars/{baykus,kedi,marti,sincap}_3.webp` olarak `feat/item-scarf-independent` dalına koy. Sunucu `feat/avatar-scarf-independent` ve uygulama dalını push et, PR aç.
       - Penguen ve tilkinin `_3`'ü yok. Bu iki hayvanda yalnız atkılı hâl, `_3` gelene kadar `_2`'ye (gözlük + atkı) düşsün, daire boş kalmasın. Bunu PR'da test et.
       - Birleştirme ve derlemeye alma Mehmet'in ayrı "yap"ıyla.
+      - **Editör (17 Ara akşam):** PR açıldı: sunucu DailyEnglish #77 (#75'in üstünde), uygulama Flutter #37 (#36'nın üstünde). Penguen/tilki `_2`'ye düşüyor, testli; tam takım 1577 geçti. Eşyalarım anahtarları cihazda denenmedi.
    5. **iOS 18 simülatör dosyaları:** Mehmet kendisi siliyor (komutlar sohbette verildi). Editör, Mehmet bitirdikten sonra `xcrun simctl runtime list` ve boş alanı rapora yazar.
    3. **Atkı görselleri (ekip kararı, Mehmet onayladı):** kedi ve sincap `_3` olduğu gibi kabul. Baykuş ve martı `_3` yeniden üretilir (ekip, Chrome'da Leonardo; ~64 jeton): atkı `_2`'deki krem kalın örgüyle aynı olmalı. Editöre iş yok; ekip görselleri `veri_2026-12-17_atki/` altına koyunca dosyaları `assets/avatars/`'a alırsın.
 
