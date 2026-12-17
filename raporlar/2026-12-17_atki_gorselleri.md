@@ -44,3 +44,28 @@ Eski atkı üretimiyle aynı yöntem, yalnız referans değişiyor:
   - Liderlik tablosu aynı maskeyi kullanır.
   - Kutu: atkı kazanıldığında gözlük takılı değilse "Kullan" yalnız atkıyı takar.
 - **Kod hazır (17 Ara, yerel, push bekliyor):** sunucu `feat/avatar-scarf-independent` (c4eeed3f, #75 üstünde), uygulama `feat/item-scarf-independent` (fc791f78, #36 üstünde). Görseller gelmeden birleştirilmez: `_3` yoksa yalnız atkılı okurun dairesi boş çıkar.
+
+## Üretim (17 Ara 17:40, ekip, Chrome'da Leonardo)
+- **Harcanan: 128 jeton** (4 üretim × 32; bakiye 25.327 → 25.199). Tutmayan olmadı, ikinci tur gerekmedi.
+- İstem: eski atkı istemi, "reading glasses" kısmı çıkarıldı, "with a bare face and clear eyes" eklendi. Negatif istemde "glasses, eyeglasses…" var.
+- Referans: hayvanın `_0` görseli, Image to Image MID.
+- **Seçilenler:**
+  | Hayvan | Üretim | Kare |
+  |---|---|---|
+  | kedi | 1f1fa26b | av-1 |
+  | martı | 1f1fa26f | av-2 |
+  | sincap | 1f1fa270 | av-0 |
+  | baykuş | 1f1fa273 | av-2 |
+  Ölçüt: yüzü `_0`'a en yakın, atkısı belirgin olan kare.
+- **Kadraj:** `2026-12-12_avatar_kontrol_sayfasi.md`'deki oranlar. 1536 px kaynaktan kırpılıp 512 px'e indirildi.
+- **Kesim:**
+  - Kedi ve sincap rembg `isnet-general-use` ile tek geçişte temiz çıktı (`kes.py`).
+  - Baykuş ve martıda krem atkıyı ve beyaz gövdeyi arka planla karıştırdı. Bu ikisi rembg maskesinden başlatılan GrabCut ile yeniden kesildi; delikler dolduruldu, en büyük parça bırakıldı (`gc.py`).
+  - BiRefNet bulutta bellek yetmediği için denenemedi.
+- **Dosyalar:** `veri_2026-12-17_atki/{baykus,kedi,marti,sincap}_3.webp` (512 px). Kontrol sayfası `kontrol_atki.png`: 4 hayvan × (yalın, gözlük, gözlük+atkı, yalnız atkı) × krem ve koyu zemin, 56 pt daire.
+- **Ekibin gördüğü:**
+  - Kedi `_3`'te baş `_0`'dan biraz büyük; Image to Image kadrajı hafif kaydırmış. Kabul edilebilir.
+  - Baykuşta kitap alt kenarda az görünüyor.
+- **Kalan:**
+  - Penguen ve tilkinin `_3`'ü, kitaplı yeniden üretimden sonra yapılacak.
+  - Onaydan sonra editör dosyaları `assets/avatars/`'a koyar; kod dalı `feat/item-scarf-independent`.
