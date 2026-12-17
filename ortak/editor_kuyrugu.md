@@ -6,6 +6,18 @@
 
 ## Bekleyen
 
+T00000000000000000. **[17 Ara · Mehmet: "evet, atkı görsellerini üret" — Leonardo jetonu ONAYLANDI. Tahmin 300–600 jeton; kullanılanı rapora yaz. Üretim tarayıcı oturumunda (`claude --chrome`); VS Code oturumunda Leonardo yok.]** Gözlük ve atkı birbirinden bağımsız takılıp çıkarılsın (Mehmet, derleme 54 denemesi)
+   - **Neden:** görseller birikimli (`_1` gözlük, `_2` gözlük + atkı). "Yalnız atkı" görseli yok. `_2`'den gözlüğü silmeyi denedim (editör, renk maskesi): her hayvanda elle maske gerekiyor, kalite yetmiyor.
+   - **Üretim:** 6 hayvana `{hayvan}_3` = **atkılı, gözlüksüz**.
+     - Referans: o hayvanın `_2` görseli (`veri_2026-12-12_esya/kaynaklar.md`), Image to Image. İstemde "no glasses". Atkı `_2`'dekiyle aynı (renk, örgü, boyundaki yeri); yüz ve poz `_0`'a olabildiğince yakın.
+     - **Penguen ve tilki:** kitaplı yeniden üretim (T000000000000000) bitmeden onların `_3`'ünü yapma; yeni `_2` referans olur.
+     - Kesim rembg `isnet-general-use`, WebP 512 px, `assets/avatars/{hayvan}_3.webp`.
+   - **Kontrol sayfası:** 6 hayvan × 4 görünüm (yalın, gözlük, atkı, ikisi) × 4 zemin, 56 ve 150 pt, `raporlar/veri_2026-12-17_atki/` altına. Ekip bakar, Mehmet onaylar.
+   - **Kod (görseller onaylanınca, editör):**
+     - Sunucu #74: `HiddenItem.Normalize` gözlük→atkı bağını kaldırır.
+     - Uygulama: `AvatarItem.normalizeHidden` ve `toggled` bağı kaldırır; görünüm 4 hâl (0 yalın, 1 gözlük, 2 ikisi, 3 yalnız atkı); liderlik tablosu aynı maskeyle.
+     - Kutu: atkı kazanıldığında gözlük takılı değilse "Kullan" yalnız atkıyı takar.
+
 T0000000000000000. **[17 Ara 14:50 · GÜNCEL TANIM. 09:05 tanımının yerine geçer. Mehmet: "Kahve kalıcı mı? Eşyalar rozetlerle aynı statüde olmasın, birbirleriyle aynılaşmasın." Adım 3'e (54) girer]**
    - **09:05 kararı geri alındı:** "Kahve = 7 günlük seri" yazmıştık, ama zaten 7 günlük seri rozeti var ("Haftalık", `DbInitializer.cs:296`). Kahve rozetin kopyası olurdu.
    - **Kural (ekip, kalıcı): rozet ve eşya ayrı iki dünya.**
