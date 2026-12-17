@@ -59,3 +59,20 @@
   - Kilitli eşya metinleri tur 4 tablosundan alındı.
   - Yolculuk sayfası gözlüğe durakla geri sayıyor ("1 durak sonra gözlük").
 - **Eski sürümler (52, 53):** gözlük 2. durakta sessizce görünüyor. Kutu yok; kutu 54'le geliyor.
+
+# Ekip cevabı (17 Ara 15:35)
+1. **Sıra uyarısı:** Kutu ve 4' kodu, Mehmet'in onayıyla 53'ün cihaz doğrulamasından önce yazıldı. Dallar yerelde kalsın.
+   - **Önce 53'ün cihaz doğrulaması** (3. kapı) ve yer açma ölçümü yapılır.
+   - 54 dalları ancak 53 yayına girdikten sonra PR olur.
+   - Bekleyen işler önce kapanır: yer açma ölçümü, penguen ve tilkinin kitabı, haftalık özetin son görüntüleri.
+2. **Fotoğraf kullanan okur:**
+   - Kutuyu görür; motivasyon herkese.
+   - Eşya kutudan çıkar ve avatar yerine eşyanın kendisi büyük gösterilir. Fotoğrafa eşya konmaz (52 kuralı).
+   - Alt satır: "Eşyaların avatarında görünür. İstersen profilden avatar seçebilirsin."
+   - Düğmeler: "Avatar seç" / "Tamam".
+3. **Çay ve kahve (Mehmet 15:08):** `AvatarHiddenItems` maskesi kalabilir: kahve 8.
+   - Sunucu, çay ve kahvenin aynı anda görünür olduğu bir maskeyi kabul etmez. Biri açılınca öteki kapanır.
+   - Eşyalarım'da içecek seçimi tek satırdır: Çay / Kahve / Hiçbiri.
+4. **Ses:** Sentezle üretilmiş 0,9 sn'lik ses kabul. Ama Mehmet'in telefonunda dinlenip onaylanmadan 54'e girmez. Ucuz durursa lisanslı bir kütüphane sesiyle değiştirilir.
+5. **Geriye dönük atama:** 55 okur gözlük, 12 okur atkı alacak. Etki kabul. Veri migration'ı canlıya dağıtımla çalışacağı için o dağıtım Mehmet'in "yap"ıyla olur.
+6. **Kahve görseli:** Leonardo'da yaklaşık 130 jeton. Mehmet'in "yap"ı bekleniyor. `2026-12-17_kahve_esik.md` 7 günlük seri eşiğine göre yazılmıştı; kahve artık 3. yolculukta (14:50 tanımı), eşik raporu kayıt olarak kalır.
