@@ -69,3 +69,19 @@ Eski atkı üretimiyle aynı yöntem, yalnız referans değişiyor:
 - **Kalan:**
   - Penguen ve tilkinin `_3`'ü, kitaplı yeniden üretimden sonra yapılacak.
   - Onaydan sonra editör dosyaları `assets/avatars/`'a koyar; kod dalı `feat/item-scarf-independent`.
+
+## İkinci tur: baykuş ve martı (17 Ara 18:40–19:50, Mehmet 18:37 onayı)
+**Neden:** İlk turdaki baykuş ve martı `_3`'ünde atkı, `_2`'dekinden farklıydı: `_2` krem örgü, `_3` çizgili ya da ekose. Gözlük çıkarılınca atkı da değişmiş gibi görünüyordu. Kedi ve sincap `_3` olduğu gibi kabul edildi.
+- **Harcanan: 96 jeton** (3 üretim × 32; bakiye 25.199 → 25.103). Önceki turla birlikte toplam 224 jeton.
+- **Baykuş:** referans `baykus_0`, istem "thick chunky plain cream cable-knit wool scarf, solid cream color with no stripes and no pattern". Üretim `1f1fa300`, kare `av-3`. Atkı `_2`'deki kalın krem örgüyle aynı.
+- **Martı, deneme 1** (`1f1fa305`): düz krem; kazak yakasına döndü, `_2`'deki turuncu çizgiler yok. **Elendi.**
+- **Martı, deneme 2:** referans `marti_0`, istem "short cream ribbed knitted wool cowl scarf with a few thin soft terracotta stripes, wrapped snugly around its neck only". Üretim `1f1fa3a7`, kare `av-1`. Krem fitilli örgü, ince turuncu çizgiler.
+- **Kalan küçük fark:** martıda çizgiler `_2`'de yatay, `_3`'te dikey. 56 pt dairede ikisi de "krem çizgili örgü" olarak okunuyor.
+- **Kesim:** `gc.py` yöntemi (rembg maskesi + GrabCut), kadraj ilk turla aynı. Dosyalar `baykus_3.webp` ve `marti_3.webp`, eskilerin yerine (eski sürümler git geçmişinde).
+- **Kontrol:** `kontrol_atki_v2.png`. Sütunlar: gözlük + atkı (`_2`), eski `_3`, yeni `_3`, 56 pt daire. Krem ve koyu zemin.
+
+## İtirazlar
+- Nassim (tutarlılık): "Atkı takılıp çıkarılınca değişmemeli." Kabul edildi, ikinci tur bu yüzden yapıldı.
+- Dieter (görünüm): "Martıda çizgi yönü farklı." Kısmen kabul. 56 pt'de fark edilmiyor; yeni tur maliyetine değmez. Mehmet isterse tekrar yapılır.
+
+**Durum:** 4 hayvanın `_3`'ü hazır, Mehmet'in onayını bekliyor. Penguen ve tilki, kitaplı yeniden çizimden sonra.
