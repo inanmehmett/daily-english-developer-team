@@ -13,6 +13,7 @@
 |---|---|
 | Bio | `https://getdailyenglish.com/indir?kaynak=instagram&ct=bio` |
 | Hikâye | `https://getdailyenglish.com/indir?kaynak=instagram&ct=story` |
+| Facebook hikâyesi (17 Ara) | `https://getdailyenglish.com/indir?kaynak=facebook&ct=fb-story` |
 | Belirli bir reel | `https://getdailyenglish.com/indir?kaynak=instagram&ct=reel-<kisa-ad>` (ör. `reel-babam`) |
 
 - Kampanya adı (`ct`) kısa olsun: küçük harf, tire. Türkçe harfler ASCII'ye çevrilir, en çok 40 karakter.

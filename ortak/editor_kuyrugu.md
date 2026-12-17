@@ -26,7 +26,7 @@ T0000000000000000. **[17 Ara 14:50 · GÜNCEL TANIM. 09:05 tanımının yerine g
      - Yalnız çayı olan okurda seçenekler Çay / Hiçbiri. Kahve kilitli ve silik görünür: "3. yolculuğu tamamlayınca".
      - Görsel fark: çay ince belli cam bardak, kızıl çay. Kahve porselen fincan ve tabak, köpük, koyu renk. Siluetleri 56 pt'de karıştırılmamalı.
    - **Not (Nassim):** 3. yolculuğa ulaşan az (köprüyü açan 0/18, 16 Ara verisi). Kahve uzak bir ödül. Bu bilinçli: merdivenin tepesi zor olmalı. 2. ve 3. yolculuğa geçiş oranı 54'ten sonra izlenir.
-   1. **Görsel:** kahve fincanı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi).
+   1. **[17 Ara 15:39, Mehmet: Leonardo jetonu ONAYLANDI, "yap". Çaydaki gibi yaklaşık 130 jeton; kullanılan miktarı rapora yaz.]** **Görsel:** kahve fincanı, `cay.webp` ile aynı çizim dili (`veri_2026-12-12_esya/cay_cizim.py` yöntemi).
       - Kontrol sayfası: 6 hayvan, çay ve kahve birlikte, 56 ve 150 pt, 4 zemin, `raporlar/veri_2026-12-17_kahve/` altında.
       - Ekip bakar, Mehmet onaylar.
    2. **Kod (Adım 3, eşya kazanma ekranıyla):**
