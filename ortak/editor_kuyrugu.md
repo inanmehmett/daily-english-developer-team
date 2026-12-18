@@ -6,6 +6,16 @@
 
 ## Bekleyen
 
+T0000000000000000000000. **[18 Ara akşam · Mehmet: "hiçbir iş diğer sürüme kalmasın. Sen işleri yap, görsel işlerini ekibe bırak. Bu akşam hallediyoruz." Ekip kararı A ve C'deki "sonraki sürüm" ertelemeleri bu sözle kalktı.]**
+   - **Editör kodluyor (PR'lar açılınca buraya yazılır, birleştirme Mehmet'in sözüyle):** onboarding'de okunan kelime (Flutter #43: "~7.200 kelime okursun", altında "~90 kelimeyi defterine eklersin"; ortalama bitirilen hikâye 248 kelime), iki kutu art arda, kahve (sunucu + uygulama, backfill betiği çalıştırılmaz), haftalık özet kalanları (şeritte hedef, Pazar 19:00 "Haftan hazır", günlük sınıra takılana Premium cümlesi, okudu ama bitirmedi şablonu), deneme sonu ekranı + pazarlama izni, zil + saat değiştirme, arka planda dinleme (önce sunucu tavanı; iOS'ta cümle arası askıya alma telefonda denenecek).
+   - **Ekibe (görsel ve metin, kod beklemiyor):**
+     1. `assets/avatars/kahve.webp`: çay ile aynı boyut ve stil. Gelene kadar uygulama kahve resmini göstermez, seçim çalışır.
+     2. Penguen ve tilki kitap avatarları ile `_3` aşamaları.
+     3. Deneme sonu ekranı: görsel cila ve pazarlama izni aydınlatma metni (hukuk). Bağlantı tek bir sabitte bekliyor.
+     4. Mağaza görselleri (8 ekran; Sarah'nın serisi 19 Ara'da okuma yapılmazsa 20 Ara'da sıfırlanır).
+     5. Zil ve haftalık özet yeni öğeleri için görsel tur (kod mevcut stillerle yazıldı).
+     6. Play Console: arka planda dinleme için ön plan servisi (media playback) beyanı metni.
+
 T000000000000000000000. **[18 Ara 02:20 · SÜRÜM ÖNCESİ KALANLAR. Ekip kararları dahil; mağazaya gönderme Mehmet'in ayrı "yap"ıyla]**
    - **Ekip kararı A (Dieter, iki eşya aynı anda):** İki kutu art arda açılır, önce gözlük sonra atkı. Her eşyanın kendi anı olur; ikinci kutuda giriş kısaltılır (yalnız kutu + dokun). **Bu sürüme girmez:** yeni kuralda gözlük 2. durakta geldiği için 0→2 atlaması yalnız çevrimdışı eşitleme gibi nadir durumda olur; backfill okurları kutlamasız. Sonraki sürüme PR.
    - **Ekip kararı B (A1 başlangıç listesi):** Canlıdaki liste (Show Me Your Dinner, One More Story, Who Ate My Biscuits?, Lights Out) bu sürüm için kalır; sunucu verisi, sürüm beklemez. Plan dosyasıyla farkın nedenini (kim, ne zaman değiştirdi) salt okumayla `2026-12-11_yolculuk_plani.md` sonuna yaz; ekip sonra karar verir.
