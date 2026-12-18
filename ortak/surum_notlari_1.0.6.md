@@ -93,3 +93,6 @@ Haftan artık tek sayfada, okuduğun her kelimeyle.
 
 İyi okumalar!
 ```
+
+- **Android:** 1.0.6 (53) AAB Play üretimine yüklendi ve **incelemeye gönderildi** (Mehmet, 18 Ara gece). Yönetilen yayınlama açık: onaydan sonra "Yayınla" gerekir.
+- Sonraki sürüm: #48 arka planda dinleme (Android derlemesi + Play ön plan servisi beyanı), hesap silinince izin kayıtlarını saklama (sunucu, migration).
