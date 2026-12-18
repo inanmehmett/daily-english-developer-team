@@ -6,6 +6,13 @@
 
 ## Bekleyen
 
+T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
+   1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
+   2. **Hesap silinince izin tarihçesi:** silinmesin, hukuki cevap gelene kadar saklansın (yalnız izin kayıtları; ticari ileti mevzuatı onay kayıtlarının saklanmasını isteyebilir). Bu sürümü etkilemez, sunucu PR'ı.
+   3. **Sürüm notundan kahve cümlesi çıkar** ("Üçüncü yolculuğun sonunda bir kahve seni bekliyor"): resim yok, söz tutulmaz. "gözlüğü, atkıyı ve içeceğini" kalır.
+   4. **#48:** Mehmet'in iPhone kilit denemesi + Android derlemesi geçerse birleşir ve nottaki satır eklenir; biri geçmezse #48 bu sürüme girmez, sürüm onsuz çıkar.
+   5. Kahve resmi, penguen/tilki, mağaza görselleri sürümü beklemez.
+
 T0000000000000000000000. **[18 Ara akşam · Mehmet: "hiçbir iş diğer sürüme kalmasın. Sen işleri yap, görsel işlerini ekibe bırak. Bu akşam hallediyoruz." Ekip kararı A ve C'deki "sonraki sürüm" ertelemeleri bu sözle kalktı.]**
    - **Editör kodluyor (PR'lar açılınca buraya yazılır, birleştirme Mehmet'in sözüyle):** onboarding'de okunan kelime (Flutter #43: "~7.200 kelime okursun", altında "~90 kelimeyi defterine eklersin"; ortalama bitirilen hikâye 248 kelime), iki kutu art arda, kahve (sunucu + uygulama, backfill betiği çalıştırılmaz), haftalık özet kalanları (şeritte hedef, Pazar 19:00 "Haftan hazır", günlük sınıra takılana Premium cümlesi, okudu ama bitirmedi şablonu), deneme sonu ekranı + pazarlama izni, zil + saat değiştirme, arka planda dinleme (önce sunucu tavanı; iOS'ta cümle arası askıya alma telefonda denenecek).
    - **18 Ara 22:50, editör: BİRLEŞTİ.** Sunucu #79–#83 canlıda (Railway SUCCESS, 5 migration). Uygulama #43–#47 `main`'de (ce8f6e40). Tam takımlar yerelde: uygulama 1670, sunucu 2304 geçti. Kahve backfill gerekmedi (canlıda 3 yolculuk bitiren okur 0). Admin Notlar: /AdminPanel/Notes. **Bekleyen:** #48 arka planda dinleme (Mehmet'in kilitli ekran denemesi + Android derlemesi). Sürüm 1.0.6+53: `chore/release-1.0.6-53`; sürüm notu taslağı ve kapsam listesi `ortak/surum_notlari_1.0.6.md` (ekip turu bekliyor). Açık karar: hesap silinince pazarlama izni tarihçesi silinsin mi (hukuk).
