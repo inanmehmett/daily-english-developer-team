@@ -12,7 +12,7 @@ Haftan artık tek sayfada, okuduğun her kelimeyle.
 
 • Yeni haftalık sayfa: bu hafta kaç İngilizce kelime okudun, hangi hikâyeleri bitirdin, sıradaki durağın. Gelecek haftanın hedefini de sen koy.
 • Yolculuk kartındaki zil: yeni hikâyen açılınca hatırlatalım, saatini sen seç.
-• Kazandığın eşyalar bir hediye kutusundan çıkıyor; gözlüğü, atkıyı ve içeceğini ayrı ayrı tak. Üçüncü yolculuğun sonunda bir kahve seni bekliyor.
+• Kazandığın eşyalar bir hediye kutusundan çıkıyor; gözlüğü, atkıyı ve içeceğini ayrı ayrı tak.
 • Okurken ekran, son dokunuştan 10 dakika sonrasına kadar açık kalır.
 • Yarıda bıraktığın hikâye, kaldığın sayfadan devam eder.
 • Okuyucuda, defterde ve bildirimlerde birçok düzeltme.
@@ -26,7 +26,7 @@ Your week on one page, with every word you read.
 
 • A new weekly page: how many English words you read this week, the stories you finished and your next stop. Set next week's goal yourself.
 • A bell on your journey card: we'll remind you when your next story opens, at the time you choose.
-• Earned items now come in a gift box; wear your glasses, scarf and drink separately. A coffee waits for you at the end of your third journey.
+• Earned items now come in a gift box; wear your glasses, scarf and drink separately.
 • While you read, the screen stays on until 10 minutes after your last touch.
 • A story you leave halfway picks up on the page where you stopped.
 • Many fixes in the reader, the notebook and notifications.
@@ -36,7 +36,7 @@ Happy reading!
 
 **Arka planda dinleme (#48) bu sürüme girerse** ilk maddenin altına eklenir: "• Ekranı kilitlesen de hikâyeyi dinlemeye devam et; kilit ekranından duraklat." / "• Keep listening with your screen locked, and pause from the lock screen." Girmesi Mehmet'in iPhone denemesine ve Android derlemesine bağlı.
 
-**Bilerek yazılmayanlar:** deneme sonu ekranı ve pazarlama izni (satış ve izin ekranı, yenilik olarak sunulmaz), onboarding'deki okunan kelime sayısı (yeni okur zaten görür), admin notları (sunucu).
+**Bilerek yazılmayanlar:** kahve (ekip kararı 22:45: resim yok, söz verilmez), deneme sonu ekranı ve pazarlama izni (satış ve izin ekranı, yenilik olarak sunulmaz), onboarding'deki okunan kelime sayısı (yeni okur zaten görür), admin notları (sunucu).
 
 ## Kapsam listesi: 1.0.5 (52) → `main` (ce8f6e40)
 
@@ -74,3 +74,22 @@ Happy reading!
 - Pazarlama izni aydınlatma metni: sunucuda `wwwroot/legal/marketing-consent.html`. Gelmezse deneme sonu ekranındaki bağlantı hata verir.
 - Mağaza görselleri (ekip kararı C: sürüm beklemez).
 - Yayın günü: `VocabularyRestore__RejectionsBeforeUtc` (Railway), Mehmet'in "yap"ıyla.
+
+## Gönderim (18 Ara gece, Mehmet: "teste gerek yok direkt birleştir, sürüm çıkalım")
+- #49 (izin kutusu gizli) ve #50 (seviye belgesi yalnız hesapla) `main`'e birleşti; Mehmet'in sözüyle ayrıca tam test çalıştırılmadı (yalnız hedefli testler).
+- Sürüm dalı `chore/release-1.0.6-53` = `main` + numara (405aa0e1).
+- **iOS:** 1.0.6 (53) yüklendi, Türkçe "Yenilikler" yukarıdaki metin, **incelemeye gönderildi** (WAITING_FOR_REVIEW). Onaylanınca otomatik yayın (1.0.5 gibi).
+- **#48 arka planda dinleme bu sürümde YOK:** iPhone denemesi geçti (Mehmet), Android derlemesi sürüm anına kadar bitmedi; ekip kararı 4 gereği sürüm onsuz çıktı. Nottaki satır eklenmedi. Sonraki sürüm.
+- **Android:** AAB derleniyor; Play'e yükleme Mehmet'in sürüklemesiyle. Play metni (500 sınırı, 482 karakter):
+```
+Haftan artık tek sayfada, okuduğun her kelimeyle.
+
+• Yeni haftalık sayfa: bu hafta kaç İngilizce kelime okudun, hangi hikâyeleri bitirdin, sıradaki durağın ve gelecek haftanın hedefi.
+• Yolculuk kartında zil: yeni hikâyen açılınca hatırlatalım.
+• Eşyalar hediye kutusundan çıkıyor; gözlüğü, atkıyı ve içeceğini ayrı tak.
+• Okurken ekran, son dokunuştan 10 dakika sonrasına kadar açık kalır.
+• Yarıda bıraktığın hikâye, kaldığın sayfadan devam eder.
+• Birçok düzeltme.
+
+İyi okumalar!
+```
