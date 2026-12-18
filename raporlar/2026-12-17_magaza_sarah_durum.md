@@ -37,3 +37,9 @@ Kuyruk T00000000000000 B.1. Canlıdan salt okuma (`de-prod-psql-ro`), 17 Ara ~17
   - Durum `Cancelled`, `EndDate` 2027-08-10, `IsFreeGrant = false`.
 - **Sonuç:** Sunucu, iptal edilmiş ama süresi dolmamış aboneliği Premium sayıyor; günlük hak isteği `premium` dönüyor. Bu yüzden Sarah kilitli metinleri okuyabiliyor. Profil bayrağı ise Premium değil diyor.
 - **Mağaza görsellerine etkisi:** Uygulamanın Premium rozeti ve kilit gösterimi hangi kaynaktan okuyorsa ona göre görünür. Çekimden önce Premium'lu mu Premium'suz mu görüneceğine ekip karar versin. Değiştirilmedi.
+
+## Seri elle 3 (18 Ara 15:06 TR, editör)
+- Mehmet: "sarahın serisini manuel 3 yapalım". 19 Ara'daki 3. gün oynatması yerine geçer.
+- Canlı: `CurrentStreak` 2 → **3** (`DailyEnglish/MigrationScripts/SarahStreakThree_2026_12_18.sql`, geri alma `_REVERT.sql`). `LastActivityDate` 18 Ara 00:13 TR'de kaldı; doğrulama salt okumayla yapıldı.
+- Şerit seriyle tutarlı olsun diye 16 Ara 20:30 TR'ye tek okuma etkinliği eklendi (+5 XP, `ActivityDetails = 'store-demo-2026-12-18'`; `SarahStreakWeek_2026_12_18.sql`, geri alma `_REVERT.sql`). Haftalık şeritte 16, 17, 18 Ara "yapıldı"; 14 ve 15 Ara seriden önce, boş. Toplam XP'ye dokunulmadı.
+- 19 Ara'da bir öğrenme etkinliği olursa seri 4 olur; olmazsa 20 Ara'da kırılır. Çekim 19 Ara içinde yapılmalı ya da o gün bir okuma yapılmalı.
