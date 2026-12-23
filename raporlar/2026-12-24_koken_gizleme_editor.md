@@ -33,3 +33,9 @@
 
 ## Durum
 **24 Ara 02:50 TR: çalıştı.** 1072, 153, 161, 175, 176 `IsActive=false`; 1074, 1086, 178 yayında; günlük havuz 21. Geri alma: `HideTexts_2026_12_24_REVERT.sql`. Betik dosyaları henüz sunucu deposuna işlenmedi (sıradaki sunucu PR'ına girer).
+
+**24 Ara 03:05 TR: 1072 SİLİNDİ** (Mehmet: "1072'yi tamamen sil"; 0 sn'lik oturum iz sayılmadı).
+- **Silinenler:** metin, quiz (4 soru, 14 şık), 32 ses klibi kaydı, 28 balon, 2 oturum, 2 günlük etkinlik satırı, 5 olay kaydı.
+- **Yedek:** silmeden önce `_Backup_Delete1072_2026_12_24_*` tablolarına alındı; bu tablolar yayında değil. Geri alma: `Delete1072_2026_12_24_REVERT.sql`.
+- **Kapak:** başka metin kullanmıyordu. Dosya sunucu deposundan DailyEnglish#88 ile kalkıyor. #88'de iki betik ve kullanılmayan `text.cshtml` şablonu da var. #88 birleşene kadar kapak resmi adresinden açılabiliyor.
+- **Ses dosyaları:** R2 deposundaki dosyalar yerinde; yalnız veritabanı kayıtları silindi.
