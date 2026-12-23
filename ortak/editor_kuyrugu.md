@@ -15,7 +15,7 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
       - Günün quizinin ortanca çözme süresi.
       - Bildirim izni açık müşteri oranı, platforma göre. `NextHook` dolu etkin metin sayısı.
    **Adım 2, tek sunucu PR'ı:**
-      1. `feat/push-voice-k66-k67` güncel `master`'a taşınır (8 dosya çakışıyor). `master`'dan KORUNUR: seçilen saatin gece sessizliğinden muaf olması, haftalık W1–W3, tanıtım izni ayrımı, E1 denemesinin kaydı. `copy_v5` metinleri düşer. "Son hatırlatma" anahtarları eski sürümlerle (v4, v5) tanınmaya devam eder.
+      1. `feat/push-voice-k66-k67` güncel `master`'a taşınır (8 dosya çakışıyor). `master`'dan KORUNUR: seçilen saatin gece sessizliğinden muaf olması, haftalık W1 ve W2 (W3, hiç okumayana giden, kalkar), tanıtım izni ayrımı, E1 denemesinin kaydı. `copy_v5` metinleri düşer. "Son hatırlatma" anahtarları eski sürümlerle (v4, v5) tanınmaya devam eder.
       2. **Hikâye kancası:** metne `PushHookTitle` (≤24) ve `PushHookBody` (≤60; ilk 40 karakter tek başına anlamlı) alanı. Kanca metnin KENDİSİNİ anlatır. `NextHook` bir SONRAKİ metni anlatır; doğrudan kullanılmaz, `SetJourneyNextHooks_2026_11_18.sql`'deki 43 cümle anlattığı metne eşlenir. Betiği hazırla, canlıya çalıştırma. Başlıkları ekip yazar.
       3. **A/B, yarı yarıya, okura göre sabit:** A = sade başlık + hikâye adı; B = kanca. Türler: dün okudu, ilk hikâye, okuma saati, yeni hikâye, ara veren. Kancası olmayan metinde ikisi de A metnini alır, deneme sayımına girmez. Hikâye adı A'da hep yazılır ("Bugün ne okuyalım?" kalkar).
       4. **Saat:** seri bildirimi; seri saati seçildiyse o, yoksa okurun seçtiği okuma saati (`ReminderHours.Chosen`), o da yoksa 20:00. Test: serisi 1 ve 5, saati 8 olan okur 08'de alır, aynı gün ikinci bildirim gitmez.
