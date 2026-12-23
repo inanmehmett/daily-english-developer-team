@@ -50,3 +50,9 @@ Onaylı metinler (26 Kas 17:44): `ortak/editor_gorevi_2026-11-26_bildirim_metinl
 
 ## Sonraki iş
 Paul, yayından sonraki iki haftada uygulamadaki bütün metinleri bu kurallarla tarar (yalnız metin değişikliği).
+
+## Yayındaki içerikte üç değişiklik türü (24 Ara 2026)
+1. **Kesin hata** (kanıtlanmış dil, çeviri, mantık, quiz hatası): düzeltilir.
+2. **Kalite iyileştirmesi** (doğru ama daha iyi olabilir): kazanç ve maliyet (ses üretimi dahil) karşılaştırılır.
+3. **Performans hipotezi** (kısa metin, başka ses, kanca, sıra): okur verisiyle sınanır.
+İyi olan metin tekrar tekrar değiştirilmez. Üçünde de canlıya çıkış Mehmet'in "yap"ıyla.

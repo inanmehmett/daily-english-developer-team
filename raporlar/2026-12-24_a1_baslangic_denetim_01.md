@@ -30,3 +30,22 @@ ChatGPT'nin kendisi de önerilerini "daha zor olabilir" diye işaretledi. Metin 
 
 ## 6. Hipotezler (veri paketiyle bakılır)
 Duraklar arası geçiş, quiz başarısı, kritik kelime dokunması, 2. duraktan sonra ücretsiz sınıra takılma, onboarding ilgi alanı ile ilk yolculuğun uyumu. 60–100 kelimelik ilk hikâye: ayrı deneme, metin siparişi ve ses maliyeti Mehmet'e sunulur.
+
+## 7. Kesin düzeltme listesi (24 Ara, ChatGPT onayladı; canlı için Mehmet'in "yap"ı beklenir)
+**Quiz** (doğru şıkların yeri korunur; diğer sorular aynı kalır):
+
+| Soru | Eski | Yeni |
+|---|---|---|
+| 1278 S3 | "Ben ate the biscuits from the box." False | **"Mr Ross opens the box on Tuesday evening."** True. Açıklama: Salı akşamı kutu açılıyor; Nora sesi ve ayakkabıları tanıyor: "It is Mr Ross." |
+| 1278 S5 | "What is in the blue box on Wednesday?" | **"Who must not know about the biscuits?"** Ben / Nora / Nora's mother / **Mr Ross's wife** ✓. Açıklama: Notta yazıyor: "Please don't tell my wife." |
+| 1277 S2 | "What does Nina bring from the hall?" | **"What does Nina bring back?"** şıklar ve açıklama aynı |
+
+1278 S5, 2. bölümdeki ilk öneriden (`keep his secret`) farklı: o cümle A1 için ağırdı ve "secret" metinde yok. Yeni soru ve şıkların kelimeleri metinden, cevap nottan kesin çıkıyor. S3'ün True olması bir yan fayda: dört hikâyenin doğru/yanlış sorularının hepsinin cevabı False'tu.
+1275 S2 (`Whose dinner`) bu listede yok; onaylanmadı, değişmez.
+
+**Kelime balonları:** `raporlar/2026-12-24_a1_balon_duzeltmeleri.csv` (cümle, kelime, eski, yeni). Yan yana aynı karşılık = tek kalıp. "grey box" için gerçek anlam da korunuyor: gri kutu (elektrik kutusu). Eski sütunu yükleme betiğinden; canlıdan doğrulanacak. Kütüphane geneline yayılmaz.
+
+## 8. Kapanan ve bekletilenler
+- Kalıp konusu: editörün ekran görüntüsü doğru çıkınca kapanır; kütüphane taraması yok.
+- Ses hızı: KAPANDI. Gerçek hız 107–112 kelime/dk; yavaşlatma ihtiyacı varsayılmaz.
+- Bekler: hikâye cümleleri, sesler, kapaklar, kısaltma. Başlangıç sırası veriyi bekler.
