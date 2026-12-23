@@ -19,22 +19,7 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
       3. **A/B, yarı yarıya, okura göre sabit:** A = sade başlık + hikâye adı; B = kanca. Türler: dün okudu, ilk hikâye, okuma saati, yeni hikâye, ara veren. Kancası olmayan metinde ikisi de A metnini alır, deneme sayımına girmez. Hikâye adı A'da hep yazılır ("Bugün ne okuyalım?" kalkar).
       4. **Saat:** seri bildirimi; seri saati seçildiyse o, yoksa okurun seçtiği okuma saati (`ReminderHours.Chosen`), o da yoksa 20:00. Test: serisi 1 ve 5, saati 8 olan okur 08'de alır, aynı gün ikinci bildirim gitmez.
       5. Son bildirimlerde "Bundan sonra yazmayacağız" ve "Son hatırlatma" yazılmaz; susma kuralı aynen kalır.
-      **Sade metinler (A kolu ve kancasız türler; `copy_v6`'daki karşılıklarının yerine geçer, listede olmayan `copy_v6` metni kalır):**
-      | Durum | Başlık | Gövde |
-      |---|---|---|
-      | Dün okudu | Dün İngilizce okudun | Bugün de okursan 2. gün. Sırada: {hikâye}. |
-      | Serisi sürüyor | {n} gündür okuyorsun 🔥 | Bugün de okursan {n+1}. gün. |
-      | 14 gün | 2 hafta oldu 🔥 | 14 gündür her gün okuyorsun. |
-      | Quiz, genel | Günün quizi hazır | 10 soru, 2 dakika. |
-      | Hiç hikâye açmadı | İlk hikâyen hazır | {hikâye}, {dk} dakika. Kelimeye dokun, Türkçesini gör. |
-      | İlk hikâyesini bitirdi (Adım 3) | İlk hikâyeni bitirdin | Baştan sona İngilizce okudun. Sırada: {hikâye}. |
-      | Okuma saati | Okuma saatin geldi | Sırada {hikâye} var, {dk} dakika. |
-      | Yeni hikâye | Yeni hikâye geldi | {hikâye}, {dk} dakika. |
-      | Yeni bölüm | Sıradaki bölüm hazır | {dizi}, {b}. bölüm. {dk} dakika. |
-      | 3 gün ara verdi | {n} hikâye okudun | Sırada {hikâye} var. Kaldığın yerden devam. |
-      | Haftalık | Bu hafta {k} kelime | Hepsini İngilizce okudun. Haftana bak. |
-      | Deneme, yenileme açık | Denemen {gün} bitiyor | Sonra ücretli {plan} başlar. İstemezsen {gün} {saat} kadar Profil'den iptal edebilirsin. |
-      | Deneme, yenileme kapalı | Denemen {gün} bitiyor | Yenilemen kapalı, senden ücret alınmayacak. Sonra da her gün bir hikâye ücretsiz. |
+      **Sade metinler (A kolu ve kancasız türler):** `ortak/bildirim_metinleri.md`. Tek geçerli liste odur; `copy_v6` metinleri yerine bunlar yazılır.
       6. **Uzunluk testi:** bütün türlerde başlık ≤24, gövde ≤60; en uzun hikâye adı ve en uzun okur adıyla denenir. İstisna: deneme (D) metinleri, iptal günü ve saati kesilmesin diye uzun kalabilir. iPhone ve Android'de kilit ekranı görüntüsü (kapalı ve açılmış hâl, küçük ekran) rapora konur; kesilen satır kısaltılır.
    **Adım 3, ayrı PR (Adım 2 yayına girip doğrulanınca):** ilk 24 saat. Açıp bırakan ya da yarıda kalan okura aynı gün, çıkıştan en az 3 saat sonra (09–21); ilk hikâyesini bitirene ertesi gün aynı saatte sıradaki hikâyenin kancası; ücretsiz sınıra takılana ertesi gün açılan hikâyenin kancası.
    **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme; korkuluk bildirim iznini kapatan oranı. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
