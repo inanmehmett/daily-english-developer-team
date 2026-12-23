@@ -9,6 +9,7 @@
 T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. Mehmet 23 Ara 23:57: "kullanıcı geri getiriyorsak, daha fazla satıyorsak tüm kuralları yıkabilirsin." Kodla, PR aç. Birleştirme ve yayın Mehmet'in ayrı "yap"ıyla.]** Dayanak: `raporlar/2026-12-24_bildirim_denetimi_incelemesi.md`. O rapordaki "E1 denemesi kapanır" önerisi GERİ ALINDI: deneme sürer ve genişler.
    **Adım 1, önce veri (salt okuma, kod yazmadan rapora):** `raporlar/2026-12-24_bildirim_taban.md`
       - Ana daldaki `copy_v5` ve `E1StoryPilot` canlıya dağıtıldı mı, ne zaman?
+      - 20 sn–2 dk okuyup hikâye bitirmeden çıkan yeni okur sayısı (son 30 gün) ve bunlara ertesi gün giden bildirim türleri.
       - E1P1A / E1P1B / E1N / E1R / E1G: gönderim, dokunma, 24 saatte okuma (18 Ara'dan beri, müşteri hesapları).
       - Son 30 gün tür başına: gönderim, dokunma, 24 saatte okuma, gönderimden sonra 7 günde ilk ödeme.
       - B5: okuma saati seçmiş (yalnız varsayılan 9 hariç), seri saati seçmemiş, serisi 1+ olan okur sayısı.
@@ -22,6 +23,10 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
       5. Son bildirimlerde "Bundan sonra yazmayacağız" ve "Son hatırlatma" yazılmaz; susma kuralı aynen kalır.
       **Sade metinler (A kolu ve kancasız türler):** `ortak/bildirim_metinleri.md`. Tek geçerli liste odur; `copy_v6` metinleri yerine bunlar yazılır.
       6. **Uzunluk testi:** bütün türlerde başlık ≤24, gövde ≤60; en uzun hikâye adı ve en uzun okur adıyla denenir. İstisna: deneme (D) metinleri, iptal günü ve saati kesilmesin diye uzun kalabilir. iPhone ve Android'de kilit ekranı görüntüsü (kapalı ve açılmış hâl, küçük ekran) rapora konur; kesilen satır kısaltılır.
+      7. **Günü tamamlama ve ilk 72 saat:** `bildirim_metinleri.md` kural 2 ve 3. Testler: 30 sn okuyup çıkan yeni okur ertesi gün "kaldığın yer" alır, "seri" almaz; hikâye bitiren o gün başka bildirim almaz; pazar günü 48 saatlik okura haftalık değil yeni gelen bildirimi gider.
+      8. **Teslim:** değişiklik raporu, son metinler, test sonuçları ve kilit ekranı görüntüleri `raporlar/`'a. Yayın Mehmet'in "yap"ıyla.
+   **Mobil sürüm planı (54'ün birinci işi, #48 arka planda dinlemeden önce):** telefon bildirimlerinin yeni metinleri; zil ve ilk bitiş hatırlatmasının saati sunucuya yazılır; iptal sonrası bildirim kalkar; misafir hatırlatması çakışan günde kayar. Adım 1'e ek sayım: misafir oranı ve misafirlerde bildirim izni.
+   **Kontrol grubu YOK** (Mehmet, 11 Ara: "test için kullanıcı kaybı riski almayalım"). Katkı, iki metin kolu ve önce/sonra ile okunur; kesin "bildirim getirdi" denmez.
    **Adım 3, ayrı PR (Adım 2 yayına girip doğrulanınca):** ilk 24 saat. Açıp bırakan ya da yarıda kalan okura aynı gün, çıkıştan en az 3 saat sonra (09–21); ilk hikâyesini bitirene ertesi gün aynı saatte sıradaki hikâyenin kancası; ücretsiz sınıra takılana ertesi gün açılan hikâyenin kancası.
    **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme. Ayrıca: hikâyeyi bitirme, ertesi gün dönüş, bildirim iznini kapatma. İki kolda gönderim saati, hikâye ve uygunluk koşulu aynıdır; yalnız metin değişir. Okurun kolu hiç değişmez. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
    **Kancalar, gönderim kuralları ve telefon bildirimleri:** `ortak/bildirim_metinleri.md` (tek kaynak). Kurallar ile kod çelişirse rapora yaz, sessizce seçme. Telefon bildirimleri ayrı uygulama PR'ı, Adım 2'den sonra.

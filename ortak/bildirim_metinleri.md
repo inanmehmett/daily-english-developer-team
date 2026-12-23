@@ -1,5 +1,7 @@
 # Bildirim metinleri, son liste (24 Ara 2026)
 
+**TASARIM KAPANDI (Mehmet, 24 Ara 00:19).** Metin yalnız ölçüm sonucu, uzunluk testi ya da hata nedeniyle değişir.
+
 **Tek geçerli liste.** `copy_v6` ve önceki listelerin metinlerinin yerine geçer; koşullar ve öncelik `copy_v6`'daki gibi. Yayına girmedi. Örnek değerler yazılı; gerçekte okurun verisi gelir. Hikâye kancaları (B kolu) `editor_kuyrugu.md`'nin ilk işinde.
 - Yalnız quiz çözen okurda gün metinleri "okuyorsun" yerine "çalışıyorsun" der.
 - Yarım hikâyede "Yarısını geçtin" yalnız ilerleme %50 ve üstüyse. Boşluk bilinmiyorsa o parça düşer.
@@ -76,8 +78,11 @@ Yalnız okurun HENÜZ AÇMADIĞI hikâyede. Yarım hikâyede kanca gitmez; "Yar�
 
 ## Gönderim kuralları
 1. **Günde en çok 1** sunucu bildirimi, okurun yerel gününe göre.
-2. **Sıra:** deneme bitiyor > seri kırıldı > ara verenin 3. ve 7. günü > seri > haftalık (pazar) > yeni gelen > kelime tekrarı > quiz > yeni bölüm > yeni hikâye > okuma saati.
-3. **Bugün okuyana** o gün yalnız haftalık özet ve deneme uyarısı gider.
+2. **Sıra:** deneme bitiyor > **ilk 72 saatteki yeni gelen** > seri kırıldı > ara verenin 3. ve 7. günü > seri > haftalık (pazar) > yeni gelen (72 saatten sonra) > kelime tekrarı > quiz > yeni bölüm > yeni hikâye > okuma saati.
+3. **Günü tamamlayana** o gün yalnız haftalık özet ve deneme uyarısı gider. "Tamamladı" = bugün bir hikâye bitirdi, Günün Quizi'ni ya da bir kelime çalışmasını tamamladı, ya da günlük hedef süresini doldurdu. **Açıp çıkan ve yarıda bırakan tamamlamış SAYILMAZ:** ona "Yarısını geçtin" ya da "Kaldığın yer hazır" gidebilir.
+   - Neden: sunucuda 20 saniye okumak XP yazıyor, `LastActivityDate`'i bugüne çekiyor (`ReadingSessionService`, sayfa başına 20 sn). Bugünkü kod bu okuru "bugün okudu" sayıp susuyor.
+   - Aynı nedenle 20 saniye okuyan yeni okur `BuildActivationCandidatesAsync`'ten tamamen düşüyor (`LastActivityDate < CreatedAt` koşulu); "kaldığın yer" bildirimi ona hiç gitmiyor. Yeni gelen koşulu "hiç hikâye bitirmedi" olur.
+   - Serinin kendi kuralı değişmez; yalnız bildirimin "tamamladı" tanımı ayrılır.
 4. **Saat:** seçilen saat. Seçilmediyse seri 20:00, diğerleri okurun alıştığı saat, 09–21 arası.
 5. **Üç cevapsız** bildirimden sonra susulur; uygulama açılınca sıfırlanır. İstisna: deneme ve ara veren.
 6. Ara verenin ve hiç okumayanın 7. gün bildiriminden sonra susulur (açana kadar).
