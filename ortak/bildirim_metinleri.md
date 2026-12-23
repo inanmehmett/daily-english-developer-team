@@ -75,6 +75,17 @@ Yalnız okurun HENÜZ AÇMADIĞI hikâyede. Yarım hikâyede kanca gitmez; "Yar�
 | İki Bardak Çay | "Çay?" "Sonra." | Merdiveni silen adam çayı alacak mı? Bardaklar sıcak. |
 | Haritadan Silinen Ada | Haritada olmayan ada | Dokuz yüz tavşan yaşıyor. Biri adayı bilerek gizliyor. |
 | Saati Bilen Kedi | Bu sabah pencere boş | Turuncu kedi iki yıldır her sabah oradaydı. |
+| Dokuz Yıl Sonra (1077) | Otobüste eski bir yüz | Dokuz yıl konuşmadılar. Denis, Marco'nun otobüsüne bindi. |
+| Baba Yaga'nın Kulübesi (1045) | Tavuk ayaklı kulübe | Vasilisa ateş almaya Baba Yaga'ya gidiyor. Kimse dönmez. |
+| Misafir Tabakları (960) | Kırk yıl kilitli dolap | Dora tabakları hak eden misafire saklıyor. Kim hak edecek? |
+| Çöp mü, Kutu mu? (962) | Altmış yıllık çaydanlık | Yanık teneke çaydanlık ocakta. Kardeşi çöp, Lena kutu diyor. |
+| Kırk Yıllık Çerçeve (961) | Kırk yıllık aile şakası | Kimsenin sevmediği resmin camı çatladı. Çerçeveci durdu. |
+| İtalyanların Konuşma Aşkı (148) | Yirmi dakikalık merhaba | Eller de konuşur: günlük hayatta yaklaşık 250 hareket var. |
+| On İki Numaralı Kutu (829) | Kutunun üstünde: EV | Maya'nın on iki kutusu var. Birini kapının arkasına koydu. |
+| Boş Sandalye (817) | Saat 8.15, sandalye boş | Howard her sabah bu saatte gelir. Emma kahvesini yaptı. |
+| Katman Katman Roma (991) | Roma'nın altında Roma | Metro kazan mühendisler birkaç metrede bir tarihe çarptı. |
+
+**24 Ara ekleme (Mehmet: "ilk durak metinlerine kanca yazılsın").** Başlangıç yolculuklarının kancasız durakları ve seviye yolculuklarının ilk durakları. Tur 1 taslak, tur 2 bağımsız göz (gerekçeyi görmeyen alt ajan), tur 3 düzeltme. Hepsi başlık ≤24, gövde ≤60 (Python ile sayıldı). Gerekçe ve elenenler: `raporlar/2026-12-24_ilk_durak_kancalari.md`.
 
 ## Gönderim kuralları
 1. **Günde en çok 1** sunucu bildirimi, okurun yerel gününe göre.
