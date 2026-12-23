@@ -1,0 +1,63 @@
+﻿metin,cumle_no,cumle,kelime_sirasi_0dan,kelime,eski (yükleme betiği),yeni
+1275,11,Mrs Hill opens her door.,0,Mrs,YOK (genel sözlük),Bayan Hill
+1275,11,Mrs Hill opens her door.,1,Hill,Hill,Bayan Hill
+1275,11,Mrs Hill opens her door.,3,her,(bayan) onun,onun (kadın)
+1275,12,"""Mrs Hill, can I have your dinner?""",0,Mrs,YOK (genel sözlük),Bayan Hill
+1275,12,"""Mrs Hill, can I have your dinner?""",1,Hill,Hill,Bayan Hill
+1275,16,Leo runs back with her dinner.,4,her,(bayan) onun,onun (kadın)
+1275,22,"""Did you cook it?""",0,did,(yardımcı fiil),geçmiş zaman sorusu
+1275,24,Then Mrs Hill walks into the room.,1,Mrs,YOK (genel sözlük),Bayan Hill
+1275,24,Then Mrs Hill walks into the room.,2,Hill,YOK (genel sözlük),Bayan Hill
+1275,30,Leo gives Mrs Hill the phone.,2,Mrs,YOK (genel sözlük),Bayan Hill
+1275,30,Leo gives Mrs Hill the phone.,3,Hill,YOK (genel sözlük),Bayan Hill
+1275,32,But she does not call Leo.,2,does,(yardımcı fiil),"-mez, -maz"
+1275,32,But she does not call Leo.,3,not,YOK (genel sözlük),"-mez, -maz"
+1275,33,She calls Mrs Hill.,2,Mrs,YOK (genel sözlük),Bayan Hill
+1275,33,She calls Mrs Hill.,3,Hill,YOK (genel sözlük),Bayan Hill
+1275,34,"""What did he eat today?"" she asks.",1,did,(yardımcı fiil),geçmiş zaman sorusu
+1275,35,Mrs Hill always knows.,0,Mrs,YOK (genel sözlük),Bayan Hill
+1275,35,Mrs Hill always knows.,1,Hill,Hill,Bayan Hill
+1276,19,"""I don't know,"" Dad said.",1,don't,(olumsuzluk eki),bilmiyorum
+1276,19,"""I don't know,"" Dad said.",2,know,YOK (genel sözlük),bilmiyorum
+1276,32,She put her blanket on him.,2,her,(bayan) onun,onun (kadın)
+1278,1,"On Monday, Nora puts her mother's biscuits on the big table.",0,On,(belli bir günde),pazartesi günü
+1278,1,"On Monday, Nora puts her mother's biscuits on the big table.",1,Monday,YOK (genel sözlük),pazartesi günü
+1278,1,"On Monday, Nora puts her mother's biscuits on the big table.",4,her,(bayan) onun,onun (kadın)
+1278,4,"""Not for me,"" says Mr Ross, the boss.",7,boss,YOK (genel sözlük),patron
+1278,6,"In the evening, Nora puts the blue box in her desk.",9,her,(bayan) onun,onun (kadın)
+1278,7,"On Tuesday morning, the box is empty.",0,On,(belli bir günde),salı sabahı
+1278,7,"On Tuesday morning, the box is empty.",1,Tuesday,YOK (genel sözlük),salı sabahı
+1278,7,"On Tuesday morning, the box is empty.",2,morning,YOK (genel sözlük),salı sabahı
+1278,7,"On Tuesday morning, the box is empty.",6,empty,YOK (genel sözlük),boş
+1278,9,There are crumbs on her chair.,2,crumbs,YOK (genel sözlük),kırıntı
+1278,9,There are crumbs on her chair.,4,her,(bayan) onun,onun (kadın)
+1278,12,There are crumbs on his shirt too.,2,crumbs,YOK (genel sözlük),kırıntı
+1278,17,Nora does not.,1,does,(yardımcı fiil),gitmez
+1278,17,Nora does not.,2,not,değil,gitmez
+1278,19,Then she sits under her desk and waits.,4,her,(bayan) onun,onun (kadın)
+1278,27,She knows the voice too.,3,voice,YOK (genel sözlük),ses
+1278,29,She does not come out.,1,does,(yardımcı fiil),"-mez, -maz"
+1278,29,She does not come out.,2,not,değil,"-mez, -maz"
+1278,30,"On Wednesday morning, there are expensive chocolates in the blue box.",0,On,(belli bir günde),çarşamba sabahı
+1278,30,"On Wednesday morning, there are expensive chocolates in the blue box.",1,Wednesday,YOK (genel sözlük),çarşamba sabahı
+1278,30,"On Wednesday morning, there are expensive chocolates in the blue box.",2,morning,YOK (genel sözlük),çarşamba sabahı
+1278,30,"On Wednesday morning, there are expensive chocolates in the blue box.",5,expensive,YOK (genel sözlük),pahalı
+1278,32,"""Please don't tell my wife.""",1,don't,YOK (genel sözlük),söyleme
+1278,32,"""Please don't tell my wife.""",2,tell,YOK (genel sözlük),söyleme
+1278,32,"""Please don't tell my wife.""",4,wife,YOK (genel sözlük),eş
+1277,3,He looks at the match on TV.,5,on,(televizyon)da,televizyonda
+1277,3,He looks at the match on TV.,6,TV,YOK (genel sözlük),televizyonda
+1277,6,Nina does not say it again.,1,does,(yardımcı fiil),"-mez, -maz"
+1277,6,Nina does not say it again.,2,not,YOK (genel sözlük),"-mez, -maz"
+1277,15,"""Is it the grey box in the hall?""",3,grey,YOK (genel sözlük),gri kutu (elektrik kutusu)
+1277,15,"""Is it the grey box in the hall?""",4,box,kutu,gri kutu (elektrik kutusu)
+1277,31,He opens the grey box.,3,grey,YOK (genel sözlük),gri kutu (elektrik kutusu)
+1277,31,He opens the grey box.,4,box,kutu,gri kutu (elektrik kutusu)
+1277,32,The black switch is down.,2,switch,YOK (genel sözlük),şalter
+1277,32,The black switch is down.,4,down,aşağı,inik
+1277,33,He does not touch it.,1,does,(yardımcı fiil),"-mez, -maz"
+1277,33,He does not touch it.,2,not,YOK (genel sözlük),"-mez, -maz"
+1277,34,"The next evening, Nina is on the sofa with her phone.",9,her,(bayan) onun,onun (kadın)
+1277,40,"In the dark, Nina puts down her phone.",4,puts,YOK (genel sözlük),elinden bırakmak
+1277,40,"In the dark, Nina puts down her phone.",5,down,YOK (genel sözlük),elinden bırakmak
+1277,40,"In the dark, Nina puts down her phone.",6,her,(bayan) onun,onun (kadın)
