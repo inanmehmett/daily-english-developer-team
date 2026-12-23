@@ -31,7 +31,7 @@ ChatGPT'nin kendisi de önerilerini "daha zor olabilir" diye işaretledi. Metin 
 ## 6. Hipotezler (veri paketiyle bakılır)
 Duraklar arası geçiş, quiz başarısı, kritik kelime dokunması, 2. duraktan sonra ücretsiz sınıra takılma, onboarding ilgi alanı ile ilk yolculuğun uyumu. 60–100 kelimelik ilk hikâye: ayrı deneme, metin siparişi ve ses maliyeti Mehmet'e sunulur.
 
-## 7. Kesin düzeltme listesi (24 Ara, ChatGPT onayladı; canlı için Mehmet'in "yap"ı beklenir)
+## 7. Kesin düzeltme listesi (24 Ara, ChatGPT onayladı; Mehmet "yap" dedi, 24 Ara 02:05)
 **Quiz** (doğru şıkların yeri korunur; diğer sorular aynı kalır):
 
 | Soru | Eski | Yeni |
