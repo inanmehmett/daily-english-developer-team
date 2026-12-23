@@ -10,6 +10,31 @@
 - Özellik: metin seslendirme — kullanıcı kitap okurken aynı anda dinleyebiliyor.
 - Tanıtım görsellerinde/videolarında Mehmet'in kendi fotoğrafı yerine demo kullanıcı **"Sarah"** kullanılıyor.
 
+## Bildirim V2: DONDURULDU, ölçüm aşaması (Mehmet, 24 Ara 2026)
+- 24 Ara 02:00 TR civarı canlıda: sunucu #86 (`copy_v7`, kanca A/B, günü tamamlayana susma, hikâye başına fren) ve 18 kanca.
+- **Tasarım donduruldu:** yeni bildirimlerin verisi gelmeden metin ve kural değişmez.
+- **Takvim:**
+
+  | Süre | Ne yapılır |
+  |---|---|
+  | İlk 24 saat | Teknik çalışma ve cihaz kontrolleri (aşağıdaki 9 madde) |
+  | İlk 72 saat | Açılma oranı ve bildirimden sonra okuma başlatma |
+  | İlk 7 gün | Geri dönüş ve okuma bitirme |
+  | İlk 14 gün | Yeterli veri varsa eski sistemle (`copy_v5`) karşılaştırma |
+
+  Küçük örneklemden kesin sonuç çıkarılmaz; kol başına 300 gönderim ya da 3 hafta kuralı geçerli.
+- **Cihaz kontrolleri (0/9):**
+  1. Başlık doğal mı?
+  2. Kilit ekranında kesiliyor mu?
+  3. Başlık ve gövde birbirini tamamlıyor mu?
+  4. Merak uyandırıyor mu?
+  5. Doğru saatte mi geliyor?
+  6. Dokununca doğru metin açılıyor mu?
+  7. Açılan metin vaatle uyumlu mu?
+  8. Misafir kullanıcıda çalışıyor mu?
+  9. `push_opened` olayı kaydediliyor mu?
+- Yeni koddan ilk gerçek gönderim, kilit ekranı görüntüleri (iPhone, Android) ve tutma etkisi bekleniyor.
+
 ## Mağaza durumu — ⚠️ UYGULAMA YAYINDA (6 Kas 2026 itibarıyla)
 - **Android:** Google Play'de **canlı** (30 Eki 2026'da yayınlandı).
 - **iOS:** App Store Connect'te yayınlandı, "Ready for Distribution" (31 Eki 2026).
