@@ -32,3 +32,6 @@ https://learnenglish.britishcouncil.org/free-resources/reading/b2/buy-nothing-mo
 
 ## Bundan sonra
 Yeni her metinde kaynak satırı zorunlu: hangi olgu nereden. Başka bir İngilizce öğretim sitesinin metni kaynak ya da taslak olamaz.
+
+## Karar (Mehmet, 24 Ara 02:17)
+Yalnız kritik dördü gizlenir: 153, 161, 175, 176. Silinmez. 1074, 1086, 178 yayında kalır; şikâyet ya da yeni kanıt çıkarsa yeniden bakılır. Ekip yedisini de gizlemeyi önermişti.
