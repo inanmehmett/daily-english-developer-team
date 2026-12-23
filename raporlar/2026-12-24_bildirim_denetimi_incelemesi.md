@@ -25,7 +25,7 @@ Sunucuda günde 1 tavanı, sessiz saat, 3 cevapsızdan sonra susma, "son hatırl
 
 ## Ekip önerisi (tek iş)
 1. #58/#65 güncel ana dala taşınır; ana daldan korunacaklar: 16 Ara seçilen saat kuralı, haftalık özet W1–W3, tanıtım izni ayrımı. `copy_v5` metinleri düşer.
-2. E1 denemesi kapanır; önce şimdiye kadarki A/B sonucu okunur.
+2. ~~E1 denemesi kapanır.~~ GERİ ALINDI (Mehmet, 23 Ara 23:57): deneme sürer ve genişler, kuyruğun ilk işi.
 3. Seri saati: ayrıca seçildiyse o; seçilmediyse okurun seçtiği okuma saati; o da yoksa 20:00. Seçilmemiş varsayılan 09:00 "seçim" sayılmaz.
 4. Yeni test: serisi 1 ve 5 olan, saati 8 seçili okur 8'de alır.
 5. Yayından önce 14 günlük taban okunur. Yayın Mehmet'in "yap"ıyla.

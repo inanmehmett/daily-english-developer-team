@@ -6,6 +6,32 @@
 
 ## Bekleyen
 
+T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. Mehmet 23 Ara 23:57: "kullanıcı geri getiriyorsak, daha fazla satıyorsak tüm kuralları yıkabilirsin." Kodla, PR aç. Birleştirme ve yayın Mehmet'in ayrı "yap"ıyla.]** Dayanak: `raporlar/2026-12-24_bildirim_denetimi_incelemesi.md`. O rapordaki "E1 denemesi kapanır" önerisi GERİ ALINDI: deneme sürer ve genişler.
+   **Adım 1, önce veri (salt okuma, kod yazmadan rapora):** `raporlar/2026-12-24_bildirim_taban.md`
+      - Ana daldaki `copy_v5` ve `E1StoryPilot` canlıya dağıtıldı mı, ne zaman?
+      - E1P1A / E1P1B / E1N / E1R / E1G: gönderim, dokunma, 24 saatte okuma (18 Ara'dan beri, müşteri hesapları).
+      - Son 30 gün tür başına: gönderim, dokunma, 24 saatte okuma, gönderimden sonra 7 günde ilk ödeme.
+      - B5: okuma saati seçmiş (yalnız varsayılan 9 hariç), seri saati seçmemiş, serisi 1+ olan okur sayısı.
+      - Bildirim izni açık müşteri oranı, platforma göre. `NextHook` dolu etkin metin sayısı.
+   **Adım 2, tek sunucu PR'ı:**
+      1. `feat/push-voice-k66-k67` güncel `master`'a taşınır (8 dosya çakışıyor). `master`'dan KORUNUR: seçilen saatin gece sessizliğinden muaf olması, haftalık W1–W3, tanıtım izni ayrımı, E1 denemesinin kaydı. `copy_v5` metinleri düşer. "Son hatırlatma" anahtarları eski sürümlerle (v4, v5) tanınmaya devam eder.
+      2. **Hikâye kancası:** metne `PushHookTitle` (≤28) ve `PushHookBody` (≤110) alanı. Kanca metnin KENDİSİNİ anlatır. `NextHook` bir SONRAKİ metni anlatır; doğrudan kullanılmaz, `SetJourneyNextHooks_2026_11_18.sql`'deki 43 cümle anlattığı metne eşlenir. Betiği hazırla, canlıya çalıştırma. Başlıkları ekip yazar.
+      3. **A/B, yarı yarıya, okura göre sabit:** A = sade başlık + hikâye adı; B = kanca. Türler: dün okudu, ilk hikâye, okuma saati, yeni hikâye, ara veren. Kancası olmayan metinde ikisi de A metnini alır, deneme sayımına girmez. Hikâye adı A'da hep yazılır ("Bugün ne okuyalım?" kalkar).
+      4. **Saat:** seri bildirimi; seri saati seçildiyse o, yoksa okurun seçtiği okuma saati (`ReminderHours.Chosen`), o da yoksa 20:00. Test: serisi 1 ve 5, saati 8 olan okur 08'de alır, aynı gün ikinci bildirim gitmez.
+      5. Son bildirimlerde "Bundan sonra yazmayacağız" ve "Son hatırlatma" yazılmaz; susma kuralı aynen kalır.
+   **Adım 3, ayrı PR (Adım 2 yayına girip doğrulanınca):** ilk 24 saat. Açıp bırakan ya da yarıda kalan okura aynı gün, çıkıştan en az 3 saat sonra (09–21); ilk hikâyesini bitirene ertesi gün aynı saatte sıradaki hikâyenin kancası; ücretsiz sınıra takılana ertesi gün açılan hikâyenin kancası.
+   **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme; korkuluk bildirim iznini kapatan oranı. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
+   **Başlangıç kancaları (hikâye metniyle karşılaştırıldı; bağımsız göz turu yayından önce):**
+      | Metin | Başlık | Gövde |
+      |---|---|---|
+      | Bir Masal Daha | Maça 10 dakika var | Mia bir masal daha istiyor, sonra bir tane daha. Baba maça yetişebilecek mi? |
+      | Akşam Ne Yedin? | Annesi yemeği görmek istiyor | Leo'nun yemeği ekmek ve ketçap. Yan komşununki ise sıcak. |
+      | Işıklar Söndü | "Bir dakika, Nina" | Nina'nın anlatacak bir şeyi var, Paul maçta. Sonra bütün ışıklar sönüyor. |
+      | Bisküvileri Kim Yedi? | Bisküviler gece kayboluyor | Nora bu akşam eve gitmiyor. Masasının altında bekleyecek. |
+      | İki Bardak Çay | Bu sabah iki bardak var | Her sabah altıda biri çay koyuyor, biri merdiven siliyor. |
+      | Haritadan Silinen Ada | Haritada olmayan ada | Dokuz yüz tavşan yaşıyor. Biri adayı bilerek gizliyor. |
+      | Saati Bilen Kedi | Bu sabah pencere boş | Turuncu kedi iki yıldır her sabah tam yedi buçukta oradaydı. |
+
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
    2. **Hesap silinince izin tarihçesi:** silinmesin, hukuki cevap gelene kadar saklansın (yalnız izin kayıtları; ticari ileti mevzuatı onay kayıtlarının saklanmasını isteyebilir). Bu sürümü etkilemez, sunucu PR'ı.
