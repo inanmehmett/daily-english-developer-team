@@ -7,7 +7,7 @@
 ## Bekleyen
 
 T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. Mehmet 23 Ara 23:57: "kullanıcı geri getiriyorsak, daha fazla satıyorsak tüm kuralları yıkabilirsin." Kodla, PR aç. Birleştirme ve yayın Mehmet'in ayrı "yap"ıyla.]** Dayanak: `raporlar/2026-12-24_bildirim_denetimi_incelemesi.md`. O rapordaki "E1 denemesi kapanır" önerisi GERİ ALINDI: deneme sürer ve genişler.
-   **Adım 1, önce veri (salt okuma, kod yazmadan rapora):** `raporlar/2026-12-24_bildirim_taban.md`
+   **[YAPILDI 24 Ara]** **Adım 1, önce veri (salt okuma, kod yazmadan rapora):** `raporlar/2026-12-24_bildirim_taban.md`
       - Ana daldaki `copy_v5` ve `E1StoryPilot` canlıya dağıtıldı mı, ne zaman?
       - 20 sn–2 dk okuyup hikâye bitirmeden çıkan yeni okur sayısı (son 30 gün) ve bunlara ertesi gün giden bildirim türleri.
       - E1P1A / E1P1B / E1N / E1R / E1G: gönderim, dokunma, 24 saatte okuma (18 Ara'dan beri, müşteri hesapları).
