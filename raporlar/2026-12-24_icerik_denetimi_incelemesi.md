@@ -19,7 +19,7 @@
 - En çok okunan seviye A1'in 38 metni hâlâ "yeniden doğrulanacak".
 
 ## Ekip kararı
-1. C1/C2 ve uzun klasiklerde denetim durur. Okuru olmayan metin düzeltilmez.
+1. C1/C2 ve uzun klasiklerde denetim durur, raporlar saklanır. Okur sayısı öncelik ölçüsüdür, kalite ölçüsü değil (24 Ara düzeltmesi). Güncel sıra: `ortak/icerik_veri_paketi.md`.
 2. Sıradaki denetim yalnız ilk yolculuk ve en çok açılanlar: 1275, 1276, 1278, 1277, 916, 1083, 124, 1085, 1070, 1077, 1045, 1023, 960, 962, 961, 148, 120, 1024, 1037.
 3. 1072 kapatılsın (Mehmet'in "yap"ı gerekir). Arşiv partisinin kalan 26 metni için köken kontrolü.
 4. Bildirim işi birinci iş olarak kalır; bu iş araya girmez.

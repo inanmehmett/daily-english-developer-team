@@ -33,10 +33,10 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
    **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme. Ayrıca: hikâyeyi bitirme, ertesi gün dönüş, bildirim iznini kapatma. İki kolda gönderim saati, hikâye ve uygunluk koşulu aynıdır; yalnız metin değişir. Okurun kolu hiç değişmez. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
    **Kancalar, gönderim kuralları ve telefon bildirimleri:** `ortak/bildirim_metinleri.md` (tek kaynak). Kurallar ile kod çelişirse rapora yaz, sessizce seçme. Telefon bildirimleri ayrı uygulama PR'ı, Adım 2'den sonra.
 
-T-İÇERİK. **[24 Ara 00:35 · BİLDİRİM İŞİNDEN SONRA. Salt okuma.]** Dayanak: `raporlar/2026-12-24_icerik_denetimi_incelemesi.md`
-   1. Aktif metin başına başlatan ve bitiren müşteri (son 30 gün ve toplam); hiç açılmayan metin sayısı. Bildirim taban raporuyla aynı turda çekilebilir.
-   2. `ImportArchiveRewrites_2026_08_07.sql` partisindeki 27 metnin eski hâllerinin kaynağı: yedekte (`2026-09-15-pasif-metinler`) yazar ya da kaynak bilgisi var mı? Dış kaynağa benzeyenleri listele. 1072 için bulgu raporda.
-   3. 1072'yi kapatma betiği hazırlanır, ÇALIŞTIRILMAZ; Mehmet'in "yap"ı beklenir. Yarıda bırakmış okurda ne olur, yaz.
+T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çekilir, bildirim kodunu bekletmez.]**
+   1. **İçerik veri paketi:** tanım `ortak/icerik_veri_paketi.md`.
+   2. **Köken kontrolü:** `ImportArchiveRewrites_2026_08_07.sql` partisindeki 27 metnin eski hâlleri (yedek `2026-09-15-pasif-metinler`): yazar ya da kaynak bilgisi, dış metne benzerlik. Bulgu `raporlar/`'a. Dayanak `raporlar/2026-12-24_icerik_denetimi_incelemesi.md`.
+   3. **1072'yi yayından kaldırma, MEHMET'İN "YAP"I BEKLENİYOR, ÇALIŞTIRMA:** yalnız `daily-life-buy-nothing-v2` için `IsActive=false`; metin, ilerleme ve quiz kayıtları silinmez. Geri alma betiğiyle. Önce say: başlatan, bitiren, yarıda olan, kaydeden. Koddan bilinen etki: metin raftan ve kayıtlılardan kalkar; ilerleme kaydı durur; `GamificationController` bitirilen sayısını yalnız etkin metinlerden saydığı için bitirenin sayısı 1 azalabilir (kontrol et).
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
