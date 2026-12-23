@@ -32,4 +32,4 @@
 - `Views/WebHome/text.cshtml` içinde metin yok, kullanılmayan bir şablon; kuyruktaki karar gereği sıradaki sunucu PR'ında silinecek.
 
 ## Durum
-GİZLEME_DURUMU
+**24 Ara 02:50 TR: çalıştı.** 1072, 153, 161, 175, 176 `IsActive=false`; 1074, 1086, 178 yayında; günlük havuz 21. Geri alma: `HideTexts_2026_12_24_REVERT.sql`. Betik dosyaları henüz sunucu deposuna işlenmedi (sıradaki sunucu PR'ına girer).
