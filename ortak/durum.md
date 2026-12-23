@@ -23,6 +23,9 @@
 - **26 Kas (Mehmet'in sözü, konsoldan doğrulanmadı):** "Yayına gönderdim." Play'de 1.0.4 derleme 50'nin yayını; bir sonraki toplantının başında Play Console'dan okunup bu satır düzeltilecek.
 - Kural (25 Kas): her toplantının başında mağaza durumu iki konsoldan okunur; hafızadan söylenmez.
 - **16 Ara (Mehmet'in sözü, konsoldan okunmadı):** "52 yayına girdi." 1.0.5 (52) iki mağazada yayında kabul edilir; yayın tarihi ve platform ayrıntısı bir sonraki konsol okumasında bu satıra yazılır.
+- **23 Ara 23:30 (okundu):** 1.0.6 iki mağazada yayında. iOS: herkese açık App Store sayfası, "4 days ago", puan 4,9 (9 oy); App Store Connect oturumu kapalı, okunamadı. Android: Play Console, son üretim sürümü 18 Ara, %100, yayınlanmamış değişiklik yok.
+  - Play son 28 gün: 214 edinme (+%18), 152 ilk açılış (+%23), 212 aylık etkin cihaz (+%49), gelir ~2.200 TL. 28 günlük puan 4,20 (-0,55), varsayılan mağaza puanı 4,444 (9 oy, 5'i yorumlu); en yeni yorum 27 Kas, 5 yıldız.
+  - **AÇIK:** Play Console'da 11 Ara tarihli "Ödeme hesabınızda ilgilenmeniz gereken acil bir sorun var" uyarısı. İçeriği açılmadı; Mehmet bakacak.
 
 ## Fiyatlandırma (4 Kas 2026 — güncellendi)
 - Haftalık: 79 TL
