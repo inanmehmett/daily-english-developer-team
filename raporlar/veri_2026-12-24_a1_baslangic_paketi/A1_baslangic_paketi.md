@@ -16,7 +16,7 @@
 | Durak | 1/4, A1 başlangıç yolculuğu |
 | Erişim | her zaman ücretsiz |
 | Boyut | 176 kelime, 36 seslendirilmiş cümle |
-| Ses | ElevenLabs, Christopher; toplam 82 sn (128 kelime/dk, cümle başı ve sonu sessizlikleri dahil) |
+| Ses | ElevenLabs, Christopher; toplam 82 sn (yalnız klipler 128 kelime/dk; uygulamadaki 0,35 sn cümle arasıyla okurun duyduğu 112 kelime/dk) |
 | Kapak | `kapaklar/cover-family-show-me-your-dinner-1112.jpg` |
 | EN alt başlık | Bread, ketchup and Mum |
 | TR açıklama (Türkçe telefonda görünen) | Annesi telefonda Leo'nun akşam yemeğini görmek istiyor. Leo'nun yemeği ekmek ve ketçap. Yan komşunun yemeği ise sıcak. |
@@ -177,7 +177,7 @@ Balon sütunu yalnız elle yazılmış anlamlardır; diğer kelimeler genel söz
 | Durak | 2/4, A1 başlangıç yolculuğu |
 | Erişim | her zaman ücretsiz |
 | Boyut | 175 kelime, 43 seslendirilmiş cümle |
-| Ses | ElevenLabs, Christopher; toplam 83 sn (127 kelime/dk, cümle başı ve sonu sessizlikleri dahil) |
+| Ses | ElevenLabs, Christopher; toplam 83 sn (yalnız klipler 127 kelime/dk; uygulamadaki 0,35 sn cümle arasıyla okurun duyduğu 107 kelime/dk) |
 | Kapak | `kapaklar/cover-family-one-more-story-1112.jpg` |
 | EN alt başlık | Dad has ten minutes |
 | TR açıklama (Türkçe telefonda görünen) | Maç on dakika sonra başlıyor. Mia bir masal daha istiyor, sonra bir tane daha. Baba maça yetişebilecek mi? |
@@ -345,7 +345,7 @@ Balon sütunu yalnız elle yazılmış anlamlardır; diğer kelimeler genel söz
 | Durak | 3/4, A1 başlangıç yolculuğu |
 | Erişim | günlük ücretsiz hak |
 | Boyut | 190 kelime, 35 seslendirilmiş cümle |
-| Ses | ElevenLabs, Christopher; toplam 92 sn (124 kelime/dk, cümle başı ve sonu sessizlikleri dahil) |
+| Ses | ElevenLabs, Christopher; toplam 92 sn (yalnız klipler 124 kelime/dk; uygulamadaki 0,35 sn cümle arasıyla okurun duyduğu 110 kelime/dk) |
 | Kapak | `kapaklar/cover-mystery-who-ate-my-biscuits-1112.jpg` |
 | EN alt başlık | A box, a desk, two shoes |
 | TR açıklama (Türkçe telefonda görünen) | Nora işe yeni başladı. Annesinin bisküvileri gece çekmecesinden kayboluyor. Bu akşam eve gitmeyecek. |
@@ -509,7 +509,7 @@ Balon sütunu yalnız elle yazılmış anlamlardır; diğer kelimeler genel söz
 | Durak | 4/4, A1 başlangıç yolculuğu |
 | Erişim | günlük ücretsiz hak |
 | Boyut | 192 kelime, 40 seslendirilmiş cümle |
-| Ses | ElevenLabs, Christopher; toplam 91 sn (126 kelime/dk, cümle başı ve sonu sessizlikleri dahil) |
+| Ses | ElevenLabs, Christopher; toplam 91 sn (yalnız klipler 126 kelime/dk; uygulamadaki 0,35 sn cümle arasıyla okurun duyduğu 110 kelime/dk) |
 | Kapak | `kapaklar/cover-daily-life-lights-out-1112.jpg` |
 | EN alt başlık | One minute, Nina |
 | TR açıklama (Türkçe telefonda görünen) | Nina'nın anlatacak bir şeyi var. Paul'ün cevabı hep aynı: "Bir dakika." Sonra evde bütün ışıklar sönüyor. |
