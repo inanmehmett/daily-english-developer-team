@@ -12,6 +12,7 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
       - E1P1A / E1P1B / E1N / E1R / E1G: gönderim, dokunma, 24 saatte okuma (18 Ara'dan beri, müşteri hesapları).
       - Son 30 gün tür başına: gönderim, dokunma, 24 saatte okuma, gönderimden sonra 7 günde ilk ödeme.
       - B5: okuma saati seçmiş (yalnız varsayılan 9 hariç), seri saati seçmemiş, serisi 1+ olan okur sayısı.
+      - Günün quizinin ortanca çözme süresi.
       - Bildirim izni açık müşteri oranı, platforma göre. `NextHook` dolu etkin metin sayısı.
    **Adım 2, tek sunucu PR'ı:**
       1. `feat/push-voice-k66-k67` güncel `master`'a taşınır (8 dosya çakışıyor). `master`'dan KORUNUR: seçilen saatin gece sessizliğinden muaf olması, haftalık W1–W3, tanıtım izni ayrımı, E1 denemesinin kaydı. `copy_v5` metinleri düşer. "Son hatırlatma" anahtarları eski sürümlerle (v4, v5) tanınmaya devam eder.
@@ -22,17 +23,8 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
       **Sade metinler (A kolu ve kancasız türler):** `ortak/bildirim_metinleri.md`. Tek geçerli liste odur; `copy_v6` metinleri yerine bunlar yazılır.
       6. **Uzunluk testi:** bütün türlerde başlık ≤24, gövde ≤60; en uzun hikâye adı ve en uzun okur adıyla denenir. İstisna: deneme (D) metinleri, iptal günü ve saati kesilmesin diye uzun kalabilir. iPhone ve Android'de kilit ekranı görüntüsü (kapalı ve açılmış hâl, küçük ekran) rapora konur; kesilen satır kısaltılır.
    **Adım 3, ayrı PR (Adım 2 yayına girip doğrulanınca):** ilk 24 saat. Açıp bırakan ya da yarıda kalan okura aynı gün, çıkıştan en az 3 saat sonra (09–21); ilk hikâyesini bitirene ertesi gün aynı saatte sıradaki hikâyenin kancası; ücretsiz sınıra takılana ertesi gün açılan hikâyenin kancası.
-   **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme; korkuluk bildirim iznini kapatan oranı. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
-   **Başlangıç kancaları (hikâye metniyle karşılaştırıldı; bağımsız göz turu yayından önce):**
-      | Metin | Başlık | Gövde |
-      |---|---|---|
-      | Bir Masal Daha | Maça 10 dakika var | Mia bir masal daha istiyor. Baba maça yetişebilecek mi? |
-      | Akşam Ne Yedin? | "Akşam yemeğini göster" | Annesi telefonda. Leo'nun yemeği ekmek ve ketçap. |
-      | Işıklar Söndü | "Bir dakika, Nina" | Paul maçı izliyor. Sonra bütün ışıklar sönüyor. |
-      | Bisküvileri Kim Yedi? | Bisküvileri kim yiyor? | Nora bu akşam eve gitmiyor. Masasının altında bekleyecek. |
-      | İki Bardak Çay | Bu sabah iki bardak var | Her sabah altıda biri çay koyuyor, biri merdiven siliyor. |
-      | Haritadan Silinen Ada | Haritada olmayan ada | Dokuz yüz tavşan yaşıyor. Biri adayı bilerek gizliyor. |
-      | Saati Bilen Kedi | Bu sabah pencere boş | Turuncu kedi iki yıldır her sabah oradaydı. |
+   **Ölçü:** ana ölçü 24 saatte okuma; ikinci ölçü 7 günde ödeme. Ayrıca: hikâyeyi bitirme, ertesi gün dönüş, bildirim iznini kapatma. İki kolda gönderim saati, hikâye ve uygunluk koşulu aynıdır; yalnız metin değişir. Okurun kolu hiç değişmez. Karar: kol başına 300 gönderim ya da 3 hafta, hangisi önceyse. Az veriyle kazanan ilan edilmez, "hipotez" yazılır.
+   **Kancalar, gönderim kuralları ve telefon bildirimleri:** `ortak/bildirim_metinleri.md` (tek kaynak). Kurallar ile kod çelişirse rapora yaz, sessizce seçme. Telefon bildirimleri ayrı uygulama PR'ı, Adım 2'den sonra.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.

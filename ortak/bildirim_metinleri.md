@@ -2,7 +2,7 @@
 
 **Tek geçerli liste.** `copy_v6` ve önceki listelerin metinlerinin yerine geçer; koşullar ve öncelik `copy_v6`'daki gibi. Yayına girmedi. Örnek değerler yazılı; gerçekte okurun verisi gelir. Hikâye kancaları (B kolu) `editor_kuyrugu.md`'nin ilk işinde.
 - Yalnız quiz çözen okurda gün metinleri "okuyorsun" yerine "çalışıyorsun" der.
-- Yarım hikâyede "Yarısındasın" yalnız ilerleme %50 ve üstüyse. Boşluk bilinmiyorsa o parça düşer.
+- Yarım hikâyede "Yarısını geçtin" yalnız ilerleme %50 ve üstüyse. Boşluk bilinmiyorsa o parça düşer.
 - "Profil'den" yalnız uygulamadan iptal gerçekten açılıyorsa yazılır.
 
 ## Seri
@@ -14,26 +14,26 @@
 | 3 gün | 3 gün oldu 🔥 | Üç gündür her gün okuyorsun. Bugün de sürsün. |
 | 7 gün | 1 hafta oldu 🔥 | 7 gündür her gün okuyorsun. Bugün 8. gün olsun. |
 | 14 gün | 2 hafta oldu 🔥 | 14 gündür her gün okuyorsun. |
-| Her 30 gün | 1 ay oldu 🔥 | 30 gündür her gün okuyorsun. Bugün de sürsün. |
+| Her 30 gün (30, 60, 90…) | 2 ay oldu 🔥 | 60 gündür her gün okuyorsun. Bugün de sürsün. |
 | Seri kırıldı | Serin kurtarılabilir | 12 günlük serin için bugün bir hikâye bitirmen yeter. |
 
 ## Quiz ve kelime
 | Durum | Başlık | Gövde |
 |---|---|---|
-| 3+ gündür quiz çözüyor | Quizde 4. gün | 4 gündür bırakmadın. Bugünkü 10 soru hazır. |
+| 3+ gündür quiz çözüyor | Quizde 4. gün | 4 gündür İngilizceni test ediyorsun. Bugünkü 10 soru hazır. |
 | Dün 6–10 doğru | Dün 10'da 8 | Bugünkü 10 soru hazır. |
 | Diğer günler | Günün quizi hazır | 10 soru, 2 dakika. |
 | Diğer günler, dönüşümlü | Günün quizi hazır | Bugünün kelimelerinden biri: borrow. Gerisi quizde. |
-| Kelime tekrarı | Tekrar günü: 7 kelime | borrow ve 6 kelime daha. Unutmadan bir göz at. |
-| Kelime tekrarı, dönüşümlü | Defterinden: borrow | Ne demekti? Bugün 7 kelimenin tekrar günü. |
+| Kelime tekrarı | "borrow" ne demekti? | Defterindeki 7 kelimenin bugün tekrar günü. |
+| Kelime tekrarı, dönüşümlü | Tekrar günü: 7 kelime | borrow da aralarında. Hatırlıyor musun? |
 
 ## Yeni gelen
 | Durum | Başlık | Gövde |
 |---|---|---|
 | 1. gün | İlk hikâyen hazır | İki Bardak Çay, 3 dakika. Kelimeye dokun, Türkçesini gör. |
 | 3. gün | 3 dakikan var mı? | İlk hikâyen İki Bardak Çay, senin seviyende. |
-| 7. gün | İlk hikâyen duruyor | İki Bardak Çay, 3 dakika. Takılırsan Türkçesi yanında. |
-| Hikâyenin yarısını geçti | Yarısındasın | İki Bardak Çay, 2 dakikada biter. |
+| 7. gün | Düşündüğünden kolay | İlk hikâyen 3 dakika. Bilmediğin kelimeye dokunman yeterli. |
+| Hikâyenin yarısını geçti | Yarısını geçtin | Sona 2 dakika kaldı: İki Bardak Çay. |
 | Hikâyenin başında bıraktı | Kaldığın yer hazır | İki Bardak Çay, kaldığın sayfadan devam eder. |
 | İlk hikâyesini bitirdi (Adım 3) | İlk hikâyeni bitirdin | Baştan sona İngilizce okudun. Sırada: Bir Masal Daha. |
 | Dün ücretsiz sınıra takıldı (Adım 3) | Yeni hikâyen açıldı | İki Bardak Çay bugün ücretsiz, 3 dakika. |
@@ -47,17 +47,58 @@
 | Yeni bölüm | Sıradaki bölüm hazır | {dizi}, 3. bölüm. 4 dakika. |
 | Pazar 19:00 | Bu hafta 1.240 kelime | Hepsini İngilizce okudun. Haftana bak. |
 | Pazar, hikâye bitmedi | Haftan hazır | Bu hafta 3 gün okudun. Haftana bak. |
-| Pazar, hiç okumadı | Haftan hazır | Bu haftanın ilk hikâyesi seni bekliyor. |
 
 ## Ara veren
 | Durum | Başlık | Gövde |
 |---|---|---|
 | 3. gün | 5 hikâye okudun | Sırada İki Bardak Çay var. Kaldığın yerden devam. |
 | 3. gün, hiç bitirmemiş | Sıradaki hikâyen hazır | İki Bardak Çay, 3 dakika. Senin seviyende. |
-| 7. gün (sonra susulur) | Yerin duruyor | Sırada İki Bardak Çay var. Okudukların da kayıtlı. |
+| 7. gün, bitirdiği hikâye var (sonra susulur) | 1.240 kelime okudun | Hepsi İngilizceydi. Sırada İki Bardak Çay var. |
+| 7. gün, hiç bitirmemiş (sonra susulur) | 3 dakika yeter | İki Bardak Çay senin seviyende. Takılırsan kelimeye dokun. |
 
 ## Deneme, bitmeden 2 gün önce
 | Durum | Başlık | Gövde |
 |---|---|---|
 | Yenileme açık | Denemen cuma bitiyor | Sonra ücretli yıllık plan başlar. İstemezsen perşembe 14.00'e kadar Profil'den iptal edebilirsin. |
 | Yenileme kapalı | Denemen cuma bitiyor | Yenilemen kapalı, senden ücret alınmayacak. Sonra da her gün bir hikâye ücretsiz. |
+
+## Hikâye kancaları (B kolu)
+Yalnız okurun HENÜZ AÇMADIĞI hikâyede. Yarım hikâyede kanca gitmez; "Yarısını geçtin" ya da "Kaldığın yer hazır" gider.
+| Hikâye | Başlık | Gövde |
+|---|---|---|
+| Bir Masal Daha | Maça 10 dakika var | Mia bir masal daha istiyor. Baba maça yetişebilecek mi? |
+| Akşam Ne Yedin? | "Akşam yemeğini göster" | Annesi telefonda. Leo'nun yemeği ekmek ve ketçap. |
+| Işıklar Söndü | Işıklar neden söndü? | Nina bir şey anlatacaktı. Paul yine "Bir dakika" dedi. |
+| Bisküvileri Kim Yedi? | Bisküvileri kim yiyor? | Nora bu akşam eve gitmiyor. Masasının altında bekleyecek. |
+| İki Bardak Çay | "Çay?" "Sonra." | Merdiveni silen adam çayı alacak mı? Bardaklar sıcak. |
+| Haritadan Silinen Ada | Haritada olmayan ada | Dokuz yüz tavşan yaşıyor. Biri adayı bilerek gizliyor. |
+| Saati Bilen Kedi | Bu sabah pencere boş | Turuncu kedi iki yıldır her sabah oradaydı. |
+
+## Gönderim kuralları
+1. **Günde en çok 1** sunucu bildirimi, okurun yerel gününe göre.
+2. **Sıra:** deneme bitiyor > seri kırıldı > ara verenin 3. ve 7. günü > seri > haftalık (pazar) > yeni gelen > kelime tekrarı > quiz > yeni bölüm > yeni hikâye > okuma saati.
+3. **Bugün okuyana** o gün yalnız haftalık özet ve deneme uyarısı gider.
+4. **Saat:** seçilen saat. Seçilmediyse seri 20:00, diğerleri okurun alıştığı saat, 09–21 arası.
+5. **Üç cevapsız** bildirimden sonra susulur; uygulama açılınca sıfırlanır. İstisna: deneme ve ara veren.
+6. Ara verenin ve hiç okumayanın 7. gün bildiriminden sonra susulur (açana kadar).
+7. **Haftalık özet** o hafta hiç okumayana gitmez.
+8. **Başında bırakan:** ilk bildirim aynı hikâyeyi, dönmezse ikincisi daha kısa ve seviyesi eşit ya da düşük, açabildiği başka bir hikâyeyi önerir.
+9. Ay sayısı gün sayısından hesaplanır (60 gün = 2 ay). Yalnız quiz çözene "okuyorsun" denmez.
+
+## Doğrulananlar (kod, 24 Ara)
+- "Her gün bir hikâye ücretsiz": doğru (`FreeUnlockService.DailyAllowance = 1`, ilk gün 2). "Bugün ücretsiz" yalnız `StoryAccess` izin veriyorsa.
+- İptal saati: mağazadan gelen bitiş tarihinden 24 saat öncesi (`StoreCancelLeadHours`). Yenileme durumu `AutoRenew`.
+- 60. gün: kod zaten "2 ay" hesaplıyor.
+**Editör ölçecek:** quizin gerçek ortanca süresi (canlı turlar). 2,5 dakikayı aşıyorsa hem bildirimde hem ana sayfa kartında gerçek süre yazılır.
+
+## Telefonun kendi kurduğu bildirimler (uygulama sürümü ister, ayrı PR)
+| Bildirim | Bugünkü metin | Yeni başlık | Yeni gövde |
+|---|---|---|---|
+| Yolculuk zili (okur kurar) | Yeni hikâyen açıldı / {ad} hazır. Yolculuğun kaldığın yerden devam ediyor. | Yeni hikâyen açıldı | {hikâye} hazır. Kaldığın yerden devam. |
+| İlk bitişin ertesi günü (okur kurar) | Dün başladın / İlk hikâyeni okudun, sıradaki seni bekliyor. Hemen oku. | İlk hikâyeni bitirdin | Sıradaki hikâyen hazır. Bugün de oku, 2. gün olsun. |
+| Misafir, 2. ve 5. gün 19:00 | İlerlemen yalnız bu telefonda / …hesabını kalıcı yap — 30 saniye. | Hesabını kaydet | Telefonun değişse de kelimelerin ve serin kalsın. |
+| İptalden 9 gün sonra | Premium kütüphanen olduğu gibi duruyor / … | KALDIRILIR | Aboneliğin gerçek durumunu telefon bilmiyor. |
+| Yedek okuma saati (sunucuya ulaşamayan telefon) | Okuma saatin / … | Okuma saatin geldi | Sıradaki hikâyen hazır. |
+| Yedek seri (sunucuya ulaşamayan telefon) | {n} günlük serin bugün bitmesin / … | {n} gündür okuyorsun 🔥 | Bugün de okursan {n+1}. gün. |
+
+**Çakışma:** sunucu, telefonda kurulu zili ve ilk bitiş hatırlatmasını bilmiyor; aynı gün iki bildirim olabilir. Çözüm: uygulama kurulan saati sunucuya yazar, sunucu o gün okuma, seri ve yeni hikâye bildirimi göndermez (deneme uyarısı hariç). Misafir hatırlatması o gün başka bildirim varsa ertesi güne kayar. Uygulama sürümüne kadar bu çakışma sürer.
