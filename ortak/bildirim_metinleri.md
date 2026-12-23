@@ -83,6 +83,9 @@ Yalnız okurun HENÜZ AÇMADIĞI hikâyede. Yarım hikâyede kanca gitmez; "Yar�
    - Neden: sunucuda 20 saniye okumak XP yazıyor, `LastActivityDate`'i bugüne çekiyor (`ReadingSessionService`, sayfa başına 20 sn). Bugünkü kod bu okuru "bugün okudu" sayıp susuyor.
    - Aynı nedenle 20 saniye okuyan yeni okur `BuildActivationCandidatesAsync`'ten tamamen düşüyor (`LastActivityDate < CreatedAt` koşulu); "kaldığın yer" bildirimi ona hiç gitmiyor. Yeni gelen koşulu "hiç hikâye bitirmedi" olur.
    - Serinin kendi kuralı değişmez; yalnız bildirimin "tamamladı" tanımı ayrılır.
+   - **İlk yolculuk ayrı izlenir:** "günü tamamladı" yalnız o günü susturur. "İlk hikâyesini bitirdi" ayrı bir durumdur; quiz ya da kelime çalışması onu tamamlamaz. İlk hikâyesi yarımken quiz çözen okur ertesi gün "Yarısını geçtin" / "Kaldığın yer hazır" alabilir.
+   - **Tekrar freni (ilk 72 saat dahil):** aynı metin üst üste gitmez; aynı tür art arda en çok 2 gün; aynı hikâye için en çok 2 bildirim, sonra başka hikâye ya da sıradaki tür. Frene takılan tür o gün aday olmaz, hak alttaki türe geçer. Üç cevapsız sınırı geçerlidir. İstisna: deneme uyarısı; seride aynı metin yine üst üste gitmez.
+   - Seçim okurun SON davranışına göre yapılır: gönderim anında hikâye bittiyse, açıldıysa ya da gün tamamlandıysa aday düşer.
 4. **Saat:** seçilen saat. Seçilmediyse seri 20:00, diğerleri okurun alıştığı saat, 09–21 arası.
 5. **Üç cevapsız** bildirimden sonra susulur; uygulama açılınca sıfırlanır. İstisna: deneme ve ara veren.
 6. Ara verenin ve hiç okumayanın 7. gün bildiriminden sonra susulur (açana kadar).
