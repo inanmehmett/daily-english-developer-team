@@ -25,3 +25,13 @@ Koşullar: hareket azaltma ayarında durağan; animasyon okumayı en çok 1,5 sn
 
 ## Ölçü
 İlk metni açan %78, bitiren %53, A1 1→2 %65, 2→3 %38, ilk 7 günde deneme başlatan. Önce/sonra 28 gün.
+
+## Son değerlendirme (24 Ara 23:42, Mehmet: "fena değil, son bir kez daha değerlendir")
+**Örnekte düzeltilenler:** bitirince bekleme kısaldı, yürüyüş sürerken sıradaki karta dokunulabiliyor; okumadan geri dönüş eklendi; hakkı biten okurun görünümü eklendi; yazıların arkası koyulaştı.
+
+**Koddan çıkan üç uyarı:**
+1. **Yolculuk sayfasını az kişi görüyor olabilir.** Kendiliğinden açıldığı yerler: onboarding sonu ve satın alma sonrası. Her gün dönen okur önce ana sayfa kartını görür; orada kapak 56 punto, ad yalnız İngilizce. Aynı büyük kart ana sayfada da olmalı ve oradan başlanmalı.
+2. **Yürüyüş araya yeni ekran olarak girmesin.** Hikâye bitince okur bugün bitiş ekranından (`JourneyFinishPanel`) sıradakine tek dokunuşla geçiyor. Yol ve avatar bu ekranın içinde, küçük bir şerit olarak oynar; düğme ilk andan basılabilir.
+3. Efekt süs, kanca asıl iş. Kapasite yetmezse kesme sırası: önce yağmur/toz, sonra manzara geçişi. Türkçe ad, merak cümlesi, büyük kart ve bitişteki ilerleme kesilmez.
+
+**Yapım sırası:** (1) ortak büyük kart: ana sayfa + yolculuk; (2) bitiş ekranında yol şeridi ve avatar; (3) yolculuk sayfasının yeni manzarası; (4) kapak efektleri.
