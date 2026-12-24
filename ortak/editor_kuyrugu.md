@@ -86,6 +86,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (d) 14 Ara haftasında ilk metni bitirme %44'e indi; sürüm, platform ve ilk açılan metne göre ayır.
          - **Ekip notu 24 Ara 23:00 (Mehmet sordu):** metin açma aynı (%76, önce %78); düşen, açanların bitirmesi (%57, önce %70; 61 açan). O günlerde üst üste gelenler: başlangıç metinleri 11 Ara'da değişti, 52 (13–16 Ara), #71/#72 (17 Ara 01:26), 53 (18–19 Ara). Ayrım: 7–20 Ara arası **kayıt gününe göre**, ilk açılan metin × sürüm × platform; açan, bitiren. 11 Ara öncesi ve sonrası ayrı. 960'a (B1) ve 1275'e (A1) özellikle bak; 1070 (A2) son 7 günde 17/18.
       - Kayıp Radarı zaten hesap silmeyi sayıyor: 10(a) KAPANDI (34 silme, 2 Ekim'den beri).
+      - **Editör 24 Ara gece:** (a) 82 bekleyiş, 78 kişi, 0 abonelik; ertesi gün dönen 11. (b) HAZIR: sunucu PR #91, birleştirilmedi, uygulama sürümü gerekmiyor; Mehmet'in "yap"ını bekliyor. (c) 179 "hiç okumadı" kaybının 150'si onboarding'i bitirmiş; adım olayı olan 87 kişinin 66'sı son ekranda (plan özeti). (d) ayrım raporda. Rapor: `raporlar/2026-12-24_baslangic_yolculugu_beklemesiz.md`.
    16. **[ÖNCE BU] HATA: bildirimden açılan ekran 1 sn sonra ana sayfaya dönüyor (Mehmet, 24 Ara 23:19, kendi telefonu).** Neden ve kapsam: `raporlar/2026-12-24_bildirim_soguk_acilis_hatasi.md`.
       - (a) Yeniden üret: uygulama tamamen kapalı, `daily_quiz` bildirimine dokun. Sonra hikâye kimliği taşıyan bir bildirimle aynısı.
       - (b) Düzelt, PR aç: soğuk açılışta bildirim hedefi bekletilsin, `AppShell` ilk kez çizildikten sonra açılsın (hikâye açıcısı da aynı kapıdan geçsin). Splash'in giriş, onboarding ve ödeme ekranı yolları bozulmasın; bekleyen hedef yalnız bir kez kullanılsın.
@@ -1472,10 +1473,12 @@ Kaynak: Instagram oturumu, hikâye afişi denemesi (`gunluk-ingilizce-ekip/iceri
   3. Katalogda 1111 "Küçük Prens'i Yazan Pilot" ile bağlantı (sonraki metin önerisi) mümkün mü.
 **Adım 2 (Adım 1 temizse):** içerik siparişi Paul'e: Fransızca orijinalden B1 İngilizce uyarlama, bölümlere ayrılmış; Türkçe başlık ve açıklama Tomris denetiminde; seslendirme ElevenLabs kuralına göre (üretmeden Mehmet'e maliyet ve kota sorulur).
 **Canlıya yazma, yayın, mağaza: yalnız Mehmet'in açık "yap"ıyla.** Instagram afişinde "Küçük Prens" adı ancak marka sonucu temizse kullanılır.
+- **Editör 24 Ara gece, Adım 1:** ülkeye göre gösterme bugün YOK; en küçük iş sunucuda 1–1,5 gün, uygulamada yarım gün ve bir sürüm (mağaza ülkesi + IP yedeği). TÜRKPATENT otomatik sorgulanamadı; Mehmet'in araması gerekiyor, liste raporda. İş Adım 1'de DURUYOR. Rapor: `raporlar/2026-12-24_kucuk_prens_on_kontrol.md`.
 
 ### 70. Instagram hikâye denemesi için iki veri (salt okuma; Mehmet 24 Ara 18:49: "hepsini bir deneyip performanslarına bakalım")
 Kaynak: `gunluk-ingilizce-ekip/raporlar/2026-12-24_hikaye-satis-egitimi.md` (Blinkist ve Duolingo kalıpları). Rapor: `raporlar/2026-12-24_ig_hikaye_verisi.md`. Canlıya yazma yok.
 1. **Ücretsiz okuma kuralı bugün ne?** (`okuma_yolu_sinirlari.md`'deki "günde bir ücretsiz durak + her yolculuğun ilk 2 durağı" hâlâ geçerli mi, 16 Ara "1. durak ücretsiz" değişikliğiyle ne oldu.) Hesapsız, yeni indiren biri 28 Ara–3 Oca haftasında hangi 7 hikâyeyi kesin ücretsiz okuyabilir? Her biri için: kimlik, İngilizce ve Türkçe ad, seviye, sesli mi. Instagram'da "ücretsiz" diye yalnız bu liste yazılacak; kesin değilse "kesin değil" yaz. **Son tarih: 31 Ara akşamı** (liste Cum 1 Oca'da yayında).
+   - **Editör 24 Ara gece (1):** koşulsuz kesin ücretsiz olan yalnız 5 metin (1275, 1276, 916, 1070, 960); 6. ve 7. (1278, 1277) günlük hakla açılır, koşullu. 31 Ara akşamı aynı sorgularla yeniden kontrol edilmeli. Rapor: `raporlar/2026-12-24_ig_hikaye_verisi.md`.
 2. **Yılbaşı gecesi verisi** (31 Ara 20:00 – 1 Oca 03:00, Türkiye saati): okunan hikâye sayısı, okuyan kişi sayısı, en çok okunan 3 hikâye, bir önceki iki cumartesi gecesinin aynı saatleriyle karşılaştırma. Sayı küçükse küçük yaz; yuvarlama ve süsleme yok. **Son tarih: 1 Oca 14:00.**
 
 ## Biten
