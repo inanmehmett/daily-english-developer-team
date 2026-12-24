@@ -66,6 +66,12 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **Admin:** haftalık toplam ve sebep dağılımı. 20 cevaptan önce karar çıkarılmaz.
       - **Sınır:** uygulamayı kaldırana soramayız; telefon kaldırma anında ekran göstermez.
    12. **Haftalık rapora iki satır (ekip):** Android `app_remove` ve App Store Connect "Deletions" (yalnız veri paylaşımına izin verenler), o haftanın indirmeleriyle yan yana.
+   13. **A1 cümle çevirileri okura yanlış görünüyor (24 Ara; 15 Kas P6'dan beri açık).** Gerekçe: `raporlar/2026-12-24_a1_denetim_tur1_cevap.md`.
+      - (a) `raporlar/2026-12-24_a1_cumle_cevirisi_oneri.csv` (101 satır: metin, cümle no, öneri). Her öneriyi İngilizcesi ve canlı çeviriyle karşılaştır, katılmadığını yaz. Yedek + betik + geri alma HAZIRLA. **Çalıştırma Mehmet'in "yap"ıyla.** Çeviri cümle anahtarına bağlıysa aynı cümlenin ("Click.", "It runs.") başka metinlerdeki etkisini say; etkiliyorsa o satırı ayır.
+      - (b) Salt okuma: bu 101 cümleye kaç müşteri dokunmuş (varsa)?
+      - (c) Öneri yaz, kod yok: 829–838'deki iyi tam çeviri cümlelere bölünüp kayıt olarak yüklenebilir mi; çeviri servisine önceki/sonraki cümle bağlam olarak verilebilir mi; başlangıç yolculuklarının 12 metninde bütün cümleler elle onaylı çeviriyle doldurulabilir mi?
+      - (d) 829, 830 ve 960'ta son cümle iki kez kayıtlı görünüyor. Okurda iki kez mi görünüyor ya da okunuyor? Telefonda ya da simülatörde bak, kaç metinde olduğunu say.
+      - Bildirim işini bekletmez. ElevenLabs çağrısı yok, İngilizce metin değişmez.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
