@@ -84,6 +84,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (b) Az sayıda satış getiriyorsa: `starter-a1/a2/b1` 1–4. durakları `countsTowardDailyAllowance: false` ile açan sunucu değişikliğini HAZIRLA (1. durak için olan `OpenJourneyFirstStopAsync` örneği). Uygulama sürümü gerekiyor mu, yaz.
       - (c) 170 "hiç okumadı" kaybının onboarding'de son gördüğü adım nedir? Yalnız toplam.
       - (d) 14 Ara haftasında ilk metni bitirme %44'e indi; sürüm, platform ve ilk açılan metne göre ayır.
+         - **Ekip notu 24 Ara 23:00 (Mehmet sordu):** metin açma aynı (%76, önce %78); düşen, açanların bitirmesi (%57, önce %70; 61 açan). O günlerde üst üste gelenler: başlangıç metinleri 11 Ara'da değişti, 52 (13–16 Ara), #71/#72 (17 Ara 01:26), 53 (18–19 Ara). Ayrım: 7–20 Ara arası **kayıt gününe göre**, ilk açılan metin × sürüm × platform; açan, bitiren. 11 Ara öncesi ve sonrası ayrı. 960'a (B1) ve 1275'e (A1) özellikle bak; 1070 (A2) son 7 günde 17/18.
       - Kayıp Radarı zaten hesap silmeyi sayıyor: 10(a) KAPANDI (34 silme, 2 Ekim'den beri).
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
