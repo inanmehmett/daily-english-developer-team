@@ -5,7 +5,7 @@
 |---|---|---|
 | Android kaldırma | Google Analytics `app_remove`, otomatik | **28 günde 94 kullanıcı** (26 Kas – 23 Ara). Aynı sürede Android ilk açılış 209 |
 | Önceki okuma | aynı, 30 Kas raporu | 59 kullanıcı / 28 gün |
-| iPhone silme | App Store Connect "Deletions" (yalnız veri paylaşanlar) | okunamadı, oturum kapalı. iOS ilk açılış 320 |
+| iPhone silme | App Store Connect "Deletions" (yalnız veri paylaşanlar) | **30 günde 56 silme, 145 kurulum** (23 Kas – 22 Ara; ikisi de yalnız veri paylaşanlar) |
 | Hesap silme | Sunucu `AuditLogs`, `AccountDeletedEventType` (2 Eki 2026'dan beri, takma kimlikle) | kayıt VAR, kimse saymıyor; sayı editörden |
 
 **Dikkat:** 94/209 bir "kaldırma oranı" değildir: kaldıranların bir kısmı 26 Kasım'dan önce yüklemiş olabilir, testçilerin yeniden kurmaları da içinde. 59'dan 94'e çıkış da indirme artışıyla birlikte okunmalı. 1 veri noktası.
@@ -14,4 +14,15 @@
 **Haftalık takip:** bu tablo her haftalık raporda yenilenir.
 | Hafta sonu | Android ilk açılış (28 g) | Android kaldırma (28 g) | iOS ilk açılış | iOS silme | Hesap silme (hafta) |
 |---|---|---|---|---|---|
-| 23 Ara | 209 | 94 | 320 | ? | ? |
+| 23 Ara | 209 | 94 | 320 | 56 (30 g, paylaşanlar; aynı grupta 145 kurulum) | ? |
+
+## iPhone, hafta hafta (App Store Connect, 24 Ara 15:30)
+| Hafta | İlk kez indirme | Kurulum (paylaşanlar) | Silme (paylaşanlar) |
+|---|---|---|---|
+| 25 Kas – 1 Ara | 79 | 32 | 7 |
+| 2 – 8 Ara | 136 | 57 | 18 |
+| 9 – 15 Ara | 83 | 30 | 18 |
+| 16 – 22 Ara | **37** | 19 | 12 |
+
+- Silme sayısı kurulumla aynı grup değil: silenler önceki haftalarda yüklemiş olabilir. 56/145 "oran" değil, büyüklük göstergesidir. App Store'un silen kişiyi hangi günde kaybettiğimizi gösteren verisi yok; elde tutma sayfası "yeterli veri yok" diyor.
+- **Yan bulgu, daha önemli:** ilk kez indirme iki haftada 136'dan 37'ye indi. Ürün sayfası görüntülemesi 3–5 Aralık'ta günde 56–68, 21–22 Aralık'ta 6–9. Analytics ilk açılışı da aynı yönde (30'lardan 8–9'a). Neden bilinmiyor; ilk bakılacak yer Instagram'dan gelen trafik (iOS'ta kaynak ölçülemiyor).
