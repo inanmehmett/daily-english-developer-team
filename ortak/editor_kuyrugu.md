@@ -52,6 +52,9 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (c) 960'ın son cümlesinde SAMPLE'a dokununca canlıda çıkan karşılık; 1077'nin 0 dk süresi okura nasıl görünüyor.
       - Hiçbir şey değiştirilmez.
    10. **Hesap silen ve hesap değiştiren okur sayımı (SALT OKUMA; Mehmet sordu, 24 Ara 09:38).** Kişi bilgisi yazılmaz, yalnız toplam.
+      - **EKİP NOTU 24 Ara 15:20 (koddan):** (a) iz VAR: `AuditLogs`, `AccountDeletedEventType`, 2 Eki'den beri. Haftalara göre say, test hesabı ayrılamıyorsa yaz. (b) cevap: evet, okuma/oturum/olay/hak kayıtları siliniyor. (d) sayaç bu tabloda; 11. maddedeki sebep kaydı buna eklenir. 11'deki abonelik uyarısı da silme ekranında zaten var, yeniden yazılmaz. **Mehmet 15:16'da ikinci kez sordu: (a) ve (c) öne alınsın.**
+      - (e) Android `app_remove` için: kaldırma, ilk açılıştan kaç gün sonra ve son görülen olay ne? Analytics keşfiyle ya da bildirim anahtarı ölen (`Unregistered`) okurun sunucudaki son okumasıyla bakılabilir mi? Kişi listesi yazılmaz, yalnız toplam.
+      - (f) Yönetim paneline küçük bir "Ayrılanlar" bölümü öner: haftalık hesap silme, ölen bildirim anahtarı, sebep dağılımı.
       - (a) Kaç hesap silindi, hangi haftalarda? `AccountDeletionService` bir iz bırakıyor mu (kayıt, günlük, Analytics olayı)? Bırakmıyorsa sıralı kimlik boşluklarından en fazla kaç olabileceğini yaz ve sınırını belirt. Test hesaplarının silinmesini ayrı tut.
       - (b) Silinince okuma ilerlemesi, oturum ve günlük hak kayıtları da gidiyor mu? Gidiyorsa başlatan/bitiren sayılarımız ne kadar eksik olabilir?
       - (c) Aynı telefonda birden çok hesap (cihaz özeti, bildirim anahtarı): "geri dönmedi" sayılan okurların kaçı aynı telefonda yeni hesapla devam etmiş? Özellikle A1 2. duraktan sonra hakkı biten 12 ve geçmeyen toplam 22 okur.
