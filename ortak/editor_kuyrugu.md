@@ -92,13 +92,14 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (c) Test: splash bitmeden gelen quiz ve hikâye hedefi açık kalıyor, geri tuşu ana sayfaya dönüyor; arka plandan dokunma eskisi gibi.
       - (d) Salt okuma: 25 Kas'tan beri bildirime dokunanların kaçı sonraki 10 dakikada hedefteki işi (quiz, hikâye) başlatmış? iOS ve Android ayrı.
       - Birleştirme ve sürüm Mehmet'in "yap"ıyla.
-   17. **Yeni paylaşım kartları ve quize giden yol (Mehmet onayladı, 24 Ara 23:25).** Tanım, görseller, metinler: `raporlar/2026-12-24_paylasim_kartlari.md`. 16 bitip doğrulanmadan kod başlamaz; (a) hemen yapılır. Kod PR olarak gelir; birleştirme, canlı yazma ve sürüm Mehmet'in "yap"ıyla.
+   17. **Yeni paylaşım kartları ve quize giden yol (Mehmet onayladı, 24 Ara 23:25).** Tanım, görseller, metinler: `raporlar/2026-12-24_paylasim_kartlari.md`. **Mehmet 24 Ara 23:33: "hepsini tekte yapar sürüme çıkarız": 16 ve 17 AYNI sürümde çıkar.** Sıra yine 16, sonra 17; (a) hemen yapılır. Kod PR olarak gelir; birleştirme, canlı yazma ve sürüm Mehmet'in "yap"ıyla.
       - (a) **SALT OKUMA, sürüm beklemez:** 26 Ara – 1 Oca günlerinin quiz kelimeleri (`DailyQuizCalendar`, canlı havuzla): gün, numara, 10 kelime, anlam, seviye, tür, örnek cümle. Tür alanı kaç kelimede "Other"? Yanına son 28 günde kart paylaşımı (kitap, quiz, kelime, rozet, uygulama: adet ve kişi). Dosyayı Mehmet'e de ver.
       - (b) Üç kart: kitap, quiz, kelime. Her biri ayrı commit; ekran görüntüsü iOS + Android, kısa/uzun kelime, açık/koyu kapak, uzun başlık.
       - (c) Link bütün paylaşımlarda panoya kopyalansın, `/indir?ref=` kullanılsın (rozet, uygulama, belge dahil).
       - (d) Günün quizi **ilk gün de** ana sayfada görünsün, hikâye kartının altında (`DailyQuizNudge.pastFirstDay`). İlk hikâyeyi bitirme oranı izlenir; düşerse geri alınır.
       - (e) Quiz sonunda yanılınan kelimenin geçtiği hikâye önerilsin ("Bu kelimeyi hikâyede gör"); yoksa yolculuktaki sıradaki durak.
       - (f) En sonda, yalnız araştırma: uygulaması olan kişi linkten doğrudan quize inebilir mi (Universal Links / App Links, Instagram içi tarayıcı dahil)?
+   18. **[ONAY BEKLİYOR, kod yazma] Yolculuk sayfası yenileme.** `raporlar/2026-12-24_yolculuk_sayfasi_incelemesi.md`. Şimdi yalnız: bugünkü sürümden (1.0.6) üç ekran görüntüsü (yeni okur 0/4, 1/4, hak bitmiş) ve son 28 günde sayfayı görüp aynı oturumda ilk hikâyeyi açanların oranı (iOS/Android).
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
