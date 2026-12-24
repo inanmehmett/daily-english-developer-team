@@ -31,7 +31,7 @@
 | 3. 1278 → 1277 | 16 | 11 | %69 |
 | 4. 1277 → (yolculuk biter) | 12 | – | – |
 
-**En büyük kayıp 2. duraktan sonra.** 1276'yı bitiren her üç okurdan ikisi 1278'i açmıyor. Dört durak da ücretsiz olduğu için bu kayıp ücretsiz sınırdan gelmiyor.
+**En büyük kayıp 2. duraktan sonra.** 1276'yı bitiren her üç okurdan ikisi 1278'i açmıyor. ~~Dört durak da ücretsiz olduğu için bu kayıp ücretsiz sınırdan gelmiyor.~~ **Düzeltme (24 Ara, ekip haklı):** ücretsiz duraklar da günlük hakkı harcıyor (`FreeUnlockService.UnlockJourneyStopAsync`); 13 Ara'dan beri yalnız 1. durak harcamıyor. Sınır ve hikâye ayrımı: `durak_gecisleri.md`.
 - Bu bir **hipotez** (1 veri noktası): neden geçmedikleri ölçülmüyor.
 - Bakılabilecekler: 1276'nın sonu, sıradaki kartı ya da günün saati (masal hikâyesi, gece).
 
