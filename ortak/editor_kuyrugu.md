@@ -1438,6 +1438,20 @@ Kaynak ve gerekçe: `raporlar/2026-12-11_bildirim_sistemi_denetimi.md` §5. Meti
 **[YAP VERİLDİ: Mehmet 11 Ara 22:32, "68. maddeye onayımı yaz"]** UI değerlendirmesi (raporun "Ek" bölümü) sürüm 52 kısmına eklendi: turuncu yalnız desen ve şerit işaretinde; "Sonucu paylaş" çerçeveli kapsül; gri satırlar ikiye; şerit daireleri 32 pt; 8 pt ritim (24/32/48); yanlış parçanın altında "{n}. soru" işareti, desene dokununca kelime açılır.
 Kaynak: `raporlar/2026-12-11_gunun_quizi_bitti_ekrani.md`. **Sürüm 51 (kod Mehmet'in "yap"ıyla):** etiket "Quiz serisi · {n} gün"; gri metinler `textSecondaryStrong`; "1sa 56dk" yerine "Yeni quiz gece yarısı" / "Yeni quiz {n} saat sonra"; başlık altına "#{no} · tarih"; Alıştırma şeridin altına. **Sürüm 52:** quiz serisi sunucuya (bildirim E4 "Quizde {n}. gün" buna bağlı); kaçırılan kelime satırı kelimeyi göstersin; desenin parça parça dolması ve sayının sayması (≤800 ms, dokununca atlanır, hareketi azaltta yok).
 
+### 69. Küçük Prens: kendi çevirimizle kütüphaneye, YALNIZ TÜRKİYE (Mehmet 24 Ara 18:41: "tr özelinde sorun yoksa yayınlayalım")
+Kaynak: Instagram oturumu, hikâye afişi denemesi (`gunluk-ingilizce-ekip/icerik/2026-12-24_hikaye-afisi/`). Mehmet "The Happy Prince"ı Küçük Prens sandı; Küçük Prens'in neden olmadığını sordu, "kendimiz orijinalden çevirsek" dedi.
+**Hukuki çerçeve (ekip okuması, avukat görüşü değil):**
+- Türkiye: FSEK m.27, mali haklar ölümden itibaren 70 yıl; süre ölümü izleyen yılın 1 Ocak'ından işler. Saint-Exupéry 1944'te öldü → Türkiye'de 1 Ocak 2015'ten beri kamu malı (ekip okuması). Manevi haklar süresiz: yazar adı gösterilir, metin "uyarlama" diye belirtilir.
+- Fransa: "mort pour la France" ek koruması sürüyor. ABD: ilk yayın Nisan 1943, New York (Reynal & Hitchcock); durum belirsiz. Bu iki ülkede ve emin olunmayan her yerde GÖSTERİLMEZ.
+- Var olan İngilizce çevirilerin (Woods, Cuffe, Testot-Ferry, Howard vb.) her biri ayrı telifli: HİÇBİRİ kaynak alınmaz, açılmaz. Kaynak yalnız Fransızca 1943 metni; çeviri bizim.
+- Saint-Exupéry'nin çizimleri kullanılmaz; kapak kendi tasarımımız. "Le Petit Prince / Küçük Prens" adı ve karakter görselleri marka olarak tescilli olabilir: TÜRKPATENT'te sorgula, sonucu yaz.
+**Adım 1 (salt okuma, rapora):** `raporlar/2026-12-24_kucuk_prens_on_kontrol.md`
+  1. Uygulamada/sunucuda metni ülkeye göre gösterme ya da gizleme imkânı var mı (mağaza ülkesi, cihaz bölgesi, IP)? Yoksa en küçük iş tanımı ve tahmini süre. Ülke kısıtı kurulamıyorsa iş burada durur, Mehmet'e yazılır.
+  2. TÜRKPATENT marka sorgusu sonucu.
+  3. Katalogda 1111 "Küçük Prens'i Yazan Pilot" ile bağlantı (sonraki metin önerisi) mümkün mü.
+**Adım 2 (Adım 1 temizse):** içerik siparişi Paul'e: Fransızca orijinalden B1 İngilizce uyarlama, bölümlere ayrılmış; Türkçe başlık ve açıklama Tomris denetiminde; seslendirme ElevenLabs kuralına göre (üretmeden Mehmet'e maliyet ve kota sorulur).
+**Canlıya yazma, yayın, mağaza: yalnız Mehmet'in açık "yap"ıyla.** Instagram afişinde "Küçük Prens" adı ancak marka sonucu temizse kullanılır.
+
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
