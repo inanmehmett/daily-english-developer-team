@@ -35,3 +35,10 @@ Koşullar: hareket azaltma ayarında durağan; animasyon okumayı en çok 1,5 sn
 3. Efekt süs, kanca asıl iş. Kapasite yetmezse kesme sırası: önce yağmur/toz, sonra manzara geçişi. Türkçe ad, merak cümlesi, büyük kart ve bitişteki ilerleme kesilmez.
 
 **Yapım sırası:** (1) ortak büyük kart: ana sayfa + yolculuk; (2) bitiş ekranında yol şeridi ve avatar; (3) yolculuk sayfasının yeni manzarası; (4) kapak efektleri.
+
+## Uzun yolculuklar ve ödül (24 Ara 23:45) · öneri
+Görsel: `2026-12-24_uzun_yolculuk_ve_odul.jpg`. Durak sayıları `JourneySeed.cs`'ten: başlangıçlar 4, Kasabaya Yeni Geldi 10, Kafe Hikâyeleri 12, Dünya Şehirleri 10; canlı veritabanından doğrulanacak.
+- **Uzun yol:** bitenler tek satırda toplanır (dokununca açılır), sıradaki büyük kart, sonraki 2 hikâye kapaklı, kalanı numara, sonda ödül. Üstte "Çaya 6 hikâye kaldı". Manzara yolculuğun dünyası: kasaba, kafe sokağı, dünya şehirleri (önceki "deniz/şehir" fikrinin yerine).
+- **Ödül ekranı bulguları** (18 Ara cihaz görüntüleri + 1.0.6 kodu): kutu ve atkı kalın siyah çizgili, hayvanlar boyama tarzında: iki ayrı dil. Atkı kutudan `_ScarfPainter` çizimiyle çıkıp karın hizasına düşüyor. Android görüntüsünde kutu açılmadan avatar boş daire (yükleme mi, bilinçli mi: doğrulanacak). Açılış 3,4 sn; sonunda "Kullan / Şimdi değil" kararı var, sıradaki hedef yok.
+- **Öneri:** aynı boyama dilinde kutu; açılış en çok 1,5 sn; eşya doğrudan takılır (çıkarmak Eşyalarım'da); atkı uçan çizim değil, avatarın atkılı görseline yumuşak geçiş; ekran yeni yolculuğu ve onun ödülünü gösterir; "Arkadaşına göster" ile paylaşım.
+- **Asıl risk içerikte:** A1 başlangıç hikâyeleri 175–192 kelime, Kasabaya Yeni Geldi 384–487. İki katından fazla. 16 Aralık'ta köprüyü açan 0/18.
