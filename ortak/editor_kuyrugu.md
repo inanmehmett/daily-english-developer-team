@@ -72,6 +72,10 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (c) Öneri yaz, kod yok: 829–838'deki iyi tam çeviri cümlelere bölünüp kayıt olarak yüklenebilir mi; çeviri servisine önceki/sonraki cümle bağlam olarak verilebilir mi; başlangıç yolculuklarının 12 metninde bütün cümleler elle onaylı çeviriyle doldurulabilir mi?
       - (d) 829, 830 ve 960'ta son cümle iki kez kayıtlı görünüyor. Okurda iki kez mi görünüyor ya da okunuyor? Telefonda ya da simülatörde bak, kaç metinde olduğunu say.
       - Bildirim işini bekletmez. ElevenLabs çağrısı yok, İngilizce metin değişmez.
+   14. **New in Town (829–838) düzeltme betiği HAZIRLA; çalıştırma Mehmet'in "yap"ıyla.** Kaynak: `raporlar/2026-12-24_a1_denetim_tur2_3_cevap.md` ve `..._tur1_cevap.md`. 13'ten sonra gelir, acil değil (okuru az).
+      - Kesin hatalar: 838 "Seven years ago" (metin + iki açıklama; quizde geçiyor mu bak), 836 ve 833 açıklamaları, 831 "one bread".
+      - Kabul edilen kalite önerileri aynı betikte ayrı bölüm olsun, Mehmet ayrı ayrı onaylayabilsin.
+      - Değişen İngilizce cümleler Google Umbriel ile yeniden seslendirilir; ElevenLabs yok. Cümle sayısı değişmez.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
