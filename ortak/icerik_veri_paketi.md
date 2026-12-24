@@ -57,3 +57,9 @@ Okur sütunu 17 Kasım sayımıdır (başlatan/bitiren); "–" o tarihte metin y
 - **P2:** A1 ve A2'nin tamamı: seviye uygunluğu, hikâye, uzunluk, merak, kelime, ses uygunluğu, başlık.
 - **P3:** B1–C2 ve uzun klasikler; mevcut raporlar saklanır, sonra sürer.
 Okur sayısı öncelik ölçüsüdür, kalite ölçüsü değildir. Editoryal puan ile okur davranışı yan yana okunur.
+
+## Sonraya bırakılan fikir (Mehmet, 24 Ara 11:28: "aklımızda bulunduralım, şimdilik aksiyon yok")
+**Balonda kelime yerine kalıp göstermek (özellikle B2–C1).** Örnek: "on that account = bu nedenle", "out of place = yersiz", "come alongside = yanaşmak".
+- Altyapı var: yan yana kelimelere aynı elle anlam yazılınca balon bütün kalıbı gösteriyor ("next door = yan ev"). Uygulama güncellemesi gerekmez.
+- Sınır: araya kelime giren kalıp birleşmez ("puts the phone down"). Uzun, cümleye özel ifadeler ("go the way such things go") balona değil cümle çevirisine uygun.
+- Ele alınınca: önce okuru olan metinler, metin başına en çok 5–8 kalıp. A1–A2 cümle çevirileri bitmeden başlanmaz.
