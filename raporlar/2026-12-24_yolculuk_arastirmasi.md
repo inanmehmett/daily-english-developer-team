@@ -63,3 +63,4 @@ Mehmet: ücretsiz devam cümlesi (`journeyStarterDoneBody`) sorun değil, deği�
 - Eşya ara sıra hafifçe titrer; ödülden önceki son hikâyede daha sık. Çay ve kahvenin buharı tüter. Hareket azaltma ayarında durağan. Ekran okuyucu için ad etiketi kalır.
 - Biten durakların altındaki kelime sayısı ve "tilkin atkısını taktı" cümlesi kalktı. Kutu açılınca tek söz: "Atkın hazır".
 - Genel kural önerisi: görselin gösterdiğini yazı tekrar etmez.
+- Sayılar yalın (Mehmet, 23:54): "4 hikâye", "4 hikâye, 733 kelime". "okudun", "bitirdin" eklenmez; uzun yolculukta üst satır yalnız kelime sayısı.
