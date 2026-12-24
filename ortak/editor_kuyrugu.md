@@ -46,6 +46,11 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    6. **Sıra:** bildirim Adım 2 önde ve kesintisiz. Bu iş ve veri paketi onu bekletmez, kesmez. Veri paketinde öncelik dört başlangıç hikâyesi: başlatan, bitiren, bırakılan yer, duraklar arası geçiş, quiz.
    7. **[YAPILDI 24 Ara: `raporlar/2026-12-24_bildirim_16_okur.md`; 10 izin kapalı, 2 token yok, 4 eski aktivasyon kuralı (#86 ile kapandı)]** **Taban raporu soru 2'ye cevap: evet.** Ertesi gün bildirim almayan 16 kısa okur nedenine göre sayılsın (izin kapalı, token yok, uygunluk kuralı, başka).
    8. **[YAPILDI 24 Ara 03:20: next/door = "yan ev" canlıda (`NextDoorGloss_2026_12_24.sql`, yedek `_Backup_NextDoorGloss_2026_12_24`). #88 birleşti (4eff2211): 1072 kapağı ve `text.cshtml` kalktı]** **#87'den sonra kalan tek balon: MEHMET "YAP" DEDİ (24 Ara 02:31).** 1275, cümle 10 "He puts the phone down and runs next door.": `next` ve `door` = "yan eve" → **"yan ev"** (CSV'nin ilk iki satırı). Yedek + geri alma, sonra çalıştır. İki satır aynı metni taşısın ki kalıp birleşik görünsün. CSV'nin kalan 62 satırı #87 ile canlıda, yeniden çalıştırma.
+   9. **2. durak kopuşu ve A2/B1 taban sayıları (SALT OKUMA, 24 Ara sabah).** Gerekçe: `raporlar/2026-12-24_yolculuk_metinleri_editoryal.md`. `baslangic_hikayeleri.md`'deki "kayıp ücretsiz sınırdan gelmiyor" cümlesi koda uymuyor: ücretsiz duraklar da günlük hak harcıyor (`FreeUnlockService`), okur "yarın açılır" görüyor.
+      - (a) 1276'yı bitirip 1278'i başlatmayanları ayır: bitirdiği an günlük hakkı kalmış / bitmiş; ertesi gün ya da sonra uygulamaya dönmüş / dönmemiş; Premium. 13 Ara öncesi ve sonrası ayrı. Bitirmesinin üstünden 48 saat geçmemiş okuru ayrı say. Aynısını 1 → 2 ve 3 → 4 için yap.
+      - (b) `starter-a2` (1070, 1077, 1045, 1023) ve `starter-b1` (960, 962, 961, 148) için aynı tablolar: başlatan, bitiren, geçiş, quiz soru başına, süre.
+      - (c) 960'ın son cümlesinde SAMPLE'a dokununca canlıda çıkan karşılık; 1077'nin 0 dk süresi okura nasıl görünüyor.
+      - Hiçbir şey değiştirilmez.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
