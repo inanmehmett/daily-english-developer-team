@@ -51,6 +51,11 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (b) `starter-a2` (1070, 1077, 1045, 1023) ve `starter-b1` (960, 962, 961, 148) için aynı tablolar: başlatan, bitiren, geçiş, quiz soru başına, süre.
       - (c) 960'ın son cümlesinde SAMPLE'a dokununca canlıda çıkan karşılık; 1077'nin 0 dk süresi okura nasıl görünüyor.
       - Hiçbir şey değiştirilmez.
+   10. **Hesap silen ve hesap değiştiren okur sayımı (SALT OKUMA; Mehmet sordu, 24 Ara 09:38).** Kişi bilgisi yazılmaz, yalnız toplam.
+      - (a) Kaç hesap silindi, hangi haftalarda? `AccountDeletionService` bir iz bırakıyor mu (kayıt, günlük, Analytics olayı)? Bırakmıyorsa sıralı kimlik boşluklarından en fazla kaç olabileceğini yaz ve sınırını belirt. Test hesaplarının silinmesini ayrı tut.
+      - (b) Silinince okuma ilerlemesi, oturum ve günlük hak kayıtları da gidiyor mu? Gidiyorsa başlatan/bitiren sayılarımız ne kadar eksik olabilir?
+      - (c) Aynı telefonda birden çok hesap (cihaz özeti, bildirim anahtarı): "geri dönmedi" sayılan okurların kaçı aynı telefonda yeni hesapla devam etmiş? Özellikle A1 2. duraktan sonra hakkı biten 12 ve geçmeyen toplam 22 okur.
+      - (d) Silme izi yoksa öneri yaz: kişisel bilgi tutmayan günlük sayaç (tarih, hesap yaşı, misafir/üye, Premium). Kod yazılmaz.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
