@@ -29,7 +29,7 @@ h1{margin:0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.4px
 </style>
 <div id="app">
 <header>
-<h1>Başlangıç yolculuğu</h1>
+<h1>İlk yolculuğun</h1>
 <div id="bar"><i></i><i></i><i></i><i></i></div>
 <div id="sum">Yola çıktın, ilk kelimeni öğrendin</div>
 </header>
@@ -108,8 +108,8 @@ function draw(){
   road.innerHTML=`<svg id="land" preserveAspectRatio="none"></svg><svg id="path"></svg>`+S.map((s,i)=>i===n?
   `<button class="hero ${wait?'wait':''}" id="now" data-a>${art(s,s.up)}<div class="veil"></div><div class="txt"><small>${wait?'Yarın açılır':'Sıradaki hikâye, 2 dakika'}</small><h2>${s.t}</h2><p>${s.p}</p><span class="go">${wait?'Premium’la şimdi oku':'Okumaya başla'}</span>${wait?'<span class="alt">Yarın hatırlat</span>':''}</div></button>`:
   `<div class="stop ${i<n?'done':''} ${i%2?'r':''}" style="${i%2?'margin-right':'margin-left'}:${i<n?34:18}px"><div class="pic" data-a style="background-image:url(${s.img}.jpg)"></div><div class="lab"><b>${s.t}</b><span>${i<n?s.w+' kelime okudun':s.s}</span></div></div>`).join('')+
-  (n<4?`<div id="gift" data-a><img src="t${n<2?1:2}.webp" alt=""><span>${n<2?'2. hikâyede gözlük':'Yolun sonunda atkı'}</span></div>`:
-  `<div id="end" data-a><h2>Başlangıç yolculuğunu bitirdin</h2><p>4 hikâye, ${w} İngilizce kelime. Sıradaki yolculuğun hazır. Ücretsiz her gün bir hikâye açılır, Premium’la hepsi hemen.</p><button class="go" id="buy">Bütün yolculukları aç</button><button class="free" id="free">Her gün bir hikâyeyle devam et</button></div>`)+
+  (n<4?`<div id="gift" data-a><img src="t${n<2?1:2}.webp" alt=""><span>${n<2?(n?'Gözlüğe 1 hikâye kaldı':'Gözlüğün hazırlanıyor'):(n>2?'Atkına 1 hikâye kaldı':'Atkın örülüyor')}</span></div>`:
+  `<div id="end" data-a><h2>İlk yolculuğun tamam, atkın hazır</h2><p>4 hikâye, ${w} İngilizce kelime. Sıradaki yolculuğun hazır. Ücretsiz her gün bir hikâye açılır, Premium’la hepsi hemen.</p><button class="go" id="buy">Bütün yolculukları aç</button><button class="free" id="free">Her gün bir hikâyeyle devam et</button></div>`)+
   `<div id="fox"><img src="${foxPic()}" alt="Okuma arkadaşın tilki"></div>${n<4?`<button class="demo" id="lim">${wait?'Hakkı olan okura dön':'Günlük hakkı bitmiş hâlini göster'}</button>`:''}<button class="demo" id="again">Örneği baştan başlat</button>`;
   $('now')?.addEventListener('click',e=>{if(!wait)return open();const b=e.target.closest('.alt');if(b)b.textContent='Tamam, yarın hatırlatacağız'});
   $('lim')?.addEventListener('click',()=>{if(busy)return;wait=!wait;draw();$('now').scrollIntoView({block:'center'})});

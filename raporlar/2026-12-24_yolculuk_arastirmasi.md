@@ -42,3 +42,17 @@ Görsel: `2026-12-24_uzun_yolculuk_ve_odul.jpg`. Durak sayıları `JourneySeed.c
 - **Ödül ekranı bulguları** (18 Ara cihaz görüntüleri + 1.0.6 kodu): kutu ve atkı kalın siyah çizgili, hayvanlar boyama tarzında: iki ayrı dil. Atkı kutudan `_ScarfPainter` çizimiyle çıkıp karın hizasına düşüyor. Android görüntüsünde kutu açılmadan avatar boş daire (yükleme mi, bilinçli mi: doğrulanacak). Açılış 3,4 sn; sonunda "Kullan / Şimdi değil" kararı var, sıradaki hedef yok.
 - **Öneri:** aynı boyama dilinde kutu; açılış en çok 1,5 sn; eşya doğrudan takılır (çıkarmak Eşyalarım'da); atkı uçan çizim değil, avatarın atkılı görseline yumuşak geçiş; ekran yeni yolculuğu ve onun ödülünü gösterir; "Arkadaşına göster" ile paylaşım.
 - **Asıl risk içerikte:** A1 başlangıç hikâyeleri 175–192 kelime, Kasabaya Yeni Geldi 384–487. İki katından fazla. 16 Aralık'ta köprüyü açan 0/18.
+
+## Yolculuk ve ödül sözleri (24 Ara 23:49, Mehmet: "yolun sonu gibi ifadeleri gözden geçirelim") · öneri
+"Yolun sonu" bitiş ve ölüm çağrıştırır; "son durak" da aynı nedenle kullanılmaz. Fikir: okur okudukça ödül hazırlanır.
+| Anahtar / yer | Bugün | Öneri |
+|---|---|---|
+| `journeyRewardAtEnd` | Yolun sonunda {item} | Gözlüğün hazırlanıyor · Atkın örülüyor · Çayın demleniyor · Kahven pişiyor (eşya başına ayrı anahtar) |
+| `journeyRewardInStops` | {count} durak sonra {item} | Son 3 hikâyede sayı: "Atkına 1 hikâye kaldı" · "Çayına 2 hikâye kaldı" (ses kuralı 3: uzaksa sayı yok) |
+| `avatarBoxTitleGlasses` | İki hikâye geride kaldı. Gözlük artık senin. | İki hikâye okudun. Gözlüğün hazır. |
+| `avatarBoxTitleScarf` | {count} hikâye, bir yolculuk. Atkı artık senin. | İlk yolculuğun tamam. Atkın hazır. |
+| `avatarBoxTitleTea` / `Coffee` | … Çay artık senin. | {count} hikâye okudun. Çayın hazır, afiyet olsun. / Kahven hazır, afiyet olsun. |
+| `avatarBoxTapToOpen` | Açmak için kutuya dokun | Kutuyu aç |
+| `journeyStarterDoneTitle` | Başlangıç yolculuğunu bitirdin | İlk yolculuğun tamam |
+| `journeyFinished` | Yolculuğunu tamamladın | aynı kalır |
+Mehmet: ücretsiz devam cümlesi (`journeyStarterDoneBody`) sorun değil, değişmez.
