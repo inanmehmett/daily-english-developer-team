@@ -1452,6 +1452,11 @@ Kaynak: Instagram oturumu, hikâye afişi denemesi (`gunluk-ingilizce-ekip/iceri
 **Adım 2 (Adım 1 temizse):** içerik siparişi Paul'e: Fransızca orijinalden B1 İngilizce uyarlama, bölümlere ayrılmış; Türkçe başlık ve açıklama Tomris denetiminde; seslendirme ElevenLabs kuralına göre (üretmeden Mehmet'e maliyet ve kota sorulur).
 **Canlıya yazma, yayın, mağaza: yalnız Mehmet'in açık "yap"ıyla.** Instagram afişinde "Küçük Prens" adı ancak marka sonucu temizse kullanılır.
 
+### 70. Instagram hikâye denemesi için iki veri (salt okuma; Mehmet 24 Ara 18:49: "hepsini bir deneyip performanslarına bakalım")
+Kaynak: `gunluk-ingilizce-ekip/raporlar/2026-12-24_hikaye-satis-egitimi.md` (Blinkist ve Duolingo kalıpları). Rapor: `raporlar/2026-12-24_ig_hikaye_verisi.md`. Canlıya yazma yok.
+1. **Ücretsiz okuma kuralı bugün ne?** (`okuma_yolu_sinirlari.md`'deki "günde bir ücretsiz durak + her yolculuğun ilk 2 durağı" hâlâ geçerli mi, 16 Ara "1. durak ücretsiz" değişikliğiyle ne oldu.) Hesapsız, yeni indiren biri 28 Ara–3 Oca haftasında hangi 7 hikâyeyi kesin ücretsiz okuyabilir? Her biri için: kimlik, İngilizce ve Türkçe ad, seviye, sesli mi. Instagram'da "ücretsiz" diye yalnız bu liste yazılacak; kesin değilse "kesin değil" yaz. **Son tarih: 31 Ara akşamı** (liste Cum 1 Oca'da yayında).
+2. **Yılbaşı gecesi verisi** (31 Ara 20:00 – 1 Oca 03:00, Türkiye saati): okunan hikâye sayısı, okuyan kişi sayısı, en çok okunan 3 hikâye, bir önceki iki cumartesi gecesinin aynı saatleriyle karşılaştırma. Sayı küçükse küçük yaz; yuvarlama ve süsleme yok. **Son tarih: 1 Oca 14:00.**
+
 ## Biten
 | İş | Tarih | Sonuç |
 |---|---|---|
