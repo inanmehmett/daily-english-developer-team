@@ -35,6 +35,25 @@ T000000000000000000000000. **[24 Ara 00:05 · BİLDİRİM: OKURU GERİ GETİR. M
    **Kancalar, gönderim kuralları ve telefon bildirimleri:** `ortak/bildirim_metinleri.md` (tek kaynak). Kurallar ile kod çelişirse rapora yaz, sessizce seçme. Telefon bildirimleri ayrı uygulama PR'ı, Adım 2'den sonra.
 
 T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çekilir, bildirim kodunu bekletmez.]**
+   **[İŞ SIRASI · 25 Ara 00:47 · Mehmet: "editör kuyruğuna işleri bırak, hepsini yapsın." 10–21'in tamamı onaylı; 22 ertelendi. Bu sıra, maddelerdeki eski sıra ve "onay bekliyor" notlarının yerine geçer.]**
+   Bir iş bitip doğrulanmadan sonrakine geçilmez. Her iş ayrı PR; sonuç buraya tek satır ve `raporlar/` altına.
+   | Sıra | İş | Not |
+   |---|---|---|
+   | 1 | **15(b)** beklemesiz ilk yolculuk, sunucu PR #91 | Test takımı temizse birleştir ve canlıya al; önce geri alma yolunu yaz. Sonra test hesabıyla 1→4 aynı gün açılıyor mu bak. Sayılar iki hafta sonra |
+   | 2 | **16** bildirimden açılan ekran geri dönüyor | |
+   | 3 | **19(a)** yanlış "iki kat hızlı" sözü | Başka yerde geçiyorsa hepsi |
+   | 4 | **17(a)** quiz kelimeleri ve paylaşım sayıları | Salt okuma; dosya ekibe |
+   | 5 | **19(b)** yeni ana sayfa | Ortak büyük kart burada yazılır; 18 aynı bileşeni kullanır |
+   | 6 | **19(c), 19(d)** ödül ekranı, kariyer | |
+   | 7 | **17(b–e)** paylaşım kartları ve quiz yolu | 17(f) yalnız araştırma, en sona |
+   | 8 | **18** yolculuk sayfası | |
+   | 9 | **21** Keşfet, profil, belge | |
+   | 10 | **11** hesap silene sebep sor · **20** aktif gün | |
+   | 11 | **10, 12, 13, 14** kalan okumalar ve betikler | 13 son listeyi bekler |
+
+   **Tek sürüm:** 2, 3 ve 5–10'daki uygulama işleri aynı sürümde çıkar. **Mehmet'in son sözü beklenen yerler:** uygulama PR'larının birleşmesi ve mağazaya gönderme (önce bütün ekranların görüntüsü verilir), canlı metin/çeviri betikleri (13, 14), 1. sıra dışındaki sunucu yayınları, ücretli seslendirme. Bunlarda işi hazırla, bekletmeden sıradakine geç.
+   Takılırsan Mehmet'e değil ekibe yaz: bu dosyada maddenin altına "SORU:".
+
    1. **İçerik veri paketi:** tanım `ortak/icerik_veri_paketi.md`.
    2. **Köken kontrolü: EKİP YAPTI (24 Ara).** `raporlar/2026-12-24_koken_kontrolu.md`. Editörden kalan: 153, 161, 175, 176, 178'in ağustos öncesi hâli ve yüklenme tarihi (30 Eylül yedeği ya da canlı `CreatedAt`, `Author`). **YALNIZ GİZLE: 153, 161, 175, 176. Mehmet 24 Ara 02:17: "kritik olanı yapsak sadece".** `IsActive=false`, geri alma betiğiyle; metin, ses, quiz, okur ilerlemesi SİLİNMEZ. Önce 161 günlük ücretsiz havuzdan çıkar ve havuzun boş kalmadığı doğrulanır. Öneri, bildirim ve yolculuklarda bu dört metne giden yer kalmasın. **1074, 1086, 178 yayında KALIR**, dokunulmaz. `Views/WebHome/text.cshtml` sıradaki sunucu PR'ında silinsin.
    **[YAPILDI 24 Ara 03:05: 1072 silindi (yedekli); 153, 161, 175, 176 gizlendi; 161 zaten havuzda değildi. Kapak ve betik kaydı DailyEnglish#88 (birleşme bekliyor). Rapor `raporlar/2026-12-24_koken_gizleme_editor.md`]**
@@ -79,7 +98,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - Kesin hatalar: 838 "Seven years ago" (metin + iki açıklama; quizde geçiyor mu bak), 836 ve 833 açıklamaları, 831 "one bread".
       - Kabul edilen kalite önerileri aynı betikte ayrı bölüm olsun, Mehmet ayrı ayrı onaylayabilsin.
       - Değişen İngilizce cümleler Google Umbriel ile yeniden seslendirilir; ElevenLabs yok. Cümle sayısı değişmez.
-   15. **Başlangıç yolculuğu beklemesiz olsun mu? (ekip, 24 Ara; gerekçe `raporlar/2026-12-24_kayip_radari_yorumu.md`)** Önce salt okuma, sonra öneri; değişiklik Mehmet'in "yap"ıyla.
+   15. **[(b) ONAYLANDI, 25 Ara 00:47: canlıya al] Başlangıç yolculuğu beklemesiz olsun mu? (ekip, 24 Ara; gerekçe `raporlar/2026-12-24_kayip_radari_yorumu.md`)** Önce salt okuma, sonra öneri; değişiklik Mehmet'in "yap"ıyla.
       - (a) 13 Ara'dan beri başlangıç yolculuğunda "yarın açılır" durumundayken Premium ya da deneme başlatan kaç müşteri var? Ertesi gün dönüp sıradaki durağı açan kaç?
       - (b) Az sayıda satış getiriyorsa: `starter-a1/a2/b1` 1–4. durakları `countsTowardDailyAllowance: false` ile açan sunucu değişikliğini HAZIRLA (1. durak için olan `OpenJourneyFirstStopAsync` örneği). Uygulama sürümü gerekiyor mu, yaz.
       - (c) 170 "hiç okumadı" kaybının onboarding'de son gördüğü adım nedir? Yalnız toplam.
@@ -100,7 +119,12 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (d) Günün quizi **ilk gün de** ana sayfada görünsün, hikâye kartının altında (`DailyQuizNudge.pastFirstDay`). İlk hikâyeyi bitirme oranı izlenir; düşerse geri alınır.
       - (e) Quiz sonunda yanılınan kelimenin geçtiği hikâye önerilsin ("Bu kelimeyi hikâyede gör"); yoksa yolculuktaki sıradaki durak.
       - (f) En sonda, yalnız araştırma: uygulaması olan kişi linkten doğrudan quize inebilir mi (Universal Links / App Links, Instagram içi tarayıcı dahil)?
-   18. **[ONAY BEKLİYOR, kod yazma] Yolculuk sayfası yenileme.** Son öneri: `raporlar/2026-12-24_yolculuk_arastirmasi.md` (inceleme: `..._yolculuk_sayfasi_incelemesi.md`, oradaki düz liste taslağı geçersiz). Şimdi yalnız: bugünkü sürümden (1.0.6) üç ekran görüntüsü (yeni okur 0/4, 1/4, hak bitmiş) ve son 28 günde sayfayı görüp aynı oturumda ilk hikâyeyi açanların oranı (iOS/Android).
+   18. **[ONAYLANDI, 25 Ara 00:47] Yolculuk sayfası yenileme.** Son öneri: `raporlar/2026-12-24_yolculuk_arastirmasi.md` (inceleme: `..._yolculuk_sayfasi_incelemesi.md`, oradaki düz liste taslağı geçersiz). Şimdi yalnız: bugünkü sürümden (1.0.6) üç ekran görüntüsü (yeni okur 0/4, 1/4, hak bitmiş) ve son 28 günde sayfayı görüp aynı oturumda ilk hikâyeyi açanların oranı (iOS/Android).
+      - Yapılacak: çalışan örnek `raporlar/2026-12-24_yasayan_yolculuk_ornek/index.html`; uzun yolculuk `raporlar/2026-12-24_uzun_yolculuk_ve_odul.jpg`; veri ve şartlar `raporlar/2026-12-25_yolculuk_sayfasi_verisi.md`. Flutter'ın kendi araçları, yeni paket yok.
+      - Yol yukarıdan aşağı, sabahtan geceye manzara; sıradaki hikâye büyük kart (19(b) bileşeni); bitenler toplanır; uzakta yalnız numara; en sonda yalnız eşyanın kendisi, ara sıra titrer, yazı yok. `journeyRewardInStops` ve `journeyRewardAtEnd` sayfadan kalkar, ekran okuyucu etiketi kalır.
+      - Bitiş ekranında (`JourneyFinishPanel`) avatar yol şeridinde ilerler; yeni ekran yok, düğme ilk andan basılır.
+      - **Şart:** ilk açılışta "Okumaya başla" 360×640'ta bile tam görünür. Hareket azaltma ayarında durağan. Eski Android'de akıcılık ölçülür; yetişmezse önce kapak efektleri, sonra manzara geçişi kesilir.
+      - Geri alma: ilk açılışta 24 saatte okumaya başlama %87'nin belirgin altına inerse eski sayfa.
    19. **Yeni ana sayfa, ödül ekranı ve kariyer düzeltmeleri (Mehmet onayladı, 25 Ara 00:15: "tamam. yap.").** 16 ve 17 ile AYNI sürüm; sıra 16, 19(a), 17, 19(b–d). Kod PR olarak gelir; birleştirme, canlı yazma ve sürüm Mehmet'in ayrı "yap"ıyla.
       - **(a) Yanlış Premium sözü kalksın:** kariyer sayfasındaki `_JourneyPremiumBanner` ("Premium'la yolculuk iki kat hızlı", "{normal} gün yerine ~{fast} günde"). Gün yalnız ikiye bölünüyor; sunucuda Premium'a iki kat XP veren kural bulunamadı. Aynı sözü başka yerde (ödeme ekranı, bildirim, mağaza metni) ara, bulduklarını listele. Gerekçe: `raporlar/2026-12-25_kariyer_sayfasi.md`.
       - **(b) Ana sayfa.** Görsel: `raporlar/2026-12-24_ana_sayfa_eski_ve_oneri.jpg`, küçük telefon: `raporlar/2026-12-25_ana_sayfa_kucuk_telefon.jpg`, veri: `raporlar/2026-12-25_ana_sayfa_verisi.md`.
@@ -119,7 +143,12 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (a) Kullanıcılar listesinde ve ayrıntıda aktif gün kayıt gününden (TR) itibaren sayılsın; önceki açılış varsa yanında "ilk açılış: 21 Ara" yazsın. Olaylar silinmez.
       - (b) `LifecycleStageService` ve tutma hesabı aynı günleri sayıyor mu? Sayıyorsa aynı kural; kaç hesabın aşaması değişiyor, yaz.
       - (c) SALT OKUMA: Firebase'de 1 Ara'dan beri ilk kez açan kaç kişi, aynı dönemde açılan kaç hesap? Tanıtımı bitirmeden gidenleri panel göremiyor. PR gelir; canlı "yap" ile.
-   21. **[ONAY BEKLİYOR, kod yazma] Keşfet, profil, belge ve sınav.** Öneri aynı raporda. Şimdi yalnız güncel sürümden ekran görüntüleri: Keşfet (misafir A1), profil (misafir ve kayıtlı), belge tanıtımı, belge kartı.
+   21. **[ONAYLANDI, 25 Ara 00:47] Keşfet, profil, belge ve sınav.** Öneri aynı raporda. Şimdi yalnız güncel sürümden ekran görüntüleri: Keşfet (misafir A1), profil (misafir ve kayıtlı), belge tanıtımı, belge kartı.
+      - Önce güncel görüntüler, sonra kod. (a) Keşfet okurun seviyesi seçili açılır; "Tümü" yanında; son elle seçim hatırlanır. Hangi hikâyenin ücretsiz olduğu DEĞİŞMEZ (22).
+      - (b) Profil: rozetlerin üstünde bitirilen hikâyelerin kapakları (dokununca hikâye); misafirde ikinci hesap çağrısı (`_saveProgressTile`) kalkar; "Seviyeni yeniden ölç" ve "Seviyeni belgele" tek satır "Okuma seviyen: A2", içinde iki seçenek.
+      - (c) Belge tanıtımı: üstte örnek belge (üstünde açıkça "ÖRNEK"), "10 dakika", düğme. Diğer kurallar kaybolmaz: hızlı okuma ve ayda bir kuralı başlamadan hemen önce tek kısa satırda kalır. "Resmî dil sınavı değildir" notu belgede durur.
+      - (d) Belgesi olan okurun profilinde belgesi küçük kart olarak görünür (`asmEntryTileHasCert` metni var, kullanılmıyor).
+      - (e) Ölçüm: Keşfet ve profil açılışı, belge oluşturma ve görüntüleme. Kısa seviye ölçümüne dokunulmaz.
    22. **[ERTELENDİ, kod yazma] Ücretsiz/Premium metin ayrımı (Mehmet, 25 Ara 00:34).** Metin düzeltmeleri bitip yeni metinler gelince gözden geçirilecek; o zamana kadar sınırlar ve günlük açma havuzu değişmez. Ölçüt: ücretsiz okurun ayda okuyabildiği toplam kelime; ücretsizler kısalardan. Rapor: `raporlar/2026-12-25_satin_alma_davranisi_ve_ucretsiz_sinir.md`.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
