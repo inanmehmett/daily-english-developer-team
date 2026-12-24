@@ -64,3 +64,15 @@ Mehmet: ücretsiz devam cümlesi (`journeyStarterDoneBody`) sorun değil, deği�
 - Biten durakların altındaki kelime sayısı ve "tilkin atkısını taktı" cümlesi kalktı. Kutu açılınca tek söz: "Atkın hazır".
 - Genel kural önerisi: görselin gösterdiğini yazı tekrar etmez.
 - Sayılar yalın (Mehmet, 23:54): "4 hikâye", "4 hikâye, 733 kelime". "okudun", "bitirdin" eklenmez; uzun yolculukta üst satır yalnız kelime sayısı.
+
+## Ana sayfa değerlendirmesi (24 Aralık 23:56, Mehmet istedi; ONAY BEKLİYOR)
+Kaynak: 18 Aralık cihaz görüntüsü (`veri_2026-12-18_mehmet_cihaz/ana_sayfa_0102.png`) ve `chore/release-1.0.6-53` kodu. Görsel: `2026-12-24_ana_sayfa_eski_ve_oneri.jpg`. Etkisi ölçülmedi; kart gösterimi/dokunma oranı istenecek (`journey_card_shown`, `journey_next_tapped` source=home).
+
+1. Okurun kendi hikâyesi 56 pt kapakla, altındaki kilitli ve daha üst seviyedeki slayt tam enle görünüyor. Vitrin ilk 7 günde yok; sonrasında dikkat ondadır.
+2. Kartta ad yalnız İngilizce, merak sorusu yok.
+3. Eşya ve ödül kartta hiç yok; ilerleme düz çizgi.
+4. Hak bitince iki büyük düğme üst üste.
+5. Üst kart yaklaşık 100 pt; aynı avatar altta profil sekmesinde de var.
+
+Öneri: üst kart tek satır (selam + seri); yolculuk sayfasıyla ortak büyük kart; altında avatarın durduğu yol şeridi ve titreyen eşya; şerit yolculuk sayfasını, düğme hikâyeyi açar; hak bitince kapak hafif kararır, "Yarın hatırlat" yazı düğmesi; vitrin yerine küçük kapaklar. Rütbe bilgisi profilde kalır.
+Dikkat: dar ekranda (SE) düğme sekme çubuğunun üstünde kalmalı; büyük yazı sınanır; ilk hafta şeridi yeni düzende denenir.
