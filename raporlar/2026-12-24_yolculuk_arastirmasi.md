@@ -56,3 +56,10 @@ Görsel: `2026-12-24_uzun_yolculuk_ve_odul.jpg`. Durak sayıları `JourneySeed.c
 | `journeyStarterDoneTitle` | Başlangıç yolculuğunu bitirdin | İlk yolculuğun tamam |
 | `journeyFinished` | Yolculuğunu tamamladın | aynı kalır |
 Mehmet: ücretsiz devam cümlesi (`journeyStarterDoneBody`) sorun değil, değişmez.
+
+## Karar (Mehmet, 24 Ara 23:50): ödül yazıyla anlatılmaz, hissettirilir
+"Yolculuk sonunda bir şey yazmasın, belki hafif titreşir çay. Her şeyi yazarak açıklamayalım, hissettirelim."
+- Yolun ucunda yalnız eşyanın kendisi durur: gözlük, atkı, çay, kahve. Yazı yok. `journeyRewardAtEnd` ve `journeyRewardInStops` yolculuk sayfasından kalkar; "Çayın demleniyor", "1 hikâye kaldı" gibi sözler de kullanılmaz.
+- Eşya ara sıra hafifçe titrer; ödülden önceki son hikâyede daha sık. Çay ve kahvenin buharı tüter. Hareket azaltma ayarında durağan. Ekran okuyucu için ad etiketi kalır.
+- Biten durakların altındaki kelime sayısı ve "tilkin atkısını taktı" cümlesi kalktı. Kutu açılınca tek söz: "Atkın hazır".
+- Genel kural önerisi: görselin gösterdiğini yazı tekrar etmez.

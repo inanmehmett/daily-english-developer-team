@@ -62,8 +62,11 @@ h1{margin:0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.4px
 #fox{position:absolute;z-index:5;left:0;top:0;width:74px;height:74px;margin:-66px 0 0 -37px;pointer-events:none}
 #fox img{width:100%;height:100%;display:block;border-radius:50%;background:#fff;border:4px solid #fff;box-shadow:0 5px 12px #3a251055;animation:nod 3.2s ease-in-out infinite}
 #fox.pop img{animation:pop .9s}
-#gift{position:relative;z-index:2;display:flex;align-items:center;gap:12px;justify-content:center;width:max-content;margin:0 auto 14px;background:var(--plate);border-radius:99px;font-weight:700;padding:6px 20px 6px 6px}
-#gift img{width:54px;height:54px;border-radius:50%;background:#ffffff33}
+#gift{position:relative;z-index:2;display:grid;place-items:center;width:104px;height:104px;margin:0 auto 14px;border-radius:50%;background:#fffaf3}
+#gift img{animation:shiver 4.2s ease-in-out infinite}#gift .gl{width:78px}#gift .fx{width:92px;height:92px;border-radius:50%;opacity:.45}
+#gift.near img,#end .tea{animation:shiver 2.4s ease-in-out infinite}#gift.near .fx{opacity:.8}
+#end .tea{display:block;width:104px;height:104px;margin:0 auto 14px;transform-origin:50% 92%}
+@keyframes shiver{0%,70%,100%{transform:none}74%{transform:rotate(-4deg)}79%{transform:rotate(4deg)}84%{transform:rotate(-3deg)}89%{transform:rotate(2.5deg)}94%{transform:rotate(-1deg)}}
 #end{position:relative;z-index:2;margin:56px 0 10px;padding:26px 22px 22px;border-radius:28px;background:var(--plate);text-align:center;box-shadow:0 14px 30px #1d1a4055}
 #end h2{margin:0 0 6px;font:700 28px/1.15 Lora,Georgia,serif}
 #end p{margin:0 0 16px;color:var(--soft)}
@@ -107,9 +110,9 @@ function draw(){
   $('sum').textContent=n?`${n} hikâye bitirdin, ${w} İngilizce kelime okudun`:'Yola çıktın, ilk kelimeni öğrendin';
   road.innerHTML=`<svg id="land" preserveAspectRatio="none"></svg><svg id="path"></svg>`+S.map((s,i)=>i===n?
   `<button class="hero ${wait?'wait':''}" id="now" data-a>${art(s,s.up)}<div class="veil"></div><div class="txt"><small>${wait?'Yarın açılır':'Sıradaki hikâye, 2 dakika'}</small><h2>${s.t}</h2><p>${s.p}</p><span class="go">${wait?'Premium’la şimdi oku':'Okumaya başla'}</span>${wait?'<span class="alt">Yarın hatırlat</span>':''}</div></button>`:
-  `<div class="stop ${i<n?'done':''} ${i%2?'r':''}" style="${i%2?'margin-right':'margin-left'}:${i<n?34:18}px"><div class="pic" data-a style="background-image:url(${s.img}.jpg)"></div><div class="lab"><b>${s.t}</b><span>${i<n?s.w+' kelime okudun':s.s}</span></div></div>`).join('')+
-  (n<4?`<div id="gift" data-a><img src="t${n<2?1:2}.webp" alt=""><span>${n<2?(n?'Gözlüğe 1 hikâye kaldı':'Gözlüğün hazırlanıyor'):(n>2?'Atkına 1 hikâye kaldı':'Atkın örülüyor')}</span></div>`:
-  `<div id="end" data-a><h2>İlk yolculuğun tamam, atkın hazır</h2><p>4 hikâye, ${w} İngilizce kelime. Sıradaki yolculuğun hazır. Ücretsiz her gün bir hikâye açılır, Premium’la hepsi hemen.</p><button class="go" id="buy">Bütün yolculukları aç</button><button class="free" id="free">Her gün bir hikâyeyle devam et</button></div>`)+
+  `<div class="stop ${i<n?'done':''} ${i%2?'r':''}" style="${i%2?'margin-right':'margin-left'}:${i<n?34:18}px"><div class="pic" data-a style="background-image:url(${s.img}.jpg)"></div><div class="lab"><b>${s.t}</b>${i<n?'':`<span>${s.s}</span>`}</div></div>`).join('')+
+  (n<4?`<div id="gift" data-a class="${n===1||n===3?'near':''}"><img class="${n<2?'gl':'fx'}" src="${n<2?'gozluk':'t2'}.webp" alt="${n<2?'Sıradaki ödül gözlük':'Sıradaki ödül atkı'}"></div>`:
+  `<div id="end" data-a><h2>İlk yolculuğun tamam</h2><p>Ücretsiz her gün bir hikâye açılır, Premium’la hepsi hemen.</p><img class="tea" src="cay.webp" alt="Yeni yolculuğun ödülü çay"><button class="go" id="buy">Bütün yolculukları aç</button><button class="free" id="free">Her gün bir hikâyeyle devam et</button></div>`)+
   `<div id="fox"><img src="${foxPic()}" alt="Okuma arkadaşın tilki"></div>${n<4?`<button class="demo" id="lim">${wait?'Hakkı olan okura dön':'Günlük hakkı bitmiş hâlini göster'}</button>`:''}<button class="demo" id="again">Örneği baştan başlat</button>`;
   $('now')?.addEventListener('click',e=>{if(!wait)return open();const b=e.target.closest('.alt');if(b)b.textContent='Tamam, yarın hatırlatacağız'});
   $('lim')?.addEventListener('click',()=>{if(busy)return;wait=!wait;draw();$('now').scrollIntoView({block:'center'})});

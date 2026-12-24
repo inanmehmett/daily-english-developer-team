@@ -12,6 +12,7 @@ Uygulamada kullanıcının okuduğu her cümle bu belgeye uyar.
 6. **Hata olursa:** kısa bir özür ve ne yapabileceği. Teknik ileti gösterilmez.
 7. **Abartı yok:** ünlem ölçülü, övgü gerçek bir şey için. Yapılmayan şey kutlanmaz.
 8. **Söz tutulur:** ekrandaki her cümle kodun yaptığıyla aynıdır (README madde 9).
+9. **Görselin gösterdiğini yazı tekrar etmez** (Mehmet, 24 Ara 2026: "Her şeyi yazarak açıklamayalım, hissettirelim."). Yazı yalnız okurun başka türlü anlayamayacağı şeyi söyler; ücret ve kural bilgisi açık yazılır.
 
 ## Bu sürümün metinleri
 | Yer | Durum | Metin |
