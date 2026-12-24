@@ -62,7 +62,7 @@ h1{margin:0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.4px
 #fox{position:absolute;z-index:5;left:0;top:0;width:74px;height:74px;margin:-66px 0 0 -37px;pointer-events:none}
 #fox img{width:100%;height:100%;display:block;border-radius:50%;background:#fff;border:4px solid #fff;box-shadow:0 5px 12px #3a251055;animation:nod 3.2s ease-in-out infinite}
 #fox.pop img{animation:pop .9s}
-#gift{position:relative;z-index:2;display:flex;align-items:center;gap:12px;justify-content:center;color:#fff;font-weight:600;padding:4px 0 10px}
+#gift{position:relative;z-index:2;display:flex;align-items:center;gap:12px;justify-content:center;width:max-content;margin:0 auto 14px;background:var(--plate);border-radius:99px;font-weight:700;padding:6px 20px 6px 6px}
 #gift img{width:54px;height:54px;border-radius:50%;background:#ffffff33}
 #end{position:relative;z-index:2;margin:56px 0 10px;padding:26px 22px 22px;border-radius:28px;background:var(--plate);text-align:center;box-shadow:0 14px 30px #1d1a4055}
 #end h2{margin:0 0 6px;font:700 28px/1.15 Lora,Georgia,serif}
@@ -121,7 +121,8 @@ function lay(){
   const R=road.getBoundingClientRect(),W=R.width,H=R.height;
   const pts=[[W*.5,0]];L=[];
   [...road.querySelectorAll('[data-a]')].forEach((e,i)=>{const b=e.getBoundingClientRect(),x=b.left-R.left+b.width/2,y=b.top-R.top;
-    if(e.id==='now'||e.id==='end'){pts.push([W*(i%2?.7:.3),y]);L.push([W*(i%2?.7:.3),y]);if(e.id==='now')pts.push([W*.5,y+b.height])}
+    if(e.id==='gift'){pts.push([W*.5,y+6]);L.push([W*.5,y+6])}
+    else if(e.id==='now'||e.id==='end'){pts.push([W*(i%2?.7:.3),y]);L.push([W*(i%2?.7:.3),y]);if(e.id==='now')pts.push([W*.5,y+b.height])}
     else{pts.push([x,y+b.height/2]);L.push([x,y+b.height/2])}});
   let d=`M${pts[0]}`;for(let i=1;i<pts.length;i++){const[a,b]=pts[i-1],[x,y]=pts[i],m=(b+y)/2;d+=` C${a},${m} ${x},${m} ${x},${y}`}
   const P=$('path');P.setAttribute('viewBox',`0 0 ${W} ${H}`);
