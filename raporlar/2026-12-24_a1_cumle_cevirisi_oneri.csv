@@ -9,8 +9,8 @@
 1275,27,"""Leo,"" diyor annesi."
 1275,31,Artık annesi her akşam arıyor.
 1276,2,Babası saate baktı.
-1276,3,Maç on dakika sonra başlıyordu.
-1276,7,"""Kısa bir tane."""
+1276,3,Maçın başlamasına on dakika vardı.
+1276,7,"""Kısa bir masal."""
 1276,9,Babası kitabı tekrar açtı.
 1276,10,Çok hızlı okudu.
 1276,14,Babası masalı bir kez daha okudu.
@@ -21,7 +21,7 @@
 1276,35,Sabah babası gözlerini açtı.
 1276,37,Mia yanında oturuyordu.
 1276,41,"""Tamamını."
-1278,6,Akşam Nora mavi kutuyu masasının içine koyuyor.
+1278,6,Akşam Nora mavi kutuyu masasının çekmecesine koyuyor.
 1278,17,Nora gitmiyor.
 1278,27,Sesi de tanıyor.
 1277,8,Klik.
@@ -33,7 +33,7 @@
 916,23,"""Şekersiz."""
 1083,1,Tilki her zaman büyük kayanın yanında.
 1083,4,İkinci gün: Kaçıyor.
-1083,5,"Üçüncü gün: Kaçıyor, ama geç."
+1083,5,Üçüncü gün: Kaçıyor ama bu kez daha geç.
 1083,6,Emma adım saymaya başlıyor.
 1083,8,Tilki ona bakıyor.
 1083,9,Kaçmıyor.
@@ -56,9 +56,12 @@
 1085,6,Diğer herkesin kramponları kirli.
 1085,9,Tom da elini kaldırıyor.
 1085,15,Sonra Marco düşüyor ve bacağını tutuyor.
-1085,18,"""Isın,"" diyor koç devre arasında."
+1085,18,"""Isın,"" diyor antrenör devre arasında."
+1085,16,Antrenör yedek kulübesine bakıyor.
+1085,24,"Antrenör sesleniyor: ""Tom."""
+1085,33,"Antrenör beş isim seçiyor ve bu kez Tom'un adı da var, beşin sonuncusu."
 1085,20,Tom çizgi boyunca bir aşağı bir yukarı koşuyor.
-1085,21,Maçtaki herkesten daha çok koşuyor.
+1085,21,Maçtaki herkesten daha büyük bir çabayla koşuyor.
 1085,25,Kramponlarının altındaki çim yumuşak.
 1085,28,"70. dakika, korner."
 1085,32,Şimdi penaltı atışları var.
@@ -77,7 +80,7 @@
 829,13,"""Onu kamyonete koy,"" dedi annesi."
 829,15,"""Onu kamyonete koy ve istediğin zaman aç."
 829,29,"Eskiydi, bandı da eskiydi."
-829,30,Yan tarafında tek bir kelime: EV.
+829,30,Yan yüzünde tek bir kelime: EV.
 829,45,"""Fena değil."""
 829,54,Orada radyosu olan biri vardı.
 830,11,Saat yedide beş numaralı daireden ayak sesleri duydu.
@@ -98,5 +101,5 @@
 910,6,Forması kırmızıydı.
 910,30,Bir başkası da bir kez alkışladı.
 1035,5,İşte sürpriz: dönme dolap durmuyor.
-1035,6,İnsanlar dolap dönerken biniyor.
+1035,6,İnsanlar dönme dolap hareket hâlindeyken biniyor.
 1035,16,"Sonra yavaşça aşağı iniyorsun, kapı açılıyor ve dışarı çıkıyorsun; dönme dolap yine de durmuyor."
