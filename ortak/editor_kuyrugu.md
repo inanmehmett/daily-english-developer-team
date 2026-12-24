@@ -99,7 +99,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (d) Günün quizi **ilk gün de** ana sayfada görünsün, hikâye kartının altında (`DailyQuizNudge.pastFirstDay`). İlk hikâyeyi bitirme oranı izlenir; düşerse geri alınır.
       - (e) Quiz sonunda yanılınan kelimenin geçtiği hikâye önerilsin ("Bu kelimeyi hikâyede gör"); yoksa yolculuktaki sıradaki durak.
       - (f) En sonda, yalnız araştırma: uygulaması olan kişi linkten doğrudan quize inebilir mi (Universal Links / App Links, Instagram içi tarayıcı dahil)?
-   18. **[ONAY BEKLİYOR, kod yazma] Yolculuk sayfası yenileme.** `raporlar/2026-12-24_yolculuk_sayfasi_incelemesi.md`. Şimdi yalnız: bugünkü sürümden (1.0.6) üç ekran görüntüsü (yeni okur 0/4, 1/4, hak bitmiş) ve son 28 günde sayfayı görüp aynı oturumda ilk hikâyeyi açanların oranı (iOS/Android).
+   18. **[ONAY BEKLİYOR, kod yazma] Yolculuk sayfası yenileme.** Son öneri: `raporlar/2026-12-24_yolculuk_arastirmasi.md` (inceleme: `..._yolculuk_sayfasi_incelemesi.md`, oradaki düz liste taslağı geçersiz). Şimdi yalnız: bugünkü sürümden (1.0.6) üç ekran görüntüsü (yeni okur 0/4, 1/4, hak bitmiş) ve son 28 günde sayfayı görüp aynı oturumda ilk hikâyeyi açanların oranı (iOS/Android).
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.

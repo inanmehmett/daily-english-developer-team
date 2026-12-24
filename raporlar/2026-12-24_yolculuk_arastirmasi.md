@@ -1,0 +1,27 @@
+# Yolculuk sayfası araştırması (24 Ara 2026) · ONAY BEKLİYOR
+Mehmet: "farklı teknolojiler, farklı animasyonlar, her şeye açığım. Amaç: kullanıcılar kalsın, okusun, satın alsın." Çalışan örnek: `2026-12-24_yasayan_yolculuk_ornek/index.html`.
+
+## Kanıt
+| Bulgu | Kaynak | Güven |
+|---|---|---|
+| Seri uzatma ekranına yeni animasyon: yeni öğrencide 7. gün kalma +%1,7 | blog.duolingo.com/how-duolingo-streak-builds-habit | Şirketin kendi deneyi |
+| Oyundan alınan hamle sayacı: kalmaya etkisi sıfır, asıl işe bağlı değildi | lennysnewsletter.com, How Duolingo reignited user growth | Şirketin kendi deneyi |
+| Başlamış gösterilen kart: tamamlama %34, boş kart %19 | Nunes ve Drèze 2006, J. Consumer Research | Saha deneyi (oto yıkama) |
+| Denemelerin %80–90'ı ilk gün başlıyor; 3 günlük deneme iptallerinin %55,4'ü ilk gün | RevenueCat ve Adapty 2026 raporları | Büyük veri, bize özgü değil |
+| Rive, Android paketine yaklaşık 14,8 MB ekledi (Wikipedia denemesi) | phabricator.wikimedia.org/T433250 | Tek ölçüm |
+| Dinleyerek okuma: anlamaya etkisi küçük; ikinci dilde kelimeye yararı olabilir, çalışma az | Clinton-Lisell 2023 | Meta-analiz |
+
+Yolculuk sayfasını yenilemenin tek başına kalmayı artırdığına dair yayımlanmış bir sayı bulunamadı.
+
+## Karar önerisi
+Flutter'ın kendi araçları (CustomPainter, Hero geçişi, gerekirse fragment shader). Yeni paket yok. Rive sonraya: ancak okuma arkadaşı konuşup tepki verecekse.
+1. Yol: sabahtan geceye değişen pastel manzara; geçilen yol dolu.
+2. Sıradaki hikâye büyük, yaşayan kart: lamba titrer, toz uçar, yağmur yağar. Efekt kapak başına küçük bir ayar (ışığın yeri ve türü); ayarı olmayan kapakta yalnız yavaş yakınlaşma.
+3. Kart dokununca okuma ekranına açılır.
+4. Bitirince okuma arkadaşı (okurun seçtiği avatar) yolda ilerler, sıradaki kart büyür. 2. durakta gözlük, sonda atkı: eşya kuralı aynen.
+5. Yol boş başlamaz: "ilk kelimeni öğrendin" (onboarding 1. adımdaki gerçek kelime dokunuşu; yapılmadıysa yazılmaz).
+6. Yolculuk sonunda Premium ve ücretsiz yol yan yana.
+Koşullar: hareket azaltma ayarında durağan; animasyon okumayı en çok 1,5 sn bekletir ve dokununca atlanır; eski Android'de akıcılık ölçülür.
+
+## Ölçü
+İlk metni açan %78, bitiren %53, A1 1→2 %65, 2→3 %38, ilk 7 günde deneme başlatan. Önce/sonra 28 gün.
