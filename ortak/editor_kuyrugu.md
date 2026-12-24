@@ -56,6 +56,16 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (b) Silinince okuma ilerlemesi, oturum ve günlük hak kayıtları da gidiyor mu? Gidiyorsa başlatan/bitiren sayılarımız ne kadar eksik olabilir?
       - (c) Aynı telefonda birden çok hesap (cihaz özeti, bildirim anahtarı): "geri dönmedi" sayılan okurların kaçı aynı telefonda yeni hesapla devam etmiş? Özellikle A1 2. duraktan sonra hakkı biten 12 ve geçmeyen toplam 22 okur.
       - (d) Silme izi yoksa öneri yaz: kişisel bilgi tutmayan günlük sayaç (tarih, hesap yaşı, misafir/üye, Premium). Kod yazılmaz.
+   11. **Hesabını silene sebep sor (Mehmet, 24 Ara 09:47: "Silen kullanıcıya sebep de soralım. Kuyruğa ekle").** Kod yaz, PR aç; birleştirme ve sürüm Mehmet'in ayrı "yap"ıyla. Bildirim işini ve 10. maddeyi bekletmez; 10(a) önce biter, çünkü silme akışında bugün ne olduğunu o gösterir.
+      - **Yer:** hesap silme ekranı, son onaydan ÖNCE tek adım. Yeni ekran yerine mevcut onay sayfasına eklenebiliyorsa öyle.
+      - **Silmeyi zorlaştırmaz:** cevap isteğe bağlı. Seçmeden de "Hesabımı sil" etkin. İndirim, ikna cümlesi, ikinci "emin misin" yok. Sebep gönderilemezse silme yine tamamlanır.
+      - **Başlık:** "Neden ayrılıyorsun?" **Alt satır:** "İstersen birini seç. Uygulamayı düzeltmemize yardım eder."
+      - **Seçenekler (tek seçim):** Hikâyeler seviyeme uymadı · Hikâyeler ilgimi çekmedi · Ücretsiz hikâye az geldi · Premium pahalı geldi · Bir sorun yaşadım · Başka hesapla devam edeceğim · Verilerimin silinmesini istiyorum · Başka bir sebep. İlk yedisi her açılışta karışık sırada, "Başka bir sebep" hep sonda (ilk şıkka yığılmayı önler). Metinler taslaktır; ekip turu PR'dan önce kesinleştirir.
+      - **Kayıt:** ayrı tablo, hesaba bağ YOK (UserId, e-posta, cihaz kimliği yazılmaz). Alanlar: gün, sebep (boş olabilir), hesap yaşı aralığı, misafir/üye, Premium evet/hayır, platform, bitirilen hikâye aralığı (0, 1, 2, 3-5, 6+). Serbest metin alanı yok: kişisel bilgi yazılabilir. Bu kayıt 10(d)'deki silme sayacının yerine de geçer; sebep seçilmese de satır yazılır. Test hesapları ayrılır.
+      - **Kontrol:** gizlilik metni bu anonim kaydı kapsıyor mu, kapsamıyorsa yaz. Premium okura "hesabı silmek mağaza aboneliğini iptal etmez" uyarısı bugün var mı; yoksa aynı PR'a ekle.
+      - **Admin:** haftalık toplam ve sebep dağılımı. 20 cevaptan önce karar çıkarılmaz.
+      - **Sınır:** uygulamayı kaldırana soramayız; telefon kaldırma anında ekran göstermez.
+   12. **Haftalık rapora iki satır (ekip):** Android `app_remove` ve App Store Connect "Deletions" (yalnız veri paylaşımına izin verenler), o haftanın indirmeleriyle yan yana.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.
