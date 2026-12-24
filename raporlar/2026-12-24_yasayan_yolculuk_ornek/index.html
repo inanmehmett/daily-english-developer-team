@@ -31,7 +31,7 @@ h1{margin:0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.4px
 <header>
 <h1>İlk yolculuğun</h1>
 <div id="bar"><i></i><i></i><i></i><i></i></div>
-<div id="sum">Yola çıktın, ilk kelimeni öğrendin</div>
+<div id="sum"></div>
 </header>
 <style>
 #road{position:relative;padding:22px 16px 40px;background:linear-gradient(#f9e3cc 0,#fbe8c9 16%,#cfe4ea 38%,#f6cfae 64%,#8d86b5 84%,#4a4c83 100%)}
@@ -107,7 +107,7 @@ const foxPic=()=>`t${n>=4?2:n>=2?1:0}.webp`;
 function draw(){
   document.querySelectorAll('#bar i').forEach((e,i)=>e.classList.toggle('on',i<n));
   const w=S.slice(0,n).reduce((a,s)=>a+s.w,0);
-  $('sum').textContent=n?`${n} hikâye, ${w} kelime`:'Yola çıktın, ilk kelimeni öğrendin';
+  $('sum').textContent=n?`${n} hikâye, ${w} kelime`:'';
   road.innerHTML=`<svg id="land" preserveAspectRatio="none"></svg><svg id="path"></svg>`+S.map((s,i)=>i===n?
   `<button class="hero ${wait?'wait':''}" id="now" data-a>${art(s,s.up)}<div class="veil"></div><div class="txt"><small>${wait?'Yarın açılır':'Sıradaki hikâye, 2 dakika'}</small><h2>${s.t}</h2><p>${s.p}</p><span class="go">${wait?'Premium’la şimdi oku':'Okumaya başla'}</span>${wait?'<span class="alt">Yarın hatırlat</span>':''}</div></button>`:
   `<div class="stop ${i<n?'done':''} ${i%2?'r':''}" style="${i%2?'margin-right':'margin-left'}:${i<n?34:18}px"><div class="pic" data-a style="background-image:url(${s.img}.jpg)"></div><div class="lab"><b>${s.t}</b>${i<n?'':`<span>${s.s}</span>`}</div></div>`).join('')+

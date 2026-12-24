@@ -41,7 +41,7 @@ Görsel: `2026-12-24_uzun_yolculuk_ve_odul.jpg`. Durak sayıları `JourneySeed.c
 - **Uzun yol:** bitenler tek satırda toplanır (dokununca açılır), sıradaki büyük kart, sonraki 2 hikâye kapaklı, kalanı numara, sonda ödül. Üstte "Çaya 6 hikâye kaldı". Manzara yolculuğun dünyası: kasaba, kafe sokağı, dünya şehirleri (önceki "deniz/şehir" fikrinin yerine).
 - **Ödül ekranı bulguları** (18 Ara cihaz görüntüleri + 1.0.6 kodu): kutu ve atkı kalın siyah çizgili, hayvanlar boyama tarzında: iki ayrı dil. Atkı kutudan `_ScarfPainter` çizimiyle çıkıp karın hizasına düşüyor. Android görüntüsünde kutu açılmadan avatar boş daire (yükleme mi, bilinçli mi: doğrulanacak). Açılış 3,4 sn; sonunda "Kullan / Şimdi değil" kararı var, sıradaki hedef yok.
 - **Öneri:** aynı boyama dilinde kutu; açılış en çok 1,5 sn; eşya doğrudan takılır (çıkarmak Eşyalarım'da); atkı uçan çizim değil, avatarın atkılı görseline yumuşak geçiş; ekran yeni yolculuğu ve onun ödülünü gösterir; "Arkadaşına göster" ile paylaşım.
-- **Asıl risk içerikte:** A1 başlangıç hikâyeleri 175–192 kelime, Kasabaya Yeni Geldi 384–487. İki katından fazla. 16 Aralık'ta köprüyü açan 0/18.
+- **Asıl risk içerikte:** A1 başlangıç hikâyeleri 175–192 kelime, Kasabaya Yeni Geldi 384–487. İki katından fazla. 16 Aralık'ta köprüyü açan 0/18. **Düzeltme (25 Ara):** bu sayı uzunluğun kanıtı değil; 1.0.4'te dizi durağı açılmıyordu, bkz. `2026-12-25_yolculuk_sayfasi_verisi.md`.
 
 ## Yolculuk ve ödül sözleri (24 Ara 23:49, Mehmet: "yolun sonu gibi ifadeleri gözden geçirelim") · öneri
 "Yolun sonu" bitiş ve ölüm çağrıştırır; "son durak" da aynı nedenle kullanılmaz. Fikir: okur okudukça ödül hazırlanır.
