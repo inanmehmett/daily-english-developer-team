@@ -120,6 +120,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (b) `LifecycleStageService` ve tutma hesabı aynı günleri sayıyor mu? Sayıyorsa aynı kural; kaç hesabın aşaması değişiyor, yaz.
       - (c) SALT OKUMA: Firebase'de 1 Ara'dan beri ilk kez açan kaç kişi, aynı dönemde açılan kaç hesap? Tanıtımı bitirmeden gidenleri panel göremiyor. PR gelir; canlı "yap" ile.
    21. **[ONAY BEKLİYOR, kod yazma] Keşfet, profil, belge ve sınav.** Öneri aynı raporda. Şimdi yalnız güncel sürümden ekran görüntüleri: Keşfet (misafir A1), profil (misafir ve kayıtlı), belge tanıtımı, belge kartı.
+   22. **[ERTELENDİ, kod yazma] Ücretsiz/Premium metin ayrımı (Mehmet, 25 Ara 00:34).** Metin düzeltmeleri bitip yeni metinler gelince gözden geçirilecek; o zamana kadar sınırlar ve günlük açma havuzu değişmez. Ölçüt: ücretsiz okurun ayda okuyabildiği toplam kelime; ücretsizler kısalardan. Rapor: `raporlar/2026-12-25_satin_alma_davranisi_ve_ucretsiz_sinir.md`.
 
 T00000000000000000000000. **[18 Ara 22:45 · EKİP KARARLARI, sürüm 1.0.6+53 için. Mehmet: kota %95, yayın bu gece]**
    1. **Pazarlama izni onay kutusu ve Profil'deki anahtar bu sürümde GİZLİ** (sabit/bayrak). Aydınlatma metni hukukçudan gelince açılır. Kampanya zaten İYS bekliyor; deneme sonu ekranının kendisi kalır.

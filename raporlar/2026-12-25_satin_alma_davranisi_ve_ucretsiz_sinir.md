@@ -1,4 +1,4 @@
-# Satın alma davranışı ve ücretsiz kısım (25 Aralık 2026) · TARTIŞMA, karar yok
+# Satın alma davranışı ve ücretsiz kısım (25 Aralık 2026) · ERTELENDİ (Mehmet, 25 Ara 00:34)
 **İsteyen:** Mehmet, 25 Ara 00:24: "ücretsiz kısmı çok tutmak istemiyorum. bu konuda tartışalım." **Kaynak:** panel (salt okuma, müşteri hesapları, hediye hariç), 1 Kasım – 25 Aralık. 867 hesap, 46 abonelik (36 deneme, 10 doğrudan), 23'ü en az bir kez ödedi. Sayılar küçük: yön gösterir, kanıt değil.
 
 | Abonelik ne zaman başladı | Kişi | Ödeyen |
@@ -44,3 +44,9 @@
 | Seçmek, sırayla devam | Kısmen ücretsiz | Premium |
 Teklif anı: ilk yolculuk bitince, atkıyla birlikte. Yalnız yeni hesaplara; kontrol grubu yok, önce/sonra 28 gün. Geri alma: 2. gün dönüş ya da bin hesaba düşen ödeme düşerse.
 İtiraz (Nassim): deneme → ödeme (%39) ve ilk 30 dakikadaki teklif, sınırdan daha büyük kaldıraç; aynı anda ikisi değişirse etki ayrışmaz.
+
+## Karar (Mehmet, 25 Ara 00:34): erteleme
+"Uzun hikâyeler seçilirse aylık okuma ihtiyacı giderilir. O yüzden … kısalardan seçmiştik. Bunları daha sonra gözden geçireceğiz, yeni metinler ve metinlerin düzeltilmesinden sonra."
+- Ücretsiz/Premium metin ayrımı ve bu rapordaki öneri (B), metin düzeltmeleri bitip yeni metinler gelene kadar UYGULANMAZ. Bugünkü sınırlar ve günlük açma havuzu (`IsDailyUnlock`) aynen kalır.
+- Gözden geçirirken ölçüt hikâye sayısı değil, **ücretsiz okurun ayda okuyabildiği toplam kelime**; ücretsiz metinler kısalardan seçilir.
+- Beklemesiz ilk yolculuk (PR #91) ayrı iştir: aynı 4 kısa hikâye, yalnız bekleme kalkar; Mehmet'in ayrı sözünü bekler.
