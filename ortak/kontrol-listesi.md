@@ -8,6 +8,11 @@
 - [ ] Hesap/XP sistemi, abonelik akışı bu sürümde test edildi mi?
 - [ ] App Store / Play Console politika ihlali riski taşıyan bir değişiklik var mı?
 
+## Yeni metin teslimi (kalıcı standart · Mehmet 25 Ara 2026)
+- [ ] Her cümlenin numaralı, hikâyenin bağlamına uygun Türkçesi var mı? Eksikse metin yayına girmez.
+- [ ] Cümle numaraları ve İngilizcesi yüklenen metinle birebir aynı mı?
+- [ ] Çeviriler metinle aynı anda mı yükleniyor (okur dokununca makine çevirisine kalmıyor mu)?
+
 ## Ürün / UX (Don Normal)
 - [ ] Onboarding akışı net mi, gereksiz sürtünme var mı?
 - [ ] Gamification mantığı tutarlı mı (XP, seviye, ödül)?

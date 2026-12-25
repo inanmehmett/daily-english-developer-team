@@ -51,6 +51,8 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    | 10 | **11** hesap silene sebep sor · **20** aktif gün | |
    | 11 | **10, 12, 13, 14** kalan okumalar ve betikler | 13 son listeyi bekler |
 
+   **[25 Ara 18:52 · Mehmet: "Bunlar tamamlanana kadar yeni kapsam açmayalım."] Eldeki iş bitince ÖNCE bu dördü, sırayla: 27 → 28 → 24 → 29. Her biri canlıda doğrulanmadan sonrakine geçilmez. 1073 sesi ayrı onay bekler: model, tek cümle için gerçek karakter/kredi tüketimi ve kalan kota yazılır, üretilmez. Bunlar bitene kadar bu bölüme yeni iş eklenmez.**
+
    **Tek sürüm:** 2, 3 ve 5–10'daki uygulama işleri aynı sürümde çıkar. **Mehmet'in son sözü beklenen yerler:** uygulama PR'larının birleşmesi ve mağazaya gönderme (önce bütün ekranların görüntüsü verilir), canlı metin/çeviri betikleri (13, 14), 1. sıra dışındaki sunucu yayınları, ücretli seslendirme. Bunlarda işi hazırla, bekletmeden sıradakine geç.
    Takılırsan Mehmet'e değil ekibe yaz: bu dosyada maddenin altına "SORU:".
 
@@ -169,7 +171,13 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - Uygulama tek klibi eksik metinde sesli okumayı bütünüyle gizliyor; metin ile ses arasını dakikalarla sınırla, gece yap. Cümle sayısı değişmez. Değişen cümledeki elle yazılmış kelime balonlarını ve quiz alıntılarını kontrol et. Yedek + geri alma: eski klip kayıtları da yedekte.
       - Bitince: üç metinde klip sayısı tam mı, 7 klip dinlendi mi (komşu cümleyle ses, hız), kelime zamanı var mı.
       - (c) **3. satır (1073) BEKLER: İngilizcesine de dokunma.** Ses ElevenLabs. Yalnız salt okuma: hesabın kalan karakter kotası ve plan. Ekibe yaz; Mehmet'e sorulacak.
-   29. **[İPTAL, yapma] Bağlamlı çeviri denemesi.** Mehmet, 25 Ara 18:08: "yapma. 66 dolarlık bütçe yok." Toplu çeviri üretimi de yok; DeepL'e deneme isteği atılmaz.
+   29. **[ONAYLANDI · Mehmet 25 Ara 18:52 (önceki iptalin yerine geçer) · 27, 28, 24'ten sonra] 207 cümlelik DeepL deneyi (A/B).** Mehmet: "Ek ücret oluşturma. Rastgele 50'yi ayrı raporla. Canlı çeviri kayıtlarına yazma."
+      - **Ön şart:** hesap ücretsiz plan (anahtar `:fx` ile bitiyor) ve kalan kota en az 100.000 karakter. Biri tutmuyorsa BAŞLAMA, ekibe yaz. İstek yalnız `api-free` adresine gider; 403/456'da ücretli adrese geçme, dur.
+      - **Örnek hazır, değiştirme:** `raporlar/2026-12-25_deepl_deneyi_ornek.csv` (107 hatalı, 50 doğru, 50 rastgele; tohum 20261225).
+      - **A:** bugünkü istek (yalnız cümle). **B:** aynı cümle + `context` = başlık + önceki 3 + sonraki 2 cümle. Başka ayar değişmez. Toplam 21.620 karakter (kotanın yaklaşık %4'ü).
+      - Sunucunun çeviri yolunu KULLANMA (kaydediyor). Ayrı betik; canlıdan yalnız okuma, çıktı yalnız dosyaya.
+      - **Kör çıktı:** `raporlar/2026-12-2x_deepl_deneyi_kor.csv`: no, metin_id, ingilizce, ceviri_1, ceviri_2; sıra her satırda kurayla. Anahtar ayrı dosyada (`…_anahtar.csv`). Harcanan karakter ve ortalama yanıt süresi raporda. Değerlendirmeyi ekip yapar, editör puanlamaz.
+      - **Önceden yazılan karar ölçütü:** B kabul edilir eğer hatalı 107'nin en az yarısı düzelirse, doğru 50'den en çok 2'si bozulursa ve rastgele 50'de anlam hatası A'dan azsa. Üç grup ayrı raporlanır.
       - **Yalnız salt okuma, 27 ile birlikte:** DeepL hesabının planı ve kotası (`/v2/usage`: `character_count`, `character_limit`; anahtar `:fx` ile bitiyorsa ücretsiz plan). Anahtarı rapora yazma. `DEEPL_ENDPOINT` canlıda tanımlı mı? 66 $ rakamı ücretli plan varsayımıydı, yanlış olabilir.
    25. **[SALT OKUMA, 23'ten önce] Denemeler neden ödemeye dönmüyor? (Mehmet, 25 Ara 12:35).** Kod yok, canlıya yazma yok, kimlik yok. Dayanak: `raporlar/2026-12-25_deneme_neden_odemeye_donmuyor.md`. Aynı dosyaya ekle:
       - (a) `UserFeedbacks`, kategori `cancel_reason`: seçenek başına sayı, varsa yazılan notlar (kişisel bilgi çıkarılır). Kart kaç kişiye gösterildi, kaçı cevapladı? Ölçülmüyorsa söyle.
