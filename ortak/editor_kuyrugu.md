@@ -62,7 +62,8 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    5. 28(b): gece betik, hemen ardından yalnız 7 Google klibi.
    6. 1073 (28(c), aşağıda).
    7. **31: yılbaşı bildirimleri (29 Ara canlıda).** Mehmet 25 Ara 23:42.
-   8. 30: bağlamlı çeviri.
+   8. **32: alt bar düzeltmeleri (uygulama).** Mehmet 26 Ara 00:50. 31'in kodu incelemeye gidince başla.
+   9. 30: bağlamlı çeviri.
    **[EKİP DOĞRULAMASI 25 Ara 22:35] 1 ve 2 TAMAM.** 1041'in üç metni canlıda doğru. 20 metinde paket 545 = manifest 545, farklı satır 0. **Sıradaki: 3 (#55 henüz birleşmedi), sonra 4.** 28(b) 4 canlıya çıkmadan ÇALIŞMAZ, "Ses üret"e kimse basmaz. 28(b) öncesi kayıtlı çeviri sayısı: 1030 = 3, 841 = 2, 1041 = 8; sonrası en çok 7, 3 ve 10 olmalı. 1073 kararı VERİLDİ (6. adım). 25 ve 23 yalnız gece saati beklenirken yapılabilir.
    **[EKİP İNCELEMESİ 25 Ara 23:25] 4 kabul.** #96 okundu: servisin çeviri üreten bağımlılığı yok, bu DeepL çağrısını saymaktan güçlü kanıt. **5, yani 28(b), Mehmet'in onayıyla şu adımlarla:**
       a. **Panel düğmesi kullanılmaz.** Panel satır sayar; eski 7 kayıt durduğu için "Eksik ses yok" deyip üretmez. Yol: komut satırı `generate-audio 1030 841 1041`, ses belirtmeden (atama değişmesin).
@@ -241,6 +242,25 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **Testler:** saat dilimi gün sınırı (31 Ara 23:30 / 1 Oca 00:30); seçilmiş saat; sabah başka bildirim gitmez; günü tamamlayana gitmez; söz verilene gitmez; hikâyesi olmayana gitmez; metin sınırları; 2 Oca'da her şey eski hâline döner. Her gün için okur başına en çok 1 gönderim.
       - **Canlıda `ignoreSchedule` ile tur ÇALIŞTIRILMAZ.** Kuru çalışma yalnız sayı verir: etkin okur, ara veren, söz nedeniyle dışarıda kalan, hikâyesi olmayan; üç örnek metin (kimliksiz).
       - **Ölçü (2 Oca):** gönderilen, dokunan, o gün hikâye başlatan ve bitiren; ara verenler ayrı satır; önceki iki haftanın aynı günleriyle yan yana. Kontrol grubu yok. Geri alma: listedeki iki satır silinir.
+   32. **[ONAYLANDI · Mehmet 26 Ara 00:50: "tamam yap." · 31'in kodu incelemeye gidince; 30'dan önce] Alt bar düzeltmeleri (uygulama, `chore/release-1.0.7-54` dalına PR).** Görseller, efekt videosu ve simgelerin SVG'leri: `raporlar/ekran_2026-12-26_alt_bar/` (1, 2 ve 3 onaylanan hâl; 0 yalnız bugünkü durum için). Yer: `lib/main.dart` `_GlobalBottomNav`, `_NavCountBadge`, `_ProfileAvatar`. **Kaydırınca küçülme efekti KALIYOR** (Mehmet 25 Ara 23:57: "efekt kalacak").
+      - **ÖNCE BU, yolculuk kartı oynamasın:** `home_page.dart`'ta `heroHeight` `bottomPadding`'e, o da barın o anki yüksekliğine bağlı. Hesaba göre bar küçülünce kart 28 pt'ye kadar uzuyor (13 mini 28, iPhone 15/16 23, 13/14 19; koddan hesaplandı, cihazda doğrula). Kart boyu ve sayfaların alt boşluğu her zaman AÇIK barın yüksekliğiyle hesaplansın; Keşfet, Kelime ve Profil'de de kayma olmasın.
+      - **Ölçüler (açık → küçük):**
+        | | Açık | Küçük |
+        |---|---|---|
+        | Bar yüksekliği / yan boşluk | 76 / 16 (aynı) | 52 / 30 (aynı) |
+        | Simge | 26 | 24 |
+        | Karakter | 30, gri halka yok | 28 |
+        | Seçili zemin | 66 × 58, r22 | 54 × 42, r22 |
+        | Rozet / yazısı | 17 / 10,5 | 15,5 / 9,5 |
+        | Yazı | 10,5, w600 (seçili w700), satır 13,5 | yok |
+        Dar ekranda (320–360) seçili zemin kendi sütununu aşmaz. "Ana Sayfa"daki y ve "Keşfet"teki ş kuyruğu kesilmez. Beş yazı aynı hizada.
+      - **Renk:** bar beyaz %90 · seçili zemin #FFEBD0 · seçili simge #FF9500 · seçili yazı #1D1D1F · pasif simge ve yazı #5F5F64 · sayı rozeti #C2410C, beyaz yazı. Profil seçiliyken karakterin çevresinde 2 pt turuncu halka. Yeni rozet noktası (kırmızı) kalır.
+      - **Simgeler (Material Symbols Rounded, 500; seçiliyken dolu):** Ana Sayfa `home`, Keşfet `menu_book`, Kelime `style`, Quiz `contact_support` (soru işaretli baloncuk; yazı kaybolunca Kelime'yle karışmasın). Yeni paket ekleme; SVG'leri kullan.
+      - **Efekt:** 240 ms aynı. Yazı ilk %40'ta tamamen silinir, yüksekliği ancak ondan sonra kapanır; harf ortadan kesilmez. Aynı yönde 24 pt kaydırmadan başlamaz (iki yönde de); sayfa başında bar her zaman açık. Telefonda "hareketi azalt" açıksa geçiş animasyonsuz.
+      - **Değişmeyecek:** beş sekme ve adları, dokunma alanları, rozet sayılarının mantığı, erişilebilirlik etiketleri, Quiz'in ayrı sayfa açması.
+      - **Testler:** bar küçülürken kart boyu ve kaydırma konumu değişmiyor; 10 pt kaydırmada bar küçülmüyor; beş yazı aynı hizada; 320, 360, 390 ve 430 genişlikte taşma yok.
+      - **Görüntü (ekip incelemesi):** 390 ve 360 genişlikte açık, küçük ve koyu kapak üstünde; Ana Sayfa, Keşfet, Profil seçili. Yolculuk kartının boyu iki hâlde yazılsın.
+      - **Bitiş:** ekip incelemeden birleştirme. Mehmet yeni ana sayfayı telefonunda denemeden önce hazır olmalı. **Mağazaya sürüm gönderilmez.**
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
