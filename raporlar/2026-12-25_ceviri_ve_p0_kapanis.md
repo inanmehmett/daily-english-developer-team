@@ -41,7 +41,8 @@ Takvim (TR saati): betik 23:24, üretim 23:26:25–23:27:16 (51 sn). Ekip incele
   - Hız (karakter/saniye) komşularla aynı aralıkta.
   - Baş ve sonda kesik yok.
   - Kulakla dinleme yapılmadı.
-- **AÇIK, kelime zamanı:** yeni 7 klipte kelime zamanı yok. Zaman ayrı bir adımda, `scripts/align-word-timings.py --apply --prod` ile yazılıyor (ücretsiz, yerelde çalışıyor). Kuru çalışmada 7 klibin 7'si doğrulamadan geçti. Canlıya yazma olduğu için Mehmet'in onayı bekleniyor.
+- **Kelime zamanı: KAPANDI.** Mehmet'in onayıyla metin metin `--reading-text-id` verilerek yazıldı. Kuru çalışma 4, 2, 2 klip; yazma da aynı sayılar, 0 red. Canlıda 8 klibin zamanı dolu (`forced-align`) ve sözcük sayıları cümlelerle tutuyor. Üç metinde zamansız klip 0.
+- **Önceki not, kelime zamanı:** yeni 7 klipte kelime zamanı yok. Zaman ayrı bir adımda, `scripts/align-word-timings.py --apply --prod` ile yazılıyor (ücretsiz, yerelde çalışıyor). Kuru çalışmada 7 klibin 7'si doğrulamadan geçti. Canlıya yazma olduğu için Mehmet'in onayı bekleniyor.
   - 841'de bu işten önce de zamansız olan bir klip var: 33123 (101. cümle, "When we found them."). Betik metin bazında çalıştığı için 841'de o klip de hizalanır.
 - **Yedek ve geri alma:** yedek tablolar `_Backup_P0Sentences_2026_12_25_Chapters`, `_Texts`, `_Clips`, `_Glosses`. Geri alma betiği `P0SentenceFixes_2026_12_25_REVERT.sql`; eski klip satırlarını da geri koyuyor.
 
@@ -76,7 +77,6 @@ Takvim (TR saati): betik 23:24, üretim 23:26:25–23:27:16 (51 sn). Ekip incele
 ElevenLabs bu istek için 73 değil **32** karakter düştü (`character-cost` başlığı da 32).
 
 ## Kalan işler
-1. Yeni 7 klibe kelime zamanı (onay bekliyor; yukarıda).
-2. Madde 30: bağlama göre çeviri (sunucu). 929/10 betiği hazırlanacak, çalıştırılmayacak.
-3. #95 cihaz denemesi (Mehmet).
-4. Veri dalları (`chore/sentence-translation-fix-173`, `chore/jane-eyre-intro-fix`, `chore/p0-sentence-fixes`, `chore/sentence-1073-fix`) gönderildi; PR açılmadı.
+1. Madde 30: bağlama göre çeviri (sunucu). 929/10 betiği hazırlanacak, çalıştırılmayacak.
+2. #95 cihaz denemesi (Mehmet).
+3. Veri dalları (`chore/sentence-translation-fix-173`, `chore/jane-eyre-intro-fix`, `chore/p0-sentence-fixes`, `chore/sentence-1073-fix`) gönderildi; PR açılmadı.
