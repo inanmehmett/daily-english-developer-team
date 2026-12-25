@@ -121,3 +121,12 @@ Yalnız okurun HENÜZ AÇMADIĞI hikâyede. Yarım hikâyede kanca gitmez; "Yar�
 | Yedek seri (sunucuya ulaşamayan telefon) | {n} günlük serin bugün bitmesin / … | {n} gündür okuyorsun 🔥 | Bugün de okursan {n+1}. gün. |
 
 **Çakışma:** sunucu, telefonda kurulu zili ve ilk bitiş hatırlatmasını bilmiyor; aynı gün iki bildirim olabilir. Çözüm: uygulama kurulan saati sunucuya yazar, sunucu o gün okuma, seri ve yeni hikâye bildirimi göndermez (deneme uyarısı hariç). Misafir hatırlatması o gün başka bildirim varsa ertesi güne kayar. Uygulama sürümüne kadar bu çakışma sürer.
+
+
+## Özel günler (Mehmet, 25 Ara 2026: "güzel plan")
+Kutlama mesajı değil, o güne ait bir hikâye daveti. Az gün: yılbaşı, 23 Nisan, bayramlar, 29 Ekim, 24 Kasım. Noel yok.
+| Gün | Başlık | Gövde |
+|---|---|---|
+| 31 Aralık 18.00 | Yılın son hikâyesi | {n} dakikalık. Geri sayıma yetişirsin. |
+| 1 Ocak 12.00 | Yılın ilk hikâyesi | Çayını al, {hikâye} hazır. |
+Kurallar ve yedek metinler: `editor_kuyrugu.md` madde 31. Sonraki aday: okurun kendi günleri (10. hikâye, 100. kelime, birinci yıl); ayrı karar.

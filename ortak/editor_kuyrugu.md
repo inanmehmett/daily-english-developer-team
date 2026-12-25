@@ -60,7 +60,8 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    4. **[CANLIDA · 25 Ara 22:47: #96 birleşti, Railway f2d97e4b SUCCESS, /health 200. Ses üretimi artık yalnız kayıtlı çeviriyi okur; `AudioManifestService` çeviri üreten servise bağlı değil. Test `AudioGenerationNoTranslationTests`: üretim öncesi/sonrası çeviri satırları aynı + çeviri bağımlılığı yok. Tüm sunucu testleri 2380 geçti, 3 atlandı.]** Ses üretimi çeviri üretmesin (28'in altındaki sunucu PR'ı). **Otomatik test şart:** ses üretiminden önce ve sonra çeviri kayıtları birebir aynı, DeepL çağrısı 0. Testler temizse canlıya al.
    5. 28(b): gece betik, hemen ardından yalnız 7 Google klibi.
    6. 1073 (28(c), aşağıda).
-   7. 30: bağlamlı çeviri.
+   7. **31: yılbaşı bildirimleri (29 Ara canlıda).** Mehmet 25 Ara 23:42.
+   8. 30: bağlamlı çeviri.
    **[EKİP DOĞRULAMASI 25 Ara 22:35] 1 ve 2 TAMAM.** 1041'in üç metni canlıda doğru. 20 metinde paket 545 = manifest 545, farklı satır 0. **Sıradaki: 3 (#55 henüz birleşmedi), sonra 4.** 28(b) 4 canlıya çıkmadan ÇALIŞMAZ, "Ses üret"e kimse basmaz. 28(b) öncesi kayıtlı çeviri sayısı: 1030 = 3, 841 = 2, 1041 = 8; sonrası en çok 7, 3 ve 10 olmalı. 1073 kararı VERİLDİ (6. adım). 25 ve 23 yalnız gece saati beklenirken yapılabilir.
    **[EKİP İNCELEMESİ 25 Ara 23:25] 4 kabul.** #96 okundu: servisin çeviri üreten bağımlılığı yok, bu DeepL çağrısını saymaktan güçlü kanıt. **5, yani 28(b), Mehmet'in onayıyla şu adımlarla:**
       a. **Panel düğmesi kullanılmaz.** Panel satır sayar; eski 7 kayıt durduğu için "Eksik ses yok" deyip üretmez. Yol: komut satırı `generate-audio 1030 841 1041`, ses belirtmeden (atama değişmesin).
@@ -222,6 +223,23 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **Kör çıktı:** `raporlar/2026-12-2x_deepl_deneyi_kor.csv`: no, metin_id, ingilizce, ceviri_1, ceviri_2; sıra her satırda kurayla. Anahtar ayrı dosyada (`…_anahtar.csv`). Harcanan karakter ve ortalama yanıt süresi raporda. Değerlendirmeyi ekip yapar, editör puanlamaz.
       - **Önceden yazılan karar ölçütü:** B kabul edilir eğer hatalı 107'nin en az yarısı düzelirse, doğru 50'den en çok 2'si bozulursa ve rastgele 50'de anlam hatası A'dan azsa. Üç grup ayrı raporlanır.
       - **Yalnız salt okuma, 27 ile birlikte:** DeepL hesabının planı ve kotası (`/v2/usage`: `character_count`, `character_limit`; anahtar `:fx` ile bitiyorsa ücretsiz plan). Anahtarı rapora yazma. `DEEPL_ENDPOINT` canlıda tanımlı mı? 66 $ rakamı ücretli plan varsayımıydı, yanlış olabilir.
+   31. **[ONAYLANDI · Mehmet 25 Ara 23:42: "güzel plan. hemen planla ve kuyruğa ekle. yeni yıldan önce yayına girmeliyiz." · TARİHLİ İŞ: 28 bitince, 30'dan ÖNCE] Yılbaşı bildirimleri (yalnız sunucu).** Uygulama sürümü ve uygulama içi kutlama bu işin parçası DEĞİL.
+      - **Takvim:** 27 Ara PR hazır · 28 Ara ekip incelemesi · **29 Ara canlıda** · 30 Ara kuru çalışma + Mehmet'in telefonuna tek deneme · 31 Ara ve 1 Oca gönderim · 2 Oca rapor. 29 Ara akşamı canlıda değilse ekibe yaz, son gün riskli yayın yapma.
+      - **Metin** (sınırlar: başlık ≤22, gövde ≤60):
+        | Okurun yerel günü | Varsayılan saat | Başlık | Gövde |
+        |---|---|---|---|
+        | 31 Ara | 18.00 | Yılın son hikâyesi | Süre 1–5 dk ise "{n} dakikalık. Geri sayıma yetişirsin."; değilse "{hikâye} hazır. Geri sayıma yetişirsin." |
+        | 1 Oca | 12.00 | Yılın ilk hikâyesi | "Çayını al, {hikâye} hazır." |
+        Ad sığmazsa "Hikâyen hazır. Geri sayıma yetişirsin." ve "Çayını al, hikâyen hazır." {n} hikâyenin gerçek süresi; sabit "2" yazılmaz. Türkçe hikâye adı. Premium, indirim, "kutlu olsun" yok.
+      - **Hikâye:** okurun o gün gerçekten açabildiği (`LoadTodaysStoriesAsync`). Yarım kalan 5 dakikadan kısaysa o, değilse sıradaki. Açabildiği hikâye yoksa bildirim gitmez.
+      - **Saat:** okur kendi saatini seçtiyse o saat; seçmediyse tablodaki. 09–23 sessiz saat kuralı aynı.
+      - **Günde en çok 1:** özel gün adayı olan okura o gün başka tür (seri, okuma saati, kelime, quiz…) GİTMEZ; yoksa sabah giden bildirim akşamki hakkı yer. Yalnız deneme uyarısı önde kalır. O gün günü tamamlamış okura gitmez.
+      - **Kime:** bildirimi açık okurlar + son 60 günde etkin olup ara verenler. Üç cevapsız sınırı ve aynı hikâyeye iki bildirim sınırı bu iki gün için uygulanmaz. **Söz tutulur:** "son bildirim" metninde gerçekten susacağımızı YAZDIĞIMIZ okura gitmez; o cümleyi içermeyen sürümü alana gidebilir (`LastNoticeVariants` sürüm sürüm bakılsın). Pazarlama izni kuralı ve kategori tercihi aynen.
+      - **Dokununca:** hikâyenin kapağı açılsın. Yayındaki eski sürümler yeni bildirim adını tanımaz; veri yükünde bilinen `win_back` + hikâye kimliği kullanılsın, kayıtta tür ayrı görünsün.
+      - **Kalıcı yapı:** tarih, saat, başlık, gövde tek küçük listede (özel günler). Sonraki gün için yalnız satır eklenir. Yeni tablo ya da panel yok.
+      - **Testler:** saat dilimi gün sınırı (31 Ara 23:30 / 1 Oca 00:30); seçilmiş saat; sabah başka bildirim gitmez; günü tamamlayana gitmez; söz verilene gitmez; hikâyesi olmayana gitmez; metin sınırları; 2 Oca'da her şey eski hâline döner. Her gün için okur başına en çok 1 gönderim.
+      - **Canlıda `ignoreSchedule` ile tur ÇALIŞTIRILMAZ.** Kuru çalışma yalnız sayı verir: etkin okur, ara veren, söz nedeniyle dışarıda kalan, hikâyesi olmayan; üç örnek metin (kimliksiz).
+      - **Ölçü (2 Oca):** gönderilen, dokunan, o gün hikâye başlatan ve bitiren; ara verenler ayrı satır; önceki iki haftanın aynı günleriyle yan yana. Kontrol grubu yok. Geri alma: listedeki iki satır silinir.
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
