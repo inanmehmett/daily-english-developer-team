@@ -61,6 +61,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    5. 28(b): gece betik, hemen ardından yalnız 7 Google klibi.
    6. 1073 (28(c), aşağıda).
    7. 30: bağlamlı çeviri.
+   **[EKİP DOĞRULAMASI 25 Ara 22:35] 1 ve 2 TAMAM.** 1041'in üç metni canlıda doğru. 20 metinde paket 545 = manifest 545, farklı satır 0. **Sıradaki: 3 (#55 henüz birleşmedi), sonra 4.** 28(b) 4 canlıya çıkmadan ÇALIŞMAZ, "Ses üret"e kimse basmaz. 28(b) öncesi kayıtlı çeviri sayısı: 1030 = 3, 841 = 2, 1041 = 8; sonrası en çok 7, 3 ve 10 olmalı. 1073 kararı VERİLDİ (6. adım). 25 ve 23 yalnız gece saati beklenirken yapılabilir.
    **Mağazaya hiçbir şey gönderme.** Yeni ana sayfa gerçek telefonda Mehmet'le birlikte değerlendirilecek.
    **Bitiş raporu:** `raporlar/2026-12-2x_ceviri_ve_p0_kapanis.md`. Her iş için canlı doğrulama; değişen kayıtların sayısı ve kimlikleri; yedek tablo ve geri alma betiği; DeepL, Google ve ElevenLabs tüketimi (önce / sonra / kalan); kalan işler.
 
