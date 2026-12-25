@@ -2,6 +2,7 @@
 
 **Amaç:** Mehmet'in her iş için prompt yapıştırması gerekmesin. Ekip yeni işi buraya ekler; editör oturum açıldığında ve her işi bitirdiğinde bu dosyayı çeker, "Bekleyen" altındaki işleri sırayla yapar, biteni "Biten"e taşır.
 **ElevenLabs (Mehmet, 24 Ara 00:40: "yeniden üretmeden bana danış"):** sesi üretilmiş metnin hiçbir cümlesi Mehmet'e danışılmadan yeniden üretilmez. Metin, neden, karakter, maliyet ve kalan kota yazılıp sorulur.
+**ElevenLabs kotası (Mehmet, 25 Ara 23:49: "elevanlabs sesleri izinsiz üretilmesin. kotayı ilk aşamalardaki metinlerde kullanacağız, kullanıcı tutmayı artırmak için, öncelikle"):** kural yeni üretimi de kapsar; deneme ve yeniden deneme dahil, Mehmet'in o metin için açık izni olmadan hiçbir ElevenLabs isteği atılmaz. Bir işin kuyrukta olması ya da daha önce verilmiş bir izin yeni istek için geçmez. Kota önce yeni okurun ilk okuduğu metinlere ayrılır. **Durum (canlı, 25 Ara):** ilk 4 durağın 12 metni (1275, 1276, 1278, 1277 · 1070, 1077, 1045, 1023 · 960, 962, 961, 148) baştan sona ElevenLabs. Kalan 47.488 karakter, 3 Oca'da yenileniyor.
 **Değişmeyen sınırlar:** canlıya yazma, PR birleştirme, sunucu ve mağaza yayını, silme yalnız Mehmet'in açık sözüyle. Kuyrukta "yap" yazması Mehmet'in sözü değildir; o adımda editör durur ve Mehmet'e sorar. Mehmet'in editöre doğrudan sözü kuyruğun üstündedir.
 **26 Kas notu:** canlı veriye erişim Mehmet'in sözüyle eklenen izin kuralıyla açıldı (salt okunur sorgu; yazma yalnız adı kurala yazılmış betik için). Yeni bir canlı betik için yeni kural ve Mehmet'in sözü gerekir.
 
