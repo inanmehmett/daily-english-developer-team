@@ -53,6 +53,17 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
 
    **[25 Ara 18:52 · Mehmet: "Bunlar tamamlanana kadar yeni kapsam açmayalım."] Eldeki iş bitince ÖNCE bu dördü, sırayla: 27 → 28 → 24 → 29. Her biri canlıda doğrulanmadan sonrakine geçilmez. 1073 sesi ayrı onay bekler: model, tek cümle için gerçek karakter/kredi tüketimi ve kalan kota yazılır, üretilmez. Bunlar bitene kadar bu bölüme yeni iş eklenmez.** **HATIRLATMA (25 Ara 20:40): 19(b) incelemesindeki iki düzeltmeden sonra sıradaki iş 19(c) DEĞİL, 27. 19(c) ve sonrası, 27 → 28 → 24 → 29 bitince.**
 
+   **[ONAYLI SIRA · Mehmet 25 Ara 21:24 · yukarıdaki sıranın yerine geçer]** Biri canlıda doğrulanmadan sonrakine geçme.
+   1. 28(a) betiğini çalıştır.
+   2. #95'i birleştir, canlıya al; 20 metinde paket = manifest çeviri sayısı.
+   3. #55'i sürüm dalına birleştir; bütün testler yeniden.
+   4. Ses üretimi çeviri üretmesin (28'in altındaki sunucu PR'ı). **Otomatik test şart:** ses üretiminden önce ve sonra çeviri kayıtları birebir aynı, DeepL çağrısı 0. Testler temizse canlıya al.
+   5. 28(b): gece betik, hemen ardından yalnız 7 Google klibi.
+   6. 1073 (28(c), aşağıda).
+   7. 30: bağlamlı çeviri.
+   **Mağazaya hiçbir şey gönderme.** Yeni ana sayfa gerçek telefonda Mehmet'le birlikte değerlendirilecek.
+   **Bitiş raporu:** `raporlar/2026-12-2x_ceviri_ve_p0_kapanis.md`. Her iş için canlı doğrulama; değişen kayıtların sayısı ve kimlikleri; yedek tablo ve geri alma betiği; DeepL, Google ve ElevenLabs tüketimi (önce / sonra / kalan); kalan işler.
+
    **Tek sürüm:** 2, 3 ve 5–10'daki uygulama işleri aynı sürümde çıkar. **Mehmet'in son sözü beklenen yerler:** uygulama PR'larının birleşmesi ve mağazaya gönderme (önce bütün ekranların görüntüsü verilir), canlı metin/çeviri betikleri (13, 14), 1. sıra dışındaki sunucu yayınları, ücretli seslendirme. Bunlarda işi hazırla, bekletmeden sıradakine geç.
    Takılırsan Mehmet'e değil ekibe yaz: bu dosyada maddenin altına "SORU:".
 
@@ -181,9 +192,12 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (b) 1, 2, 4, 5, 9. satır (1030, 841, 1041): İngilizce cümle + yeni Türkçe çevirisi AYNI betikte. Ardından hemen, metnin bugünkü Google sesiyle yalnız değişen 7 klip (562 karakter). Başka klip üretilmemeli: üretimden önce `audio-status` çalıştır, eksik sayısı beklenenden fazlaysa DUR, yaz.
       - Uygulama tek klibi eksik metinde sesli okumayı bütünüyle gizliyor; metin ile ses arasını dakikalarla sınırla, gece yap. Cümle sayısı değişmez. Değişen cümledeki elle yazılmış kelime balonlarını ve quiz alıntılarını kontrol et. Yedek + geri alma: eski klip kayıtları da yedekte.
       - Bitince: üç metinde klip sayısı tam mı, 7 klip dinlendi mi (komşu cümleyle ses, hız), kelime zamanı var mı.
-      - (c) **3. satır (1073) BEKLER: İngilizcesine de dokunma.** Ses ElevenLabs. Yalnız salt okuma: hesabın kalan karakter kotası ve plan. Ekibe yaz; Mehmet'e sorulacak.
+      - (c) **[ONAYLANDI · Mehmet 25 Ara 21:24: "yalnızca onaylanan 73 karakterlik ElevenLabs ses üretimine izin veriyorum. Ek üretim veya yeniden deneme gerekirse önce bildir."] 1073, 27. cümle.**
+        - Yeni metin: `Twenty-three families, standing in straight lines, smiling at the camera.` Türkçesi: `Düz sıralar hâlinde durmuş, kameraya gülümseyen yirmi üç aile.`
+        - **TEK istek, 73 karakter.** Metnin bugünkü sesi, modeli ve ayarları. Otomatik yeniden deneme KAPALI. Hata, zaman aşımı ya da kötü sonuç olursa dur ve yaz; ikinci istek atma. Kotayı istekten önce ve sonra oku.
+        - Önce sesi üret, dosyayı denetle (komşu cümlelerle ses düzeyi, hız, baş ve son kesik mi, kelime zamanı). Temizse İngilizce, Türkçe ve klip kaydı TEK betikte birlikte değişsin; böylece dinleme hiç kapanmaz. Yedek + `_REVERT`. Temiz değilse canlıya dokunma.
    29. **[YAPILDI 25 Ara gece: 207/207, 21.620 karakter, ücretsiz plan; kör dosya ve anahtar `raporlar/` altında; değerlendirme ekipte]** **[ONAYLANDI · Mehmet 25 Ara 18:52 (önceki iptalin yerine geçer) · 27, 28, 24'ten sonra] 207 cümlelik DeepL deneyi (A/B).** Mehmet: "Ek ücret oluşturma. Rastgele 50'yi ayrı raporla. Canlı çeviri kayıtlarına yazma."
-      - **[SONUÇ 25 Ara 21:40]** B kazandı, üç ölçüt de tuttu: `raporlar/2026-12-25_deepl_deneyi_sonuc.md`. Sunucuda B'ye geçiş AYRI KARAR, Mehmet'in sözünü bekliyor; kod yazma.
+      - **[SONUÇ 25 Ara 21:40]** B kazandı, üç ölçüt de tuttu: `raporlar/2026-12-25_deepl_deneyi_sonuc.md`. Sunucuda B'ye geçiş onaylandı: madde 30.
       - **Ön şart:** hesap ücretsiz plan (anahtar `:fx` ile bitiyor) ve kalan kota en az 100.000 karakter. Biri tutmuyorsa BAŞLAMA, ekibe yaz. İstek yalnız `api-free` adresine gider; 403/456'da ücretli adrese geçme, dur.
       - **Örnek hazır, değiştirme:** `raporlar/2026-12-25_deepl_deneyi_ornek.csv` (107 hatalı, 50 doğru, 50 rastgele; tohum 20261225).
       - **A:** bugünkü istek (yalnız cümle). **B:** aynı cümle + `context` = başlık + önceki 3 + sonraki 2 cümle. Başka ayar değişmez. Toplam 21.620 karakter (kotanın yaklaşık %4'ü).
@@ -191,6 +205,16 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **Kör çıktı:** `raporlar/2026-12-2x_deepl_deneyi_kor.csv`: no, metin_id, ingilizce, ceviri_1, ceviri_2; sıra her satırda kurayla. Anahtar ayrı dosyada (`…_anahtar.csv`). Harcanan karakter ve ortalama yanıt süresi raporda. Değerlendirmeyi ekip yapar, editör puanlamaz.
       - **Önceden yazılan karar ölçütü:** B kabul edilir eğer hatalı 107'nin en az yarısı düzelirse, doğru 50'den en çok 2'si bozulursa ve rastgele 50'de anlam hatası A'dan azsa. Üç grup ayrı raporlanır.
       - **Yalnız salt okuma, 27 ile birlikte:** DeepL hesabının planı ve kotası (`/v2/usage`: `character_count`, `character_limit`; anahtar `:fx` ile bitiyorsa ücretsiz plan). Anahtarı rapora yazma. `DEEPL_ENDPOINT` canlıda tanımlı mı? 66 $ rakamı ücretli plan varsayımıydı, yanlış olabilir.
+   30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
+      - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
+      - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
+      - **Okuma sırası:** önce metne özel kayıt, sonra bugünkü ortak kayıt, ikisi de yoksa bağlamla üret. Dolu kayıt hiçbir yolda ezilmez; 173 çeviri olduğu gibi kalır. Cümle çevirisi, `manifest`, indirme paketi ve paketin sürüm hesabı AYNI ortak yardımcıyı kullansın; biri eksik kalırsa okur iki yerde iki çeviri görür.
+      - Cümle o metinde bulunamazsa (ör. quiz sorusu) bugünkü davranış. `readingTextId` göndermeyen çok eski uygulamada çeviri gösterilir ama KAYDEDİLMEZ; yoksa bağlamsız kayıt iyi çevirinin önünü keser.
+      - Toplu üretim YOK. Yalnız `api-free` adresi; 403'te ücretli adrese geçiş kapansın. 456'da okura bugünkü boş davranış, yeniden deneme yok.
+      - Testler: aynı cümle iki metinde iki ayrı çeviri alır; ortak kayıt varken DeepL çağrılmaz ve kayıt değişmez; üç okuma yolu aynı çeviriyi verir; bağlam istek içinde gider.
+      - **İlk 100:** yayından sonraki ilk 100 otomatik çeviri dosyaya: metin, cümle no, önceki ve sonraki cümle, İngilizce, Türkçe, tarih. Kullanıcı bilgisi yok. 25 olunca ara dosya, 100 olunca tamamı; değerlendirme ekipte. Son 7 günde kelimeler dahil 49 DeepL isteği vardı, 100 cümle haftalar sürebilir.
+      - Geri alma: tek commit revert. Metne özel kayıtlar eski kodda görünmez, zarar vermez.
+      - 929/10 ("I will." → "Varırım.") bu yapıyla mümkün olur; betiği hazırla, ÇALIŞTIRMA.
    25. **[SALT OKUMA, 23'ten önce] Denemeler neden ödemeye dönmüyor? (Mehmet, 25 Ara 12:35).** Kod yok, canlıya yazma yok, kimlik yok. Dayanak: `raporlar/2026-12-25_deneme_neden_odemeye_donmuyor.md`. Aynı dosyaya ekle:
       - (a) `UserFeedbacks`, kategori `cancel_reason`: seçenek başına sayı, varsa yazılan notlar (kişisel bilgi çıkarılır). Kart kaç kişiye gösterildi, kaçı cevapladı? Ölçülmüyorsa söyle.
       - (b) 1 Kasım'dan beri bütün müşteri denemeleri (36), kişi başı satır: platform, kayıttan kaç dakika sonra başladı, önce bitirdiği hikâye, kapatma saati, yeniden açma, sonuç (ödedi / kapattı / ödeme alınamadı / sürüyor). `kuyruk52_olcum.md` tanımları.
