@@ -142,7 +142,7 @@ Her teslim edilen metni okuma deneyimi açısından kör değerlendirmeden geçi
 7. **Metin:** Düz paragraflar. Ara başlık yalnız bilgi metinlerinde ve `### ` ile. Düz tırnak (") kullanılsın.
 8. **Quiz:** 5 soru; 4 çoktan seçmeli (biri tek kelimelik boşluk doldurma) ve 1 doğru/yanlış. Her sorunun açıklaması metinden birebir alıntı ya da "neden" sorularında tek Türkçe cümle.
 9. **Kelime tablosu:** Kelime, Türkçesi, metinden örnek, `WordLevel` (A1–C2).
-10. **Türkçe çeviri:** A1 ve A2 metinlerde, aynı paragraf yapısıyla.
+10. **Türkçe çeviri (25 Ara 2026'da güncellendi):** bütün seviyelerde, **cümle cümle ve numaralı**. Her cümle hikâyenin bağlamıyla çevrilir. Metin yayına bu çevirilerle birlikte girer; okur dokununca makine çevirisine kalmaz. Neden: `raporlar/2026-12-25_ceviri_sistemi_kok_neden_ve_plan.md`.
 11. **Kapak tarifi:** Dikey (3:4).
 12. **Yapay zekâ izi kontrolü (Mehmet onayı, 10 Ara):** Aynı planı yapay zekâ ustalardan 0.1–0.3 puan düşük yazıyor (dört klasikle kör deney). Kaybettiren dört iz, teslimden önce metnin tamamında aranır ve temizlenir:
     - **Alt metni açıklama:** Diyalogda ya da eylemde zaten görülen şeyi anlatıcı bir de söylemesin ("It was clear that…", "She realised that…", sonu özetleyen son cümle).
