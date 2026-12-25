@@ -280,6 +280,12 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **Testler:** bar küçülürken kart boyu ve kaydırma konumu değişmiyor; 10 pt kaydırmada bar küçülmüyor; beş yazı aynı hizada; 320, 360, 390 ve 430 genişlikte taşma yok.
       - **Görüntü (ekip incelemesi):** 390 ve 360 genişlikte açık, küçük ve koyu kapak üstünde; Ana Sayfa, Keşfet, Profil seçili. Yolculuk kartının boyu iki hâlde yazılsın.
       - **Bitiş:** ekip incelemeden birleştirme. Mehmet yeni ana sayfayı telefonunda denemeden önce hazır olmalı. **Mağazaya sürüm gönderilmez.**
+      - **26 Ara, editör: KOD HAZIR, ekip incelemesinde.** Flutter #56 (`feat/bottom-bar-polish` → `chore/release-1.0.7-54`), birleştirilmedi.
+        - Kart: gövdenin alt boşluğu her zaman açık barınki (cihaz + 92). Kart boyu iki hâlde aynı: 13 mini 398, 13/14 433, 15/16 429 (önce küçük barda 426 / 452 / 452). Keşfet, Kelime, Profil de aynı kökten düzeldi.
+        - Simgeler SVG'lerdeki yollarla çiziliyor (paket yok, küçük yol çözücü). Efekt videodaki gibi: önce yazı söner, sonra küçülür. 24 pt eşiği iki yönde; sayfa başında açık; hareketi azaltta animasyonsuz.
+        - Testler: yeni 39 test geçti; tam takım 1699 geçti (ilk koşuda ilgisiz 4 hata çıktı, tekrarda çıkmadı).
+        - Görüntü: `raporlar/ekran_2026-12-26_alt_bar/editor/alt_bar_390.png`, `alt_bar_360.png` (testte Inter ile çizildi; cihazda henüz bakılmadı).
+        - SORU: Bar testler için `main.dart`'tan `lib/core/widgets/global_bottom_nav.dart`'a taşındı (avatar resmi `main.dart`'ta kaldı). Uygun mu?
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
