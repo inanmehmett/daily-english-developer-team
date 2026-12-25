@@ -39,7 +39,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    Bir iş bitip doğrulanmadan sonrakine geçilmez. Her iş ayrı PR; sonuç buraya tek satır ve `raporlar/` altına.
    | Sıra | İş | Not |
    |---|---|---|
-   | 1 | **15(b)** beklemesiz ilk yolculuk, sunucu PR #91 | Test takımı temizse birleştir ve canlıya al; önce geri alma yolunu yaz. Sonra test hesabıyla 1→4 aynı gün açılıyor mu bak. Sayılar iki hafta sonra |
+   | 1 | **15(b)** beklemesiz ilk yolculuk, sunucu PR #91 | Test takımı temizse birleştir ve canlıya al; önce geri alma yolunu yaz. Sonra test hesabıyla 1→4 aynı gün açılıyor mu bak. Sayılar iki hafta sonra  **[25 Ara: canlıda; geri alma yolu raporda (tek commit revert, veri yok). Yayından sonra 2 açılış, ikisi 1. durak, hak harcamadı. 2.–4. durak açan henüz yok; 26 Ara akşamı tekrar bakılır.]** |
    | 2 | **16** bildirimden açılan ekran geri dönüyor | |
    | 3 | **19(a)** yanlış "iki kat hızlı" sözü | Başka yerde geçiyorsa hepsi |
    | 4 | **17(a)** quiz kelimeleri ve paylaşım sayıları | Salt okuma; dosya ekibe |

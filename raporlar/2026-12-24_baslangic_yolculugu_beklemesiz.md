@@ -69,3 +69,8 @@ Bekleyiş: başlangıç yolculuğunun 1–3. durağı bitti, sıradaki durak ayn
 ## Mehmet'ten beklenen
 1. (b) değişikliği canlıya alınsın mı? Sunucu yayını yeterli, sürüm gerekmiyor.
 2. A1 1275 ilk metin olarak kalsın mı? Bitirme oranı en düşük olan bu (%69); 1070 %92.
+
+## (b) Canlıda, 25 Ara (PR #91, `836a844d`)
+**Geri alma yolu:** tek commit, veri değişikliği yok. `git revert 836a844d` → PR → testler → birleştir; Railway otomatik yayınlar. Bu arada yazılan `FreeTextUnlocks` satırları (`CountsTowardDailyAllowance=false`) geçerli kalır: hak sayacı bu satırları zaten saymıyor, geri almada silinmesi gerekmez. Uygulama sürümü gerekmez.
+
+**İlk canlı veri (25 Ara 03:30 TR):** yayından sonra 2 açılış, ikisi de müşteri, ikisi de `starter-b1` 1. durak (960), ikisi de `CountsTowardDailyAllowance=false`. Bu doğru: 1. durak eskiden de hak harcamıyordu. **1→4 aynı gün henüz görülmedi**; 2.–4. durak açan kimse yok. Canlıda test hesabı açılmadı (canlıya yazma). Kontrol: 26 Ara akşamı aynı sorgu, sonra iki hafta sonra (8 Oca) bitiren sayıları.
