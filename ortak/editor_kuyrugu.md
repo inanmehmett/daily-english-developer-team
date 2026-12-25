@@ -62,6 +62,14 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    6. 1073 (28(c), aşağıda).
    7. 30: bağlamlı çeviri.
    **[EKİP DOĞRULAMASI 25 Ara 22:35] 1 ve 2 TAMAM.** 1041'in üç metni canlıda doğru. 20 metinde paket 545 = manifest 545, farklı satır 0. **Sıradaki: 3 (#55 henüz birleşmedi), sonra 4.** 28(b) 4 canlıya çıkmadan ÇALIŞMAZ, "Ses üret"e kimse basmaz. 28(b) öncesi kayıtlı çeviri sayısı: 1030 = 3, 841 = 2, 1041 = 8; sonrası en çok 7, 3 ve 10 olmalı. 1073 kararı VERİLDİ (6. adım). 25 ve 23 yalnız gece saati beklenirken yapılabilir.
+   **[EKİP İNCELEMESİ 25 Ara 23:25] 4 kabul.** #96 okundu: servisin çeviri üreten bağımlılığı yok, bu DeepL çağrısını saymaktan güçlü kanıt. **5, yani 28(b), Mehmet'in onayıyla şu adımlarla:**
+      a. **Panel düğmesi kullanılmaz.** Panel satır sayar; eski 7 kayıt durduğu için "Eksik ses yok" deyip üretmez. Yol: komut satırı `generate-audio 1030 841 1041`, ses belirtmeden (atama değişmesin).
+      b. **Kod #96'lı `master`'dan çalışsın.** `chore/p0-sentence-fixes` dalı #96'dan eski; oradan çalışırsa 1.553 cümle yine DeepL'e gider. `git merge-base --is-ancestor` ile doğrula.
+      c. **Depo canlı R2 olsun, betikten ÖNCE doğrula (salt okuma).** `AUDIO_STORAGE_PROVIDER` yoksa varsayılan `local`. O durumda bütün dosyalar "yok" sayılır, 1.568 klibin tamamı yeniden üretilir ve canlıya çalışmayan adresler yazılır. Kontrol: sağlayıcı `local` değil ve üç metinden birer klip `ExistsAsync` = true. Google anahtarı da tanımlı olsun.
+      d. Betiği çalıştır. Hemen `audio-status 1030 841 1041`: eksik **tam 4, 1, 2** olmalı. Başka sayı çıkarsa ÜRETME, `_REVERT` çalıştır, yaz.
+      e. Üret. Sonra `audio-status`: eksik 0. Yenilenen klip tam 7, diğer kliplerin kimliği ve adresi aynı. 15 dakikada tamamlanmazsa `_REVERT`.
+      f. Çeviri sayısı en çok 7, 3, 10. 7 klibi dinle; kelime zamanlarını denetle.
+      a–c'den biri tutmuyorsa betiğe hiç başlama; dinleme üç metinde kapanır.
    **Mağazaya hiçbir şey gönderme.** Yeni ana sayfa gerçek telefonda Mehmet'le birlikte değerlendirilecek.
    **Bitiş raporu:** `raporlar/2026-12-2x_ceviri_ve_p0_kapanis.md`. Her iş için canlı doğrulama; değişen kayıtların sayısı ve kimlikleri; yedek tablo ve geri alma betiği; DeepL, Google ve ElevenLabs tüketimi (önce / sonra / kalan); kalan işler.
 
