@@ -41,3 +41,11 @@ Bu yalnız 1 veri noktası, ders değil. Kilitli durakta kartın değişmesi bu 
 - Şeritteki avatar fotoğraf avatarı seçenlerde çizimi gösteriyor.
 - 4. gün kart ilk kareden hemen sonra duraktan başka hikâyeye geçebiliyor (sayaç diskten okunuyor).
 - 3 gün ilk tahmin. Ölçü: raftan açma %28'in altına düşerse kart küçültülür.
+
+## Ekip incelemesinden sonra (25 Ara gece)
+- Sayaç: eskiden yalnız ana sayfa düğmesi sıfırlıyordu. Şimdi okuyucu her metin açılışında `HeroSeenDays.opened` çağırıyor; yolculuk sayfası, bildirim, okuyucudaki "sıradaki" ve kitap sayfası da sayılıyor. Test: yolculuk sayfasından açılan durak 3 gün sonra da kartta.
+- Kart açılıştan sonra hikâye değiştirmiyor: sayaç `runApp`'ten önce diskten yükleniyor ve karar o açılış boyunca sabit kalıyor (gece yarısı geçse de).
+- Sürüm 50'nin ekran görüntüsü testindeki eski vitrin slaytı kaldırıldı; silinen bileşene bağlıydı.
+- Ekran görüntüleri: `raporlar/ekran_2026-12-25_ana_sayfa/` (7 durum).
+- #94 birleşti ve canlıda (Railway `652b188c` SUCCESS, `/health` 200). #53 ve #54 sürüm dalına birleşti. Üçü birlikte: `flutter test` 1660 geçti, 1 atlandı.
+- #55 birleştirilmedi (Mehmet). Mağazaya bir şey gönderilmedi.
