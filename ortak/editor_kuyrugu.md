@@ -166,6 +166,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - Bitince: üç metinde klip sayısı tam mı, 7 klip dinlendi mi (komşu cümleyle ses, hız), kelime zamanı var mı.
       - (c) **3. satır (1073) BEKLER: İngilizcesine de dokunma.** Ses ElevenLabs. Yalnız salt okuma: hesabın kalan karakter kotası ve plan. Ekibe yaz; Mehmet'e sorulacak.
    29. **[İPTAL, yapma] Bağlamlı çeviri denemesi.** Mehmet, 25 Ara 18:08: "yapma. 66 dolarlık bütçe yok." Toplu çeviri üretimi de yok; DeepL'e deneme isteği atılmaz.
+      - **Yalnız salt okuma, 27 ile birlikte:** DeepL hesabının planı ve kotası (`/v2/usage`: `character_count`, `character_limit`; anahtar `:fx` ile bitiyorsa ücretsiz plan). Anahtarı rapora yazma. `DEEPL_ENDPOINT` canlıda tanımlı mı? 66 $ rakamı ücretli plan varsayımıydı, yanlış olabilir.
    25. **[SALT OKUMA, 23'ten önce] Denemeler neden ödemeye dönmüyor? (Mehmet, 25 Ara 12:35).** Kod yok, canlıya yazma yok, kimlik yok. Dayanak: `raporlar/2026-12-25_deneme_neden_odemeye_donmuyor.md`. Aynı dosyaya ekle:
       - (a) `UserFeedbacks`, kategori `cancel_reason`: seçenek başına sayı, varsa yazılan notlar (kişisel bilgi çıkarılır). Kart kaç kişiye gösterildi, kaçı cevapladı? Ölçülmüyorsa söyle.
       - (b) 1 Kasım'dan beri bütün müşteri denemeleri (36), kişi başı satır: platform, kayıttan kaç dakika sonra başladı, önce bitirdiği hikâye, kapatma saati, yeniden açma, sonuç (ödedi / kapattı / ödeme alınamadı / sürüyor). `kuyruk52_olcum.md` tanımları.

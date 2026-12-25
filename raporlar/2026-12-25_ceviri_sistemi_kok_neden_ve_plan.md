@@ -74,7 +74,9 @@ DeepL'in `context` adlı bir ayarı var: çevrilmeyen ama çeviriyi etkileyen ek
 
 Bugün doğru çevrilmiş 50 cümle de sınava girsin ki yeni yöntemin bir şeyi bozup bozmadığı görülsün.
 
-**Maliyet:** Kodda yazan 1 milyon karakter = 25 dolar varsayımıyla deneme 1 dolardan az tutar. Kütüphanenin eksik kalan 2,63 milyon karakterini bir kez çevirmek yaklaşık 66 dolar eder. Gerçek DeepL planı ve kalan kota editörden istenecek.
+**Maliyet (25 Aralık akşamı düzeltildi):** İlk hâlinde 66 dolar yazmıştık; bu, ücretli planın fiyatıydı. Sunucu kodu DeepL'in ücretsiz adresini kullanıyor; ücretsiz planda ayda 500.000 karakter var. Aralık'ta şimdiye kadar yaklaşık 29.000 karakter kullanıldı. Deneme yaklaşık 8.000 karakter tutar. Eksik 2,63 milyon karakterin tamamı ücretsiz kotayla yaklaşık 6 ayda biter. Anahtarın gerçekten ücretsiz hesaba ait olduğu editörden doğrulanacak.
+
+**Durum:** Deneme Mehmet'in kararını bekliyor; şimdilik yapılmıyor.
 
 **Karar kuralı:** Kazanan yöntem önce en çok okunan metinlere uygulanır. Makine üretir, en çok okunanları editör okur.
 
