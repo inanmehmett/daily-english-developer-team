@@ -28,3 +28,6 @@ Google RESTARTED (iptal edilen yenilemeyi geri açma) bildirimi yenileme yoluna 
 - Apple yenileme makbuzları saklanmıyor; tutar tahmini (liste fiyatı). Fiyat değişirse panel eski fiyattan hesaplar.
 - Android ödeme tutarı Play'den okunmuyor.
 - Tutarlar brüt; Apple/Google kesintisi düşülmüyor.
+
+## Düzeltme canlıda (25 Ara)
+Mehmet "yap" dedi. Backend PR #92 (`132a9862`) birleşti; `Subscriptions.StorePrice`/`StoreCurrency` sütunları canlıda. Apple'ın ücretli, Production yenilemeleri artık mağazanın kestiği fiyatı ve para birimini kaydediyor. `Sub39StorePriceUsd_2026_12_25.sql` çalıştı: sub 39 = 19,99 USD (yedek `_Backup_Sub39StorePrice_2026_12_25`, geri alma `_REVERT`). Beklenen panel toplamı: ₺14.079,77 + $19,99 + €3,99.
