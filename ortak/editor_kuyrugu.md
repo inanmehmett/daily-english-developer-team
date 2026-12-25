@@ -56,8 +56,8 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    **[ONAYLI SIRA · Mehmet 25 Ara 21:24 · yukarıdaki sıranın yerine geçer]** Biri canlıda doğrulanmadan sonrakine geçme.
    1. 28(a) betiğini çalıştır.
    2. #95'i birleştir, canlıya al; 20 metinde paket = manifest çeviri sayısı.
-   3. #55'i sürüm dalına birleştir; bütün testler yeniden.
-   4. Ses üretimi çeviri üretmesin (28'in altındaki sunucu PR'ı). **Otomatik test şart:** ses üretiminden önce ve sonra çeviri kayıtları birebir aynı, DeepL çağrısı 0. Testler temizse canlıya al.
+   3. **[YAPILDI · 25 Ara: #55 `chore/release-1.0.7-54` dalında (d45a8b08). flutter test 1660 geçti, 1 atlandı; flutter analyze 0 hata, 0 uyarı. Entegrasyon testleri cihaz istediği için çalıştırılmadı. Mağazaya gönderilmedi.]** #55'i sürüm dalına birleştir; bütün testler yeniden.
+   4. **[CANLIDA · 25 Ara 22:47: #96 birleşti, Railway f2d97e4b SUCCESS, /health 200. Ses üretimi artık yalnız kayıtlı çeviriyi okur; `AudioManifestService` çeviri üreten servise bağlı değil. Test `AudioGenerationNoTranslationTests`: üretim öncesi/sonrası çeviri satırları aynı + çeviri bağımlılığı yok. Tüm sunucu testleri 2380 geçti, 3 atlandı.]** Ses üretimi çeviri üretmesin (28'in altındaki sunucu PR'ı). **Otomatik test şart:** ses üretiminden önce ve sonra çeviri kayıtları birebir aynı, DeepL çağrısı 0. Testler temizse canlıya al.
    5. 28(b): gece betik, hemen ardından yalnız 7 Google klibi.
    6. 1073 (28(c), aşağıda).
    7. 30: bağlamlı çeviri.
