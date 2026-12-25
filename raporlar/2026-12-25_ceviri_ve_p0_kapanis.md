@@ -71,7 +71,7 @@ Takvim (TR saati): betik 23:24, üretim 23:26:25–23:27:16 (51 sn). Ekip incele
 |---|---|---|---|
 | DeepL (ücretsiz plan) | 22.828 / 500.000 | 22.828 | 477.172 |
 | ElevenLabs (Creator) | 73.960 / 121.480 | 73.992 | 47.488 (sıfırlanma 3 Oca 15:43) |
-| Google TTS | — | 7 klip, 559 karakter | Kota konsoldan okunamadı. Ücretsiz katman içinde. |
+| Google TTS | — | 7 klip, 559 karakter | Kota konsoldan okunamadı (doğrulanmadı). |
 
 ElevenLabs bu istek için 73 değil **32** karakter düştü (`character-cost` başlığı da 32).
 
