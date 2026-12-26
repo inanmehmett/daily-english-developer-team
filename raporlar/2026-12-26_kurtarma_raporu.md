@@ -120,7 +120,7 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 1. **B1'in ilk hikâyesi kısalsın:** eski 177 kelimelik hikâyeye dönmek en ucuz deneme. 41'in sonucuna bağlı.
 2. **Bildirime şimdi dokunulmaz.** Sistem 24 Aralık'ta yenilendi. "Geri dön"ün iki zayıf metni yeni sistemde de gidiyorsa 42(d) sonucuna göre durur.
 3. **Günün quizi geri gelme nedeni olsun:** ilk gün hikâyesini bitirene "yarınki quiz" gösterilsin.
-4. **Uzun okuyana doğru anda Premium teklifi:** yolculuk bitince. Ücretsiz sınırlar değişmez.
+4. **Uzun okuyana doğru anda Premium teklifi:** yolculuk bitince. Bu teklif kodda zaten var (`starterComplete`); önce kaç kişinin gördüğü ölçülür (43). Ücretsiz sınırlar 43 bitene kadar değişmez: `2026-12-26_ucretsiz_kisim.md`.
 5. **Instagram uygulamayı beklemez, paralel sürer** (önceki sürümdeki "önce 1–3 düzelsin" önerisi geri alındı). Günde 6 indirmeyle hiçbir düzeltmeyi ölçemeyiz. Ücretli reklam bekler.
 6. **5–6 okurla kısa konuşma:** sayılar nerede bıraktıklarını söylüyor, neden bıraktıklarını söylemiyor.
 
@@ -132,7 +132,7 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 | Hikâye açan | %78 | %85 |
 | Hikâye bitiren (bütün hesaplar) | %53 | %65 |
 
-İncelemedeki %40 ve %20 hedefleri alınmadı: önceki raporlarımızdaki eğitim uygulaması ortancası 1. gün için ~%25. En iyi haftamız %30'du.
+İncelemedeki %40 ve %20 hedefleri alınmadı: UXCam'in 2026 ortancası 1. gün %25, 7. gün %8 (kaynak: `2026-12-04_instagram_edinme_raporu.md`). %40 uzun vadeli hedef olarak durabilir. En iyi haftamız %30'du.
 
 **Ölçme sınırı:** günde 5–6 yeni iPhone okuruyla üç hikâyeyi aynı anda yarıştırmak aylar sürer. Bu yüzden tek değişiklik, önce ve sonra okuma; bildirimde kontrol grubu yok (Mehmet, 11 Aralık).
 
@@ -142,6 +142,7 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 | 41 | Başlangıç hikâyelerinin dönüşe etkisi |
 | 40 | Açıp okumadan çıkanlar, çökmeler |
 | 42 | Bütün hikâyelerin bitirme tablosu, yolculuğun her durağında kayıp, yeni bildirimlerin sonucu, quizin gerçek kullanımı |
+| 43 | Ücretsiz sınırlar: kim takılıyor, sonra ne yapıyor, ikinci teklifi kim görüyor |
 
 ## Kaynaklar
 `2026-12-26_kim_geri_geliyor.md`, `2026-12-26_ertesi_gun_donus_dususu.md`, `2026-12-24_kayip_radari_yorumu.md`, `2026-12-10_tutunma_olcumleri_45.md`, `2026-12-10_kuyruk55_olcum.md`, `veri_2026-12-24_icerik_paketi/baslangic_hikayeleri.md`, `2026-12-24_baslangic_yolculugu_beklemesiz.md`, `2026-12-24_bildirim_taban.md`, `2026-12-10_seri_baslangic_degerleri_46.md`, `2026-11-18_genel_durum.md`, `2026-11-26_editor_canli_sayimlar.md`, `2026-12-25_satin_alma_davranisi_ve_ucretsiz_sinir.md`, `2026-11-19_surum_adayi_1.0.4.md`.
