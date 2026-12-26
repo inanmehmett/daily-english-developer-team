@@ -1,6 +1,6 @@
 # Daily English kurtarma raporu
 
-**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** birinci sürüm; editörün 41, 40 ve 42 ölçümleri geldikçe aynı dosya güncellenir.
+**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** 1.1 (ChatGPT incelemesi işlendi, 12:55); editörün 41, 40 ve 42 ölçümleri geldikçe aynı dosya güncellenir.
 **Kural:** her sorunun yanında sayısı, ne kadar emin olduğumuz ve sıradaki iş yazar. "Kesin" = sayı doğrudan ölçüldü. "Güçlü" = birkaç ölçüm aynı yönde. "Zayıf" = az kişi ya da tek ölçüm.
 
 ## Kısa özet
@@ -41,6 +41,7 @@
 ### 2. İlk hikâye · Güçlü
 - Hesap açan 841 kişiden 652'si (%78) hikâye açmış, 449'u (%53) bitirmiş. Kaybedilen 695 kişinin 170'i hiç okumamış, 169'u ilk hikâyeyi yarıda bırakmış.
 - İlk gün hikâye bitirenlerin 94/275'i (%34) ertesi gün dönmüş, bitirmeyenlerin 45/272'si (%17). Bitirenler zaten daha istekli olabilir.
+- **Bitirmek tek başına yetmiyor:** bitiren 275 kişinin 181'i (%66) yine ertesi gün gelmedi. Üç ayrı soru var: neden başlamıyor, neden bırakıyor, bitirince yarın neden gelmiyor.
 - Yarıda bırakan ortanca 51 saniyede gitmiş. Kaydı olanların 52/69'u ilk sayfada kalmış (üst sınır).
 - **Uzunluk belirleyici görünüyor:**
 
@@ -57,7 +58,7 @@
 | A2 | 1037, 162 kelime | 1070, 291 kelime | 19/22 (%86) |
 | B1 | 1032, 177 kelime | 960, 364 kelime | 11/20 (%55) |
 
-B1 en zayıf; 20 kişi, zayıf kanıt. Ölçüm: kuyruk 41.
+Uzunluk tek açıklama değil: 291 kelimelik A2, 176 kelimelik A1'den daha çok bitiyor. B1 en zayıf; 20 kişi, zayıf kanıt. Ölçüm: kuyruk 41.
 
 ### 3. İkinci hikâyeden üçüncüye geçiş · Zayıf
 A1 yolculuğunda 1→2: 34/52 (%65). **2→3: 14/37 (%38).** 3→4: 11/16 (%69). O günlerde ikinci hikâyeden sonra bekleme vardı; bekleme 25 Aralık'ta kalktı, yeniden ölçülecek.
@@ -90,7 +91,8 @@ Son 30 günde (24 Kasım – 23 Aralık) 2.439 bildirim gitti, 89'una dokunuldu 
 Haftada bir gün gelen 55 eski okurun 36'sı okumadan çıkmış. Ne gördükleri: kuyruk 40.
 
 ### 7. Satış · Güçlü
-- 46 aboneliğin 36'sı kayıttan sonraki ilk 30 dakikada başlamış.
+- 46 abonelik: 36'sı ücretsiz denemeyle, 10'u doğrudan ödemeyle başladı. En az bir kez ödeyen 23 kişi (13 denemeden, 10 doğrudan).
+- 46 aboneliğin 36'sı kayıttan sonraki ilk 30 dakikada başlamış; ilk Premium teklifi yerinde kalır.
 - 4+ hikâye bitirip henüz almamış 57 kişiden sonra 1'i ödemiş.
 - Uzun kullanıp ödemeyen 192 kişinin 64'ü son 7 günde gelmiş. 114'ü Premium ekranını en son ilk kurulumda görmüş.
 - Biten 33 denemenin 13'ü ödemeye dönmüş (%39).
@@ -116,10 +118,23 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 
 ## Öneriler (henüz uygulanmadı; ölçümlerden sonra karar)
 1. **B1'in ilk hikâyesi kısalsın:** eski 177 kelimelik hikâyeye dönmek en ucuz deneme. 41'in sonucuna bağlı.
-2. **"Geri dön" bildirimleri azalsın:** işe yaramayan iki metin dursun, yerine gerçekten yeni bir hikâye varsa haber verilsin.
+2. **Bildirime şimdi dokunulmaz.** Sistem 24 Aralık'ta yenilendi. "Geri dön"ün iki zayıf metni yeni sistemde de gidiyorsa 42(d) sonucuna göre durur.
 3. **Günün quizi geri gelme nedeni olsun:** ilk gün hikâyesini bitirene "yarınki quiz" gösterilsin.
 4. **Uzun okuyana doğru anda Premium teklifi:** yolculuk bitince. Ücretsiz sınırlar değişmez.
-5. **Trafik:** Instagram'da yeni dalga ancak 1–3 düzelince.
+5. **Instagram uygulamayı beklemez, paralel sürer** (önceki sürümdeki "önce 1–3 düzelsin" önerisi geri alındı). Günde 6 indirmeyle hiçbir düzeltmeyi ölçemeyiz. Ücretli reklam bekler.
+6. **5–6 okurla kısa konuşma:** sayılar nerede bıraktıklarını söylüyor, neden bıraktıklarını söylemiyor.
+
+## Hedefler (ekip önerisi)
+| Ölçü | Bugün | İlk hedef |
+|---|---|---|
+| Ertesi gün dönüş | %14 | %25, sonra %30 |
+| 7. gün dönüş | %8,5 (9 Kas – 8 Ara) | %12 |
+| Hikâye açan | %78 | %85 |
+| Hikâye bitiren (bütün hesaplar) | %53 | %65 |
+
+İncelemedeki %40 ve %20 hedefleri alınmadı: önceki raporlarımızdaki eğitim uygulaması ortancası 1. gün için ~%25. En iyi haftamız %30'du.
+
+**Ölçme sınırı:** günde 5–6 yeni iPhone okuruyla üç hikâyeyi aynı anda yarıştırmak aylar sürer. Bu yüzden tek değişiklik, önce ve sonra okuma; bildirimde kontrol grubu yok (Mehmet, 11 Aralık).
 
 ## Eksik ölçümler
 | İş | Neyi cevaplayacak |
