@@ -115,7 +115,7 @@ iOS'ta ilk gün daha bile iyi: 3+ hikâye %12 → %21. Okur ilk gün aynı şeki
 
 ## 37: ikinci bakış (editör, 26 Ara, salt okuma)
 
-**Sonuç tek cümle: 14–24 Ara iOS'ta beklenen ertesi gün dönüş %26–34 (Android kaynak oranlarıyla en az %18–19), gerçekleşen %14 (8/58). 33'teki "kitle değişti" sonucu iOS için GERİ ALINDI; 52'nin ilk gün akışı şüpheli.** Ekibin itirazı doğru çıktı.
+**Sonuç tek cümle: 14–24 Ara iOS'ta beklenen ertesi gün dönüş ~%31 (App Store kaynaklarıyla; tıklama tahmini %26–34), gerçekleşen %14 (8/58). 33'teki "kitle değişti" sonucu iOS için GERİ ALINDI; 52'nin ilk gün akışı şüpheli.** Ekibin itirazı doğru çıktı.
 
 Düşüşün yeri daha da netleşti: **iOS'ta ilk gün hikâye bitiren okur.**
 
@@ -139,8 +139,18 @@ Android'de aynı grupta düşüş yok. Bu, ilk günü iyi geçen iOS okuruna 52 
 - Android kaynak oranları (20 Kas – 24 Ara, toplu): Instagram hikâye 12/38 (%32), bio 12/79 (%15), Play araması 9/70 (%13), diğer 2/19. Instagram %21, Instagram dışı %12.
 - Tıklamadan kayda dönüşüm iki dönemde aynı sayılınca 14–24 Ara'da Instagram payı en az %64–77 kalıyor. Android oranlarıyla beklenen %18–19; 4–7 ve 8–13 Ara'nın iOS düzeyine ölçekleyince **%26–34**. Gerçekleşen %14.
 
-### (b) App Store Connect kurulum kaynağı
-**Çekilemedi:** oturum düşmüş, giriş ekranı açıldı; şifre girilmedi. Mehmet oturum açınca bakılacak: Analytics > Acquisition > Source Type (App Store araması, gezinme, web, uygulama), 5–13 ve 14–24 Ara.
+### (b) App Store Connect kurulum kaynağı (ilk kez indirme, gün sınırı UTC)
+| Kaynak | 5–13 Ara | 14–24 Ara |
+|---|---|---|
+| Uygulama (App Referrer; Instagram buraya düşer) | 70 (%48) | 23 (%36) |
+| App Store araması | 68 (%47) | 40 (%63) |
+| App Store gezinme | 7 | 1 |
+| Web | 1 | 0 |
+| Toplam | 146 | 64 |
+
+- **iOS'ta Instagram payı hiçbir zaman %75–90 değildi:** 5–13 Ara'da en çok %48 (uygulama kaynağının hepsi Instagram sayılsa bile). 14–24 Ara'da %36. Karışım 12 puan kaydı.
+- Android kaynak oranlarıyla (Instagram %21, Instagram dışı %12) bu kayma iOS'ta beklenen dönüşü yalnız ~1 puan düşürüyor (%16,3 → %15,2). 5–13 Ara'nın iOS düzeyine ölçekleyince **beklenen ~%31, gerçekleşen %14.**
+- Bu, (a)'daki tıklama tabanlı tahminden (%26–34) daha sağlam; iOS için kitle açıklaması pratikte kalmıyor.
 
 ### (c) 14–24 Ara iOS, ilk gün olaylarına göre
 | | Ertesi gün | 1–7. gün içinde |
