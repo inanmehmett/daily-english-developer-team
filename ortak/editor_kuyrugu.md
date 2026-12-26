@@ -54,6 +54,15 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
 
    **[25 Ara 18:52 · Mehmet: "Bunlar tamamlanana kadar yeni kapsam açmayalım."] Eldeki iş bitince ÖNCE bu dördü, sırayla: 27 → 28 → 24 → 29. Her biri canlıda doğrulanmadan sonrakine geçilmez. 1073 sesi ayrı onay bekler: model, tek cümle için gerçek karakter/kredi tüketimi ve kalan kota yazılır, üretilmez. Bunlar bitene kadar bu bölüme yeni iş eklenmez.** **HATIRLATMA (25 Ara 20:40): 19(b) incelemesindeki iki düzeltmeden sonra sıradaki iş 19(c) DEĞİL, 27. 19(c) ve sonrası, 27 → 28 → 24 → 29 bitince.**
 
+   **[YENİ SIRA · Mehmet 26 Ara 03:47: "onayladım. işleri sıraya koy. hızlıca yapalım." · AŞAĞIDAKİ VE YUKARIDAKİ BÜTÜN SIRALARIN YERİNE GEÇER; "27–30 bitmeden başlamaz" ve "30'dan önce/sonra" notları da düşer]** 31'in tarihli adımları (29 Ara gönderimi, 30 Ara denemesi) her işin önünde, günü gelince yapılır. Kod yazma ve PR onaylı; birleştirme, canlıya yazma ve mağaza Mehmet'in ayrı sözüyle. Uygulama işleri `chore/release-1.0.7-54` dalına, her biri ayrı PR.
+   1. **18** yolculuk sayfası + **19(c)** içindeki sürpriz kutu çizimi (ortak bileşen: ana sayfa şeridi, yolculuk sayfası, bitiş ekranı aynı kutuyu kullanır).
+   2. **17(b), 17(c)** paylaşım kartları: önce kitap, sonra kelime, sonra quiz; link.
+   3. **33(a)** quiz ekranlarındaki net düzeltmeler (aşağıda). 33(b) ve 33(c) Mehmet'in onayını bekler, kodlanmaz.
+   4. **19(c)** kalanı (ödül ekranı), **19(d)** kariyer.
+   5. **17(d), 17(e)** quize giden yol.
+   6. **30** bağlamlı çeviri. Sonra 21, 11, 20 ve kalanlar.
+   Her iş bitince Mehmet'in telefonuna kurulmadan önce ekran görüntüsü `raporlar/` altına; ekip örnekle yan yana bakar. **Telefona kurulurken derlemede NE OLMADIĞI da yazılır** (26 Ara'da yolculuk ve paylaşım kartlarının olmadığı söylenmedi, Mehmet telefonda aradı).
+
    **[ONAYLI SIRA · Mehmet 25 Ara 21:24 · yukarıdaki sıranın yerine geçer]** Biri canlıda doğrulanmadan sonrakine geçme.
    1. 28(a) betiğini çalıştır.
    2. #95'i birleştir, canlıya al; 20 metinde paket = manifest çeviri sayısı.
@@ -295,6 +304,16 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
         - **26 Ara, editör: DÜZELTME + BİRLEŞTİ.** Seçili zemin sütunun iki yanında en az 3 pt boşluk bırakıyor (testli). Not: 390'da sütun 71,6 olduğu için zemin 65,6 oluyor (66 değil); 393 ve üstünde 66. Tam takım 1699 geçti. #56 sürüm dalına birleşti (`04fcf582`).
         - **Telefon kurulumu HAZIR, kurulmadı (Mehmet'in sözünü bekliyor).** `chore/release-1.0.7-54` release derlemesi (1.0.7+54, geliştirici imzası, telefon profilde). Aynı uygulama kimliği: mağaza sürümünün yerine geçer. Bildirim jetonu geliştirme ortamına döner; 30 Ara yılbaşı denemesi bu telefonda mağaza sürümüyle yapılamaz.
         - **26 Ara 03:40, editör: KURULDU** (Mehmet: "evet kur"). Telefondaki 1.0.6 (53) mağaza sürümünün üstüne 1.0.7 (54) kuruldu. Bakılacaklar Mehmet'te.
+   33. **Quiz ekranları ve selam (Mehmet'in telefon görüntüleri, 26 Ara 03:43–03:45, 1.0.7+54).**
+      - **(a) Net düzeltmeler, kodla:**
+         - Yarı kalın Inter yazılar yapay kalınlaşmış görünüyor ("Günün Quizi", "Bu hafta", "Sıradaki hikâye"); "Alıştırmaya geç" ve "Daily English" düzgün. Görüntüden okundu: 600 ağırlığı `pubspec`te tanımlı mı, koddan doğrula. Eksikse bütün uygulamayı etkiler; ekle ya da var olan ağırlığa geç.
+         - Turuncu düğmelerde yazı beyaz; yeni ana sayfadaki gibi koyu olsun.
+         - Quiz sonu: "One More Story" yerine Türkçe ad (ana sayfayla aynı alan). Kart ile "Sıradaki hikâye" düğmesi aynı yere gidiyorsa tek öğe olsun: kart, içinde düğme.
+         - Quiz girişi: "Yaklaşık 2 dakika, süre yok" çelişkili. "Bugün herkese aynı 10 soru. Yaklaşık 2 dakika." olsun.
+         - Paylaşım kartları (17): Instagram düzenleme ekranının düğmeleri kartın sağ %14'ünü, üstten yaklaşık %2–36 arasında kapatıyor (bugünkü "#87" altında kalıyor). Bu bantta yazı genişliğin %84'ünü geçmesin; QUIZTIME bandı da buna göre daralsın. `share_card_crop_test`e eklenir.
+      - **(b) [ONAY BEKLİYOR, kodlanmaz] Quiz girişinin görünümü.** Bugün: dev "1", altı boş, davet yok. Öneri: paylaşım kartındaki şeftali dil; günün setinden bir kelime ve küçük sahne, altında düğme; seri sayısı küçülüp hafta satırının yanına iner. Önce görsel.
+      - **(c) [ONAY BEKLİYOR, kodlanmaz] Ana sayfa selamı.** "İyi geceler" Türkçede vedadır, karşılamaz. Öneri metinler Mehmet'te.
+      - **(d) Salt okuma, içerik:** bugünün setinde (#87) A1 "box", "house" ile B2 "sextant" yan yana; "sextant → sekstant" anlamı öğretmiyor, "park → park" kolay puan. Böyle kaç kelime var (Türkçesi aynı ya da neredeyse aynı), listele; değişiklik yok.
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
