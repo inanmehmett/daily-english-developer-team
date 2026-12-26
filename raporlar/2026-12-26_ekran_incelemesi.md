@@ -29,4 +29,4 @@
 - **Ana sayfa quiz satırı:** "Yaklaşık 2 dakika, süre yok" burada da var (`homeDailyQuizTaskSubtitle`).
 
 ## 4. Karar
-Net düzeltmeler kuyruk 34. Profilin yeni düzeni (ad ve avatar → bu hafta → okuduklarım → rütbe → rozetler → ayarlar) önce görsel, Mehmet'in onayından sonra kod.
+Net düzeltmeler kuyruk 34. Profilin yeni düzeni denendi, Mehmet beğenmedi (26 Ara 04:17): profil ekranı olduğu gibi kalır.
