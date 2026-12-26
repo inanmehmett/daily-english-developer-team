@@ -58,9 +58,10 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
    1. **18** yolculuk sayfası + **19(c)** içindeki sürpriz kutu çizimi (ortak bileşen: yolculuk sayfası ve bitiş ekranı aynı kutuyu kullanır; **ana sayfada kutu ve eşya YOK**, bkz. 33(a)).
    2. **17(b), 17(c)** paylaşım kartları: kitap, kelime, quiz; link. **Quiz kartının tanımı DEĞİŞTİ [ONAYLANDI · Mehmet 26 Ara 04:08]:** `raporlar/2026-12-24_paylasim_kartlari.md`deki quiz bölümünün yerine `raporlar/2026-12-26_quiz_girisi/hikaye.png` (ölçü `hikaye.html`, 360×640). Quiz sonundaki "Sonucu paylaş"tan çıkar, eski "n/10" kartı kalkar. Resim yok. Kelime: okurun yanıldığı bir kelime, yanlışı yoksa setin en yüksek seviyelisi; altında iki şık, cevap işaretlenmez. Hafta satırı okurun kendi haftası. Skor %70 ve üstüyse "10'da 8 yaptım. Herkese aynı sorular", altındaysa yalnız "Herkese aynı sorular" (rakamın eki okunuşa göre değişmez: hep "10'da n"). En altta, güvenli bandın içinde küçük logo ve "Daily English". Link paylaşırken kendiliğinden kopyalanır; okur Instagram'da link etiketini "Başla"nın üstüne koyar, bunu paylaşmadan önce tek kısa satırla söyle.
    3. **33(a)** net düzeltmeler ve **33(c)** ana sayfa selamı ve **33(b)** quiz girişi (aşağıda).
-   4. **19(c)** kalanı (ödül ekranı), **19(d)** kariyer.
-   5. **17(d), 17(e)** quize giden yol.
-   6. **30** bağlamlı çeviri. Sonra 21, 11, 20 ve kalanlar.
+   4. **34** ekran düzeltmeleri; içinde **34(a) yazı tipi en önce, 1'in PR'ından hemen sonra** (bütün ekranların görüntüsünü değiştirir).
+   5. **19(c)** kalanı (ödül ekranı), **19(d)** kariyer.
+   6. **17(d), 17(e)** quize giden yol.
+   7. **30** bağlamlı çeviri. Sonra 21, 11, 20 ve kalanlar.
    **[Mehmet 26 Ara 04:08: "tüm işleri editöre ver. başlasın yapsın hepsini."] 1–3'ün hepsi onaylı, sormadan başla; bir PR biterken sıradakine geç.** Birleştirme, canlıya yazma ve mağaza yine Mehmet'in ayrı sözüyle.
    Her iş bitince Mehmet'in telefonuna kurulmadan önce ekran görüntüsü `raporlar/` altına; ekip örnekle yan yana bakar. **Telefona kurulurken derlemede NE OLMADIĞI da yazılır** (26 Ara'da yolculuk ve paylaşım kartlarının olmadığı söylenmedi, Mehmet telefonda aradı).
 
@@ -305,6 +306,14 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
         - **26 Ara, editör: DÜZELTME + BİRLEŞTİ.** Seçili zemin sütunun iki yanında en az 3 pt boşluk bırakıyor (testli). Not: 390'da sütun 71,6 olduğu için zemin 65,6 oluyor (66 değil); 393 ve üstünde 66. Tam takım 1699 geçti. #56 sürüm dalına birleşti (`04fcf582`).
         - **Telefon kurulumu HAZIR, kurulmadı (Mehmet'in sözünü bekliyor).** `chore/release-1.0.7-54` release derlemesi (1.0.7+54, geliştirici imzası, telefon profilde). Aynı uygulama kimliği: mağaza sürümünün yerine geçer. Bildirim jetonu geliştirme ortamına döner; 30 Ara yılbaşı denemesi bu telefonda mağaza sürümüyle yapılamaz.
         - **26 Ara 03:40, editör: KURULDU** (Mehmet: "evet kur"). Telefondaki 1.0.6 (53) mağaza sürümünün üstüne 1.0.7 (54) kuruldu. Bakılacaklar Mehmet'te.
+   34. **Ekran incelemesi, net düzeltmeler (26 Ara; gerekçe ve kanıt `raporlar/2026-12-26_ekran_incelemesi.md`).** Düzen değişikliği yok; profilin yeni düzeni ayrıca görsel ve onayla gelir.
+      - (a) **ÖNCE: Inter kalınlıkları gerçek olsun.** Tek değişken dosya var, `fontWeight` 600+ yapay kalınlaşıyor. Uygulama geneline tek yerden çözüm (sabit 500/600/700/800 kesitleri `pubspec`e ya da ortak çözüm); ~600 yere tek tek `fontVariations` yazma. Genişlik değişir: taşma testleri ve 360 genişlik yeniden. Önce/sonra görüntü: ana sayfa, profil, quiz, Kelime. 33(a)'daki yazı tipi maddesi buna taşındı.
+      - (b) Profil rozetleri: önce kazanılanlar (en yeni önde), sonra en yakın olanlar; "Gizli Rozet" önizlemede çıkmaz.
+      - (c) Misafir, Ayarlar'da Bildirimler ve Dil'i görsün. Hesaba bağlı bir ayar varsa yalnız o gizlensin; neden gizlendiğini önce koddan yaz.
+      - (d) Bildirimler: "Push bildirimleri" → "Telefon bildirimleri", altı "Hepsini buradan açıp kapatabilirsin". Anahtar değişince kendiliğinden kaydedilsin; olmazsa kaydetmeden çıkarken kaybolmasın.
+      - (e) Bitiş kartı ve quiz sonunda Türkçe ad (varsa) önde. Ana sayfadaki quiz satırında "süre yok" kalksın.
+      - (f) Metinler: "siz"li satırlar "sen" olur (hukuki sayfalar hariç); "Gecikmiş! Hemen çalışın" ve "Bu kelime tekrarı geçmiş!" yerine "Bu kelime tekrarını bekliyor."; okurun okuduğu her şey "hikâye" (bölümlü diziler "bölüm"). Tam listeyi eski → yeni tablo olarak rapora koy, ekip okuyunca birleşir.
+      - (g) SALT OKUMA: liderlik rozetleri bugün kazanılabiliyor mu; "Profil herkese açık" anahtarının işlevi var mı? İkisi de yoksa kaldırma önerisi yaz.
    33. **Quiz ekranları ve selam (Mehmet'in telefon görüntüleri, 26 Ara 03:43–03:45, 1.0.7+54).**
       - **(a) Net düzeltmeler, kodla:**
          - **[Mehmet 26 Ara 03:51: "ana sayfadaki yolculukta gözlük vs olmasın. gereksiz ayrıntı."]** Ana sayfadaki yol şeridinden sıradaki eşya (gözlük) ve sondaki eşya kalkar; yerlerine kutu da konmaz. Kalan: yol, duraklar, avatar. Şerit yine yolculuk sayfasını açar. 19(b)'deki "sıradaki eşya, sondaki eşya" ve titreme tanımının yerine geçer. Ekran okuyucu etiketinden de eşya düşer. Görünüş: `raporlar/2026-12-26_ana_sayfa_selam/oneri.png`.
