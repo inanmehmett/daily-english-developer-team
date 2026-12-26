@@ -122,7 +122,7 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 
 ## 41 ve 42'nin sonuçları (26 Aralık, 24 Kasım – 26 Aralık verisi)
 1. **Başlangıç hikâyeleri düşüşün sebebi görünmüyor.** Aynı sürümde (50) yeni hikâyeler eskilerden kötü değil: bitiren 16/25 ve 95/155, ertesi gün dönen 9/25 ve 40/155.
-2. **Düşüş sürümle geliyor.** Aynı yeni hikâyelerle sürüm 50'den 52+'ya: ilk sayfayı geçen 20/25 → 48/77, ertesi gün dönen 9/25 → 13/77. Sürüm 50 grubu 25 kişi: güçlü şüphe, kanıt değil. Sorun ilk sayfada da var; 52'nin okuma ekranı değişiklikleri incelenecek.
+2. **[DÜZELTME, 15:00] "Düşüş sürümle geliyor" sonucu geri alındı.** Sürüm 50 olayları yalnız bellekte tutuyordu ve okuma olaylarının %20–25'ini, en çok da kısa ziyaretleri kaybediyordu; 52 diske yazıyor (Flutter #10, 9 Aralık). Bu yüzden 50'de hikâyeyi açıp hemen çıkanlar eksik sayılmış, 20/25 → 48/77 ve 9/25 → 13/77 karşılaştırması 50'yi olduğundan iyi göstermiş olabilir. Hesap başına bakınca ilk gün hikâye açma aynı (%67 / %67), bitirme yakın (%40 / %35). **Ertesi gün dönüş düşüşü gerçek:** sunucu istekleriyle de %31 → %14. Nedeni bilinmiyor. 50 ile 52 arasındaki okuma ekranı kodunda ilk sayfayı zorlaştıran bir değişiklik görülmedi.
 3. **Uzunluk tek açıklama değil.** A1'de 181–250 kelime (88/105) kısa olanlardan (192/250) iyi. B1'de 351+ en zayıf (52/85).
 4. **En zayıf başlangıç hikâyeleri:** 961 (7/14), 960 (26/45), 1070 (66/109). En iyisi 1278 (18/19).
 5. **Yolculukta 1. hikâyeden sonra kopuş:** A1'de bitiren 93 kişinin 32'si ikinciyi hiç açmadı; aynı gün açmayan 46'nın 37'sinin önünde engel yoktu.

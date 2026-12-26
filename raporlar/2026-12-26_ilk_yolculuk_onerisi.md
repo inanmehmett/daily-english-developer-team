@@ -1,6 +1,6 @@
 # İlk yolculuk: ekibin önerisi (26 Aralık 2026)
 
-**İsteyen:** Mehmet, 26 Ara 14:22. **Durum: ÖNERİ, onay bekliyor. Editör kodlamaz, canlıya yazmaz.** 11 hikâyenin tam metni ve hazır adaylar okundu (1023 dahil 12); okur sayıları `2026-12-26_kurtarma_olcumleri_42.md`. Düzen ve konu yargıları görüştür, ölçüm değil.
+**İsteyen:** Mehmet, 26 Ara 14:22. **Durum: BEKLİYOR (26 Ara 15:00): önce kuyruk 44, sonra karar. Editör kodlamaz, canlıya yazmaz.** 11 hikâyenin tam metni ve hazır adaylar okundu (1023 dahil 12); okur sayıları `2026-12-26_kurtarma_olcumleri_42.md`. Düzen ve konu yargıları görüştür, ölçüm değil.
 
 ## Önerilen sıra
 | | A1 | A2 | B1 |
