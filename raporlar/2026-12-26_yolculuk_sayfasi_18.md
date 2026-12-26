@@ -59,16 +59,25 @@ Bugünkü sayfanın görüntüleri `ekran_2026-12-26_yolculuk_once/` altında: 0
 | `1_*_0of4` | İlk açılış, karşılama satırıyla |
 | `2_*_1of4` | Ortadaki kutu aralanmış hâlde |
 | `3_*_2of4` | Gözlük alınmış, ortadaki kutu yok; sonda kutu |
-| `4_*_hak_bitti` | Hak bitmiş kart |
+| `4_*_hak_bitti` | Hak bitmiş kart (26 Ara düzeltmesinden sonra yeniden çekildi) |
 | `5_*_10_durak` | 10 duraklık yolculuk |
 | `6_tum_yol_1of4`, `7_tum_yol_10_durak` | Yolun tamamı, örnekle yan yana koymak için |
-| `8_360x640_bitis_paneli` | Bitiş paneli şeridi |
+| `9_360x640_bitis_sahnesi`, `9_375x667_bitis_sahnesi` | Bitiş sahnesinin tamamı, gerçek içerikle: 1/4, gözlüksüz okur, ortadaki kutu şeritte görünür; "Sıradaki hikâye" düğmesi ekranda |
 
 Görüntülerin sınırları:
 - Bunlar widget test çizimi. Kapaklar örnek klasöründeki dosyalardan geliyor; testte ağ olmadığı için `RemoteImage.debugProvider` adlı, yalnız testte kullanılan bir giriş eklendi.
 - Telefonun durum çubuğu çizilmedi.
 - Uzun görüntülerde alttaki boş gece kısmı, test ekranının çok uzun tutulmasından. Gerçek telefonda yol kısa yolculukta da ekranı doldurur.
 - Görüntüleri üreten test dosyaları da klasörde. PR'a girmediler.
+
+## Ekip incelemesinden sonra (26 Ara, `e2b819d6`)
+
+- **"Hak bitti" kartı.** Kapağı karartan katman hiç çizilmiyordu, çünkü Flutter'da aynı kutuda geçiş renk verilince düz renk yok sayılıyor. Ayrıca "Yarın hatırlat" satırı yazıyı yukarı itiyor, yazı da geçişin açık kısmına düşüyordu. Karartma artık ayrı bir katman, geçiş de hatırlatma satırı kadar yukarı kayıyor. Yazının arkası öbür kartlarla aynı koyulukta; kapak bütünüyle hafif karanlık (19(b)'deki tanım).
+- **Bitiş paneli, avatar ve yazı.** Avatar, beyaz çerçevesi hesaba katılmadan ortalanıyordu; 3 pt aşağıda duruyordu. Artık çerçevesiyle ortalanıyor. Geniş ekranda yazı 7 pt indi. Dar ekranda (700 pt altı) avatar 22'den 18'e küçüldü, yazı 1 pt indi. Yazı 7 pt inince SE'de "Sıradaki hikâye" düğmesi 6 pt ekranın dışına taşıyordu, bu yüzden dar ekranda ekibin öbür seçeneği kullanıldı.
+- **Ortadaki kutu şeritte avatarın altında kalıyordu.** 1/4'te avatar 2. durakta durur, kutu da 2. durağın noktasının yerine çiziliyordu. Kutu artık yol sayfasındaki ve örnekteki gibi 2. ile 3. durağın arasında.
+- **Testler:** avatar 360×640 ve 390×844'te yazıya değmiyor; gözlüksüz okurda ortadaki kutu avatarın sağında, üst üste binmiyor (kutu testi düzeltme olmadan düşüyor). Bütün testler 1679 geçti, 1 atlandı. Üç çalıştırmanın birinde 1 test düştü, öbür ikisi temiz; hangi test olduğu yakalanamadı.
+- **Kalın yazı:** 34(a) henüz kodlanmadı. Bu PR'daki ayar (`fontVariations` ile kalınlık) 34(a)'da bütün uygulamaya aynı yoldan yayılmalı; iki ayrı çözüm olmasın.
+- **Görülen ama dokunulmayan:** bitiş panelinde sıradaki hikâyenin adı İngilizce ("Dad has ten minutes"), yol sayfası Türkçe adı gösteriyor. Önceden de böyleydi; ekip isterse ayrı iş.
 
 ## Örnekten farklı kalanlar (bilerek)
 
