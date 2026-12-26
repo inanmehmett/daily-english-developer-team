@@ -345,7 +345,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - Her grup için, iOS ve Android ayrı, kişi sayısıyla: ilk metni açan · 1. sayfayı geçen · bitiren · aynı gün ikinciyi açan · ertesi gün dönen · 7 gün içinde dönen. Seviyeye göre de (A1, A2, B1).
       - Hikâye başına okuma: süre, sözlüğe bakma, bırakılan sayfa (`reading_abandoned`).
       - Bilinen (ekip, eldeki tablolardan): ilk metni bitirme eski set 45/58 (%78), yeni set 52/73 (%71), fark rastlantı olabilir. 11–13 Ara kaydolanların ertesi gün dönüşü 16/52 (%31), 8–10 Ara 14/42 (%33): hikâyeler değiştikten sonraki ilk üç gün düşüş yok.
-      - Sonuç tek cümle: hikâyelerin payı var mı, varsa hangisi. 1070 iyi (18/22), 1275 (22/31) ve 960 (11/20) zayıf görünüyor. Metin değişikliği yapma, öneri yaz.
+      - Sonuç tek cümle: hikâyelerin payı var mı, varsa hangisi. 1070 iyi (19/22), 1275 (22/31) ve 960 (11/20) zayıf görünüyor. Metin değişikliği yapma, öneri yaz.
    40. **Geri gelip okumadan çıkan okur (salt okuma, 39'un PR'ından sonra).** 38(b): son 7 günde 1 gün gelen 55 eski okurun 36'sı okumadan çıkmış. Bugün elimizdeki en somut kayıp bu.
       - (a) Bu 36 kişi: nereden geldi (bildirime dokunma, simge, link), ilk gördüğü ekran, dokunduğu yer, kaç saniye kaldı, sürüm ve platform. Hangi engelle karşılaştı: kilitli hikâye, günlük hak, ödeme ekranı, oturum kapanmış, yükleme hatası, boş kart.
       - (b) Okuyan 19 kişiyle yan yana: ilk ekranda farklı olan ne?
