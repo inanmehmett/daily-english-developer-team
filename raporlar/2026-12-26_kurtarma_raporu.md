@@ -1,6 +1,6 @@
 # Daily English kurtarma raporu
 
-**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** 1.2 (40 işlendi, 13:30); editörün 41 ve 42 ölçümleri geldikçe aynı dosya güncellenir.
+**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** 1.3 (40, 41, 42 işlendi, 14:25; sonuçlar aşağıda "41 ve 42" bölümünde, çelişirse o bölüm geçerli); yeni ölçümler geldikçe aynı dosya güncellenir.
 **Kural:** her sorunun yanında sayısı, ne kadar emin olduğumuz ve sıradaki iş yazar. "Kesin" = sayı doğrudan ölçüldü. "Güçlü" = birkaç ölçüm aynı yönde. "Zayıf" = az kişi ya da tek ölçüm.
 
 ## Kısa özet
@@ -119,6 +119,18 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 **Zarar veren parçası:** "Sıradaki hikâye yarın açılır". 78 kişi bekledi, 51'i o hikâyeyi hiç açmadı, abone olan yok. 25 Aralık'ta ilk yolculuktan kalktı. **Hâlâ duruyor:** sonraki yolculuklarda ikinci hikâye günlük hakka bağlı, üçüncüden sonrası Premium.
 
 **Bilmediğimiz:** ilk yolculuk bitince okur ne yapıyor, orada mı kayboluyor (42).
+
+## 41 ve 42'nin sonuçları (26 Aralık, 24 Kasım – 26 Aralık verisi)
+1. **Başlangıç hikâyeleri düşüşün sebebi görünmüyor.** Aynı sürümde (50) yeni hikâyeler eskilerden kötü değil: bitiren 16/25 ve 95/155, ertesi gün dönen 9/25 ve 40/155.
+2. **Düşüş sürümle geliyor.** Aynı yeni hikâyelerle sürüm 50'den 52+'ya: ilk sayfayı geçen 20/25 → 48/77, ertesi gün dönen 9/25 → 13/77. Sürüm 50 grubu 25 kişi: güçlü şüphe, kanıt değil. Sorun ilk sayfada da var; 52'nin okuma ekranı değişiklikleri incelenecek.
+3. **Uzunluk tek açıklama değil.** A1'de 181–250 kelime (88/105) kısa olanlardan (192/250) iyi. B1'de 351+ en zayıf (52/85).
+4. **En zayıf başlangıç hikâyeleri:** 961 (7/14), 960 (26/45), 1070 (66/109). En iyisi 1278 (18/19).
+5. **Yolculukta 1. hikâyeden sonra kopuş:** A1'de bitiren 93 kişinin 32'si ikinciyi hiç açmadı; aynı gün açmayan 46'nın 37'sinin önünde engel yoktu.
+6. **İlk yolculuğu bitiren 36 kişi:** 9'u sonraki 7 günde hiç gelmedi; gelenlerin ortancası 1 gün.
+7. **Android'de yolculuk şüphesi:** ertesi gün dönüş 24/83 → 11/63; günler ve kitle farklı. iPhone 33/143 → 32/105. Zararı kanıtlanmadı, Android için dışlanamadı.
+8. **Açılış ödeme ekranı hiç satmamış:** 135 kişi gördü, 0 abonelik.
+9. **Quiz:** günde 3–18 kişi. İlk gün hikâye bitirip quiz çözen 16/36, çözmeyen 38/140 ertesi gün döndü; istekli okur farkı olabilir.
+10. **Yeni bildirimler:** 85 gönderim, okunamaz.
 
 ## Öneriler (henüz uygulanmadı; ölçümlerden sonra karar)
 1. **B1'in ilk hikâyesi kısalsın:** eski 177 kelimelik hikâyeye dönmek en ucuz deneme. 41'in sonucuna bağlı.
