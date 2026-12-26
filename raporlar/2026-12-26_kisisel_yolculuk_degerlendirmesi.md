@@ -138,3 +138,6 @@ Kodlanmadı; Mehmet'in sözünü bekler.
 ## Ek 3 (26 Aralık 16:25): iki düzeltme
 - **151 / 18 / 133 sayıları şüpheli.** Uygulama, günlük hakla açılabilen havuz hikâyelerinin sayfasını da "kilitli" diye kaydediyor; o sayfada Premium düğmesi yok. Gerçek "basmadan çıkan" sayısı 133'ten az olabilir. 45(g) ayıracak; o zamana kadar bu huni kesin bulgu sayılmaz.
 - "Basan artmazsa plan ekranı da satmaz" cümlesi geri alındı: tek kitap isteği ile kendi kurduğu plan ayrı istektir. Kararlar `ortak/karar_kaydi.md`de.
+
+## Ek 4 (26 Aralık 18:40): İPTAL
+Kilitli hikâye sayfasında ücretsiz alternatif hikâye önerisi iptal edildi (Mehmet). Satın alma niyeti olan okur ücretsize yönlendirilmez. Ek 2'deki "En ucuz sınama"nın bu kısmı geçersizdir. Güncel kararlar: `ortak/karar_kaydi.md`.
