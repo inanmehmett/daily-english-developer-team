@@ -90,3 +90,13 @@ Geliştirmeye geçme koşulu: 1.0.7 okura ulaştı, 44 bitti ve 44'te şu ikisin
 - **Ana ölçü:** denemeden ödemeye (13/33). Ayda ~21 denemeyle sonuç 3 ay ister.
 - **Erken işaret:** denemenin ilk 24 saatinde ortanca okuma (ödemeyende 6,4 dk) ve ikinci hikâyeyi açma.
 - **Korkuluk:** hikâye başlatma, iptal, ücretsiz okurda ertesi gün dönüş.
+
+## Ek (26 Aralık 16:05): 44 geldi, ilk yolculuk için görüş değişti
+Mehmet: "kendi seçtiğini daha iyi bitirir; yalnız ilk aşamada vermenin satışa zararı var mı?"
+- **[Ö]** İlk hikâyeden sonra ikinciyi açan 159 kişinin yalnız 38'i sıradaki durağı açtı; 84'ü yolculuk dışından, 37'si yolculuğun başka durağını okudu. Okur seçmek istiyor.
+- **[Ö]** Sıradakini 7 günde açmayan 39 kişinin 13'ü sırası gelmemiş durağa dokundu ve açamadı; 10'u başka hikâye okudu (%26, önceden yazılan %25 eşiğinin hemen üstünde).
+- **[Ö]** Aynı gün ikinciyi açanlarda ertesi gün dönüş farkı yok (sıradaki 9/24, kendi seçtiği 17/57). Kendi seçtiğini daha çok bitirdiği ayrıca ölçülmedi.
+- **[Ö]** Satış: 46 aboneliğin 36'sı ilk 30 dakikada; 36 denemenin 27'si ilk 15 dakikada. Ödeyen 18 kişinin son izi (16 Aralık): 6 onboarding, 5 kütüphane, 3 sınır, 2 yolculuk.
+- **Sonuç:** teklif ekranından SONRA ve yalnız bugünkü ücretsiz hikâyeler içinden seçim, satışa zarar verecek bir yol göstermiyor. Teklif ekranından ÖNCE konursa en çok satan ana araya girer; konmaz.
+- **Yeni öneri:** ilk yolculukta dört hikâyenin sırası serbest (1.0.8, yeni yolculuk sayfasıyla). Tutarsa ikinci adım: bir hikâyeyi ücretsiz seçkiden değiştirmek. Premium'un geniş seçimi ayrı kalır. Kodlama Mehmet'in sözünü bekler.
+- **Düzeltme:** "başlayanların %55'i bitiriyor" ilk 24 saat ve olay kaydıyla sayılmıştı. Sunucu kaydıyla hikâye açan 282 okurun 230'u (%82) en az bir hikâye bitirmiş (24 Kas – 24 Ara). Asıl kayıp ilk hikâyeden sonra.
