@@ -314,6 +314,13 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - **(b) [ONAY BEKLİYOR, kodlanmaz] Quiz girişinin görünümü.** Bugün: dev "1", altı boş, davet yok. Öneri: paylaşım kartındaki şeftali dil; günün setinden bir kelime ve küçük sahne, altında düğme; seri sayısı küçülüp hafta satırının yanına iner. Önce görsel.
       - **(c) [ONAY BEKLİYOR, kodlanmaz] Ana sayfa selamı.** "İyi geceler" Türkçede vedadır, karşılamaz. Öneri metinler Mehmet'te.
       - **(d) Salt okuma, içerik:** bugünün setinde (#87) A1 "box", "house" ile B2 "sextant" yan yana; "sextant → sekstant" anlamı öğretmiyor, "park → park" kolay puan. Böyle kaç kelime var (Türkçesi aynı ya da neredeyse aynı), listele; değişiklik yok.
+   33. **[ÖNERİ · Mehmet'in onayı bekleniyor · onaylanırsa 32'den sonra, 30'dan ÖNCE] Ertesi gün dönüş neden düştü (salt okuma, kod ve veri değişikliği yok).** `raporlar/2026-12-26_ertesi_gun_donus_dususu.md`: 5–13 Ara %30, 14–24 Ara %12. Her satır sayı olarak, kimliksiz:
+      - Kayıt gününe göre ertesi gün dönüş, **uygulama sürümü** ve platform ayrı; 52 ile 54'ün mağazada yayına girdiği gün.
+      - İlk gün akışı, iki dönem yan yana: onboarding bitiren, ilk hikâyeyi açan, bitiren, ilk gün 2. ve 3. hikâyeyi okuyan, sınır ya da ödeme ekranı gören.
+      - **İkinci gün bildirimi:** izin veren, adresi olan, ertesi gün bildirim giden, dokunan; giden türler. #58/#65'in canlıya çıktığı gün.
+      - Kaynak (Instagram, mağaza araması) iki dönemde değişti mi.
+      - Ölçüm denetimi: sürüm 52'den sonra olay göndermeyen ya da yeniden açılışta yeni hesap açılan okur var mı (aynı cihazda iki hesap).
+      - Sonuç: en olası neden, kanıtı, onu yanlışlayacak sayı. Düzeltme yazma, önce rapor.
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
