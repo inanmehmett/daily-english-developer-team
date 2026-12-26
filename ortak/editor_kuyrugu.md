@@ -286,6 +286,11 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
         - Testler: yeni 39 test geçti; tam takım 1699 geçti (ilk koşuda ilgisiz 4 hata çıktı, tekrarda çıkmadı).
         - Görüntü: `raporlar/ekran_2026-12-26_alt_bar/editor/alt_bar_390.png`, `alt_bar_360.png` (testte Inter ile çizildi; cihazda henüz bakılmadı).
         - SORU: Bar testler için `main.dart`'tan `lib/core/widgets/global_bottom_nav.dart`'a taşındı (avatar resmi `main.dart`'ta kaldı). Uygun mu?
+        - **[EKİP İNCELEMESİ 26 Ara 03:25 · Flutter #56 KABUL, bir küçük düzeltme]** Kod ve iki görüntü okundu. Ayrı dosya uygun. Kart boyu, 24 pt eşiği, önce yazı sonra küçülme, renkler ve simgeler tanıma uygun.
+          - **Düzeltme:** 360 genişlikte seçili zemin barın kenarına yapışıyor (Ana Sayfa'da sol, Profil'de sağ). Üst sınır `constraints.maxWidth` yerine `constraints.maxWidth - 6` olsun (her yanda 3 pt). 390 ve üstünde 66 aynen kalır. 320'de de yazı kesilmesin.
+          - **Birleştirme:** düzeltme + testler geçince, Mehmet'in sözüyle sürüm dalına birleştir.
+          - **Telefonda bakılacak:** tilkinin arkasındaki renkli daire (test görüntüsünde yok; test resmi düz çiziyor, uygulamada `ReaderAvatarView` daireyi çizer) ve gölgenin yumuşaklığı (testte sert).
+          - **Sonra, 30'dan ÖNCE:** sürüm dalını Mehmet'in telefonuna kur (mağaza ya da TestFlight değil, doğrudan). Bakılacaklar: yeni ana sayfa, alt bar ve kaydırma efekti, uçak modunda yeni indirilen kitap, uygulama kapalıyken bildirime dokunma. **Yılbaşı bildirimi denemesi (30 Ara) mağaza sürümüyle yapılacaktı:** bu kurulum onun yerine geçerse, mağaza sürümü ayrı bir cihazda ya da simülatörde denensin.
    30. **[ONAYLANDI · Mehmet 25 Ara 21:24 · 28 tamamlandıktan sonra] Yeni çeviriler bağlamla üretilsin.** Mehmet: "Onaylanmış 173 çeviriyi koru. Farklı hikâyelerdeki ortak cümlelerin bağlam çakışmasını önle. Mevcut kütüphaneyi topluca yeniden çevirme. İlk 100 yeni otomatik çeviriyi kalite kontrolü için kaydet."
       - **Yalnız sunucu.** Uygulama `readingTextId` gönderiyor. Sunucu cümleyi o metinde bulur; `context` = başlık + önceki 3 + sonraki 2 cümle (deneydeki B ile aynı).
       - **Çakışma:** yeni çeviri metne özel saklanır. Öneri: özet hesabına metin kimliği eklenir (`norm|EN|TR|metinId`); benzersiz dizin ve tablo değişmez. Daha iyi yol varsa yaz.
