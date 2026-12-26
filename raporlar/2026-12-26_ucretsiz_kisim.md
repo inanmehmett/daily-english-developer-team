@@ -1,6 +1,6 @@
 # Ücretsiz kısım nasıl olmalı? (26 Aralık 2026)
 
-**İsteyen:** Mehmet, 26 Ara 13:03; ChatGPT'nin iki incelemesi üzerine. **Durum:** ilk değerlendirme. Canlıda hiçbir sınır değişmedi; 25 Aralık'taki erteleme sürüyor, sayılar kuyruk 43'ten gelince karar verilir.
+**İsteyen:** Mehmet, 26 Ara 13:03; ChatGPT'nin iki incelemesi üzerine. **Durum: KAPANDI (Mehmet, 26 Ara 13:08).** Ücretsiz kısım bugünkü gibi kalır, ayrı ölçüm yapılmaz (43 ertelendi). Yeni metinler gelince kuyruk 22 ile yeniden bakılır.
 
 ## Bugünkü kural (koddan)
 | | Ücretsiz | Kaynak |
