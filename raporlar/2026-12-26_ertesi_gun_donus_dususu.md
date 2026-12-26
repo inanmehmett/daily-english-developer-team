@@ -110,3 +110,76 @@ iOS'ta ilk gün daha bile iyi: 3+ hikâye %12 → %21. Okur ilk gün aynı şeki
 | İkinci gün bildirimi (#58/#65) | #58 24 Ara'da çıktı, #65 hiç çıkmadı; bildirim gidende ve gitmeyende aynı düşüş |
 | İlk gün deneyiminin kötüleşmesi | İlk gün akışı aynı ya da daha iyi |
 | Sürüm 52 genel olarak | Eski okurlarda düşüş yok; Android'de karışım düzeltmesinden sonra fark kalmıyor |
+
+---
+
+## 37: ikinci bakış (editör, 26 Ara, salt okuma)
+
+**Sonuç tek cümle: 14–24 Ara iOS'ta beklenen ertesi gün dönüş %26–34 (Android kaynak oranlarıyla en az %18–19), gerçekleşen %14 (8/58). 33'teki "kitle değişti" sonucu iOS için GERİ ALINDI; 52'nin ilk gün akışı şüpheli.** Ekibin itirazı doğru çıktı.
+
+Düşüşün yeri daha da netleşti: **iOS'ta ilk gün hikâye bitiren okur.**
+
+| İlk gün ≥1 hikâye bitiren | 5–13 Ara | 14–24 Ara |
+|---|---|---|
+| iOS ertesi gün dönüş | 21/51 (%41) | **2/22 (%9)** |
+| Android ertesi gün dönüş | 7/25 (%28) | 6/19 (%32) |
+| iOS, hiç bitirmeyen | 21/76 (%28) | 6/36 (%17) |
+
+Android'de aynı grupta düşüş yok. Bu, ilk günü iyi geçen iOS okuruna 52 ile gelen bir şeye işaret ediyor.
+
+### (a) Tıklama karışımı ve beklenen iOS oranı
+| iOS | 4–7 Ara | 8–13 Ara | 14–24 Ara |
+|---|---|---|---|
+| `/indir` tıklaması (bio / hikâye / organik) | 133 (55/55/23) | 102 (41/51/10) | 81 (32/46/3) |
+| Tıklama / gün | 33 | 17 | 7,4 |
+| Kayıt | 81 | 62 | 58 |
+| Ertesi gün dönüş | 22/81 (%27) | 22/62 (%35) | 8/58 (%14) |
+
+- Instagram içinde karışım kötüleşmedi: hikâyenin payı %50'den %57'ye çıktı. Android'de hikâyeden gelenler en çok dönen grup (%32).
+- Android kaynak oranları (20 Kas – 24 Ara, toplu): Instagram hikâye 12/38 (%32), bio 12/79 (%15), Play araması 9/70 (%13), diğer 2/19. Instagram %21, Instagram dışı %12.
+- Tıklamadan kayda dönüşüm iki dönemde aynı sayılınca 14–24 Ara'da Instagram payı en az %64–77 kalıyor. Android oranlarıyla beklenen %18–19; 4–7 ve 8–13 Ara'nın iOS düzeyine ölçekleyince **%26–34**. Gerçekleşen %14.
+
+### (b) App Store Connect kurulum kaynağı
+**Çekilemedi:** oturum düşmüş, giriş ekranı açıldı; şifre girilmedi. Mehmet oturum açınca bakılacak: Analytics > Acquisition > Source Type (App Store araması, gezinme, web, uygulama), 5–13 ve 14–24 Ara.
+
+### (c) 14–24 Ara iOS, ilk gün olaylarına göre
+| | Ertesi gün | 1–7. gün içinde |
+|---|---|---|
+| İlk gün izin soruldu (onboarding) | 2/28 (%7) | 8/28 (%29) |
+| Sorulmadı | 6/30 (%20) | 7/30 (%23) |
+| Soruldu ve verdi | 2/27 (%7) | – |
+| Soruldu ve reddetti | 0/1 | – |
+| Bugün iOS izni açık | 3/34 (%9) (5–13 Ara: 33/85, %39) | – |
+| Bugün iOS izni kapalı | 5/24 (%21) (5–13 Ara: 9/42, %21) | – |
+| **İlk gün seri kutlamasını gördü** | **0/17 (%0)** | 6/17 (%35) |
+| Görmedi | 8/41 (%20) | 9/41 (%22) |
+
+- İzni açık okur 5–13 Ara'da en çok dönen gruptu (%39). 14–24 Ara'da en az dönen grup (%9). İzni kapalı olanlarda değişiklik yok (%21 ve %21).
+- Kutlamayı gören okurlar ertesi gün hiç gelmiyor ama 1–7. günlerde %35'i geliyor. Yani terk değil, **ertesi günün atlanması**.
+- Kutlamayı görenlere ertesi gün giden ilk bildirim çoğunlukla 19:05'te (17 kişiden 11'i).
+- Sayılar küçük; tek başına ders değil, hipotez. Ama üç kırılım (izin, kutlama, bitirme) aynı yönü gösteriyor ve hepsi iOS'a özgü.
+
+### (d) 12–15 Ara iOS kayıtları, sürüm ve saat
+| | Ertesi gün dönüş |
+|---|---|
+| 1.0.4+50 (12 Ara 10:00 – 14 Ara 15:00) | 6/19 |
+| 1.0.5+52 (13 Ara 20:00'den itibaren) | 4/12 |
+| Sürüm yok | 0/8 |
+
+52'nin ilk gecesi (13 Ara 20–22) 4 kişiden 3'ü döndü, sonra 14–15 Ara'da 8 kişiden 1'i döndü. Aynı saatlerde iki sürüm yan yana karşılaştırılamıyor; 13 Ara akşamından sonra 50 ile kaydolan iOS okuru 2.
+
+### Ölçüm denetimi ek
+- Gece yarısından sonra süren okuma "ertesi gün dönüş" sayılmış olabilir mi? Ertesi günün ilk isteği 05:00'ten önce ve son istekten en fazla 2 saat sonra olan okurlar ayrıldı. iOS 5–13 Ara 4, 14–24 Ara 1 kişi. Ayıklayınca da %31 → %14; ilk gün bitirenlerde %41 → %9 (bu grupta gece devamı 0).
+- Geç kayıt payı değişmedi: iOS'ta 22:00–04:00 arası kayıt %38 ve %40.
+- Sunucudaki çökme tablosunda Aralık'ta sürüm başına 1–2 kayıt var; çökme izi yok. Crashlytics'e bakılmadı.
+
+### 52'de iOS'ta ilk günle ilgili değişenler (sürüm notu + veri)
+- Seri ilk gün başlıyor; ilk hikâye bitince tam ekran kutlama.
+- Onboarding'de bildirim izni isteniyor (ilk gün sorulan iOS okuru %3 → %48).
+- Bunların ertesi günü (seri, bildirim saati, ilk açılış) nasıl değiştirdiğini kod üzerinden incelemedim; bu rapor kod değişikliği önermiyor.
+
+### Ekip kararına
+Kuyruktaki kurala göre beklenen %20'nin üstünde: **1.0.7 mağazaya gitmeden ekip karar verir.** Önerilen sıradaki salt okuma: 52 ile ilk gün hikâye bitiren iOS okurunun ertesi gün telefonda ne gördüğü (bildirim metni ve saati, açılışta ilk ekran, seri durumu) ve Crashlytics'te 52/53 iOS başlangıç çökmesi.
+
+### 33'teki sonucun düzeltmesi
+33 "en olası neden kitle" diyordu. Android için karışım hesabı hâlâ geçerli (ama fark rastlantı olabilecek kadar küçük). **iOS için geçersiz:** dalga 8 Ara'da söndüğü hâlde 8–13 Ara %35'ti; düşüş 14 Ara'da ve ilk günü iyi geçen iOS okurunda.
