@@ -14,3 +14,99 @@ Gün gün (dönen/kayıt): 5: 7/26 · 6: 8/37 · 7: 11/32 · 8: 3/10 · 9: 2/9 �
 - **Doğrulandı:** ilk okuma daha az değişti: 5+ dakika okuyan 86/189 → 43/113. Okur okuyor, ertesi gün gelmiyor.
 - **Bilinmiyor:** neden. Aynı günlerde değişenler: 1.0.5 (52) yayını (12 Ara'da hazırdı, 16 Ara'da yayında; kesin gün yazılmamış), onunla gelen yeni bildirim kuralları (#58/#65), 16–17 Ara yolculuk ve bildirim saati düzeltmeleri, 18 Ara 1.0.6. Ölçüm hatası da dışlanmadı.
 - 11 Kas – 24 Ara kayıtlılarında okuma süresi ve 5+ gün etkin olma: hiç okumayan 0/244 · 1–4 dk 9/181 · 5+ dk 71/307. (İlişki; neden değil.)
+
+---
+
+## 33: neden düştü (editör, 26 Ara, salt okuma; kod ve veri değişikliği yok)
+
+**Kapsam:** 20 Kas – 24 Ara arasında kaydolup uygulamayı en az bir kez açan 544 hesap. Tanım panelinkiyle aynı: kayıttan sonraki TR gününde olay, okuma ya da ödeme ekranı izi. 5–13 Ara panelle birebir (56/189). 14–24 Ara bugün 16/118; ilk rapordaki 14/113 daha önce alınmıştı, sonradan gelen kayıtlar eklendi. Kimlik yok; hesaplar özetle sayıldı.
+
+### Sonuç
+**En olası neden: gelen kitle değişti, uygulama değil.** 3–7 Ara'daki Instagram dalgası (hikâye ve bio) ertesi gün dönen okurları getiriyordu; dalga 8 Ara'dan sonra söndü. Kalan kayıtların büyük kısmı mağaza aramasından geliyor ve bu grup baştan beri az dönüyor. 1.0.5 (52) aynı günlerde yayına girdi, bu yüzden sürüm suçlu gibi görünüyor; ama aşağıdaki üç kanıt sürümü dışarıda bırakıyor. **Güven: orta.** Android'de doğrudan ölçüldü (4 kırılım aynı yönde). iOS'ta kurulum kaynağı ölçülmüyor; orada kanıt dolaylı (tıklama ve kayıt aynı oranda düştü).
+
+5–13 Ara'nın kendisi de olağan dışıydı: 20 Kas – 4 Ara tabanı %22 (52/237). 14–24 Ara (%14) bu tabanın da altında.
+
+### 1. Sürüm ve platform (kayıt günü kullanılan en yüksek sürüm)
+| | 20 Kas–4 Ara | 5–13 Ara | 14–24 Ara |
+|---|---|---|---|
+| iOS | 39/151 (%26) | 42/127 (%33) | 8/58 (%14) |
+| Android | 13/86 (%15) | 14/61 (%23) | 8/59 (%14) |
+| 1.0.4+50 | 35/133 (%26) | 50/148 (%34) | 1/5 |
+| 1.0.5+52 | – | 4/9 | 7/49 (%14) |
+| 1.0.6+53 | – | – | 7/40 (%18) |
+| sürüm yok (olay göndermemiş) | 2/44 | 2/32 | 1/24 |
+
+Sürümün olaylarda ilk görüldüğü gün: **1.0.5+52 iki platformda 13 Ara**, 1.0.6+53 iki platformda 19 Ara. Düşüş 14 Ara'da başlıyor; sürüm ve kitle aynı günlerde değiştiği için tek başına bu tablo ayırt etmiyor.
+
+### 2. İlk gün akışı (iki dönem neredeyse aynı)
+| İlk gün | 5–13 Ara (189) | 14–24 Ara (118) |
+|---|---|---|
+| Onboarding başladı / bitti | %79 / %76 | %79 / %71 |
+| İlk hikâyeyi açtı / bitirdi | %67 / %40 | %67 / %35 |
+| 2+ / 3+ hikâye bitirdi | %22 / %13 | %28 / %16 |
+| 5+ dk okudu | %35 | %29 |
+| Sınıra takıldı | %6 | %9 |
+| Ödeme ekranı gördü | %96 | %88 |
+
+iOS'ta ilk gün daha bile iyi: 3+ hikâye %12 → %21. Okur ilk gün aynı şekilde okuyor ama ertesi gün gelmiyor.
+
+### 3. İkinci gün bildirimi (açıklamıyor)
+| | 5–13 Ara | 14–24 Ara |
+|---|---|---|
+| iOS: ertesi gün bildirim giden | 110/127 (%87) | 50/58 (%86) |
+| Android: ertesi gün bildirim giden | 8/61 (%13) | 4/59 (%7) |
+| Ertesi gün bildirim gidenlerde dönüş | 35/119 (%29) | 6/54 (%11) |
+| Gitmeyenlerde dönüş | 21/70 (%30) | 10/64 (%16) |
+| Ertesi gün bildirime dokunan | 6 | 1 |
+| Giden türler | StreakStart 64, Activation 49, diğer 7 | StreakStart 29, Activation 24, DailyReminder 2 |
+
+- Düşüş bildirim gidende de gitmeyende de var. Bildirim kayıt kayıp-kazanç farkı yaratmıyor.
+- **#58 canlıya 24 Ara 01:58'de çıktı** (dönemin son günü), #65 hiç çıkmadı. 14–23 Ara kayıtlarını etkilemedi.
+- Not: iOS'ta ilk gün izin sorulan %3 → %48 (52 ile gelen istek). Bugün izni açık iOS okuru %67 → %59. Etkisi küçük; bildirim zaten dönüşü taşımıyor.
+- Android'de ertesi gün bildirimi neredeyse hiç gitmiyor (izin %20 / %12). Ayrı bir sorun, düşüşün nedeni değil.
+
+### 4. Kaynak (asıl fark)
+**Android, kurulum kaynağına göre (utm):**
+| Kaynak | 5–13 Ara | 14–24 Ara |
+|---|---|---|
+| Instagram bio | 6/32 (%19) | 2/17 (%12) |
+| Instagram hikâye | 6/10 (%60) | 1/3 |
+| Play araması | 1/14 (%7) | 4/31 (%13) |
+| Facebook | 1/4 | 0/4 |
+| **Instagram payı** | **48/61 (%79)** | **24/59 (%41)** |
+
+5–13 Ara'nın kaynak bazındaki oranları 14–24 Ara'nın kaynak karışımıyla hesaplanınca beklenen ~%14 çıkıyor; gerçekleşen %14 (8/59). **Android'deki düşüşün tamamı karışımdan.** Aynı kaynak içinde sürüm farkı görünmüyor (Play %7 → %13, bio %19 → %12; sayılar küçük).
+
+**iOS:** kurulum kaynağı ölçülmüyor. `/indir` tıklaması (Instagram'dan mağazaya):
+| | 5–13 Ara | 14–24 Ara |
+|---|---|---|
+| iOS tıklama / gün | 23,7 | 7,4 (-%69) |
+| iOS kayıt / gün | 14,1 | 5,3 (-%63) |
+| Android tıklama / gün | 20,2 | 7,7 |
+| Android kayıt / gün | 6,8 | 5,4 (-%21; Play araması arttı) |
+
+`/indir` gün gün: 3–7 Ara 80, 138, 93, 78, 55 → 8–13 Ara 21–46 → 14–24 Ara 1–39. iOS'ta tıklama ve kayıt birlikte düştü; iOS kayıtlarının 5–13 Ara'da çoğunlukla Instagram'dan geldiği ve sonra azaldığı **çıkarım** (doğrudan ölçülmedi).
+
+### 5. Ölçüm denetimi (temiz)
+- **Sunucu istekleriyle** (`RequestMetrics`, istemci olaylarından bağımsız) ertesi gün dönüş: 5–13 Ara 58/189 (%31), 14–24 Ara 16/118 (%14). Olaya göre sayımla en fazla 1–2 kişi fark var. Olay kaybı yok.
+- Ertesi gün isteği olup olayı olmayan: 2 ve 1 kişi. İlk gün isteği olan: iki dönemde %100.
+- **Aynı telefonda ikinci hesap:** cihaz kimliği 5–13 Ara %99, 14–24 Ara %99. 3 gün içinde aynı telefonda yeni hesap: 1 ve 0. Ertesi gün olayı diğer hesapta olan: 2 ve 1. Cihaz bazında sayınca da %30 → %14.
+- **Eski okurlar** (20 Kas'tan önce kaydolan müşteriler), bugün geldi → yarın da geldi: 22 Kas–4 Ara %37 (59/160), 5–13 Ara %21 (12/58), 14–24 Ara %34 (16/47). **1.0.5+52 kullanırken %40 (10/25).** Sürüm mevcut okurun dönüşünü düşürmedi (sayılar küçük).
+
+### Neyi yanlışlar
+- **Instagram'dan gelen trafik yeniden artar ama iOS ertesi gün dönüş %20'nin altında kalırsa** (örn. iOS `/indir` günde 20+ olan bir haftada, kayıt edenlerde) kitle açıklaması zayıflar; o zaman 52'nin ilk gün akışına (seri kutlaması, ilk gün izin isteği) yeniden bakılmalı.
+- **Android'de aynı kaynak içinde 52+ ile dönüş, 50'den belirgin düşük çıkarsa** (en az 30 kişilik gruplarda) sürüm etkisi var demektir. Bugünkü küçük sayılar böyle bir fark göstermiyor.
+
+### Ölçülemeyenler
+- iOS kurulum kaynağı (App Store Connect'te kaynak verisi var; bu rapor için çekilmedi).
+- Instagram'ın kendi erişim sayıları (Metricool) çekilmedi; trafik `/indir` tıklamasından okundu.
+- 13–18 Ara'da 1.0.4+50 ile kaydolan yalnız 5 kişi var; aynı günlerde sürüm karşılaştırması yapılamıyor.
+
+### Turlarda elenenler
+| Aday | Neden elendi |
+|---|---|
+| Ölçüm hatası (52 olay göndermiyor) | Sunucu istekleriyle aynı sonuç (%31 → %14) |
+| Aynı telefonda yeni hesap | 3 gün içinde 0–1 vaka |
+| İkinci gün bildirimi (#58/#65) | #58 24 Ara'da çıktı, #65 hiç çıkmadı; bildirim gidende ve gitmeyende aynı düşüş |
+| İlk gün deneyiminin kötüleşmesi | İlk gün akışı aynı ya da daha iyi |
+| Sürüm 52 genel olarak | Eski okurlarda düşüş yok; Android'de karışım düzeltmesinden sonra fark kalmıyor |
