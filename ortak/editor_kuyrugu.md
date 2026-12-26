@@ -362,6 +362,15 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (d) Denemeye giren yola göre (onboarding, kilitli hikâye, yolculuk, elle) deneme → ödeme, kişi sayısıyla.
       - (e) Satın almaya basıp tamamlamayan 38 uzun okur: plan, platform, mağaza hatası mı vazgeçme mi.
       - (f) = 44(f): 36 deneme okuru ne okudu.
+      - **[EK, 26 Ara 16:25 · ortak karar kaydı `ortak/karar_kaydi.md`; hâlâ salt okuma]**
+      - (g) **ÖNCE BU: 151 doğru mu?** `BookAccess.openPreview` günlük havuz hikâyesini de "kilitli" sayıyor; o sayfada düğme "Premium ile Oku" değil "Bugün aç". 151'i ikiye ayır: gerçekten yalnız Premium · havuz. 18 ve 133 yalnız Premium olanda yeniden. 94 ile 151'in tarih ve tanım farkı.
+      - (h) 18 → 14: 11 Ara'da kalkan ara sayfa (Flutter 3a36c57c) mı? 52+ sürümlerde basan ve ödeme ekranını gören eşit mi.
+      - (i) 44'ün grupları (84 / 38 / 37): ikinci hikâyeyi bitirme, D7, deneme, ödeme. 37 kişi sırası gelmemiş durağa hangi yoldan ulaştı. 230 ve 159'un paydası (243 bitirenle farkı).
+      - (j) 4. hikâyeden sonra: sonraki yolculuğun ilk durağını açan, başka hikâye okuyan, hiç okumayan. Kendi seçen aynı diziye ya da kitaba döndü mü.
+      - (k) İlk teklifi kapatıp en az 1 gün sonra abone olanlar: arada neye dokundu. Onboarding ve kilitli içerikten gelen denemelerin güncel ödeme oranı.
+      - (l) Ödemeyen 20 kişi: kapattıktan sonra okuyan var mı, kaç gün. Kapatma zamanı ekipte hazır: ilk 15 dk 5 · 15–60 dk 0 · 1–24 saat 4 · 2–3. gün 4 · sonra 7. Ödeyen ve ödemeyende ikinci okuma günü, içerik türü (yolculuk, dizi, tek hikâye), ses.
+      - (m) **Kod sorusu:** iOS ve Android ödeme ekranı, denemesini daha önce kullanmış okura "7 gün ücretsiz" gösteriyor mu? Sunucuda `TrialStarted` geçmişinden "deneme hakkı var" bilgisi verilebilir mi.
+      - Tekrar çalıştırma yok; ölçülemeyeni "ölçülemiyor" diye yaz.
    44. **[YAPILDI · 26 Ara, editör: `raporlar/2026-12-26_yolculuk_mu_secim_mi_44.md`. Sunucu kaydıyla 243 bitiren: ikinci hikâye sıradaki durak 38 (ertesi gün %34), kendi seçtiği 84 (%42), hiç açmayan 84 (%24); aynı gün açanlarda fark yok (%38 / %30). (e) sıradakini 7 günde açmayan 39'un 10'u (%26) başka hikâye okudu: kural sınırda "serbest bırak"; 13'ü sırası gelmemiş durağa dokundu. Sunucu tamamlanmayı zaten sırasız sayıyor; kilit yalnız `OpenStopAsync`. (d) 52+ düşüşünün açma/bitirme kısmı olay kaybı, ertesi gün dönüş düşüşü gerçek (iOS %35 → %19).]** **Yolculuk mu, kendi seçtiği hikâye mi (Mehmet, 26 Ara 14:43 · salt okuma, kısa; müşteri, kimliksiz).** 18 ve #57'den sonra. Kod, metin, ses ve sıra değişmez; `raporlar/2026-12-26_ilk_yolculuk_onerisi.md` bunun sonucunu bekler.
       - (a) **Adil karşılaştırma:** yalnız ilk hikâyesini bitirmiş okurlar (24 Kas – 24 Ara). İkinci açtığı hikâyeye göre: yolculuğun sıradaki durağı · kendi seçtiği · hiç açmadı. Her grupta kişi, 2–7. günler arasında gelen, 7 günde biten hikâye, ortanca okuma süresi. Seviye ve platform ayrı. İkinciyi aynı gün açanlar ayrı satır (istekli okur etkisi).
       - (b) Yolculukta duran okur sonra katalogdan okudu mu, yoksa uygulamayı mı bıraktı?

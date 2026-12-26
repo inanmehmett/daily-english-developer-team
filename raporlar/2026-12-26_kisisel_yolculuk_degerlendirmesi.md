@@ -134,3 +134,7 @@ Onboarding sonundaki teklif yerinde kalırsa bozacak bir işaret yok (36/46 abon
 ### En ucuz sınama
 **[K]** Kilitli hikâyenin sayfasındaki düğme yalnız "Premium ile Oku" diyor: 7 gün ücretsiz deneme yazmıyor, yanında ücretsiz seçenek de yok. Plan ekranı yapmadan önce bu tek sayfa sınanır: "7 gün ücretsiz oku" (deneme hakkı olana) ve altında aynı seviyeden ücretsiz bir hikâye. Taban 18/151. Basan oranı belirgin artmazsa plan ekranı da satmaz.
 Kodlanmadı; Mehmet'in sözünü bekler.
+
+## Ek 3 (26 Aralık 16:25): iki düzeltme
+- **151 / 18 / 133 sayıları şüpheli.** Uygulama, günlük hakla açılabilen havuz hikâyelerinin sayfasını da "kilitli" diye kaydediyor; o sayfada Premium düğmesi yok. Gerçek "basmadan çıkan" sayısı 133'ten az olabilir. 45(g) ayıracak; o zamana kadar bu huni kesin bulgu sayılmaz.
+- "Basan artmazsa plan ekranı da satmaz" cümlesi geri alındı: tek kitap isteği ile kendi kurduğu plan ayrı istektir. Kararlar `ortak/karar_kaydi.md`de.
