@@ -337,6 +337,7 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (d) İlk hikâye bittikten sonraki 10 dakika, 50 ve 52+ yan yana: kutlamayı görenlerden kaçı "Devam"dan sonra sıradaki hikâyeyi açıyor, kaçı uygulamadan çıkıyor (`ms_on_screen`, `via`, sonraki olay).
       - (e) **Uzun kullanıp almayan:** 4+ hikâye bitirmiş ya da 4+ gün gelmiş okur: kaç kişi, ödeme ekranını en son ne zaman ve nerede gördü, hâlâ geliyor mu.
       - (f) Crashlytics: 52 ve 53'te iOS açılış çökmesi.
+      - (g) App Store araması da yarılandı (68/9 gün → 40/11 gün; günde 7,6 → 3,6). App Store Connect'ten aynı iki dönem: aramada gösterim, sayfa görüntüleme, indirme. Gösterim mi düştü, sayfadan indirme mi? Instagram'da görüp adını arayanlar da burada sayılır.
    39. **İlk gün akışı (kod, 1.0.7 dalına PR). Ekip kararı, 26 Ara; dayanak 37.**
       - Tam ekran seri kutlaması **1. günde çıkmaz**; ilk kez 3. günde (2. gün yalnız sayaç artar). İlk hikâyeden sonra araya hiçbir ekran girmez: bitiş ekranı → sıradaki hikâye. `StreakMilestone.startDay` ve `_milestoneDays`; testlerle.
       - Bildirim izni isteğine **dokunulmaz**: önce 38(c) ertesi gün ne gittiğini gösterecek. Bildirim saati ya da metni değişecekse 38'den sonra ayrı madde.
