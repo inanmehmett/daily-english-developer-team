@@ -100,3 +100,37 @@ Mehmet: "kendi seçtiğini daha iyi bitirir; yalnız ilk aşamada vermenin satı
 - **Sonuç:** teklif ekranından SONRA ve yalnız bugünkü ücretsiz hikâyeler içinden seçim, satışa zarar verecek bir yol göstermiyor. Teklif ekranından ÖNCE konursa en çok satan ana araya girer; konmaz.
 - **Yeni öneri:** ilk yolculukta dört hikâyenin sırası serbest (1.0.8, yeni yolculuk sayfasıyla). Tutarsa ikinci adım: bir hikâyeyi ücretsiz seçkiden değiştirmek. Premium'un geniş seçimi ayrı kalır. Kodlama Mehmet'in sözünü bekler.
 - **Düzeltme:** "başlayanların %55'i bitiriyor" ilk 24 saat ve olay kaydıyla sayılmıştı. Sunucu kaydıyla hikâye açan 282 okurun 230'u (%82) en az bir hikâye bitirmiş (24 Kas – 24 Ara). Asıl kayıp ilk hikâyeden sonra.
+
+## Ek 2 (26 Aralık 16:20): kişisel yolculuk deneme başlatma aracı olur mu?
+Mehmet ve ChatGPT: ücretsiz okur kilitli kitapları da planına eklesin, plan bitince deneme sunulsun, isterse ücretsiz alternatifle devam etsin.
+
+### Destekleyen veriler [Ö]
+- 30 günde (11 Aralık'a kadar) kilitli hikâyenin sayfasını açan **151 kişi** → "Premium ile Oku"ya basan 18 → ödeme ekranını gören 14. **133'ü düğmeye basmadan çıktı.** İstek var, teklif anı çalışmıyor.
+- 1 Aralık'a kadarki 16 aboneden ödeme ekranına kilitli içerikten gelen 4 kişinin **4'ü de ödedi**. Onboarding'den hemen deneme açan 7 kişiden 1'i ödemişti. Çok küçük sayı; yön.
+- İkinci hikâyesini açan 159 okurun 121'i sıradakini değil başkasını seçti.
+
+### Çürüten ya da uyaran veriler [Ö]
+- Kilitli hikâyeye takılan 94 kişinin 89'u hiç abone olmadı.
+- `journeyLocked`: 12 gösterim, 1 satış. "Yarın açılır"da bekleyen 78 kişiden 0. `journeyNext`: 6 kişi gördü, 3'ü bastı, 0 aldı. Engel göstermek tek başına satmıyor.
+- 192 uzun okurun 38'i satın almaya basıp tamamlamadı; neden bilinmiyor.
+- Kimse bugün "plan" kurmuyor: bu davranışın kendisi hiç ölçülmedi.
+
+### Kaba hesap [V]
+Kilitli sayfayı açan 151 kişi Instagram dalgasını içeriyor; bugünkü trafikte yarısı, ~75 alınır. Üçte biri plan kurup teklifi görür (25), altıda biri deneme açar (~4), %39–50'si öder (~2): ayda ~2.000 TL brüt. Bugünkü ~7.700 TL'nin dörtte biri. Hiçbir oran ölçülmedi.
+
+### Mevcut teklife etkisi
+Onboarding sonundaki teklif yerinde kalırsa bozacak bir işaret yok (36/46 abonelik orada, okumadan önce). Riskler: plan ekranı ondan önceye konursa ana satış yolu uzar; onboarding'de "sonra kendi planını kurarsın" denirse okur erteler; doğrudan ödeyen 10 kişi gibi okurlar denemeye kayabilir.
+
+### Konum
+| An | Ne |
+|---|---|
+| Denemeden önce | İlk hikâye bitince ya da yolculuk sayfasından. Kilit baştan görünür; teklif plan bitince bir kez |
+| Denemede | Plan 7 güne yayılır, istediği hikâye ilk sırada; ilk gün iki hikâye |
+| Denemeden sonra (ödemeyen) | Plan silinmez; ücretsizler açık, kilitliler bekler |
+| Ödeyen | Yolculuk bitmeden sıradaki plan önerilir |
+
+Ücretsiz devamda kilitli kitap başka kitapla DEĞİŞTİRİLMEZ; ücretsizler öne geçer, kilitli olan yolda bekler. Seçtiğini silmek okuru kırar, bekleyen kitap ise ikinci tekliftir.
+
+### En ucuz sınama
+**[K]** Kilitli hikâyenin sayfasındaki düğme yalnız "Premium ile Oku" diyor: 7 gün ücretsiz deneme yazmıyor, yanında ücretsiz seçenek de yok. Plan ekranı yapmadan önce bu tek sayfa sınanır: "7 gün ücretsiz oku" (deneme hakkı olana) ve altında aynı seviyeden ücretsiz bir hikâye. Taban 18/151. Basan oranı belirgin artmazsa plan ekranı da satmaz.
+Kodlanmadı; Mehmet'in sözünü bekler.

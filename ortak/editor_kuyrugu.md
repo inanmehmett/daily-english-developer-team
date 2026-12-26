@@ -355,6 +355,13 @@ T-İÇERİK. **[24 Ara 00:40 · SALT OKUMA; bildirim Adım 1 ile aynı turda çe
       - (e) **İkinci teklif:** `starterComplete`, `journeyLocked`, `thirdTextFinished` için gören, basan, abone olan; ilk yolculuğu bitirip teklifi görmeyen kaç kişi, neden.
       - (f) **Deneme:** ödeyen 13 ile ödemeyen 20 yan yana: deneme süresinde etkin gün, biten hikâye, ilk 48 saatte okuma, iptal günü.
       - (g) **Satın almaya basıp tamamlamayan 38 uzun okur:** hangi plan, hangi platform, mağaza hatası mı vazgeçme mi, sonra yine geldi mi.
+   45. **Kilitli hikâyeye dokunup abone olmayanlar (Mehmet, 26 Ara 16:13 · salt okuma; müşteri, kimliksiz; KODLAMA YOK).** Dayanak: `raporlar/2026-12-26_kisisel_yolculuk_degerlendirmesi.md` Ek 2. 44(f) henüz yapılmadıysa burada birlikte.
+      - (a) Kasım–Aralık: kilitli hikâyenin sayfasını açan · düğmeye basan · ödeme ekranını gören · satın almaya basan · deneme · ödeyen. Hesap yaşına göre (ilk gün, 2–7, 8+) ve platforma göre.
+      - (b) Basmadan çıkanlar 10 dakika içinde ne yaptı: ücretsiz hikâye okudu, başka kilitliye baktı, uygulamadan çıktı. Ertesi gün ve 7 gün içinde döndü mü.
+      - (c) Kişi başına bakılan farklı kilitli hikâye: 1, 2–3, 4+; her grupta abone olan. En çok bakılan 10 kilitli hikâye.
+      - (d) Denemeye giren yola göre (onboarding, kilitli hikâye, yolculuk, elle) deneme → ödeme, kişi sayısıyla.
+      - (e) Satın almaya basıp tamamlamayan 38 uzun okur: plan, platform, mağaza hatası mı vazgeçme mi.
+      - (f) = 44(f): 36 deneme okuru ne okudu.
    44. **[YAPILDI · 26 Ara, editör: `raporlar/2026-12-26_yolculuk_mu_secim_mi_44.md`. Sunucu kaydıyla 243 bitiren: ikinci hikâye sıradaki durak 38 (ertesi gün %34), kendi seçtiği 84 (%42), hiç açmayan 84 (%24); aynı gün açanlarda fark yok (%38 / %30). (e) sıradakini 7 günde açmayan 39'un 10'u (%26) başka hikâye okudu: kural sınırda "serbest bırak"; 13'ü sırası gelmemiş durağa dokundu. Sunucu tamamlanmayı zaten sırasız sayıyor; kilit yalnız `OpenStopAsync`. (d) 52+ düşüşünün açma/bitirme kısmı olay kaybı, ertesi gün dönüş düşüşü gerçek (iOS %35 → %19).]** **Yolculuk mu, kendi seçtiği hikâye mi (Mehmet, 26 Ara 14:43 · salt okuma, kısa; müşteri, kimliksiz).** 18 ve #57'den sonra. Kod, metin, ses ve sıra değişmez; `raporlar/2026-12-26_ilk_yolculuk_onerisi.md` bunun sonucunu bekler.
       - (a) **Adil karşılaştırma:** yalnız ilk hikâyesini bitirmiş okurlar (24 Kas – 24 Ara). İkinci açtığı hikâyeye göre: yolculuğun sıradaki durağı · kendi seçtiği · hiç açmadı. Her grupta kişi, 2–7. günler arasında gelen, 7 günde biten hikâye, ortanca okuma süresi. Seviye ve platform ayrı. İkinciyi aynı gün açanlar ayrı satır (istekli okur etkisi).
       - (b) Yolculukta duran okur sonra katalogdan okudu mu, yoksa uygulamayı mı bıraktı?
