@@ -9,7 +9,7 @@ Kapanmış konular burada durur; yeni veri, teknik engel ya da daha büyük bir 
 | # | Konu | Karar | Durum |
 |---|---|---|---|
 | 1 | 1.0.7 | Öncelik, değişmez | Mehmet'in telefonunda; mağaza onayı bekliyor |
-| 2 | Yolculuk sayfası (#58) | 1.0.8 | İki düzeltme editörde |
+| 2 | Yolculuk sayfası (#58) | 1.0.8; 1.0.7 dalına birleşmez | Ekip onayladı; 1.0.7 mağazaya gidince 1.0.8 dalına |
 | 3 | 44'ün eksikleri ve 45 | Salt okuma | Editörde |
 | 4 | Kilitli hikâye sayfası | En öncelikli yeni iş | Kapsam aşağıda, onay bekliyor |
 | 5 | İlk 4 hikâyede serbest sıra | 1.0.8 kapsamında | Kapsam aşağıda, onay bekliyor |
