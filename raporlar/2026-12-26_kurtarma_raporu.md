@@ -1,6 +1,6 @@
 # Daily English kurtarma raporu
 
-**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** 1.1 (ChatGPT incelemesi işlendi, 12:55); editörün 41, 40 ve 42 ölçümleri geldikçe aynı dosya güncellenir.
+**Başlangıç:** 26 Aralık 2026. **İsteyen:** Mehmet. **Durum:** 1.2 (40 işlendi, 13:30); editörün 41 ve 42 ölçümleri geldikçe aynı dosya güncellenir.
 **Kural:** her sorunun yanında sayısı, ne kadar emin olduğumuz ve sıradaki iş yazar. "Kesin" = sayı doğrudan ölçüldü. "Güçlü" = birkaç ölçüm aynı yönde. "Zayıf" = az kişi ya da tek ölçüm.
 
 ## Kısa özet
@@ -87,21 +87,25 @@ Son 30 günde (24 Kasım – 23 Aralık) 2.439 bildirim gitti, 89'una dokunuldu 
 - Son 7 gündeki 85 eski okurdan yalnız 21'i quiz çözdü.
 - Giriş ekranı soğuktu; yenisi onaylandı, sırada.
 
-### 6. Açıp okumadan çıkan eski okur · Kesin, nedeni bilinmiyor
-Haftada bir gün gelen 55 eski okurun 36'sı okumadan çıkmış. Ne gördükleri: kuyruk 40.
+### 6. Açıp okumadan çıkan eski okur · Kesin; nedeni kısmen bulundu
+Son 7 günde bir gün gelen 55 eski okurun 31'i hikâye açmadan çıkmış (`2026-12-26_okumadan_cikan.md`; 38(b)'deki 36, tanım farkı).
+- **Uygulama açılırken tam ekran ödeme sayfası çıkıyormuş** (son gösterimden 7 gün geçtiyse). 55 kişinin 33'ü okumadan önce bunu gördü.
+- Tek sebep değil: okuyanların da 16/24'ü gördü. Okumayanların 16/31'i ana sayfaya bakıp 10 saniye içinde çıktı.
+- Teknik hata yok; ana sayfa 1 saniyede açılıyor.
+- **Karar:** ekran açılıştan kalkar, hikâye bitişinden sonraya taşınır (39f, 1.0.7).
 
 ### 7. Satış · Güçlü
 - 46 abonelik: 36'sı ücretsiz denemeyle, 10'u doğrudan ödemeyle başladı. En az bir kez ödeyen 23 kişi (13 denemeden, 10 doğrudan).
 - 46 aboneliğin 36'sı kayıttan sonraki ilk 30 dakikada başlamış; ilk Premium teklifi yerinde kalır.
 - 4+ hikâye bitirip henüz almamış 57 kişiden sonra 1'i ödemiş.
-- Uzun kullanıp ödemeyen 192 kişinin 64'ü son 7 günde gelmiş. 114'ü Premium ekranını en son ilk kurulumda görmüş.
+- Uzun kullanıp ödemeyen 192 kişinin 64'ü son 7 günde gelmiş. 114'ünün son gördüğü teklif "ilk kurulum" etiketli; 40 gösterdi ki bunun çoğu açılışta çıkan ödeme ekranı (son 7 günde gelen 56 uzun okurun 51'i).
 - Biten 33 denemenin 13'ü ödemeye dönmüş (%39).
 
 ### 8. Yeni gelen azaldı · Kesin
 iPhone'da günlük indirme 16'dan 6'ya indi. App Store aramasında görünme %35 azaldı; sayfaya gelenin indirme oranı aynı.
 
 ### 9. 14 Aralık sonrası iPhone düşüşü · Nedeni bilinmiyor
-Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası, "yarın açılır". Tek başına açıklamayanlar: ilk hikâyeden sonraki ekranlar, bildirim saati. Açık kalanlar: başlangıç hikâyeleri (41), okunamayan 6 çökme ve ikinci günün açılışı (40).
+Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası, "yarın açılır". Tek başına açıklamayanlar: ilk hikâyeden sonraki ekranlar, bildirim saati. Açık kalanlar: başlangıç hikâyeleri (41), okunamayan 6 çökme (5'i hiç okunamayacak, dosyası yok). İkinci günün açılışında sorun yok (40).
 
 ## Okuma yolculuğu zarar verdi mi?
 | | Yolculuktan önce | Yolculukla |
@@ -140,7 +144,6 @@ Beklenen %31, gerçekleşen 8/58 (%14). Elenenler: gelen kitle, ölçüm hatası
 | İş | Neyi cevaplayacak |
 |---|---|
 | 41 | Başlangıç hikâyelerinin dönüşe etkisi |
-| 40 | Açıp okumadan çıkanlar, çökmeler |
 | 42 | Bütün hikâyelerin bitirme tablosu, yolculuğun her durağında kayıp, yeni bildirimlerin sonucu, quizin gerçek kullanımı |
 
 ## Kaynaklar
