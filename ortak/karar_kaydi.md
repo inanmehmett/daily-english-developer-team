@@ -35,15 +35,18 @@ Kapanmış konular burada durur; yeni veri, teknik engel ya da daha büyük bir 
 - **Android:** süre Play'den okunuyor; Play yalnız okurun hakkı olan teklifi vermeli. Editör gerçek hesapla doğrular.
 - **Yapılacak:** iOS'ta Apple'ın kendi sorusu (StoreKit 2, `isEligibleForIntroOffer`); cevap gelene kadar ve cevap "hayır"sa deneme yazılmaz. Yedek kural: `trialState = ended` ise deneme yazılmaz. Etkilenen yerler: ödeme ekranı başlığı, düğmesi ve alt satırı, yolculuk bitişi teklifi, deneme teklifi penceresi, satın alma başarı ekranı.
 - **Maliyet (tahmin):** küçük; yalnız uygulama. **Öneri:** 1.0.7 henüz gönderilmediği için ona girsin.
+- **[Editör, 26 Ara, koddan]:** küçük-orta, yalnız uygulama, ~1,5 iş günü. StoreKit'in `isIntroductoryOfferEligible` işlevi kullanılan eklentide var. Sunucunun `trialState` alanı yalnız son aboneliğe bakar ve yalnız "ödemeden bitti"yi söyler; yedek olarak yeter. StoreKit cevabı yalnız gerçek cihazda ya da StoreKit test dosyasıyla denenir. Ayrıntı `raporlar/2026-12-26_kilitli_hikaye_45.md`.
 
 ### Kilitli hikâye sayfası ve Premium ekranı
 - Hakkı olana "7 gün ücretsiz oku", olmayana Premium teklifi. Ücretsiz hikâye önerisi YOK. Önce üstteki iş biter.
 - Deneme yalnız yıllık planda. Maliyet (tahmin): küçük.
+- **[Editör, 26 Ara]:** küçük, ~1–1,5 iş günü, üstteki işten sonra. Şart: "Premium'la oku" olayı 1.0.5'ten beri hiç gelmiyor; havuz sayfası ayrı adla yazılmalı (45(g): 151'in 60'ı havuz sayfası). Bunlar olmadan sınama okunamaz.
 
 ### İlk 4 hikâyede serbest sıra ve 3/4 geçiş
 - **Sunucu:** yalnız başlangıç yolculuğunda, ücretsiz durakta "sırası gelmedi" yanıtı kalkar. Üç hikâye bitince okur isterse sonraki yolculuğa geçer; yarım kalan yolculuk, ilerlemesi ve kazanılmamış kutusu durur, dördüncü sonradan bitince ödül verilir. Diziler değişmez.
 - **Uygulama:** ortadaki kutu "2 hikâye bitti mi"ye bakar; bitiş ekranı sıradaki hikâyenin kendi cümlesini (`hookTr`) gösterir; avatar geriye yürümez; üç hikâye bitince kartta küçük "Sıradaki yolculuğa geç".
 - **Maliyet (tahmin, editör doğrular):** orta. Geçiş kısmı sunucuda atama kuralını değiştirir, asıl iş orada.
+- **[Editör, 26 Ara, koddan]:** orta, ~3–4 iş günü (sunucu 2–2,5, uygulama 1–1,5). Doğru: asıl iş geçiş. Bugün okurun tek açık yolculuk ataması var; "yarım kalan durur" iki açık atama ya da kapanmış-bitmemiş atama ister. Gizli parça: 2–4. duraklar havuz metni, sırası gelmemiş durak bugün kitap sayfasından açılınca günlük hakkı harcıyor; yolculuk yoluna bağlanmalı.
 
 ## Örneklem gerçeği (%80 güç, %5 hata, iki grup)
 | Değişim | Grup başına kişi |
